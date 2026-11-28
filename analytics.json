@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-11-19 16:01:40",
-    "execution_time": 134.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "športa": 1,
-        "košarkaškom": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Putin pozvao Europljane u Moskvu da razjasne stajalište o pregovorima  → Вже публікувалось (Переговори щодо України) | Сутності: Vladimir Putin, Moskva, Ukrajina, SAD",
-        "• HUBOL protiv linča, proziva odgovorne za sustavni podbačaj u psihijatr → Вже публікувалось (Коментар щодо стану психіатрії) | Сутності: HUBOL, psihijatrija, Vlada RH",
-        "• Kiša i južina učinile svoje? Neočekivan prizor snimljen danas u zadars → Дубль (Автомобіль у морі) | Сутності: Zadar, uvala Draženica, BMW",
-        "• LET 333: Pristigla prva serija fotorobota novih članova budućeg benda; → Не за тематикою (Розважальний контент) | Сутності: Let 3, glazbeni projekt, Facebook",
-        "• FOTO Nezgoda u uvali Draženica; BMW završio u moru → Вже публікувалось (Автомобіль у морі) | Сутності: Zadar, uvala Draženica, BMW",
-        "• Riječki startup BillKO drugi na natjecanju EUREKA: Digitalno rješenje  → Побут інших міст (Локальний успіх стартапу в Рієці) | Сутності: Rijeka, BillKO, EUREKA, startup",
-        "• Rostuhar predstavio “Portret Hrvata”: Domoljublje može pripadati svima → Не за тематикою (Культурний проект у Загребі) | Сутності: Davor Rostuhar, Zagreb, Portret Hrvata",
-        "• Habijan: Četiri medicinska tehničara iz Jankomira nisu napadnuta u Rem → Вже публікувалось (Коментар міністра щодо інциденту) | Сутності: Damir Habijan, Remetinec, Jankomir"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 4,
-        "Дубль": 1,
-        "Не за тематикою": 2,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[športa] Grad Dubrovnik poziva na dostavu prijedloga programa Feste sv. Vlaha i Dana Grada 2027. godine",
-        "[košarkaškom] Giergia nakon 15 godina pravosudne agonije: Svoj ću dres spaliti, neću šutjeti! A je**vjetrima plaća",
-        "[тег RSS nogomet] Talijani pišu da Lazio želi Perišića. Hrvat ponovo surađuje s Gattusom?",
-        "[тег RSS nogomet] Novo produljenje ugovora kod Kraljeva. Francuski veznjak ostaje u Real Madridu"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "023": 3,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-19 17:01:20",
     "execution_time": 148.2,
     "funnel": {
@@ -9756,5 +9654,111 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-11-28 20:01:15",
+    "execution_time": 163.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "igrač": 1,
+        "тег RSS sport": 3,
+        "тег RSS košarka": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Milijuni Jemenaca gladuju na sjeveru zemlje koji je pod kontrolom huti → Геоблок (Події в Ємені) | Сутності: Ємен, хутити, Jan Egeland, NRC",
+        "• Mladi izvođači “Glazbenog stvaralaštva Ilkiv” sutra nastupaju u Lisins → Побут інших міст (Дитячий фестиваль у Загребі) | Сутності: Ліка, Загреб, Lisinski, Hrvatski dječji festival",
+        "• Anketa među više od 4.000 vlasnika pokazala je koliko dometa baterije  → Світовий шум (Опитування про батареї електромобілів) | Сутності: Which? Car Survey, електромобілі, батареї",
+        "• VIDEO Riječki vatrogasci gase požar na Belvederu; plamen je krenuo iz  → Побут інших міст (Пожежа в Рієці) | Сутності: Рієка, Belveder, Побут, пожежа",
+        "• Odvezla auto u zadarski servis, tvrdi da su je oderali i izvarali: ‘U  → Вже публікувалось (Конфлікт із автосервісом у Задарі) | Сутності: Задар, Renault, AC RB Auto, Danijela Antunović",
+        "• Paljenjem prve svijeće na Koblerovom trgu započeo Rijeka Advent → Побут інших міст (Адвент у Рієці) | Сутності: Рієка, Rijeka Advent, Koblerov trg, Ružičasti prosinac",
+        "• Današnjim borcima za svaki ‘pedalj‘ Crne Gore, posebno onaj koji joj n → Геоблок (Колонка про Чорногорію) | Сутності: Чорногорія, Balša Brković, Vijesti.me, Загреб",
+        "• Dorian Kraševec-Miljas izložio svoj Grad od legića na Međunarodnoj izl → Побут інших міст (Виставка Lego у Загребі) | Сутності: Загреб, Family Mall, Brickshow 2026, Lego"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 4,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Moljci u ormaru: zaraženu odjeću zamrznite na minus 18 stupnjeva najmanje dva tjedna",
+        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
+        "[тег RSS sport] Kek nakon novog gostujućeg poraza: “Stvarno nas neće, ne mogu puno zamjeriti igračima”",
+        "[тег RSS sport] Riječanima nikako ne ide u gostima ove sezone. Vrbančić kaznio riječke promašaje na Opus Areni",
+        "[тег RSS košarka] Košarkašice FSV-a kontrolirale rezultat pa pale u crnu rupu. Požežanke serijom 23:1 u posljednjoj če",
+        "[тег RSS sport] Odlična Zrinka Ljutić četvrta u veleslalomu. Postolje joj je izmaklo za 13 stotinki",
+        "[тег RSS košarka] Crikveničani boljim drugim poluvremenom došli do pete ovosezonske pobjede"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
