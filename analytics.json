@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20 15:01:26",
-    "execution_time": 278.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "turnir": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• ACI predstavio monografiju ACI HORIZONS. Više od četiri desetljeća raz → Побут інших міст (Презентація монографії в Поречі) | Сутності: ACI, ACI HORIZONS, Poreč, Dan hrvatskog turizma",
-        "• Prije kupnje mobitela na Black Friday provjerite koliko još godina dob → Світовий шум (Поради щодо купівлі смартфонів) | Сутності: Black Friday, Xiaomi, Fairphone, смартфони",
-        "• “Prevencija demencija i trening za mozak”: Održano još jedno riječko M → Побут інших міст (Лекція про деменцію в Рієці) | Сутності: Movember, Rijeka, Jadran Mandekić, Rijeka – Zdravi grad",
-        "• Ugovore o stipendiranju potpisalo 64 stipendista Općine Kostrena → Побут інших міст (Виплата стипендій у Кострені) | Сутності: Općina Kostrena, Paveki, стипендії, учні та студенти",
-        "• Andrejna u Bakru – bogat program u čast sv. Andrije → Побут інших міст (Свято святого Андрія у Бакарі) | Сутності: Bakar, Andrejna 2026, sv. Andrija, Teatar Prestige",
-        "• Načelnica Viškova posjetila nove prostorije Humanitarno organizacijsko → Побут інших міст (Подія в громаді Вішково) | Сутності: Viškovo, Sanja Udović, HOO Komušina – Rijeka, Teslić",
-        "• 11. ČA-čitalnica: Sedamdesetak učenika slavilo domaću besedu → Побут інших міст (Конкурс читання в Каставі) | Сутності: Kastav, ČA-čitalnica, čakavski govor, OŠ Milan Brozović",
-        "• Dino Merlin nakon što mu je otkazan koncert u Splitu: “Nanesena mi je  → Побут інших міст (Конфлікт щодо концерту в Спліті) | Сутності: Dino Merlin, Split, Tomislav Šuta, Advent u Splitu",
-        "• Prvo desetljeće Centra za ženske studije: Otvoren prostor za rodne i s → Побут інших міст (Річниця центру в університеті Рієки) | Сутності: Centar za ženske studije, Sveučilište u Rijeci, Višnja Ljubičić, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Ljepljivo tijesto ne posipajte odmah brašnom: pomažu ulje, voda i 20 minuta odmora",
-        "[turnir] Zadar Open Championship 2026. okupio 345 boraca iz tri države: Dva zadarska kluba osvojila čak 104 m",
-        "[тег RSS nogomet] FOTO Tai Žnuderl pokvario opatijsku premijeru. Slovenski vratar sačuvao ranu Modru prednost"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-20 16:01:27",
     "execution_time": 326.6,
     "funnel": {
@@ -9637,5 +9544,96 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-11-29 17:01:16",
+    "execution_time": 40.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "derbiju": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• “Eglen od fajde” u Crikvenici okupio književnike, glazbenike, umjetnik → Побут інших міст (Цриквениця) | Сутності: Crikvenica, Denis Beganović, Eglen od fajde, Centar za kulturu dr. Ivan Kostrenčić",
+        "• Vatrogasci satima gasili požar na platou bivše koksare u Bakru → Побут інших міст (Бакар) | Сутності: Bakar, Bakarski zaljev, JVP Grada Rijeke, Belveder",
+        "• Spriječimo nastanak požara u vrijeme blagdana! Neopreznost s adventski → Світовий шум (поради з пожежної безпеки) | Сутності: Advent, božićna drvca, električne instalacije",
+        "• Zgarište garaže u Brajšinoj dan nakon požara pružalo stravičnu sliku → Побут інших міст (Рієка) | Сутності: Rijeka, Belveder, Brajšina ulica",
+        "• “Što još uopće može kulturna politika?”: Razgovor s Mirkom Petrićem u  → Побут інших міст (Рієка) | Сутності: Mirko Petrić, Filodrammatica, Rijeka, Korzo",
+        "• Audicija za grupu Let 333 izazvala velik interes: “Spreman sam preseli → Побут інших міст (Рієка) | Сутності: Let 3, Let 333, Rječina, Osijek",
+        "• Parkić „Lino“ na Školjiću zasjao u posebnom blagdanskom duhu → Побут інших міст (Рієка) | Сутності: Školjić, Osnovna škola Nikola Tesla, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Namočeni grah manje nadima i brže se kuha, ali samo ako prolijete vodu od namakanja",
+        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
+        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
+        "[тег RSS nogomet] Gostujuća pobjeda Hulla, Vušković skrivio jedanaesterac i ozlijedio se u porazu Brightona",
+        "[тег RSS nogomet] Dinamo u završnici slomio Goricu, Hoxha dvostruki strijelac",
+        "[тег RSS nogomet] Budimir igrao 87 minuta u remiju Osasune i Valencije"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
