@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20 14:01:31",
-    "execution_time": 167.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "turnir": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Crvena, zelena, ljubičasta, žuta, plava u valovima: Sinoć se odmotao s → Побут інших міст (Святкова ілюмінація у Дубровнику) | Сутності: Дубровник, Страдун, Адвент",
-        "• Sandra Krpan: Za priuštivo stanovanje pola posto proračuna, to nije st → Не за тематикою (Політична критика бюджету та коментар депутатки) | Сутності: Сандра Крпан, СДП, житлова політика",
-        "• Općine Čavle dodijelila 77 stipendija učenicima i studentima → Побут інших міст (Місцеві стипендії в громаді Чавле) | Сутності: Чавле, Рієка, стипендії",
-        "• Blagdanska čarolija ponovno stiže u grad pod Nehajem. Najavljen Advent → Побут інших міст (Програма святкових заходів у місті Сень) | Сутності: Сень, Адвент, ковзанка",
-        "• Predstavljen 26. svezak Zbornika Kastavštine, evo što sve donosi → Побут інших міст (Презентація краєзнавчого збірника в Каставі) | Сутності: Кастав, Збірник Каставщини, Деан Юрчич",
-        "• Grad Rijeka ponovo osniva Vijeće građana, Rinčić otkrila detalje → Побут інших міст (Формування ради громадян у Рієці) | Сутності: Рієка, Рада громадян, місцеве самоврядування",
-        "• Plaža Oštro u Kraljevici bit će obnovljena do idućeg ljeta → Побут інших міст (Ремонт місцевого пляжу в Кралєвиці) | Сутності: Кралєвиця, пляж Оштро, Наташа Мікуш Жігман",
-        "• Rijeka razvija pomorski obrambeni zid od kibernetičkih prijetnji → Побут інших міст (Локальний науковий проект у Рієці) | Сутності: Рієка, кібербезпека, морський сектор",
-        "• Vlada darovala Bakru golemo zemljište za širenje zone na Kukuljanovu:  → Побут інших міст (Розширення промислової зони в місті Бакар) | Сутності: Бакар, Кукуляново, Бранко Бачич"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Ljepljivo tijesto ne posipajte odmah brašnom: pomažu ulje, voda i 20 minuta odmora",
-        "[turnir] Zadar Open Championship 2026. okupio 345 boraca iz tri države: Dva zadarska kluba osvojila čak 104 m",
-        "[promo] Aminess Vival Family Lišanj Hotel proglašen Hotelom godine za obiteljski odmor"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-20 15:01:26",
     "execution_time": 278.7,
     "funnel": {
@@ -9626,6 +9534,101 @@
     "exhausted_models": [],
     "demoted_models": [
       "filter: gemini-3-flash-preview"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-11-29 16:01:22",
+    "execution_time": 123.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "derbiju": 1,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Ivan Klić Petronio poslao čestitku punu dobrih želja na puno adresa → Побут інших міст (Різдвяне привітання та подія в місті Сень) | Сутності: Ivan Klić Petronio, Senj, Božić, Bunjevci",
+        "• U Rijeci uspješno održano 24-satno crtanje stripa: Maraton kreativnost → Побут інших міст (Локальний захід із малювання коміксів у Рієці) | Сутності: Rijeka, Društvo za istraživanje i potporu, 24-satno crtanje stripa",
+        "• Morana Kasapović objavila “Knjigu s razlogom”: “Za kameru treba faktor → Не за тематикою (Інтерв'ю з журналісткою про її книгу та шоу) | Сутності: Morana Kasapović, Knjiga s razlogom, Razgovor s razlogom",
+        "• Žene bez PARdona 2026.: U eri AI-ja, rastu šanse tiskanih medija → Побут інших міст (Локальна конференція у Рієці) | Сутності: Žene bez PARdona, Rijeka, PAR Europsko veleučilište, Tihana Tomičić",
+        "• “Od tate se ne očekuje ništa, od mame sve”. Zašto je suvremeno majčins → Світовий шум (Загальна стаття про труднощі сучасного материнства) | Сутності: suvremeno majčinstvo, Hrvatska, Guardian, Independent",
+        "• Ekološki pčelar Radomir Mićić obranio titulu na 19. Zlatnom ulištu → Побут інших міст (Конкурс бджолярів у Каставі) | Сутності: Radomir Mićić, Kastav, 19. Zlatno ulište, Biopčela"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Не за тематикою": 1,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Namočeni grah manje nadima i brže se kuha, ali samo ako prolijete vodu od namakanja",
+        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
+        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
+        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
+        "[тег RSS nogomet] Budimir igrao 87 minuta u remiju Osasune i Valencije",
+        "[тег RSS nogomet] Bez pobjednika u Merseyside derbiju. Liverpool propustio skočiti na drugo mjesto"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.8-flash"
     ],
     "translate_budget_deferred": [
       "gemini-3.6-flash"
