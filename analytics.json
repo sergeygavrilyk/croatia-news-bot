@@ -1,105 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20 16:01:27",
-    "execution_time": 326.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "turnir": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Bartulica: Dolazi promjena → Не за тематикою (Політична виступ-дискусія в Загребі) | Сутності: Stephen Nikola Bartulica, Europski parlament, Matica hrvatska, Zagreb",
-        "• Započinju radovi na asfaltiranju dijela Janjevske ulice, a evo što zna → Побут інших міст (Ремонт дороги у Дубровнику) | Сутності: Janjevska ulica, Dubrovnik, Dubrovnik ceste, Adria tehno",
-        "• Prevencija spašava zdravlje i sustav; Zadarski stručnjaci u Medicinsko → Вже публікувалось (Звіт про захід з історії) | Сутності: Medicinska škola Ante Kuzmanića Zadar, Jelena Kevrić, Centar za rane, Zadar",
-        "• Sud BiH: Ekstradicijski pritvor Gatagazhevu, Hrvatska ga odbila izruči → Геоблок (Судовий процес у Боснії) | Сутності: Sud BiH, Magomed Amin Gatagazhev, Sarajevo, Rusija",
-        "• Uvodi se privremena regulacija prometa u ulicama Bana Josipa Jelačića, → Побут інших міст (Регулювання руху у Дубровнику) | Сутності: Ulica bana Josipa Jelačića, Montovjerna, Batala, Dubrovnik",
-        "• Diaco Boutique Hotel osvojio titulu „Boutique Hotel godine” na Danima  → Не за тематикою (Нагорода готелю в Поречі) | Сутності: Diaco Boutique Hotel, Dani hrvatskog turizma 2026, Poreč",
-        "• Na fužinskim Danima produbljene spoznaje o djelu dr. Franje Račkog → Побут інших міст (Науковий захід у Фужине) | Сутності: Fužine, HAZU, Franjo Rački, Rijeka",
-        "• Deutsche Telekom uložio 100 milijuna eura u francuski Mistral → Геоблок (Інвестиції у Франції та Німеччині) | Сутності: Deutsche Telekom, Mistral AI, T.Capital Tech Fund, Njemačka",
-        "• Dvorana mladosti ide u obnovu, Trsat u temeljito uređivanje. Stiglo 7. → Побут інших міст (Ремонт спортзалу в Рієці) | Сутності: Dvorana mladosti, Trsat, Rijeka, Nataša Mikuš Žigman"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 4,
-        "Вже публікувалось": 1,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Ljepljivo tijesto ne posipajte odmah brašnom: pomažu ulje, voda i 20 minuta odmora",
-        "[turnir] Zadar Open Championship 2026. okupio 345 boraca iz tri države: Dva zadarska kluba osvojila čak 104 m"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-20 17:01:18",
     "execution_time": 152.5,
     "funnel": {
@@ -9635,5 +9535,112 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-11-29 20:01:13",
+    "execution_time": 117.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 3,
+        "derbiju": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Zašto plaćati tako sulude iznose za novogodišnju zabavu? Dovesti glazb → Не за тематикою (Коментар щодо новорічних гонорарів) | Сутності: Nova godina, Stradun, Hrvatska",
+        "• Opatijski Ambasador bio je prvi luksuzni hotel s pet zvjezdica na Jadr → Побут інших міст (Ювілей готелю в Опатії) | Сутності: Hotel Ambasador, Opatija, Vila Angiolini",
+        "• Gen Z i povratak u dalmatinsko zaleđe: Anja i Mihajlo najmlađi su par  → Побут інших міст (Життя молоді в далматинському запіччі) | Сутності: Bezbradice, Kistanje, Arsen Dedić",
+        "• Vučković: Pljeskala sam Plenkoviću zbog govora o otpadu u Gospiću → Вже публікувалось (Реакція міністра на скандал у Госпичі) | Сутності: Marija Vučković, Andrej Plenković, Gospić",
+        "• Neredi na ulicama drugog dana protuvladinih prosvjeda u Albaniji. Bije → Геоблок (Протести в Албанії) | Сутності: Tirana, Edi Rama, Albanija",
+        "• Španjolska desnica na putu osvajanja većine na izborima. Pada li Sanch → Геоблок (Вибори в Іспанії) | Сутності: Španjolska, Narodna stranka, Vox, Sanchez",
+        "• Advent zasjao na Plitvičkim jezerima → Побут інших міст (Адвент на Плитвицьких озерах) | Сутності: Plitvička jezera, Hotel Jezero, Advent",
+        "• Udruga Ognjišće već 20 godina čuva baštinu pod motom “da se užanci ne  → Побут інших міст (Ювілей асоціації в Лігні) | Сутності: Udruga Ognjišće, Liganj, Patricia Jakupec",
+        "• Josip Ostrogović: Besramno od Marina Miletića! → Вже публікувалось (Політична перепалка в Рієці) | Сутності: Josip Ostrogović, Marin Miletić, Andrej Plenković, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Побут інших міст": 4,
+        "Вже публікувалось": 2,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Porcija od 85 grama šampinjona izloženih UV svjetlu može pokriti dnevnu potrebu za vitaminom D",
+        "[тег RSS lifestyle] Kad pas izgubi psećeg prijatelja: zašto treba sačuvati rutinu, a s novim psom pričekati",
+        "[тег RSS lifestyle] Namočeni grah manje nadima i brže se kuha, ali samo ako prolijete vodu od namakanja",
+        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
+        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
+        "[тег RSS nogomet] Hajduk zabio četiri komada Rudešu i učvrstio se na vrhu ljestvice",
+        "[тег RSS nogomet] Gvardiol asistent u remiju Manchester Cityja i Arsenala"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
