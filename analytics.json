@@ -1,121 +1,5 @@
 [
   {
-    "timestamp": "2026-11-19 20:01:13",
-    "execution_time": 264.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 1,
-        "športa": 1,
-        "košarkaškom": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• ACI predstavio monografiju ACI Horizons: 40 godina jednog od najvažnij → Побут інших міст (Пореч) | Сутності: ACI, Poreč, David Sopta, Dani hrvatskog turizma",
-        "• Odlično čitamo i slušamo, ali govor nam je najslabija točka; Hrvatska  → Світовий шум (Дослідження знання англійської) | Сутності: Hrvatska, EF English Proficiency Index, engleski jezik",
-        "• Leo Mavrić, vlasnik Stone Ville Mavrić najbolji je domaćin i dobitnik  → Побут інших міст (Приморсько-горанська жупанія) | Сутності: Leo Mavrić, Grižane, PGŽ, Poreč",
-        "• Lažni poziv iz banke: kako provjeriti tko vas zove i kad slobodno prek → Геоблок (Британські поради щодо шахрайства) | Сутності: Which?, HMRC, banka, prijevara",
-        "• Najskuplji je za školu na Grudi, ali zašto mljetska djeca umjesto 19 m → Побут інших міст (Дубровницько-неретванська жупанія) | Сутності: Dubrovačko-neretvanska županija, Gruda, Mljet, prijevoz učenika",
-        "• Tri nova filma od danas u kinima – “Male stvari”, “Divlji konj broj de → Не за тематикою (Кінопрем'єри) | Сутності: Male stvari, Divlji konj broj devet, Igre gladi, kina",
-        "• Dvanaest goranskih ugostiteljskih objekata dobilo standard “Okusi trad → Побут інших міст (Фужіне) | Сутності: Fužine, Gorski kotar, Okusi tradicije",
-        "• Bili smo na projekciji udruge Spirit: Rijeka pod vodom, Tajni agenti n → Побут інших міст (Рієка) | Сутності: Rijeka, Tajni agenti 010, HKD na Sušaku",
-        "• Simpozij »Zdravlje za sve!?«: Loše navike dovode do kroničnih bolesti → Побут інших міст (Рієка) | Сутності: Rijeka, Tomislav Rukavina, Zdravlje za sve",
-        "• Znameniti škotski alternativci Arab Strap drugi tjedan se po prvi put  → Побут інших міст (Загреб) | Сутності: Zagreb, Arab Strap, Vintage Industrial Bar",
-        "• U Gospiću prisegnuli novi državljani RH, dolaze iz BiH, Sj. Makedonije → Побут інших міст (Госпіч) | Сутності: Gospić, Ličko-senjska, Stjepan Sabljić, državljanstvo",
-        "• Izvanredni otkazi uručeni liječnici, dvjema medicinskim sestrama i teh → Вже публікувалось (Справа загибелі пацієнта) | Сутності: Klinika Sveti Ivan, Kristian Josip Periš, izvanredni otkazi",
-        "• Mirenje 11 sindikata javnih službi i Vlade nastavlja se sutra → Вже публікувалось (Переговори з профспілками) | Сутності: Vlada, sindikati, Matija Kroflin, mirenje"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Світовий шум": 1,
-        "Геоблок": 1,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Muškarci u Hrvatskoj u brojkama; Žene se s 32 godine, zarađuju 72 eura više od žena, ali žive gotovo",
-        "[URL /sport/] Jugaši nastavili šetnju skupinom ‘D‘ Eurocupa - opet pao Partizan",
-        "[športa] Grad Dubrovnik poziva na dostavu prijedloga programa Feste sv. Vlaha i Dana Grada 2027. godine",
-        "[košarkaškom] Giergia nakon 15 godina pravosudne agonije: Svoj ću dres spaliti, neću šutjeti! A je**vjetrima plaća"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 3,
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5
-  },
-  {
     "timestamp": "2026-11-20 08:01:13",
     "execution_time": 322.2,
     "funnel": {
@@ -9763,5 +9647,92 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-11-29 09:01:16",
+    "execution_time": 34.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "igrač": 1,
+        "тег RSS košarka": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Pag odsječen od kopna, vjetar zatvorio A1 između Svetog Roka i Posedar → Вже публікувалось (Текст про ураганну буру та закриття трас уже був учора) | Сутності: Pag, A1, Sveti Rok, Posedarje",
+        "• „Ljubav na prvi trag olovke“: Dino Dević stvara portrete koji izgledaj → Не за тематикою (Локальний художник) | Сутності: Dino Dević, Zadar",
+        "• Nikad manje amandmana na državni proračun: samo njih 5 ima sigurne izg → Не за тематикою (Аманди до державного бюджету) | Сутності: Zagreb, Most, Sabor",
+        "• Autocestom do Delnica idu samo osobna vozila: zbog vjetra u prekidu ni → Вже публікувалось (Загальна ситуація з вітром на дорогах Хорватії вже публікувалась) | Сутності: Zagreb, Delnice, HAK, A1",
+        "• Olujna bura ne popušta, a temperatura u srijedu ujutro pada ispod nule → Вже публікувалось (Погода у Задарі вже описувалася у попередніх зведеннях) | Сутності: Zadar, Velebit, bura",
+        "• Preminuo Mike Love, frontman grupe The Beach Boys → Геоблок (Смерть американського музиканта) | Сутності: Mike Love, The Beach Boys, Los Angeles, Variety",
+        "• Talijani se vraćaju na Kvarner, ali imaju ozbiljnu zamjerku na naš tur → Не за тематикою (Статистика іноземного туризму на Кварнері) | Сутності: Kvarner, Italija, Hrvatska"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 3,
+        "Не за тематикою": 3,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 19,
+      "rejected_by_code_examples": [
+        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto",
+        "[тег RSS košarka] Ivica Zubac ostvario “double-double” učinak u porazu Pacersa u Chicagu",
+        "[тег RSS nogomet] Opatija gostuje u Vinkovcima. Crno bijeli se nadaju produžiti niz uspjeha na gostovanjima"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
