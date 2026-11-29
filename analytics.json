@@ -1,113 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20 08:01:13",
-    "execution_time": 322.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 4,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "nogometu": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• Večer sevdalinke uz nastup Armina Muzaferije i posebnu gošću, Lejlu Ča → Побут інших міст (Концерт у Дубровнику) | Сутності: Dubrovnik, Armin Muzaferija, Večer sevdalinke",
-        "• Najmlađa na Malti bila je Rabljanka: Franki Žic bronca u francuskoj ma → Геоблок (Манікюрний конкурс на Мальті) | Сутності: Malta, Franka Žic, Rab",
-        "• Trogodišnjak iz Zadra preživio stravičan požar, sestra otkrila kako je → Дубль (Дублікат новини про одужання хлопчика) | Сутності: Zadar, požar, Simona Zrilić",
-        "• Inspirativna priča: Nekad je bio ovisnik, a sad popravlja odbačene bic → Побут інших міст (Історія з міста Плоче) | Сутності: Ploče, Robert Petrušić, велосипеди",
-        "• Kupci, oprez: iz trgovačkog lanca povlači se ovaj proizvod, može biti  → Вже публікувалось (Вже є в історії) | Сутності: Lidl, J.D. Gross čokolada, Hrvatska",
-        "• Shore jigging iz snova. Na 20 metara od kraja dobio lampugu težu od 5  → Не за тематикою (Любительська риболовля) | Сутності: Murter, Ivan Olivari, shore jigging",
-        "• Pogledajte što vam donosi novi broj Dubrovačkog vjesnika → Побут інших міст (Анонс газети Дубровника) | Сутності: Dubrovački vjesnik, Dubrovnik, Mato Franković",
-        "• Nestabilan petak u Dalmaciji: stižu pljuskovi i jaki udari vjetra na m → Дубль (Дублікат прогнозу погоди) | Сутності: Dalmacija, DHMZ, prognoza vremena",
-        "• Izložba kolektiva Disnovation.org u Galeriji Filodrammatica: zabrinuto → Побут інших міст (Виставка у Рієці) | Сутності: Rijeka, Filodrammatica, Disnovation.org",
-        "• Ston se urušava, Općina pred zidom: ‘Konzervatori su poručili da preuz → Побут інших міст (Проблема у місті Стон) | Сутності: Ston, konzervatori, stara jezgra",
-        "• Mali dom na Platku od sutra ponovo otvara vrata → Побут інших міст (Відкриття притулку на Платку) | Сутності: Platak, Mali dom, Rijeka",
-        "• Maslinari su očajni! Zbog problema s uljarama najavljuju ono najgore,  → Побут інших міст (Проблема олійниць у Спліті) | Сутності: Splitsko-dalmatinska županija, Blaženko Boban, uljare",
-        "• Zbog vjetra u prekidu niz katamaranskih linija, evo popisa → Дубль (Дублікат транспортного зведення) | Сутності: HAK, A3 Zagreb, katamaranske linije",
-        "• U Kazalištu Marina Držića premijerno zaigrali Goldonijevi ‘Zaljubljeni → Побут інших міст (Театральна вистава у Дубровнику) | Сутності: Dubrovnik, Kazalište Marina Držića, Carlo Goldoni",
-        "• Otok Korčula proglašen najpoželjnijom destinacijom na otocima u sklopu → Побут інших міст (Нагорода острова Корчула) | Сутності: Korčula, Poreč, Dani hrvatskog turizma"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 9,
-        "Геоблок": 1,
-        "Дубль": 3,
-        "Вже публікувалось": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadrani na Bosnu čekaju do veljače, ABA liga zbog odgođenog prvog kola promijenila cijeli kalendar",
-        "[nogometu] Hrvatski policijski službenici dvostruki prvaci svijeta u dvoranskom malom nogometu – trojica senior",
-        "[тег RSS sport] Primorjaši sutra gostuju kod Juga: “Ovo je proces, ništa tu ne ide brzo”",
-        "[тег RSS nogomet] Opatijci se vraćaju kući nakon 2.456 dana, no nisu baš oduševljeni novim stadionom"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 5,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-20 09:01:28",
     "execution_time": 205.6,
     "funnel": {
@@ -9734,5 +9626,91 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-11-29 10:01:10",
+    "execution_time": 28.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 26,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "igrač": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Kapelin Josipe Lisac na humanitarnoj licitaciji → Побут інших міст (Дубровник) | Сутності: Josipa Lisac, Marija Kisić Kamić, Dubrovnik, Udruga Rina Mašera",
+        "• Lovačko društvo Lika iz Gospića slavi prvih 100 godina postojanja → Побут інших міст (Госпіч) | Сутності: Lovačko društvo Lika, Gospić, Ivan Čorak",
+        "• Donosimo i drugu stranu \"vruće\" priče: Na temelju kojeg su prava sadaš → Побут інших міст (Шибеник) | Сутності: Jadrija, Šibenik",
+        "• “Naša djeca plaćat će današnje dugove”: Ekonomist upozorava na opasnos → Не за тематикою (економічний аналіз держбюджету) | Сутності: Emil Pavić, Centar za javne politike, BDP, Francuska, Poljska",
+        "• Delnička Adventska bajka ponovo blista: Baka Mraz dočekuje djecu, kren → Побут інших міст (Дельниці) | Сутності: Delnice, Gorski kotar, Baka Mraz"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 21,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
+        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
