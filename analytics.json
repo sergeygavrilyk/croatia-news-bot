@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 11:01:17",
-    "execution_time": 202.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "sportu": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Ruski projektil pogodio područje u blizini poligona na kojem se obučav → Геоблок (Польща) | Сутності: Росія, Польща, Україна, Nowa Deba",
-        "• Toyota povlači više od 300.000 starijih automobila zbog opasnog zračno → Геоблок (США) | Сутності: Toyota, Lexus, США, Takata",
-        "• Željka Markić nakon Periševe smrti traži nadzor nad svim psihijatrijsk → Вже публікувалось (Клініка Св. Івана) | Сутності: Жэлько Маркіч, Кристіян Йосип Периш, Загреб, У імя батьківщини",
-        "• Općina Brinje nastavlja s dodjelom stipendija učenicima i studentima → Побут інших міст (Бриньє) | Сутності: Бриньє, Златко Фуміч, HSS"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Вже публікувалось": 1,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[sporta] Vikend u znaku proslave Dana Grada: od bakalara preko plesa do sporta",
-        "[sportu] Otvoreno savjetovanje o proračunu Grada Otočca za 2027. godinu"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-21 12:01:17",
     "execution_time": 47.1,
     "funnel": {
@@ -9656,5 +9558,107 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-11-30 13:01:19",
+    "execution_time": 126.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "URL /sport/": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Pratite 9. sjednicu Županijske skupštine Dubrovačko-neretvanske župani → Побут інших міст (Засідання жупанії в Дубровнику) | Сутності: Dubrovačko-neretvanska županija, Županijska skupština, Proračun",
+        "• Sindikat Istre, Kvarnera i Dalmacije: Neuspješno mirenje u Rijeka Gate → Побут інших міст (Страйк у порту Рієки) | Сутності: Sindikat Istre, Kvarnera i Dalmacije, Rijeka Gateway, Rijeka",
+        "• Mladi iz Strukovne škole Gospić pokazali u Splitu veliku kreativnost i → Побут інших міст (Шкільний проєкт у Спліті) | Сутності: Strukovna škola Gospić, Split, Domovinski rat",
+        "• Novo otkriće znanstvenika s Medicinskog fakulteta u Rijeci o vezi cito → Світовий шум (Наукове дослідження в Рієці) | Сутності: Medicinski fakultet Rijeka, Citomegalovirus, Nature Neuroscience"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Світовий шум": 1
+      },
+      "updates_marked": 2,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “HAJKA” u Cinestaru Zadar",
+        "[URL /sport/] Članovi Judo kluba Župa dubrovačka vratili se iz Tivta s devet medalja",
+        "[URL /sport/] Šahistice riječke Drage osvojile četvrti naslov ekipnih prvakinja Hrvatske",
+        "[URL /sport/] Predrag Sloboda i Sara Kolak među dobitnicima Državne nagrade za sport – Franjo Bučar"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "023": 5,
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
