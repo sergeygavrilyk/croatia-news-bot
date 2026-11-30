@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 16:01:14",
-    "execution_time": 239.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 3,
-        "sporta": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Ruski brod za šverc oružja gori u Finskom zaljevu. Pogođen je dronovim → Геоблок (Подія у Фінській затоці) | Сутності: Sparta II, Finski zaljev, Kalinjingrad, Finska",
-        "• Pravobraniteljica za djecu zabrinuta govorom mržnje prema učenicima na → Вже публікувалось (Коментар омбудсмена щодо минулих протестів) | Сутності: Tatjana Katkić Stanić, Ured pravobraniteljice za djecu, Štrajk mladih",
-        "• Hajdaš Dončić: Mlada obitelj da ništa ne jede i ne pije, mora raditi 1 → Не за тематикою (Політична заява про житло) | Сутності: Siniša Hajdaš Dončić, SDP, Forum mladih, Split",
-        "• Državni inspektorat opozvao proizvod pancete zbog moguće prisutnosti b → Вже публікувалось (Попередження про панчету вже в історії) | Сутності: Državni inspektorat, Panceta kockice VP, Listeria monocytogenes",
-        "• Kako slomiti čovjeka bez zatvora. Čanak opisao kako je Vučićeva BIA ko → Геоблок (Події в Сербії) | Сутності: Nenad Čanak, Aleksandar Vučić, BIA, Srbija",
-        "• Blagoslovljen reljef svetog Mihovila na novoobnovljenom baštinskom hot → Побут інших міст (Приватна подія у Шибенику) | Сутності: Ante Cicvarić, Šibenik, sveti Mihovil"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Вже публікувалось": 2,
-        "Не за тематикою": 1,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Redovito kretanje može smanjiti masnoću u jetri i bez gubitka kilograma",
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[sporta] Vikend u znaku proslave Dana Grada: od bakalara preko plesa do sporta",
-        "[тег RSS sport] ATP Finale: Alcaraz preokretom protiv Sheltona izborio finale",
-        "[тег RSS nogomet] Engleski mediji: Infantino će pobijediti već u prvom krugu",
-        "[тег RSS nogomet] Manchester City osvojio tek bod protiv Fulhama",
-        "[тег RSS sport] Ljutić zadovoljna drugim slalomom sezone: “Bilo je zabavno, a i rezultat je dobar”"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 2,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-21 17:01:18",
     "execution_time": 95.9,
     "funnel": {
@@ -9713,5 +9609,115 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-11-30 20:01:14",
+    "execution_time": 217.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 10,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 5
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• Na balkonu Filodrammatice bit će predstavljeno 80 banera riječkih umje → Побут інших міст (Рієка) | Сутності: Filodrammatica, HDLU Rijeka, Rijeka",
+        "• Ivo Mikuličin: ‘Zadnju klapsku serenadu otpjevao sam Mesićevoj supruzi → Не за тематикою (Ностальгічна музична історія) | Сутності: Ivo Mikuličin, Đorđe Novković, Milka Mesić, Brijuni",
+        "• Mali odaziv u Malom Lošinju na izbore za vijeća MO, Jerko Kušeta pobje → Побут інших міст (Малі Лошинь) | Сутності: Mali Lošinj, Jerko Kušeta, Veli Lošinj, Cres",
+        "• Veliko priznanje za OŠ Primorje: Emanuela Noković najbolja na međunaro → Побут інших міст (Шкільний конкурс) | Сутності: OŠ Primorje, Emanuela Noković, Sanja Atanasov, Smokovljani",
+        "• Crikveničkim vatrogascima predano novo vatrogasno vozilo → Побут інших міст (Цриквеница) | Сутності: Crikvenica, JVP Crikvenica, Robert Hrelja, Flammifer",
+        "• Otvorena izložba ‘Prvih petnaest godina Kolarina‘: Plakati i programsk → Побут інших міст (Дубровник) | Сутності: Galerija ART UP, Kolarin, Dubrovnik",
+        "• Čestitke i zahvalnice za pedesetak volontera s područja Liburnije → Побут інших міст (Ловран) | Сутності: Lovran, Opatija, Liburnija, Crveni križ",
+        "• Usvojen Proračun za 2027. godinu težak 272,3 milijuna eura. Evo o koji → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Dubrovačko-neretvanska županija, Županijska skupština",
+        "• Inspekcija istražuje moguće onečišćenje Save, Dogan prijavila Tomaševi → Побут інших міст (Загреб) | Сутності: Zagreb, Dina Dogan, Tomislav Tomašević, Sava, DORH",
+        "• ‘Žika je bio povučen u miroljubljiv mladić, no rat je iz njega izvukao → Вже публікувалось (Дубровник) | Сутності: Željko Gustin Žika, Dubrovnik, Tvrđava Imperial, Srđ",
+        "• Dubrovnik tuguje za herojem: ‘Taj dan je goloruk istrčao pred neprijat → Вже публікувалось (Дубровник) | Сутності: Željko Gustin Žika, Dubrovnik, Tvrđava Imperial, Srđ",
+        "• Objavljen prvi trailer za film Star Wars: Starfighter s Ryanom Gosling → Геоблок (Голлівудський фільм) | Сутності: Lucasfilm, Star Wars: Starfighter, Ryan Gosling, Shawn Levy",
+        "• U Čajkovićima sudar više vozila → Побут інших міст (ДТП у Дубровнику) | Сутності: Čajkovići, OB Dubrovnik, Dubrovnik",
+        "• „Knjiga, škare i grančica“: u Narodnoj knjižnici Grad održana kreativn → Побут інших міст (Дубровник) | Сутності: Narodna knjižnica Grad, Dubrovnik, Advent u Gradu",
+        "• Beogradski Vizelj najavili najveći samostalni zagrebački koncert dosad → Побут інших міст (Загреб) | Сутності: Vizelj, Zagreb, Tvornica kulture, Močvara",
+        "• Veliki problem i na šibenskom sudu: ‘Više im se isplati ići na bolovan → Побут інших міст (Шибеник) | Сутності: Šibenik, Ljubo Pavasović Visković, HRT",
+        "• ‘Kantafižani‘ bez gradskog parkinga iz bizarnog razloga: ‘Od kružnog t → Побут інших міст (Дубровник) | Сутності: Kantafig, Sanitat, Batahovina, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 13,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Žarbo ploške: tri kore prhkog tijesta s orasima, pekmezom i čokoladnom glazurom",
+        "[тег RSS lifestyle] Zagorska juha s krumpirom, gljivama i dimljenom slaninom: recept za četiri do šest osoba",
+        "[тег RSS lifestyle] Domaći paprenjaci s medom i orasima: tijesto odmara dva sata, a peče se do 15 minuta",
+        "[тег RSS lifestyle] Koliko dugo mogu stajati božićni kolači i koje od njih možete zamrznuti",
+        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
