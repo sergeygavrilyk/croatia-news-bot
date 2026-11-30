@@ -1,88 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 08:01:15",
-    "execution_time": 177.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 6,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "košarkaš": 1,
-        "тег RSS košarka": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Rekordnih 385 trkača na 43. Polumaratonu Nin – Zadar, ujedno i Prvenstvu Hrvatske u pojedinačnoj i e",
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[košarkaš] Znate li da je Žele Jerkov ustvari šibenski bodul? Priznao nam: ‘Što sam stariji...‘; A za kraj žest",
-        "[тег RSS košarka] VIDEO Mariju Hezonji pripao “hrvatski derbi” u Clevelandu. Harden ubacio 51 poen",
-        "[URL /sport/] Max Verstappen kreće s prve startne pozicije u utrku za Veliku nagradu Las Vegasa"
-      ]
-    },
-    "backlog": {
-      "total_size": 20,
-      "sources": {
-        "023": 4,
-        "Slobodna dalmacija": 8,
-        "Zadarski list": 8
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-21 09:01:16",
     "execution_time": 221.5,
     "funnel": {
@@ -9629,5 +9546,108 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-11-30 10:01:22",
+    "execution_time": 124.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "тег RSS sport": 1,
+        "nogometu": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Doktori ginekologije iz Gospića ponovno na popisu naj-liječnika → Побут інших міст (Госпіч) | Сутності: Gospić, dr. Darko Milinović, dr. Mirjana Vrkljan-Radošević, ginekolozi",
+        "• I Šibenčani izabrali svoje najdoktore, troje ginekologa su među najbol → Побут інших міст (Шибеник) | Сутності: Šibenik, Šibensko-kninska županija, Najdoktor.com, ginekolozi",
+        "• U školu projektiranu za 650 učenika ide ih gotovo tisuću: Roditelji tr → Побут інших міст (Загреб) | Сутності: Grad Zagreb, Luka Korlaet, Osnovna škola Dragutina Domjanića, Vijeće roditelja",
+        "• Prestalo zamućenje izvorišta Palata → Побут інших міст (Дубровник) | Сутності: Vodovod Dubrovnik, Palata, Dubrovnik, izvorište",
+        "• Franković o svom dosadašnjem ljubljanskom kolegi: ‘Dragi Zorane, hvala → Геоблок (Любляна) | Сутності: Luka Mesec, Mato Franković, Ljubljana, Dubrovnik",
+        "• Bez vozačke, s gotovo promilom alkohola i pod sumnjom na drogu. Kažnje → Побут інших міст (Загреб) | Сутності: Zagreb, policija, Ulica Tadije Smičiklasa, mlađi vozač",
+        "• Ugledni crnogorski stručnjak za pomorsko pravo: ‘Prevlaka pripada Hrvt → Вже публікувалось (Спір про Превлаку) | Сутності: Časlav Pejović, Hrvatska, Crna Gora, Prevlaka, Mamula",
+        "• Evo koje su prometnice zatvorene i koje su pomorske linije u prekidu z → Вже публікувалось (Стан дорожнього руху) | Сутності: autocesta A6, Jadranska magistrala, Gorski kotar, Rijeka",
+        "• Pijani Slovenac zaustavljen na Krku, a u Rijeci drugi vozač jurio dvos → Побут інших міст (Крк та Рієка) | Сутності: Krk, Rijeka, Malinska, policija",
+        "• Dubrovački biskup krstio blizance Adama i Juliju: ‘Svako je dijete Bož → Побут інших міст (Блато) | Сутності: Roko Glasnović, Blato, Adam i Julija, župa Svih svetih",
+        "• Plenković čestitao Núñezu Feijóu na pobjedi na španjolskim izborima: ‘ → Геоблок (Вибори в Іспанії) | Сутності: Andrej Plenković, Alberto Núñez Feijóo, Španjolska, Pedro Sánchez",
+        "• Dođite na projekciju triju epizoda dokumentarnog serijala ‘Zagonetka p → Побут інших міст (Дубровник) | Сутності: Oliver Pezo, Dubrovnik, hotel Adria, Zagonetka pobjede"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 8,
+        "Геоблок": 2,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “HAJKA” u Cinestaru Zadar",
+        "[тег RSS sport] Veliko finale lige parova TK Zara; Titule za parove Petani/Alavanja i Vidaković/Krekić",
+        "[nogometu] Član Uprave Podravke bivši je dubrovački student: Moj posao sličan je nogometu - kao da ste u klubu "
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "023": 6
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
