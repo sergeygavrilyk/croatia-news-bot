@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 12:01:17",
-    "execution_time": 47.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "sportu": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Herak o Porto Barošu: ‘Projekt ćemo ponovo analizirati zbog rasta troš → Побут інших міст (проєкт марини в Рієці) | Сутності: Herak, Porto Baroš, Rijeka, ACI d.d.",
-        "• Magic Leon oduševio prepuni Bure Centar povodom Međunarodnog dana djet → Реклама (промо-акція зі знижками в торговому центрі) | Сутності: Magic Leon, Bure Centar, Biograd na Moru, Međunarodni dan djeteta",
-        "• Veliko priznanje i Starigradu: Marjana Marasović među najboljim turist → Вже публікувалось (нагородження на Дні туризму в Поречі) | Сутності: Marjana Marasović, Starigrad, Poreč, Zadar",
-        "• Provjerite imate li ovaj proizvod u hladnjaku. Panceta opozvana s trži → Вже публікувалось (відкликання панчете через лістерію) | Сутності: Državni inspektorat, Panceta kockice VP, Mijukić-Prom, Listeria monocytogenes",
-        "• Tražimo od Burića odgovor na pitanje kako je parcela pomoćnice gradske → Побут інших міст (місцеві політичні суперечки в Шибенику) | Сутності: Petar Baranović, Ivan Slavica, Željko Burić, Šibenik",
-        "• Brod koji je godinama stajao na navozu ponovno je oživio. Uljanik potp → Побут інших міст (контракт суднобудівного заводу в Пулі) | Сутності: Uljanik, Samir Hadžić, Pula, Al Mawashi",
-        "• Krvavi sukob u Osijeku. Muškarac (51) završio u bolnici nakon napada o → Побут інших міст (побутовий конфлікт і бійка в Осієку) | Сутності: Osijek, PU osječko-baranjska, KBC Osijek",
-        "• Damir Fabijanić posjetitelje UGD-a proveo kroz izložbu \"Dubrovački lje → Побут інших міст (локальна виставка в Дубровнику) | Сутності: Damir Fabijanić, Umjetnička galerija Dubrovnik, Dubrovački ljetnikovac",
-        "• Bankomat skroz poludio! Ljudi došli po novac, a on im izbacio nešto št → Побут інших міст (курйозний інцидент з банкоматом у Метковичі) | Сутності: Privredna banka Zagreb, Metković, Ulica kralja Zvonimira",
-        "• Bankomat skroz poludio! Ljudi došli po novac, a on im izbacio nešto št → Дубль (дублікат новини ID 9) | Сутності: Privredna banka Zagreb, Metković, Ulica kralja Zvonimira"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Реклама": 1,
-        "Вже публікувалось": 2,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[sporta] Vikend u znaku proslave Dana Grada: od bakalara preko plesa do sporta",
-        "[URL /sport/] Zrinka Ljutić deveta nakon prve vožnje u Gurglu. Leona Popović završila utrku",
-        "[sportu] Otvoreno savjetovanje o proračunu Grada Otočca za 2027. godinu"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-21 13:01:13",
     "execution_time": 102.0,
     "funnel": {
@@ -9650,6 +9559,122 @@
     "demoted_models": [
       "filter: gemini-3-flash-preview",
       "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-11-30 14:01:19",
+    "execution_time": 178.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "sportom": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• Plenković o otpadu u Gospiću: Država će sanirati nezakonito odloženi o → Побут інших міст (Очищення відходів у Госпичі) | Сутності: Plenković, Gospić, HDZ, Šibenik",
+        "• Počinju radovi na izgradnji novog nogostupa u Ulici Petra Krešimira IV → Побут інших міст (Ремонт тротуару в Дубровнику) | Сутності: Dubrovnik, Ulica Petra Krešimira IV, Turistička škola",
+        "• Pinezić: Predlažemo mjere za pomoć u kriznom stanju inflacije → Побут інших міст (Пільги для орендодавців у Малому Лошині) | Сутності: Pinezić, Unija Kvarnera, Mali Lošinj, Primorsko-goranska županija",
+        "• Microsoft gasi aplikaciju To Do 30. lipnja 2027., a Super Productivity → Світовий шум (Закриття додатку Microsoft To Do) | Сутності: Microsoft, To Do, Super Productivity, Windows 11",
+        "• Sveučilište u Dubrovniku uspostavilo institucionalnu suradnju s UNIDO- → Побут інших міст (Співпраця університету Дубровника) | Сутності: Sveučilište u Dubrovniku, UNIDO, Nebojša Stojčić, Beč",
+        "• Peršurić: Paus je ostavio IDS u dugovima, ulazak u većinu za stranku n → Не за тематикою (Партійній конфлікт в Істрії) | Сутності: Loris Peršurić, Dalibor Paus, IDS, HDZ",
+        "• Promocija monografije ‘100 godina Očnog odjela u Dubrovniku‘ Antonele  → Побут інших міст (Презентація книги в Дубровнику) | Сутності: Antonela Gverović Antunica, Dubrovnik, Očni odjel, Sveučilište u Dubrovniku",
+        "• Plenković: Hrvatski zahtjev Crnoj Gori neusporediv sa slovenskom bloka → Вже публікувалось (Коментар Пленковича щодо кордону з Чорногорією) | Сутності: Andrej Plenković, Crna Gora, Slovenija, EU",
+        "• Turistička zajednica Općine Konavle i akcija ‘Budi kao Cvijeto’: Ususr → Побут інших міст (Дитяча вистава в Конавле) | Сутності: Konavle, Aster Dubrovnik, Cavtat, sveti Nikola",
+        "• Uređeno i opremljeno igralište “Poli mora” u Selcu → Побут інших міст (Майданчик у Селце) | Сутності: Selce, Poli mora, Crikvenica",
+        "• Na popisu najliječnika u Hrvatskoj više od 20 ih je sa zadarskog podru → Вже публікувалось (Список найкращих лікарів Задара) | Сутності: Najdoktor.com, Zadar, Zadarska županija",
+        "• Katarinina va Selcu ove srijede: Dječji nastupi, glazba i druženje → Побут інших міст (Свято в Селце) | Сутності: Selce, Crikvenica, Katarinina va Selcu",
+        "• Libertas obogatio vozni park novim vozilom: Ne prevozi putnike, ali je → Побут інших міст (Транспорт Дубровника) | Сутності: Libertas, Mato Franković, Dubrovnik",
+        "• Svi crikvenički korisnici mirovine i nacionalne naknade za starije oso → Побут інших міст (Виплати пенсіонерам Crikvenica) | Сутності: Crikvenica, FINA, Ivona Matošić Gašparović",
+        "• Dodjela Plave vrpce Vjesnika ove godine u Dubrovniku, a među nominiran → Не за тематикою (Церемонія нагородження моряків у Дубровнику) | Сутності: Plava vrpca Vjesnika, Dubrovnik, Šime Buterin, Rijeka",
+        "• Grad Crikvenica nagradio izvrsnost: Dodijeljeno 67 stipendija, 14 više → Побут інших міст (Стипендії у Цриквениці) | Сутності: Crikvenica, Ivona Matošić Gašparović",
+        "• Vlada odredila najviše maloprodajne cijene goriva i plina za idućih tj → Дубль (Дублікат новини про ціни на пальне) | Сутності: Vlada RH, Eurosuper, Eurodizel"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 11,
+        "Світовий шум": 1,
+        "Не за тематикою": 2,
+        "Вже публікувалось": 2,
+        "Дубль": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Članovi Judo kluba Župa dubrovačka vratili se iz Tivta s devet medalja",
+        "[sportom] Zalandovo istraživanje otkriva sportske navike u Hrvatskoj: gotovo tri četvrtine građana redovito se",
+        "[тег RSS nogomet] Neymar  postigao 500. pogodak u karijeri: “Sretan sam što sam dosegnuo tako značajnu brojku”"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "023": 6,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.5-flash-lite",
       "translate: gemini-3.8-flash",
       "translate: gemini-3.6-flash"
     ],
