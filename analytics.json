@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20 20:01:17",
-    "execution_time": 322.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "turnir": 1,
-        "тег RSS nogomet": 1,
-        "turnira": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Erasmus Week za studente Ekonomskog fakulteta Rijeka: Lakši prvi korac → Побут інших міст (Студентський захід у Рієці) | Сутності: Erasmus Week, Ekonomski fakultet Rijeka, Sveučilište u Rijeci",
-        "• Blaž Pezo sudjelovao na sjednici Vijeća za upravljanje razvojem turizm → Побут інших міст (Туристичний форум у Поречі) | Сутності: Blaž Pezo, Dani hrvatskog turizma, Poreč",
-        "• Matija Kaštelan predstavljao Rab na europskom kongresu mladih poljopri → Побут інших міст (Подія для фермерів острова Раб) | Сутності: Matija Kaštelan, OPG Natura Rab, Bruxelles",
-        "• Zagrebačka nadbiskupija: Pronađeni ostaci hrvatskog velikana Ivana Zak → Побут інших міст (Археологічна знахідка у Загребі) | Сутності: Ivan Zakmardi, Zagrebačka katedrala, Zagrebačka nadbiskupija",
-        "• Ivica Prtenjača zaključio književnu jesen u Vrbovskom → Побут інших міст (Литературний вечір у Врбовско) | Сутності: Ivica Prtenjača, Vrbovsko, Gradska knjižnica",
-        "• Priznanje filmu “Samo jedna kapljica – čitav oblak miomirisa” → Побут інших міст (Кінонагорода у Соліні) | Сутності: Martinšćica, Sanjin Badurina, Solin",
-        "• Gospić dobiva sportsku dvoranu za borilačke sportove i kuglanu → Побут інших міст (Будівництво спорткомплексу в Ґоспичі) | Сутності: Grad Gospić, Balinovac, 6 milijuna eura",
-        "• Najbolji hrvatski hoteli na panelu HGK: Članice platforme Stories Croa → Не за тематикою (Професійна панельна дискусія готельєрів) | Сутності: HGK, MICHELIN Ključ, Stories Croatia"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet jednostavnih istezanja za veću gipkost: fiziolog preporučuje desetak minuta dvaput na dan",
-        "[тег RSS lifestyle] Liječnica s Cleveland Clinic izdvaja šest svakodnevnih navika koje pomažu imunosnom sustavu",
-        "[тег RSS lifestyle] Ljepljivo tijesto ne posipajte odmah brašnom: pomažu ulje, voda i 20 minuta odmora",
-        "[turnir] Zadar Open Championship 2026. okupio 345 boraca iz tri države: Dva zadarska kluba osvojila čak 104 m",
-        "[тег RSS nogomet] Hrvatska remizirala sa Senegalom na startu Svjetskog U-17 prvenstva, iako je imala igrača više od 42",
-        "[turnira] Mladi kuglači Goranina osvojili brdo medalja"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 2,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-21 08:01:15",
     "execution_time": 177.2,
     "funnel": {
@@ -9644,5 +9542,92 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-11-30 09:01:20",
+    "execution_time": 158.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "nogometu": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Nastavlja se suđenje Obersnelu, Baraću i ostalima. Danas je na redu is → Побут інших міст (Судовий процес у місті Рієка) | Сутності: Vojko Obersnel, Samir Barać, Rijeka, Županijski sud",
+        "• Napustio nas je Željko Gustin - Žika, jedan od heroja obrane Dubrovnik → Побут інших міст (Смерть ветерана оборони Дубровника) | Сутності: Željko Gustin, Dubrovnik, Srđ, Andrija Jarak",
+        "• Novo istraživanje: Izgleda da lijekovi poput Ozempica mogu poboljšati  → Світовий шум (Медичне дослідження про вплив ліків) | Сутності: Ozempic, GLP-1, semaglutid",
+        "• Više od trećine čitatelja Advent zaobilazi u širokom luku, a kućice s  → Вже публікувалось (Опитування читачів щодо відвідування Адвенту) | Сутності: Advent, Zadar, Poluotok"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Veliko finale lige parova TK Zara; Titule za parove Petani/Alavanja i Vidaković/Krekić",
+        "[тег RSS sport] Požurite po svoj paket; “Advent uz KK Zadar” donosi četiri utakmice na Višnjiku po sniženim cijenama",
+        "[тег RSS sport] Sjajan uspjeh zadarske badmintonašice; Lea Šimurina osvojila zlato na zimskom turniru u Poličniku",
+        "[nogometu] Član Uprave Podravke bivši je dubrovački student: Moj posao sličan je nogometu - kao da ste u klubu ",
+        "[URL /sport/] Riječka rukometašica uoči EP-a: “Utakmica protiv Austrije u skupini bit će ključna”"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
