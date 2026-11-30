@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 14:01:19",
-    "execution_time": 299.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "sportovi": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Dok su u blizini gorjeli tankeri, on je preplivao Hormuški tjesnac. Ot → Геоблок (Заплив у Ормузькій протоці) | Сутності: Lewis Pugh, Hormuški tjesnac, UN, Iran, SAD",
-        "• Mješoviti katedralni zbor u Dubrovniku proslavlja 100. obljetnicu → Побут інших міст (Ювілей хору в Дубровнику) | Сутності: Mješoviti katedralni zbor, Dubrovnik, Roko Glasnović, katedrala Gospe Velike",
-        "• Uplatio 21.000 eura za montažnu kuću. Prošlo je godinu dana, a nije do → Побут інших міст (Шахрайство з будинком у Ґарешниці) | Сутності: Garešnica, 21.000 eura, montažna kuća, bjelovarsko-bilogorska policija",
-        "• Dogovor Vlade i sindikata! Zaposlenima u javnim službama rastu plaće,  → Вже публікувалось (Угода про зарплати вже є в історії) | Сутності: Tomislav Ćorić, Vlada RH, sindikati javnih službi, Temeljni kolektivni ugovor",
-        "• Ministrica Hrstić opet prebacuje odgovornost na Grad Zagreb: “Periševa → Вже публікувалось (Реакція та коментар міністерки щодо трагедії) | Сутності: Irena Hrstić, Grad Zagreb, Klinika Sv. Ivan, Tomislav Tomašević",
-        "• Znate li što trebate napraviti kada su ušate u lovnoj zoni ali ne griz → Світовий шум (Поради з риболовлі) | Сутності: ušate, ribolov, kora kruha, brum",
-        "• Kad majstori love na površinu idu samo velike glave. Promijenio taktik → Світовий шум (Приватна історія про вилов риби) | Сутності: Marin Huzjak, zubatac, lignje, ribolov",
-        "• Pavil1on službeno otvorio riječki Advent uz čaroban sjaj lampica i več → Побут інших міст (Відкриття локального Адвенту в Рієці) | Сутності: Pavil1on, Rijeka, riječki Advent, gradska tržnica",
-        "• Elemental u Pogonu: Dobra djeca uživo i stari hitovi zaljuljali Pogon → Побут інших міст (Локальний концерт у Рієці) | Сутності: Elemental, Pogon, Rijeka, Remi, Shot"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 4,
-        "Вже публікувалось": 2,
-        "Світовий шум": 2
-      },
-      "updates_marked": 1,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[sporta] Vikend u znaku proslave Dana Grada: od bakalara preko plesa do sporta",
-        "[URL /sport/] Albanka Lara Culturi ostvarila prvu slalomsku pobjedu u karijeri. Zrinka Ljutić sedma",
-        "[sportovi] INTERVJU Vlado Boban uoči borilačke večeri: Komentatorski zanat ostvaruje se reakcijom u pravom tren",
-        "[тег RSS nogomet] Sesvećani iskoristili jedno od najskromnijih izdanja Krimejčana ove sezone"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 2,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-21 15:01:16",
     "execution_time": 35.1,
     "funnel": {
@@ -9717,5 +9614,101 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-11-30 16:01:34",
+    "execution_time": 203.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Uskok: Podignuta optužnica zbog krijumčarenja 940 kilograma droge i pr → Геоблок (Кримінал на національному рівні без зв'язку із Задаром) | Сутності: Uskok, Osijek, Hrvatska, Srbija",
+        "• U petak u DV Sabunić; Udruga ANA organizira besplatnu radionicu za dje → Не за тематикою (Локальна дитяча подія в околицях) | Сутності: Privlaka, DV Sabunić, Udruga ANA",
+        "• ‘Igra prijestolja‘ davno je snimljena u Gradu, a ova neobična fotogale → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Igra prijestolja",
+        "• Predstavljena knjiga “Pomalo – Mediteransko umijeće življenja” → Не за тематикою (Презентация книги) | Сутності: Vida Demarin, HAZU, Zagreb",
+        "• Sve više oboljelih od gripe uoči zime; Evo koliko cjepivu treba da poč → Вже публікувалось (Ситуація з грипом в країні) | Сутності: HZJZ, Hrvatska",
+        "• Od stogodišnjeg silvanca do babice i grka → Не за тематикою (Огляди вин) | Сутності: Hrvatska, Vino, Slavonija",
+        "• Vlada predlaže prihvaćanje sedam oporbenih amandmana na proračun za 20 → Вже публікувалось (Обговорення держбюджету) | Сутності: Vlada, Sabor, Hrvatska",
+        "• Počeli zahtjevni radovi u omiljenoj dubrovačkoj uvali, u akciji alpini → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Uvala Miramare",
+        "• Oporba poručila premijeru: Opasni otpad u Lici nije sitnica → Вже публікувалось (Коментарі опозиції щодо сміття в Ліці) | Сутності: Andrej Plenković, Lika, Šibenik, Mihael Zmajlović",
+        "• Božićna bajka vraća se na Učku: Tri dana adventske čarolije na 922 met → Побут інших міст (Учка) | Сутності: Učka, Poklon, Park prirode"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Не за тематикою": 3,
+        "Побут інших міст": 3,
+        "Вже публікувалось": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Koliko dugo mogu stajati božićni kolači i koje od njih možete zamrznuti",
+        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C",
+        "[тег RSS nogomet] Hrvatska nakon drame penala prošla u osminu finala Svjetskog U-17 prvenstva"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
