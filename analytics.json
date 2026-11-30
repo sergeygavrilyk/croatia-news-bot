@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 13:01:13",
-    "execution_time": 102.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "sportu": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[sporta] Vikend u znaku proslave Dana Grada: od bakalara preko plesa do sporta",
-        "[URL /sport/] Zrinka Ljutić deveta nakon prve vožnje u Gurglu. Leona Popović završila utrku",
-        "[sportu] Otvoreno savjetovanje o proračunu Grada Otočca za 2027. godinu"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 4
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-21 14:01:19",
     "execution_time": 299.4,
     "funnel": {
@@ -9683,6 +9598,123 @@
     ],
     "gemini_region_blocked": false,
     "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-11-30 15:01:35",
+    "execution_time": 249.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS nogomet": 1,
+        "sportom": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• DUB-ovci u Malinskoj ugostili 300 strijelaca i osvojili pet medalja → Спорт (Стрілецький турнір у Малінській) | Сутності: Malinska, Josip Ćuk, Športski streljački klub DUB",
+        "• Sve o zelenoj energiji u posebnom prilogu koji vam darujemo ove srijed → Реклама (Промо-додаток про зелену енергію) | Сутності: Slobodna Dalmacija, Zelena energija, obnovljivi izvori",
+        "• Pritvoren 40-godišnjak: Krao gorivo i parfeme u Matuljima i Rijeci te  → Побут інших міст (Кримінал у Рієці та Матулях) | Сутності: Rijeka, Matulji, krađa goriva",
+        "• Posjetile smo ROZ100, novi matuljski lokal koji spaja vrhunsku pizzu i → Побут інших міст (Новий заклад у Матулях) | Сутності: Matulji, ROZ100, Kvarner, Paola Nikolac",
+        "• Veliki obrat: evo zašto osumnjičenima za smrt Kristiana Josipa Periša  → Вже публікувалось (Коментар або повторення справи лікарів) | Сутності: Kristian Josip Periš, Ivan Turudić, Zagreb",
+        "• Općinsko vijeće Omišlja jednoglasno izglasalo proračun za 2027. od 11, → Побут інших міст (Бюджет Омішля) | Сутності: Omišalj, Mirela Ahmetović, proračun",
+        "• Što se događa na nebu iznad Zadra? Avioni iz Srbije lete neobičnim put → Не за тематикою (Невизначені польоти над Задаром) | Сутності: Zadar, Srbija, Flightradar24, MORH"
+      ],
+      "rejected_by_reason": {
+        "Спорт": 1,
+        "Реклама": 1,
+        "Побут інших міст": 3,
+        "Вже публікувалось": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C",
+        "[тег RSS nogomet] Hrvatska nakon drame penala prošla u osminu finala Svjetskog U-17 prvenstva",
+        "[sportom] Zalandovo istraživanje otkriva sportske navike u Hrvatskoj: gotovo tri četvrtine građana redovito se"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1,
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 4
   }
