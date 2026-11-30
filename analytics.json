@@ -1,125 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 09:01:16",
-    "execution_time": 221.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "košarkaš": 1,
-        "тег RSS nogomet": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 19,
-      "rejection_reasons_list": [
-        "• Oružje, plan atentata na poznatog repera i ruski trag izazvali diploma → Геоблок (Подія у Данії) | Сутності: Kyivstoner, Danska, Rusija, atentat",
-        "• “Roboti ubojice” koji sami biraju mete sve su bliže ratištima. Velike  → Світовий шум (Міжнародні переговори про зброю) | Сутності: UN, Rusija, roboti ubojice",
-        "• Danas Urban s gudačkim kvartetom u Arsenalu, Noć kazališta i „Pijat na → Вже публікувалось (Події в Задарі) | Сутності: Urban, Arsenal, Zadar, polumaraton",
-        "• Jugo s olujnim udarima i grmljavina u nedjelju, a nakon kratkog predah → Вже публікувалось (Прогноз погоди) | Сутності: Zadar, vrijeme, kiša, jugo",
-        "• Cijepljenje protiv gripe počelo i Dubrovačko-neretvanskoj županiji, ev → Побут інших міст (Медицина в Дубровнику) | Сутності: Dubrovačko-neretvanska županija, cijepljenje, gripa",
-        "• Neobičan sudski obrat. Bernardić mora platiti Glavašu jer ga je ratnim → Не за тематикою (Судова справа політиків) | Сутності: Branimir Glavaš, Davor Bernardić, Osijek",
-        "• Grad Zadar osvojio titulu Šampiona turizma na Danima turizma u Poreču! → Дубль (Дублікат новини 6) | Сутності: Zadar, Dani hrvatskog turizma, Poreč",
-        "• HUP upozorava na rast javne potrošnje. Plaće u državnom sektoru su se  → Не за тематикою (Економічний аналіз) | Сутності: HUP, Hrvoje Stojić, proračun, plaće",
-        "• Zarada kakvu dosad nije ostvario nijedan zabavni proizvod. GTA 6 u sam → Світовий шум (Відеоігри) | Сутності: GTA 6, Rockstar Games, zarada",
-        "• Izračunali smo koliko će Grad Dubrovnik godišnje zaraditi od turista n → Побут інших міст (Туристичний податок у Дубровнику) | Сутності: Dubrovnik, turistički doprinos, Gradsko vijeće",
-        "• Kim Jong Un upadljivao je ignorirao mogući susret s Trumpom, evo što j → Геоблок (Події в Азії) | Сутності: Kim Jong Un, Donald Trump, Sjeverna Koreja",
-        "• Sedam nagrada na Danima hrvatskog turizma stiglo u Dubrovačko-neretvan → Побут інших міст (Нагороди в Дубровнику) | Сутності: Dani hrvatskog turizma, Dubrovačko-neretvanska županija, Dubrovnik",
-        "• Nobelovu nagradu dobila je prije 100 godina, a na vijest je odgovorila → Побут інших міст (Культурна подія в Загребі) | Сутності: Grazia Deledda, Zagreb, Nobelova nagrada",
-        "• Davor Lucianović otvorio izložbu ‘Poklonstvo Otoku‘: ‘Ovo je posveta K → Побут інших міст (Виставка в Дубровнику) | Сутності: Davor Lucianović, Galerija Otok, Dubrovnik",
-        "• Šest tisuća zaposlenih, legendarna izdanja i zgrada koje više nema. Fi → Побут інших міст (Прем'єра фільму в Загребі) | Сутності: Vjesnik, Zagreb, dokumentarni film",
-        "• Zaljubljenici u more i ribolov okušali se u lovu na lignje na Olignjad → Побут інших міст (Рибальське змагання в Дубровнику) | Сутності: Olignjada, Batala, Gruž, Dubrovnik",
-        "• “Izdrži. Duraj. Trpi.”: Predstava koja razotkriva naslijeđe nasilja i  → Побут інших міст (Театральна вистава в Рієці) | Сутності: HNK Rijeka, Monika Herceg, predstava",
-        "• Muškarci u Hrvatskoj žive gotovo šest godina kraće od žena. Statistika → Не за тематикою (Статистика тривалості життя) | Сутності: DZS, Hrvatska, muško zdravlje",
-        "• Srušile se burze diljem svijeta: U samo tjedan dana izbrisano 8,7 bili → Світовий шум (Світові фінансові ринки) | Сутності: Wall Street, S&P 500, burze"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Світовий шум": 3,
-        "Вже публікувалось": 2,
-        "Побут інших міст": 8,
-        "Не за тематикою": 3,
-        "Дубль": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 1,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Rekordnih 385 trkača na 43. Polumaratonu Nin – Zadar, ujedno i Prvenstvu Hrvatske u pojedinačnoj i e",
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[košarkaš] Znate li da je Žele Jerkov ustvari šibenski bodul? Priznao nam: ‘Što sam stariji...‘; A za kraj žest",
-        "[тег RSS nogomet] Noć užasa za Bayern! Ostali su bez bodova, ali i teže ozlijeđenog Harryja Kanea na duži period",
-        "[тег RSS košarka] VIDEO Mariju Hezonji pripao “hrvatski derbi” u Clevelandu. Harden ubacio 51 poen"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 0,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-21 10:01:11",
     "execution_time": 91.4,
     "funnel": {
@@ -9649,5 +9529,116 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-11-30 11:01:20",
+    "execution_time": 236.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "тег RSS sport": 1,
+        "nogometu": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• RITEH Racing Team na regionalnom okupljanju Formula Student Alpe Adria → Побут інших міст (Рієка) | Сутності: RITEH Racing Team, Sveučilište u Rijeci, Mičevac, Formula Student",
+        "• Posljedice blokade u Bruxellesu; Prijeti nam gašenje obiteljskih farmi → Геоблок (Євросоюз) | Сутності: Bruxelles, Europsko vijeće, Andrej Plenković, poljoprivrednici",
+        "• Ova zima mogla bi biti neusporedivo hladnija od mnogih koje pamtimo → Не за тематикою (Прогноз погоди в Ліці) | Сутності: Lika, meteorolozi, zima",
+        "• Vozio drogiran i bez vozačke dozvole! Za dlaku je izbjegao zatvor, ali → Побут інших міст (Меткович) | Сутності: Metković, policija",
+        "• Zastupnici u slobodnim govorima o raznim temama od priuštivog stanovan → Вже публікувалось (Сміття в Ліці) | Сутності: Sabor, Ivana Kekin, Nikola Mažar, HDZ",
+        "• Objavljen popis najboljih doktorica i doktora, među njima su i poznata → Вже публікувалось (Найкращі лікарі) | Сутності: najdoktor.com, Dubrovačko-neretvanska županija",
+        "• Protekli vikend ličko-senjskoj policiji ponovno bio u znaku alkohola i → Побут інших міст (Ліка-Сень) | Сутності: Ličko-senjska županija, policija, Gospić, Senj",
+        "• Preraspodjela moći u Bruxellesu: U središtu cijele priče je bivša grad → Геоблок (Єврокомісія) | Сутності: Ursula von der Leyen, Dubravka Šuica, Bruxelles, Mediteran",
+        "• Umro je Željko Gustin - Žika, najveći heroj obrane Dubrovnika. Andrija → Вже публікувалось (Смерть захисника) | Сутності: Željko Gustin Žika, Dubrovnik, Srđ, Andrija Jarak",
+        "• Nije važno samo što jedete, već i ovo: neurologinja upozorava na navik → Світовий шум (Поради про харчування) | Сутності: neurologinja, mozak, crijeva",
+        "• Ovo će se pamtiti! Skupljen novac za Dina Merlina, koncert na Rivi sve → Вже публікувалось (Концерт у Спліті) | Сутності: Dino Merlin, Split, Riva"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Геоблок": 2,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 4,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “HAJKA” u Cinestaru Zadar",
+        "[тег RSS sport] Veliko finale lige parova TK Zara; Titule za parove Petani/Alavanja i Vidaković/Krekić",
+        "[nogometu] Član Uprave Podravke bivši je dubrovački student: Moj posao sličan je nogometu - kao da ste u klubu "
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
