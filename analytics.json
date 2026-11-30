@@ -1,86 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 15:01:16",
-    "execution_time": 35.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "sportovi": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Bivši šef talijanske policije pronađen mrtav nekoliko dana nakon što s → Геоблок (Подія в Італії) | Сутності: Gianni De Gennaro, talijanska policija, Alfredo Mantovano, Italija",
-        "• Mladi Bračani, Poljaci, Nizozemci, Talijani, Slovenci i Amerikanci u m → Побут інших міст (Захід у Дубровнику) | Сутності: Klesarska škola Pučišća, Brač, Dubrovnik, Sponza",
-        "• EU predlaže rezanje proračuna za 204 milijarde eura, uvodi se i porez  → Геоблок (Політика ЄС без стосунку до України) | Сутності: Europsko vijeće, Antonio Costa, Europska komisija, proračun EU",
-        "• Nakon noćašnjeg ‘kazina‘, osvanulo toplo i sunčano jutro. Bilo je i on → Побут інших міст (Погода у Дубровнику) | Сутності: Stradun, Dubrovnik, vremenska prognoza"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Redovito kretanje može smanjiti masnoću u jetri i bez gubitka kilograma",
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[sporta] Vikend u znaku proslave Dana Grada: od bakalara preko plesa do sporta",
-        "[URL /sport/] Albanka Lara Culturi ostvarila prvu slalomsku pobjedu u karijeri. Zrinka Ljutić sedma",
-        "[sportovi] INTERVJU Vlado Boban uoči borilačke večeri: Komentatorski zanat ostvaruje se reakcijom u pravom tren",
-        "[тег RSS nogomet] Sesvećani iskoristili jedno od najskromnijih izdanja Krimejčana ove sezone"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-21 16:01:14",
     "execution_time": 239.4,
     "funnel": {
@@ -9710,5 +9629,89 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-11-30 17:01:32",
+    "execution_time": 71.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 26,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Za novu školsku dvoranu OŠ Gelsi odobreno gotovo 1,85 milijuna eura be → Побут інших міст (Шкільна зала в Рієці) | Сутності: ОШ Gelsi, Рієка, Іва Рінчіч, Марін Корва",
+        "• Pogledajte kako su najmlađi u Dubrovačkim knjižnicama izrađivali adven → Побут інших міст (Дитячий майстер-клас у Дубровнику) | Сутності: Дубровник, Адвент у місті, Дитячий відділ",
+        "• Irena Miličević svjedočila tri sata: “Čudi da nije bilo vještačenja tr → Побут інших міст (Судовий процес у Рієці) | Сутності: Рієка, Войко Оберснел, Жупанський суд, Ірена Мілічевіч",
+        "• Laganim priborom na cara. Kad se pametno poslože karte tada padaju vel → Світовий шум (Історія про риболовлю на Пазі) | Сутності: Паг, Анте Пекас, Риболовля"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 21,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Koliko dugo mogu stajati božićni kolači i koje od njih možete zamrznuti",
+        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C",
+        "[тег RSS nogomet] Hrvatska nakon drame penala prošla u osminu finala Svjetskog U-17 prvenstva"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
