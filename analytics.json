@@ -1,91 +1,5 @@
 [
   {
-    "timestamp": "2026-11-21 17:01:18",
-    "execution_time": 95.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 2,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Osam postavki na routeru koje štite kućnu mrežu od napadača i neovlašt → Світовий шум (Поради з кібербезпеки роутерів) | Сутності: Lifehacker, router, internet",
-        "• Kapetan potonulog kruzera Costa Concordia pušten iz zatvora → Геоблок (Новини про круїзний лайнер в Італії) | Сутності: Francesco Schettino, Costa Concordia, Rome, Giglio",
-        "• Ruski teretni brod koji je plovio za Kalinjingrad pogođen bespilotnim  → Геоблок (Інцидент з російським судно у Фінській затоці) | Сутності: Kaliningrad, Gulf of Finland, Finland, Gogland",
-        "• Krcati Palach poklonio se kultnom Grču: 44 godine beskompromisnog mrak → Побут інших міст (Концерт у Рієці) | Сутності: Palach, Grč, Rijeka, Harmonija Spazmofilije",
-        "• Premijerno izvedena predstava “Dječja posla – tate bez uputa” → Побут інших міст (Театральна прем'єра в Рієці) | Сутності: Rijeka, David Petrović, Kalvarija, RECiŠOU"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Геоблок": 2,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Redovito kretanje može smanjiti masnoću u jetri i bez gubitka kilograma",
-        "[тег RSS sport] Zadar u Zaboku četvrti put ove sezone prebacio stotku, Modrićeva momčad i dalje bez poraza u prvenst",
-        "[URL /sport/] Hezonjini Cavaliersi bolji od Zubčevih Pacersa: dubrovčanin upisao upisao double-double učinak u",
-        "[тег RSS nogomet] Hajduk preokretom na Maksimiru upisao novu prvenstvenu pobjedu",
-        "[тег RSS sport] ATP Finale: Alcaraz preokretom protiv Sheltona izborio finale",
-        "[тег RSS nogomet] Engleski mediji: Infantino će pobijediti već u prvom krugu",
-        "[тег RSS nogomet] Manchester City osvojio tek bod protiv Fulhama"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "timeout"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-21 20:01:11",
     "execution_time": 71.3,
     "funnel": {
@@ -9719,5 +9633,106 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-01 08:01:19",
+    "execution_time": 258.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 10,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Sve više mogućnosti za nautičare: ACI marina Rab posluje cijele godine → Реклама (Промоційних матеріалах про послуги марини) | Сутності: ACI marina Rab, Rab, Jadran",
+        "• TikTok postaje TixToxic, PayPal PayPain. Riječka plesna predstava prog → Побут інших міст (Локальна вистава у Рієці) | Сутності: Rijeka, Toni Flego, TranziT",
+        "• Otvoren je prvi prozor adventskog kalendara 023.hr: do ponoći odgovori → Реклама (Розіграш подарунків у додатку) | Сутності: 023.hr, Zadar, Optika Sedić",
+        "• Giacomo Scotti slavi 98. rođendan. U Rijeku je stigao kao 19-godišnjak → Побут інших міст (Ювілей місцевого діяча Рієки) | Сутності: Giacomo Scotti, Rijeka",
+        "• Primorcima stižu obavijesti: vlasnike zemljišta između Visočana i Čepi → Побут інших міст (Водопровід у Дубровацькому примор'ї) | Сутності: Visočani, Čepikuće, Vodovod Dubrovnik",
+        "• Spor oko plaća u Rijeka Gatewayu mogao bi završiti štrajkom. Sindikat  → Побут інших міст (Трудовий спір у порту Рієки) | Сутності: Rijeka Gateway, SIKD, Vedran Sabljak",
+        "• Komorni orkestar Tijardović u Glazbenoj dvorani Kneževa dvora: Sat vre → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Komorni orkestar Tijardović, Dubrovnik, Knežev dvor",
+        "• Cavtat i Konavle ovise o jednom hitnom medicinskom timu, statistika ka → Побут інших міст (Медична служба в Цавтаті) | Сутності: Cavtat, Konavle, hitna pomoć",
+        "• Pao je politički zid star pola stoljeća: Krajnja desnica ulazi u vlast → Геоблок (Вибори в Іспанії) | Сутності: Španjolska, Pedro Sánchez, Franco",
+        "• Kako je pao “slovenski Bandić”? Ljevičar Mesec Ljubljanu je osvojio uz → Геоблок (Вибори мера Любляни) | Сутності: Ljubljana, Luka Mesec, Zoran Janković",
+        "• Estonija zatvorila četiri granična prijelaza s Rusijom: Strahuje od no → Геоблок (Закриття кордону Естонії з РФ) | Сутності: Estonija, Rusija, Narva",
+        "• Od otpada iz Jadrana napravila je haljinu. Studentica iz Rijeke predst → Не за тематикою (Конкурс краси Miss Earth) | Сутності: Paola Hrdas, Rijeka, Miss Earth"
+      ],
+      "rejected_by_reason": {
+        "Реклама": 2,
+        "Побут інших міст": 6,
+        "Геоблок": 3,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski skakači u vodu najuspješniji na državnom prvenstvu u Rijeci, Mikula Miočić i Ivor Majica os",
+        "[тег RSS košarka] Naturalizirani Amerikanac bio je oduševljen atmosferom u Draženovu domu: “Možemo biti iznenađenje na"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
