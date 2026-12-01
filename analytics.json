@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 14:01:13",
-    "execution_time": 199.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sport": 1,
-        "sporta": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Poljana je i danas bila puna šetača, donosimo vam dio atmosfere Krešim → Побут інших міст (Прогулянки мешканців міста Шибеник) | Сутності: Шибеник, Poljana, фоторепортаж",
-        "• Samo treba krenuti: poduzetnici s Neretve otvoreno o padovima, povratc → Побут інших міст (Конференція підприємців у місті Плоче) | Сутності: Плоче, Next Gen Neretva, підприємці",
-        "• Ništa od sporazuma o klimi, nakon dva tjedna pregovora predloženi teks → Геоблок (Кліматичний саміт в Анталії) | Сутності: COP31, Анталія, кліматична угода, ЄС",
-        "• Wandija je kino 21. stoljeća: faraoni i dinosauri vladaju zagrebačkom  → Побут інших міст (Відкриття розважального закладу в Загребі) | Сутності: Загреб, Wandija, VR-арена, Мая Єлісіч Купер"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Boksači Ares Diabolika na turniru “Sveti Krševan” bez poraza: Kolega svladao protivnika s više od 50",
-        "[тег RSS sport] Leona Rakvin peta u višeboju na Torpedo Cupu, četvero mladih plivača Jadere nastupilo na Kantridi",
-        "[sport] Željka Horvat Čeč – »Ronjenje na dah«: zbirka bolnih i odlično prepričanih iskustava",
-        "[sporta] Konjički klub Ana dobio prikolicu za konje"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 2,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-22 15:01:25",
     "execution_time": 73.2,
     "funnel": {
@@ -9809,6 +9716,107 @@
       "with_images": 0,
       "text_only": 0,
       "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-01 16:01:18",
+    "execution_time": 36.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "trener": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Grad Kraljevica umirovljenicima daje božićnice u iznosu od 40 do 100 e → Побут інших міст (Kraljevica) | Сутності: Grad Kraljevica, božićnice, umirovljenici",
+        "• Niste dosad iznajmljivali u Dubrovniku, ali možda biste htjeli? Evo ko → Вже публікувалось (Zakon o nekretninama i ugostiteljstvu) | Сутності: Hrvatska Vlada, Dubrovnik, Zakon o ugostiteljskoj djelatnosti",
+        "• Svi pričaju o ovom skrivenom kutku zadarskog Adventa; Pogledajte kakve → Вже публікувалось (Zadarski advent) | Сутності: Advent u Zadru, tržnica, Zlatarska ulica",
+        "• U Kostreni podjela darova u povodu blagdana sv. Nikole i Dana Općine → Побут інших міст (Kostrena) | Сутності: Općina Kostrena, sveti Nikola, darovi",
+        "• Gradsko vijeće Delnica izglasalo povećanje komunalne naknade → Побут інших міст (Delnice) | Сутності: Gradsko vijeće Delnica, komunalna naknada, Igor Pleše",
+        "• Italija osudila otvoreni progon Palestinaca na Zapadnoj obali. Izraelc → Геоблок (Bliski istok) | Сутності: Italija, Antonio Tajani, Zapadna obala, Izrael",
+        "• Šteta od požara u skladištu u Bakru čak 500.000 eura, izgorjeli i jet- → Побут інших міст (Bakar) | Сутності: Bakar, JVP Rijeka, skladište",
+        "• Riječki i-Fest okuplja više od 500 sudionika, pokazat će svoja umijeća → Побут інших міст (Rijeka) | Сутності: Rijeka, i-Fest, Hrvatski kulturni dom",
+        "• “Ubojita ljubav, uzvišena smrt” Jelene Dunato: Spaja povijest istočnog → Побут інших міст (Rijeka) | Сутності: Jelena Dunato, Gradska knjižnica Rijeka, knjiga"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Вже публікувалось": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
+        "[trener] Interventni policajac Ante Verunica primio čestitke župana nakon osvajanja naslova europskog prvaka"
+      ]
+    },
+    "backlog": {
+      "total_size": 9,
+      "sources": {
+        "Zadarski list": 6,
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
       "sources": {}
     },
     "models_used": {
