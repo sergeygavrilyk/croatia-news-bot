@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 12:01:10",
-    "execution_time": 32.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Fotograf Rino Gropuzzo: “Postali smo veliki puritanci, nevjerojatno je → Побут інших міст (Локальна фотовиставка у Загребі) | Сутності: Rino Gropuzzo, Zagreb, Oktogon, fotografija",
-        "• Web stranica uz dvije godine hostinga, e-pošte i održavanja bez plaćan → Реклама (Промо-акція розробки сайтів у Задарі) | Сутності: Tvornica bitova, Zadar, web stranica, 1080 eura",
-        "• U Zagrebu nožem ubijen 38-godišnji Nepalac, uhićena njegova dva sunaro → Вже публікувалось (Вбивство у Загребі вже згадувалося в історії) | Сутності: Zagreb, Savska cesta, Nepalac, Trnje",
-        "• S dva promila u krvi i bez dozvole autom udario u stup. Završio je u z → Побут інших міст (ДТП у Затоні біля Шибеника) | Сутності: Zaton, Šibenik, поліція, ДТП",
-        "• Zamrzivači su se sami gasili, bolnica je zatvorila hitni prijam, a s r → Геоблок (Серія кібератак у країнах Європи) | Сутності: Europa, хакери, кібератаки, 16 napada",
-        "• Raste domaća potražnja za investicijskim zlatom: ‘Ovo je idealna prili → Не за тематикою (Аналітика та поради щодо купівлі золота) | Сутності: investicijsko zlato, Hrvatska, інвестиції, analitičari",
-        "• Ante Čavčić, zamjenik načelnika PU i dugogodišnji načelnik PP Drniš dj → Побут інших міст (Нагородження поліцейського з Дрниша у Поречі) | Сутності: Ante Čavčić, Drniš, Dani hrvatskog turizma, Poreč"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Реклама": 1,
-        "Вже публікувалось": 1,
-        "Геоблок": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Boksači Ares Diabolika na turniru “Sveti Krševan” bez poraza: Kolega svladao protivnika s više od 50",
-        "[тег RSS sport] Leona Rakvin peta u višeboju na Torpedo Cupu, četvero mladih plivača Jadere nastupilo na Kantridi",
-        "[sporta] Konjički klub Ana dobio prikolicu za konje",
-        "[URL /sport/] Timon Haugan vodeći na slalom u Gurglu, samo jedan od tri hrvatska predstavnika izborio drugu vožnju",
-        "[тег RSS nogomet] VIDEO Inter Miami  doživio težak poraz u doigravanju. Pogledajte kako je reagirao Leo Messi"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-22 13:01:18",
     "execution_time": 23.0,
     "funnel": {
@@ -9817,5 +9724,114 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-01 14:01:17",
+    "execution_time": 259.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "trener": 1,
+        "turnir": 1,
+        "nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Najmanje četiri mrtva u ruskim napadima na Kijev → Геоблок (Події в Україні не стосуються діаспори в Хорватії напряму) | Сутності: Росія, Київ, Віталій Кличко",
+        "• Sveti Nikola u petak dolazi u City Galleriju, a prije njega djeci stiž → Вже публікувалось (Події дитячого адвенту вже висвітлювалися) | Сутності: Задар, City Galleria, Свети Нікола",
+        "• Udruga “RTL pomaže djeci” ove nedjelje obilježava 20 godina uz specija → Побут інших міст (Ювілей фонду в Загребі) | Сутності: Загреб, Зрієваць, RTL pomaže djeci",
+        "• Evo tko je sve od “oporbenjaka” digao ruku za Plenkovićev proračun i k → Вже публікувалось (Прийняття державного бюджету) | Сутності: Хорватський сабор, Андрей Пленкович, Бранко Коларич",
+        "• Opatijski dječji vijećnici na međunarodnoj Mirovnoj konferenciji na Ma → Побут інших міст (Дитяча рада з Опатії на Мальті) | Сутності: Опатія, Мальта, Міовна конференція",
+        "• Uhićeni kninski gradonačelnik Marijo Ćaćić i bivši direktor Komunalnog → Побут інших міст (Арешт мера Кніна) | Сутності: Кнін, Маріо Чачич, Дамір Велич",
+        "• Okrenuo Mercedes i punom brzinom pokosio dvojicu mladića u Dubravi. Ši → Побут інших міст (Інцидент та наїзд у Загребі) | Сутності: Загреб, Дубрава, Mercedes"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Вже публікувалось": 2,
+        "Побут інших міст": 4
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
+        "[trener] Interventni policajac Ante Verunica primio čestitke župana nakon osvajanja naslova europskog prvaka",
+        "[turnir] Zimski malonometni turnir u Gospiću najposjećeniji sportski događaj u ovom dijelu Hrvatske",
+        "[nogomet] VIDEO Smijeh u studiju: Hrvatski trener nazvao voditelje u emisiju uživo"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Zadarski list": 4,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
