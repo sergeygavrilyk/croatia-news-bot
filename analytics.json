@@ -1,89 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 15:01:25",
-    "execution_time": 73.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "URL /sport/": 1,
-        "sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 2,
-      "rejection_reasons_list": [
-        "• Crveni križ Rijeka ponovo organizira radionicu oživljavanja korištenje → Побут інших міст (Локальний захід у Рієці) | Сутності: Crveni križ Rijeka, AVD, Рієка",
-        "• Bivša britanska premijerka May poziva Burnhama “da prihvati” odluku o  → Геоблок (Політика Великобританії) | Сутності: Theresa May, Andy Burnham, Brexit, Лондон"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Boksači Ares Diabolika na turniru “Sveti Krševan” bez poraza: Kolega svladao protivnika s više od 50",
-        "[тег RSS sport] Leona Rakvin peta u višeboju na Torpedo Cupu, četvero mladih plivača Jadere nastupilo na Kantridi",
-        "[тег RSS sport] VIDEO Marc Marquez osigurao osmi naslov prvaka u MotoGP klasi!",
-        "[тег RSS sport] RIJEKA – GORICA 18 SATI Bijeli na kišnoj Rujevici traže prijeko potrebne bodove",
-        "[URL /sport/] Samuel Kolega odradio sjajnu drugu vožnju u Austriji i završio na šestom mjestu",
-        "[sport] Željka Horvat Čeč – »Ronjenje na dah«: zbirka bolnih i odlično prepričanih iskustava"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 2,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-22 16:01:15",
     "execution_time": 285.6,
     "funnel": {
@@ -9860,6 +9776,122 @@
     ],
     "gemini_region_blocked": false,
     "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-01 17:01:23",
+    "execution_time": 235.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "nogometaši": 1,
+        "тег RSS nogomet": 1,
+        "promo": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Zelenskij: Rusija želi slomiti Ukrajinu napadima na infrastrukturu → Вже публікувалось (Нова атака на Київ) | Сутності: Володимир Зеленський, Росія, Київ, Україна",
+        "• Plenković u intervjuu francuskom L’Expressu: Zapadni Balkan ne smije o → Не за тематикою (Інтерв'ю про Балкани) | Сутності: Андрей Пленкович, L’Express, Західний Балкан, Євросоюз",
+        "• Inflacija u eurozoni u studenom usporila na 3,7 posto → Геоблок (Інфляция в єврозоні загалом) | Сутності: Євростат, єврозона, інфляция",
+        "• Od životopisa do razgovora za posao; učenice iz Vela Luke zakoračile u → Побут інших міст (Вела Лука) | Сутності: Вела Лука, Підприємницький інкубатор, економіка",
+        "• Ovog tjedna na Adventu na Vojnoviću nastupaju Branko Medak, Klapa Intr → Побут інших міст (Адвент у Дубровнику) | Сутності: Войнович, Бранко Медак, Адвент",
+        "• Njemački Isar Aerospace najavljuje raketu nosivosti 50 tona. Pogonski  → Геоблок (Німецький космічний стартап) | Сутності: Isar Aerospace, Мюнхен, ESA",
+        "• Ovo su imena novih šibenskih pročelnika - a što se događalo iza zatvor → Побут інших міст (Шибеник) | Сутності: Шибеник, конкурс, прочани",
+        "• JPS: Naša flota već sada znatno premašuje potrebe riječke luke, možemo → Побут інших міст (Порт у Рієці) | Сутності: JPS, Рієка, ДКОМ",
+        "• Nagrade Premium 2026.:Filip Bach osoba godine u turizmu, posebno prizn → Вже публікувалось (Туристичні нагороди в Задарі) | Сутності: Задарська жупанія, Провидурова палача, Філіп Бах",
+        "• Vešligaj: Tražimo najmanje 433 milijarde eura za poljoprivredu → Не за тематикою (Звіт євродепутата) | Сутності: Марко Вешлігай, Європарламент, сільське господарство"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 2,
+        "Не за тематикою": 2,
+        "Геоблок": 2,
+        "Побут інших міст": 4
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Čarape u krevetu mogu pomoći da brže zaspite i dulje spavate, objašnjava specijalistica za san",
+        "[nogometaši] Nogometaši sukošanske Zlatne luke pred Božić skupljaju slatkiše i igračke za djecu u zadarskoj bolni",
+        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
+        "[тег RSS nogomet] Glavni instruktor HNS-a o uspjehu U-17 reprezentacije: “Radimo jednu lijepu priču…”",
+        "[promo] Sv. Nikola nam stiže, a Novi list darove niže!",
+        "[URL /sport/] Izbornik hrvatskih rukometašica objavio konačan popis igračica za EURO koji počinje u petak",
+        "[URL /sport/] Mirko Filipović se vraća u ring: “Nikad strast prema borbama nije umrla u meni”"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Zadarski list": 6
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
   }
