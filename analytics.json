@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 16:01:15",
-    "execution_time": 285.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "тег RSS nogomet": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• NATO u ponedjeljak raspravlja o ruskim povredama zračnog prostora Polj → Геоблок (Подія в Польщі щодо порушення повітряного простору) | Сутності: NATO, Poljska, Rusija, Ukrajina",
-        "• U ponedjeljak bez vode dio stanara uliceu Novoj Mokšici → Побут інших міст (Відключення води в Дубровнику) | Сутності: Vodovod Dubrovnik, Nova Mokošica, Ulica Bartola Kašića, Dubrovnik",
-        "• Bugarin osumnjičen da je prevario dvije starije osobe; oštetio ih za 7 → Побут інших міст (Місцеве шахрайство в Карловаці та Сесвете) | Сутності: Karlovac, Sesvete, zagrebačka policija, 76.000 eura",
-        "• Mrkva je povrće, osim kad je voće. Ne, nisam ja poludio, nego vi ne či → Світовий шум (Побутові факти та класифікація продуктів ЄС) | Сутності: Vijeće EU, direktiva 2001/113/EZ, mrkva",
-        "• Održan stručni simpozil “Neurointervencija – slučajevi iz kojih sam na → Побут інших міст (Медичний симпозіум у Рієці) | Сутності: KBC Rijeka, Sušak, Klinika za neurologiju, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 3,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Boksači Ares Diabolika na turniru “Sveti Krševan” bez poraza: Kolega svladao protivnika s više od 50",
-        "[тег RSS sport] Samuel Kolega nakon odličnog šestog mjesta: “Ovo mi je najbolji ulazak u sezonu u karijeri”",
-        "[тег RSS nogomet] Barcelona preokretom došla do pobjede protiv Villarreala",
-        "[тег RSS sport] VIDEO Marc Marquez osigurao osmi naslov prvaka u MotoGP klasi!",
-        "[тег RSS sport] RIJEKA – GORICA 18 SATI Janković i Kabadayi u prvih 11. Evo cijelog sastava",
-        "[URL /sport/] Samuel Kolega odradio sjajnu drugu vožnju u Austriji i završio na šestom mjestu"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 1,
-      "og_images_found": 0,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-22 17:01:18",
     "execution_time": 122.7,
     "funnel": {
@@ -9894,5 +9792,120 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-01 20:01:18",
+    "execution_time": 122.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 3,
+        "nogometaši": 1,
+        "nogometnog": 1
+      },
+      "unclassified_by_ai": 1,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Mlada inženjerka Laura Žutac ostavila svoj trag na najstarijem javnom  → Побут інших міст (Дубровник) | Сутності: Laura Žutac, Texo Molior, Dubrovnik, Split",
+        "• Župan Lukanović primio veleposlanicu Finske → Побут інших міст (Рієка) | Сутності: Ivica Lukanović, Sirpa Oksanen, Rijeka, Finska",
+        "• Kina testirala svemirsko oružje u Zemljinoj orbiti → Геоблок (Китай) | Сутності: Kina, Reuters, SAD, Zemljina orbita",
+        "• Razgraničenje na Prevlaci: zašto Crna Gora ne može koristiti otok Mamu → Геоблок (Превлака) | Сутності: Prevlaka, Crna Gora, Hrvatska, Dubrovnik",
+        "• Od srijede sanacija kolnika u Bribirskoj ulici → Побут інших міст (Рієка) | Сутності: Rijeka plus, Ceste Rijeka, Bribirska ulica, Rijeka",
+        "• Umro Sir Michael Caine → Світовий шум (Смерть актора) | Сутності: Sir Michael Caine, London, Oscar",
+        "• Započela obnova kolnika u Mihačevoj Dragi i dijelu Rastočina → Побут інших міст (Рієка) | Сутності: Rijeka plus, Mihačeva Draga, Rastočine, Rijeka",
+        "• Ogorčeni putnik o drami na letu za Dubrovnik: Nitko im nije fizički pr → Вже публікувалось (Іцидент з літаком) | Сутності: Croatia Airlines, Zagreb, Dubrovnik, Hrvoje Jerković",
+        "• Osnovan čitateljski klub Novljanski knjigotarci → Побут інших міст (Нові Вінодолські) | Сутності: Novljanski knjigotarci, Novi Vinodolski, Maja Verdonik",
+        "• Studenti predali kandidaturu Radomira Saičića za predsjednika Srbije → Геоблок (Сербія) | Сутності: Radomir Saičić, Srbija, Beograd, RIK",
+        "• Starijim osobama u Novom Vinodolskom božićnice od 50 do 200 eura → Побут інших міст (Нові Вінодолські) | Сутності: Tomislav Cvitković, Novi Vinodolski, Božićnica",
+        "• Inspektorat donio rješenje o rušenju kuće na Bijeniku 16 jer je prijet → Побут інших міст (Загреб) | Сутності: Državni inspektorat, Bijenik, Zagreb",
+        "• Zavirili smo u blagdansku ponudu riječkog Pavil1ona i kušali adventske → Побут інших міст (Рієка) | Сутності: Pavil1on, Rijeka, Advent, METRO",
+        "• Nova igrala na dječjem igralištu Pogled i nova didaktička oprema za DV → Побут інших міст (Вишково) | Сутності: Općina Viškovo, Ministarstvo demografije, Viškovo, Pogled"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 9,
+        "Геоблок": 3,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako ispeći stollen, njemački božićni kruh s grožđicama, orasima i kandiranom narančom",
+        "[тег RSS lifestyle] Čarape u krevetu mogu pomoći da brže zaspite i dulje spavate, objašnjava specijalistica za san",
+        "[nogometaši] Nogometaši sukošanske Zlatne luke pred Božić skupljaju slatkiše i igračke za djecu u zadarskoj bolni",
+        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
+        "[nogometnog] Stigla pravda za vodičkog nogometnog zanesenjaka, Marin Mikšić nije nasilnik! Kome su odgovarale laž"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 6
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5
   }
 ]
