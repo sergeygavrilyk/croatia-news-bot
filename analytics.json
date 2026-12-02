@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 14:01:20",
-    "execution_time": 40.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "КАПС у заголовку": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Osam zadarskih nada i stručni stožer iz Zadra grade budućnost hrvatskog boksa; Kadetska reprezentaci",
-        "[КАПС у заголовку] OKUPITE EKIPU, SUTRA KREĆE ADVENTSKA ČAROLIJA U ZADRU Trg Petra Zoranića blista, kućice otvaraju vra",
-        "[тег RSS nogomet] FOTO/VIDEO Marijan Kustić i suradnici obišli gradilište budućeg nogometnog kampa u Velikoj Gorici",
-        "[тег RSS nogomet] Opatijski gradonačelnik sazvao presicu na stadionu: “Imamo teren kakav je htjela Uprava kluba. Na nj"
-      ]
-    },
-    "backlog": {
-      "total_size": 18,
-      "sources": {
-        "Slobodna dalmacija": 4,
-        "023": 9,
-        "Zadarski list": 5
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-23 15:01:22",
     "execution_time": 36.8,
     "funnel": {
@@ -9923,5 +9838,91 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-02 16:01:21",
+    "execution_time": 9.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS lifestyle": 1,
+        "URL /sport/": 1,
+        "turnir": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski “Poskok” na europskom tronu; Župan Bilaver primio zlatnog kickboksača Antu Verunicu",
+        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
+        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
+        "[turnir] Zimska malonogometna liga ponovno u Senju"
+      ]
+    },
+    "backlog": {
+      "total_size": 18,
+      "sources": {
+        "Zadarski list": 14,
+        "Slobodna dalmacija": 3,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
