@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 10:01:27",
-    "execution_time": 153.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Kuću od 250.000 eura moraju srušiti zbog propusta u gradnji, Trojica m → Побут інших міст (Доні Кралевець) | Сутності: Donji Kraljevec, Međimurje, 250.000 eura",
-        "• ‘Pretenzije na Prevlaku imaju jedino SPC, Udruženje ratnika 1991/2, Mi → Вже публікувалось (Суперечка щодо Превлаки) | Сутності: Ervin Ibrahimović, Miodrag Vlahović, Prevlaka",
-        "• ‘Cjelov od rozolina‘: Sutra nova Lerova premijera u Lazaretima → Побут інших міст (Театр у Дубровнику) | Сутності: Studentski teatar Lero, Davor Mojaš, Dubrovnik",
-        "• U Titove ‘Havaje‘ dolazile su svjetske face, a nakon stotinu godina do → Побут інших міст (Купарі біля Дубровника) | Сутності: Kupari, Dubrovnik, Tito",
-        "• Novi detalji krvavog napada na Pagu; 24-godišnji Indijac uboden je nož → Вже публікувалось (Інцидент на Пагу) | Сутності: Pag, Opća bolnica Zadar, Indija",
-        "• Incident u kući na Pagu: mladi državljanin Indije (24) teško ozlijeđen → Дубль (Дублікат id 11) | Сутності: Pag, Opća bolnica Zadar, PU zadarska",
-        "• Ulice europskih gradova gore zbog - stanova! A EU po zlu spominje Dubr → Геоблок (Протести в Європі) | Сутності: Dubrovnik, Split, EU"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Вже публікувалось": 2,
-        "Дубль": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[sporta] Iz Neviđana na svjetsku scenu; Pete Radovich dobio prestižnu titulu ambasadora hrvatskog turizma",
-        "[тег RSS sport] Prva medalja s državnog prvenstva u povijesti kluba: Lea Šimurina i Katja Pavlić osvojile srebro",
-        "[URL /sport/] Dubrovčani i Cavtaćani pomeli konkurenciju na Prvenstvu Hrvatske u radio-upravljanim jedrilicama kla",
-        "[promo] Novi list i INA ponovno nagrađuju najbolje ekoprojekte vrtića i škola. Prijave su otvorene do 30. st"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-23 11:01:28",
     "execution_time": 227.2,
     "funnel": {
@@ -9941,5 +9849,96 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-02 12:01:29",
+    "execution_time": 83.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Poruka mira i prijateljstva odaslana s Božićne priredbe Zajednice Tali → Побут інших міст (Дитяча різдвяна вистава в Опатії) | Сутності: Opatija, Zajednica Talijana, Centar Gervais, Božićna priredba",
+        "• Gradonačelnik Knina ostaje iza rešetaka! Sutkinja se boji da bi on i j → Побут інших міст (Арешт мера Кніна та корупція) | Сутності: Knin, Mario Ćaćić, Damir Velić, Drago Mihaljević",
+        "• INTERVJU Zvjezdan Ružić uoči koncerta u HKD-u: Uzbuđenje je veće kad n → Побут інших міст (Концерт у Рієці) | Сутності: Zvjezdan Ružić, HKD na Sušaku, Rijeka, Piano Reflections",
+        "• Najbolji kandidati kuhaju izvan MasterChef kuhinje. Čeka ih sasvim dru → Світовий шум (Кулінарне шоу) | Сутності: MasterChef, INA Fresh Corner, Vukova Gorica, Ena",
+        "• Sutra bi svakako trebalo otići u Lovinac → Побут інших міст (Шкільний ярмарок у Ловинці) | Сутності: Lovinac, OŠ Milan Sekulić, Vila Velebita",
+        "• Jumanji: Otvoreni svijet – velika avantura za Božić stiže u Kina → Реклама (Анонс кінопрем'єри) | Сутності: Jumanji, Dwayne Johnson, Jack Black, Kevin Hart",
+        "• Music Pub 2026: Cvek, Kutlić i Duška laureati godišnjih nagrada kod Zl → Побут інших міст (Музична премія в Загребі) | Сутності: Music Pub, Matija Cvek, Marko Kutlić, Zlatko Turkalj",
+        "• Sveti Niko Crikvenicom luta i nosi vreću s 1.000 poklona → Побут інших міст (День святого Миколая у Цриквениці) | Сутності: Crikvenica, Sveti Nikola, Jadranovo, Dramalj",
+        "• Dvojac provalio u kuću u Liču. Crijepom razbili kameru i prozor, polic → Побут інших міст (Крадіжка в селі Лич) | Сутності: Lič, Delnice, Provala, Policija"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Світовий шум": 1,
+        "Реклама": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
+        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "023": 4,
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 1,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 0
   }
 ]
