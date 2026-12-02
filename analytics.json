@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 08:01:17",
-    "execution_time": 256.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 5,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "тег RSS sport": 1,
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• Nekadašnji učenici CZKUOIK-a proslavili 35. godišnjicu mature → Побут інших міст (Шкільна зустріч у Рієці) | Сутності: CZKUOIK, Rijeka, proslava mature, Daisy Žgaljić",
-        "• ACI predstavio monografiju ACI HORIZONS → Побут інших міст (Презентація монографії в Поречі) | Сутності: ACI HORIZONS, Poreč, ACI, nautički turizam",
-        "• Nova pravila za kredite: banka vam više ne smije sama podići minus, a  → Вже публікувалось (Закон про кредити вже публікувався) | Сутності: Zakon o potrošačkim kreditima, CCD2, Hrvatska, Ministarstvo financija",
-        "• Sportski dan za djecu s oštećenjem sluha. Deflimpijci uljepšali nedjel → Спорт (Спортивний день у Рієці) | Сутності: Sportski dan, Dvorana mladosti, Trsat, MRK Zamet",
-        "• Branimir Arapović: Odvoz otpada s Pelješca nas financijski iscrpljuje, → Побут інших міст (Проблема вивозу сміття в Стоні) | Сутності: Komunalno društvo Ston, Pelješac, Ston, Branimir Arapović",
-        "• Siniša Lencović na čelu Gospodarske zone Čavle: ‘Želim pomoći razvoju  → Побут інших міст (Призначення директора в Чавле) | Сутності: Gospodarska zona Čavle, Siniša Lencović, Čavle",
-        "• Narodna čitaonica poziva na posljednji plesnjak ove godine u Kostreni → Побут інших міст (Танцювальний вечір у Кострені) | Сутності: Narodna čitaonica, Kostrena, plesnjak, LP Rock",
-        "• U Grižanama imaju lovca koji će uskoro proslaviti 100. rođendan, a još → Побут інших міст (Ювілей мисливця в Гріжане) | Сутності: LU Srndać, Grižane, Vinodol, Željko Marušić",
-        "• Zima sprema desant na Hrvatsku!? Šolić progovorio o velikom iznenađenj → Вже публікувалось (Прогноз похолодання вже публікувався) | Сутності: Šolić, prognoza, zima, Hrvatska",
-        "• Na tri otočne lokacije niču sunčane elektrane: Jedna će imati čak 20 t → Побут інших міст (Сонячні станції на Цресі) | Сутності: HEP, Cres, Unije, Ustrine",
-        "• Crkvu u Brodu na Kupi podigao je Petar Zrinski prije više od 350 godin → Побут інших міст (Реставрація дзвіниці у Броді на Купі) | Сутності: Brod na Kupi, Petar Zrinski, crkva sv. Marije Magdalene",
-        "• Franković: \"Kad smatram da nešto treba mijenjati, kažem to otvoreno. A → Вже публікувалось (Коментар мера Дубровника щодо наркотиків) | Сутності: Mato Franković, Dubrovnik, ODO Dubrovnik, kokain",
-        "• Čabarski darivatelji krvi primjer su cijeloj zajednici → Побут інших міст (Захід донорів у Чабарі) | Сутності: Crveni križ Čabar, Čabar, darivatelji krvi",
-        "• Kad publika postane dio predstave: Riječki festival zaključile izvedbe → Побут інших міст (Театральний фестиваль у Рієці) | Сутності: TranziT, Rijeka, kazališni festival",
-        "• Na Akademiji dramske umjetnosti organiziraju večer posvećenu radu reda → Побут інших міст (Вечір пам'яті в Загребі) | Сутності: Akademija dramske umjetnosti, Zagreb, Branko Ivanda"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Вже публікувалось": 3,
-        "Спорт": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[sporta] Iz Neviđana na svjetsku scenu; Pete Radovich dobio prestižnu titulu ambasadora hrvatskog turizma",
-        "[тег RSS sport] Prva medalja s državnog prvenstva u povijesti kluba: Lea Šimurina i Katja Pavlić osvojile srebro",
-        "[тег RSS lifestyle] Kelj umjesto kuhanja u vodi pirjajte na maslacu: recept s češnjakom, čilijem i pistacijama",
-        "[URL /sport/] Dubrovčani i Cavtaćani pomeli konkurenciju na Prvenstvu Hrvatske u radio-upravljanim jedrilicama kla"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 2,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-23 09:01:29",
     "execution_time": 161.1,
     "funnel": {
@@ -9902,6 +9796,103 @@
       "sources": {
         "023": 2,
         "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-02 10:01:17",
+    "execution_time": 155.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "sporta": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Vilstroj i Radio Istra treću godinu zaredom darivali najmlađe pacijent → Побут інших міст (Рієка) | Сутності: Vilstroj, Radio Istra, KBC Rijeka, sveti Nikola",
+        "• Unatoč najavi rasta satnica i božićnica, dio osobnih asistenata ide u  → Вже публікувалось (Протести асистентів) | Сутності: Alen Ružić, SOIH, HRT, osobni asistenti",
+        "• Slobodna Dalmacija i Jadrolinija daruju zidni kalendar za 2027. - ne p → Реклама (Промо акція газети) | Сутності: Slobodna Dalmacija, Jadrolinija, sveti Nikola, kalendar",
+        "• Na besplatno i anonimno testiranje odazvalo se 26 osoba → Побут інших міст (Рієка) | Сутності: Rijeka, HIV, hepatitis, Zavod za javno zdravstvo",
+        "• Branko Medak stiže na Advent na Vojnoviću, kreću Vonki srijede! → Побут інших міст (Дубровник) | Сутності: Branko Medak, Advent na Vojnoviću, Dubrovnik",
+        "• Rapski roditelji na predavanju o zaštiti djece u digitalnom svijetu → Побут інших міст (Раб) | Сутності: Rab, Osnovna škola Ivana Rabljanina, internet, djeca",
+        "• Preko 80 posto primjedbi na Plan upravljanja destinacijom Dubrovnik ni → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Hana Matić, Plan upravljanja",
+        "• Čarolija Varoša donosi prosinac uz koncerte, DJ večeri i dječje progra → Побут інших міст (Раб) | Сутності: Rab, Čarolija Varoša, Advent",
+        "• Novoosnovani SRD Banjol za svetu Luciju predstavlja planove i okuplja  → Побут інших міст (Раб) | Сутності: Banjol, SRD Banjol, sveta Lucija",
+        "• Nasilnik (23) u Međimurju tukao muškarca jer je navodno gay. Sve je ob → Побут інших міст (Меджимур'є) | Сутності: Međimurje, Policija, kazneno djelo, iznuda"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 8,
+        "Вже публікувалось": 1,
+        "Реклама": 1
+      },
+      "updates_marked": 2,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Goran Ivanišević u biranom društvu; Ponovno nominiran za ATP trenera godine, evo tko su mu konkurent",
+        "[тег RSS sport] Mirko Cro Cop Filipović potvrdio spektakularan povratak u ring; S 52 godine ulazi u kavez FNC-a prot",
+        "[sporta] Škabrnja dobiva moderno multifunkcionalno školsko igralište, završetak radova do proljeća 2027."
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
       }
     },
     "models_used": {
