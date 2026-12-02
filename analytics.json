@@ -1,91 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 17:01:18",
-    "execution_time": 122.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 2,
-        "тег RSS nogomet": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• HDZ: Stara ljepotica zasjala u potpuno novom ruhu → Побут інших міст (Ремонт офісу партії HDZ у Загребі) | Сутності: HDZ, Krunoslav Katičić, Загреб, Trg žrtava fašizma",
-        "• Ma zamislite, nitko ne grinta na ‘Grintalo‘! A mi smo ‘priveli‘ boduli → Побут інших міст (Локальна театральна вистава з Шибеника) | Сутності: Grintalo, Zoran Mužić, Donatella Klarin, Шибеник",
-        "• Guterres “duboko razočaran” neuspjehom klimatskih pregovora COP31 → Геоблок (Кліматична конференція ООН у Туреччині) | Сутності: António Guterres, COP31, Туреччина, ООН"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Smrznuta pizza iz trgovine može biti ukusnija uz maslinovo ulje, bosiljak i pravo mjesto u pećnici",
-        "[тег RSS sport] Boksači Ares Diabolika na turniru “Sveti Krševan” bez poraza: Kolega svladao protivnika s više od 50",
-        "[тег RSS nogomet] Jakirovićev Hull City pobijedio Vuškovića i Brighton golovima u 92. i 95. minuti",
-        "[тег RSS nogomet] Dinamo minimalnim rezultatom pobijedio Istru 1961",
-        "[тег RSS sport] Samuel Kolega nakon odličnog šestog mjesta: “Ovo mi je najbolji ulazak u sezonu u karijeri”",
-        "[тег RSS nogomet] Barcelona preokretom došla do pobjede protiv Villarreala"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-22 20:01:13",
     "execution_time": 117.7,
     "funnel": {
@@ -9907,5 +9821,115 @@
     "gemini_unavailable": true,
     "errors_count": 0,
     "gemini_retries": 5
+  },
+  {
+    "timestamp": "2026-12-02 08:01:20",
+    "execution_time": 287.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 8,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Ilma i ToMa snimili prvi zajednički duet: “Tuđa krila” donose emotivnu → Не за тематикою (Музична прем'єра) | Сутності: Ilma Karahmet, Tomislav Marić ToMa, Tuđa krila",
+        "• Pomozimo maloj Eni Škoda; Roditelji uputili hitan apel za pomoć prije  → Побут інших міст (Збір коштів у Загребі) | Сутності: Ena Škoda, Загреб",
+        "• Gripa se sve brže širi Hrvatskom. Broj oboljelih u tjedan dana porasta → Дубль (Дубль новини про грип) | Сутності: HZJZ, Хорватія, Грип",
+        "• U samo nekoliko dana povučeno obećanje o ovogodišnjem povećanju plaća  → Побут інших міст (Зарплати в садках Дубровніка) | Сутності: Дубровнік, Дитячі садки",
+        "• Grmoja odbacio ulazak u savez sa Štimcem: ‘Već se nude Plenkoviću, ne  → Не за тематикою (Політичні заяви партій) | Сутності: Нікола Грмоя, Most, Андрей Пленковіч",
+        "• Koliko se zaradi na svadbi? Mladenci otkrili svote iz kuverti, a jedan → Не за тематикою (Вартість весіль) | Сутності: Вінчання, Хорватія",
+        "• Želite li svoje ime vidjeti na glagoljici? U Kaštelu Grobnik možete ga → Побут інших міст (Подія в Каштел Гробніку) | Сутності: Каштел Гробнік, Глагoljica",
+        "• Dizajner Aleksandar Šekuljica predstavlja za LEXALEX studio KOLEKCIJU  → Реклама (Модна колекція) | Сутності: Александар Шекуліца, LEXALEX studio",
+        "• Davor Bilman i Ivan Šarić ulaze u poslovni dvoboj. U Opatiji ih čeka n → Побут інших міст (Шоу в Опатії) | Сутності: Давор Білман, Іван Шарич, Опатія",
+        "• Teška nesreća na autocesti A1: jedna osoba poginula, dvije ozlijeđene, → Побут інших міст (ДТП на трасі A1) | Сутності: Автомагістраль A1, Драганіч, Карловац",
+        "• \"Moji kapelini\" Marije Kisić Kamić za udrugu Rina Mašera → Побут інших міст (Благодійний вечір у Дубровніку) | Сутності: Марія Кісіч Каміч, Дубровнік, Rina Mašera",
+        "• Za autobusne linije u Gorskom kotaru i Vinodolu osigurano još 166.000  → Побут інших міст (Автобусні лінії у Горському Котарі) | Сутності: Приморсько-горанська жупанія, Горський Котар",
+        "• Velika promjena za roditelje u Otočcu. Cijena vrtića za prvo dijete pa → Побут інших міст (Ціна садка в Оточаці) | Сутності: Оточац, Дитячий садок",
+        "• Sin Vedrane Rudan: “Znala je da će knjiga biti sjajna. Kad ju je proči → Не за тематикою (Книга Ведрани Рудан) | Сутності: Ведрана Рудан, Славен Хрватін, Лагуна"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 4,
+        "Побут інших міст": 8,
+        "Дубль": 1,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] VELIKA GALERIJA Prvotimci KK Zadar u posjetu Osnovnoj školi Privlaka; Košarka 3 na 3 i poklon-ulazni",
+        "[тег RSS košarka] Zupcu pripao “hrvatski derbi” u Clevelandu. Povratak Tyresa Haliburtona",
+        "[тег RSS nogomet] Bayern zabio šest pogodaka Herthi za prolaz u četvrtfinale Kupa"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 3,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
