@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 12:01:16",
-    "execution_time": 168.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1,
-        "turniru": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Hrvatska umjetnica sa španjolskom adresom Stephany Stefan kao 2XS obja → Не за тематикою (Творчість хорватської виконавиці в Іспанії) | Сутності: Stephany Stefan, EP Liminal, 2XS, Španjolska",
-        "• AKO STE OVO KUPILI, ODMAH BACITE ILI VRATITE U TRGOVINU Hitno se povla → Вже публікувалось (Попередження про панчету вже було в історії) | Сутності: Panceta kockice, MIJUKIĆ-PROM, Listeria monocytogenes, Državni inspektorat",
-        "• Adventska atrakcija stigla u Zadar, no nisu svi oduševljeni, već je kr → Вже публікувалось (Про оглядове колесо в Задарі вже повідомлялося) | Сутності: Advent u Zadru, panoramski kotač, riva, Morske orgulje",
-        "• Božićnim singlom “Minuta do ponoći” Vatra najavljuje poseban nastup u  → Побут інших міст (Анонс концерту в Загребі) | Сутності: Vatra, Lisinski, Zagreb, Minuta do ponoći",
-        "• Pijani vozač u Zadru vrijeđao policajce: Izmjerili mu 1,65 promila, po → Дубль (Дублікат новини ID 4 про п'яного водія) | Сутності: Zadar, Put Stanova, pijani vozač, policija",
-        "• Članice KUU “Gacka” iz Ličkog Lešća osvojile drugo mjesto na državnom  → Побут інших міст (Локальний фольклорний конкурс у Джурджеваці) | Сутності: KUU Gacka, Ličko Lešće, Đurđevac, folklorni sastavi",
-        "• Za otvorenje Adventa Franković najavi posebno iznenađenje, te otkrio k → Побут інших міст (Анонс ярмарку в Дубровнику) | Сутності: Mato Franković, Advent, Dubrovnik, Stradun",
-        "• Franković podijelio snimku iz svog maslinika, pogledajte tko mu je pra → Побут інших міст (Приватний відпочинок мера Дубровника) | Сутності: Mato Franković, Dubrovnik, Pelješac, maslinik",
-        "• Splićani ne odustaju, ovo je sad bitka za potpise: nakon Merlina i Jak → Побут інших міст (Суперечки щодо концерту в Спліті) | Сутності: Split, Dino Merlin, Riva, peticije"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2,
-        "Побут інших міст": 5,
-        "Дубль": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] OKUPITE EKIPU, SUTRA KREĆE ADVENTSKA ČAROLIJA U ZADRU Trg Petra Zoranića blista, kućice otvaraju vra",
-        "[URL /sport/] VIDEO Prvi put je počeo HNL utakmicu i odmah  zabio za Rijeku: “Ovo je početak!”",
-        "[тег RSS nogomet] Lamine Yamal se nakon promašenog jedanesterca ozljedio. Neće igrati u Ligi prvaka",
-        "[turniru] SK “Fortica” iz Otočca i dalje među najboljima: Perici Rosandiću zlato"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "023": 7,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-23 13:01:19",
     "execution_time": 42.9,
     "funnel": {
@@ -9926,5 +9823,124 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-02 14:01:27",
+    "execution_time": 350.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "КАПС у заголовку": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1,
+        "nogometnog": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Karlobag nastavlja tradiciju darivanja djece povodom svetog Nikole → Не за тематикою (Локальна дитяча подія) | Сутності: Karlobag, sveti Nikola, crkva svetog Josipa",
+        "• Za prirodni hlad i ugodniji boravak uz more; TZO Bibinje ozelenila pla → Побут інших міст (Озеленення пляжу в Бібіньє) | Сутності: Bibinje, plaža Bralići, tamarisi",
+        "• Novi pomorsko-putnički terminal na gatu Vrulje pred punim otvaranjem:  → Побут інших міст (Термінал у Шибенику) | Сутності: Šibenik, gat Vrulje, pomorsko-putnički terminal",
+        "• Lažna kilometraža kupca može stajati 3.700€. Lažna uplata? Cijelog aut → Світовий шум (Поради про покупку авто) | Сутності: carVertical, rabljeni automobili, prijevara",
+        "• Dubrovački muzeji organiziraju otvorenje izložbe „Vilina špilja iznad  → Побут інших міст (Виставка в Дубровнику) | Сутності: Dubrovački muzeji, Knežev dvor, Vilina špilja",
+        "• Alen Vitasović udružuje snage s Ivanom Liculom na singlu “Mi smo ljudi → Не за тематикою (Музичний сингл) | Сутності: Alen Vitasović, Ivan Licul, Istra",
+        "• Mijenja se termin križnog puta povodom Dana dubrovačkih branitelja → Побут інших міст (Зміна терміну в Дубровнику) | Сутності: Dubrovnik, dubrovački branitelji, Križni put",
+        "• Gradonačelniku Knina i još trojici osumnjičenih određen istražni zatvo → Побут інших міст (Арешт мера Кніна) | Сутності: Mario Ćaćić, Knin, Šibenik",
+        "• Županijska Turistička zajednica objavila podatke za studeni. Evo kolik → Побут інших міст (Туристична статистика Дубровника) | Сутності: eVisitor, Dubrovačko-neretvanska županija, studeni",
+        "• Bačić: Konstrukcija Poljuda očuvana, odluku o budućnosti donose Grad i → Спорт (Стадіон у Спліті) | Сутності: Poljud, Split, Hajduk, Branko Bačić",
+        "• Župan Bilaver obećao izradu studije utjecaja na okoliš za Krinsko i No → Вже публікувалось (Дубль про проєкт каналу) | Сутності: Šime Bilaver, Zadarska županija, Velebitski kanal",
+        "• Plenković: Štimac? Širok put svakome, birači odabiru pouzdane političk → Вже публікувалось (Коментар прем'єра) | Сутності: Andrej Plenković, Igor Štimac, Osijek, HDZ",
+        "• U potrazi za izgubljenom pažnjom u Gradskoj knjižnici Rijeka: Razgovor → Побут інших міст (Подія в Рієці) | Сутності: Gradska knjižnica Rijeka, Neven Kepeski, Rijeka",
+        "• Šibenski doček Nove godine: domaći Neno Belan kod katedrale, bečki Kru → Побут інших міст (Новорічний доček у Шибенику) | Сутності: Šibenik, Neno Belan, Kruder & Dorfmeister",
+        "• Crna Gora uputila Hrvatskoj prijedlog za rješavanje pitanja državne gr → Дубль (Дубль новини 16) | Сутності: Crna Gora, Hrvatska, granični prijedlog"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Побут інших міст": 8,
+        "Світовий шум": 1,
+        "Спорт": 1,
+        "Вже публікувалось": 2,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
+        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
+        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
+        "[тег RSS nogomet] Hajduk bez većih problema izborio četvrtfinale Kupa. Melnjak zabio tri pogotka",
+        "[nogometnog] Počela rekonstrukcija svlačionica NK Halubjan"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Zadarski list": 4,
+        "023": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
