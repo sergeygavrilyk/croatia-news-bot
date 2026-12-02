@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 09:01:29",
-    "execution_time": 161.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 12,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "тег RSS sport": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• U Rijeci vozio 133 km/h na cesti gdje je ograničenje 60, drugi napuhao → Побут інших міст (Порушення ПДР у Рієці) | Сутності: Rijeka, Primorsko-goranska županija, 133 km/h, 2,07 promila",
-        "• Šesta humanitarna akcija ‘Osmijeh za osmijeh’ – za Lukasa Hasana → Побут інших міст (Благодійна акція в Дубровнику) | Сутності: Dubrovnik, Hotel Sheraton Dubrovnik Riviera, Udruga Sorriso, Lukas Hasan",
-        "• Riječani su ga zvali “naš Ante”: Sjećanje na skromnog kapucina koji je → Побут інших міст (Релігійні поминальні дні у Рієці) | Сутності: Rijeka, fra Ante Tomičić, crkva Gospe Lurdske, Žabica",
-        "• VIDEO Panika na koncertu u Manchesteru. Zbog ispuštanja nepoznatog pli → Геоблок (Інцидент на концерті у Великій Британії) | Сутності: Manchester, Velika Britanija, Don Toliver, Co-op Live Arena",
-        "• Crni petak može biti “opako crn” za novčanik. Ovo su trikovi kojima na → Світовий шум (Поради з шопінгу та маркетингові хитрощі) | Сутності: Crni petak, 27. studenog, trgovci",
-        "• Snijeg i jaka bura otežavaju promet. Na A1 i Paškom mostu mogu voziti  → Вже публікувалось (Обмеження руху через буру на А1) | Сутності: A1, Paški most, Sveti Rok, Posedarje, HAK",
-        "• Svjetska fotografska elita ponovno zaronila u riječko podmorje. Pogled → Побут інших міст (Захід підводної фотографії у Рієці) | Сутності: Rijeka, Kantrida, Ploče, podvodni fotografi",
-        "• Nova faza Brexita. Deset godina nakon povijesnog razlaza London i Brux → Геоблок (Саміт ЄС та Великої Британії) | Сутності: London, Bruxelles, Velika Britanija, EU"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 4,
-        "Геоблок": 2,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[sporta] Iz Neviđana na svjetsku scenu; Pete Radovich dobio prestižnu titulu ambasadora hrvatskog turizma",
-        "[тег RSS sport] Prva medalja s državnog prvenstva u povijesti kluba: Lea Šimurina i Katja Pavlić osvojile srebro",
-        "[URL /sport/] Dubrovčani i Cavtaćani pomeli konkurenciju na Prvenstvu Hrvatske u radio-upravljanim jedrilicama kla",
-        "[URL /sport/] Od dječaka sa slušnim pomagalom do europskog prvaka. Riječanin Nikola Zdrilić ispisuje povijest"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-23 10:01:27",
     "execution_time": 153.8,
     "funnel": {
@@ -9930,5 +9838,108 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-02 11:01:19",
+    "execution_time": 210.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "sporta": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Metkovska policija educirala učenike o sigurnosti u digitalnom svijetu → Побут інших міст (Меткович) | Сутності: Metković, OŠ Stjepana Radića, policija",
+        "• Pokušao prošvercati 1.260 litara piva iz BiH; Carinici ga otkrili, ost → Не за тематикою (Контрабанда пива) | Сутності: Gornji Varoš, carina, BiH",
+        "• Park prirode Učka predstavio projekt restauracije i očuvanja ekosustav → Побут інших міст (Учка) | Сутності: Park prirode Učka, ECOS4Učka, Rijeka",
+        "• Slučaj prevare u Konavlima: ‘Opelješili‘ muškarca (56) za nemali iznos → Побут інших міст (Конавле) | Сутності: Konavle, Gruda, kriptovalute",
+        "• Riječani ove godine kližu na gotovo 600 četvornih metara ledene površi → Побут інших міст (Рієка) | Сутності: Rijeka, Exportdrvo, Export Ice Box",
+        "• Valter Kožul, Ivan Biško, Marijan Fragić i Robert Kralj nagrađeni i po → Побут інших міст (Ђурђевац) | Сутності: Đurđevac, Hrvatski sabor kulture",
+        "• U Parku skulptura Kuće halubajskega zvončara otkrivena skulptura “Marj → Побут інших міст (Вишково) | Сутності: Viškovo, Kuća halubajskega zvončara, Nina Lekić Lesk",
+        "• Projekcija kratkog dokumentarno-animiranog filma ‘MUPOVCI DALJ‘ na sve → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Udruga Mirotvorci, MUPOVCI Dalj",
+        "• Otvorene prijave za školu klizanja u Viškovu → Побут інших міст (Вишково) | Сутності: Viškovo, klizalište, škola klizanja",
+        "• Turudić: ‘Nismo primili zapisnik o obdukciji Periša. Ispitivanje Tomaš → Вже публікувалось (Справа Периша) | Сутності: Ivan Turudić, DORH, Kristian Josip Periš, Tomislav Tomašević",
+        "• Predsjednik DDS-a i gradski vijećnik: ‘Gradskom vijeću treba veliki re → Побут інших міст (Дубровник) | Сутності: Pero Vićan, Dubrovnik, Radio Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 9,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Goran Ivanišević u biranom društvu; Ponovno nominiran za ATP trenera godine, evo tko su mu konkurent",
+        "[тег RSS sport] Mirko Cro Cop Filipović potvrdio spektakularan povratak u ring; S 52 godine ulazi u kavez FNC-a prot",
+        "[sporta] Škabrnja dobiva moderno multifunkcionalno školsko igralište, završetak radova do proljeća 2027."
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
