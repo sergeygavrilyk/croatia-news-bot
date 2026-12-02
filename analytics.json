@@ -1,114 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 11:01:28",
-    "execution_time": 227.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "URL /sport/": 1,
-        "turniru": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Objavljeni su novi znanstveni radovi o dubokomorskim psima i ražama → Світовий шум (Наукове дослідження) | Сутності: Jadransko more, Sharklab ADRIA, morski psi, raže",
-        "• Ako primjetite onečišćenje mora na Batali ovo je razlog → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Batala, Dubrovački vodovod",
-        "• Ponos Zadra u srcu Zagreba; Mladi Leo Rados u zadarskoj narodnoj nošnj → Дубль (Вже публікувалось у соцмережах та раніше) | Сутності: Zadar, Zagreb, Koncertna dvorana Vatroslava Lisinskog, Leo Rados",
-        "• Dragan Capor, nekad gitarist dubrovačkog benda Atentat, danas glazbeni → Геоблок (Артист із Лос-Анджелеса) | Сутності: Dragan Capor, Los Angeles, Dubrovnik, Talking Heads",
-        "• Bizaran slučaj iz Drniša: ‘Plaćamo te račune već 57 godina, a onda smo → Побут інших міст (Дрниш) | Сутності: Drniš, Teodor Njeguš",
-        "• U Titove ‘Havaje‘ dolazile su svjetske face, a nakon stotinu godina do → Побут інших міст (Купарі біля Дубровника) | Сутності: Dubrovnik, Kupari, Azijci"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Побут інших міст": 3,
-        "Дубль": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[sporta] Iz Neviđana na svjetsku scenu; Pete Radovich dobio prestižnu titulu ambasadora hrvatskog turizma",
-        "[URL /sport/] Dubrovčani i Cavtaćani pomeli konkurenciju na Prvenstvu Hrvatske u radio-upravljanim jedrilicama kla",
-        "[turniru] SK “Fortica” iz Otočca i dalje među najboljima: Perici Rosandiću zlato",
-        "[promo] Novi list i INA ponovno nagrađuju najbolje ekoprojekte vrtića i škola. Prijave su otvorene do 30. st"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 5,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 0,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-23 12:01:16",
     "execution_time": 168.5,
     "funnel": {
@@ -9940,5 +9831,100 @@
     "gemini_unavailable": false,
     "errors_count": 1,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-02 13:01:32",
+    "execution_time": 130.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "URL /sport/": 1,
+        "nogometaša": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Zbog radova Neriz u Jadranovu u četvrtak bez vode → Побут інших міст (Відключення води в Ядраново) | Сутності: Jadranovo, Neriz, VIO Žrnovnica",
+        "• Kekin: Zabrinjava što nema ministrice Hrstić, a ni državnih tajnika, t → Вже публікувалось (Коментар політика щодо охорони здоров'я) | Сутності: Ivana Kekin, Ministarstvo zdravstva, Odbor za zdravstvo",
+        "• Bijele kute za buduće medicinske sestre → Побут інших міст (Подія в Госпичі) | Сутності: Gospić, Veleučilište Nikola Tesla, Sestrinstvo",
+        "• Vučković: Jako brzo odluka Vlade o zbrinjavanju 4.500 tona rasutog otp → Побут інших міст (Сміття в Госпичі) | Сутності: Marija Vučković, Vlada, Gospić",
+        "• Zakoračite u svijet čarolije i drevnih mitova; Ovog petka u HNK Zadar  → Вже публікувалось (Прем'єра вистави в Задарі вже є) | Сутності: HNK Zadar, Otok čuvara oluja, Žana Bumber",
+        "• Riječki Možemo! predlaže amandmane na gradski proračun od 520.000 eura → Побут інших міст (Поправки до бюджету в Рієці) | Сутності: Rijeka, Možemo, Gradski proračun",
+        "• Na Zametu prikupljeno 106 doza krvi, uz velik odaziv žena → Побут інших міст (Акція крові на Заметі в Рієці) | Сутності: Rijeka, Zamet, Darivanje krvi"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
+        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
+        "[nogometaša] Nikoga previše ne zanima što je Igor Štimac ušao u politiku. “Ne može nam uzeti glasove”"
+      ]
+    },
+    "backlog": {
+      "total_size": 9,
+      "sources": {
+        "Zadarski list": 5,
+        "023": 3,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
