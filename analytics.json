@@ -1,123 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23 13:01:19",
-    "execution_time": 42.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "тег RSS nogomet": 2,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• U Metkoviću uhvaćen muškarac za kojim je raspisana europska tjeralica  → Побут інших міст (Кримінал у Метковичі) | Сутності: Metković, Afganistan, silovanje, policija",
-        "• Predstavljao se lažnim identitetom, a za njim raspisan Europski uhidbe → Дубль (Дубль новини 0) | Сутності: Metković, silovanje, policija",
-        "• Renato Mittermayer novi član Upravnog vijeća Klinike Sveti Ivan → Вже публікувалось (Кадрові зміни в клініці) | Сутності: Renato Mittermayer, Klinika Sveti Ivan, Vlada",
-        "• Ryanair uvodi dodatna sjedala na linijama prema i iz Hrvatske za Božić → Вже публікувалось (Додаткові рейси Ryanair) | Сутності: Ryanair, Hrvatska, Božić",
-        "• Ryanair uvodi više od 26.000 dodatnih sjedala na letovima prema Hrvats → Дубль (Дубль новини 5) | Сутності: Ryanair, Hrvatska, Božić",
-        "• Franković najavio Advent u Gradu, komentirao i rasvjetu od pola miliju → Побут інших міст (Локальний захід у Дубровнику) | Сутності: Dubrovnik, Mato Franković, Advent",
-        "• Riječanin Pino Pingvino uoči borbe za finale Asia expressa: “Mrtav sam → Спорт (Реаліті-шоу) | Сутності: Pino Pingvino, Asia Express, Rijeka",
-        "• Crnogorci će sutra položiti vijenac u Konavlima: Naše su ruke čiste i  → Побут інших міст (Подія в Конавле) | Сутності: Konavle, Crna Gora, JNA",
-        "• Predavanje “Čudesni svjetovi Sunčeva sustava” u Centru za posjetitelje → Світовий шум (Наукова лекція) | Сутності: Ante Radonić, Sunčev sustav, Poklon",
-        "• Jedna sekunda na cesti mogla bi vas skupo koštati! Novo pravilo donosi → Вже публікувалось (Закон про полювання) | Сутності: Zakon o lovstvu, Hrvatska poljoprivredna komora",
-        "• Riječki novinar ispao iz Plesa sa zvijezdama. Tko je on? → Спорт (Розважальне шоу) | Сутності: Ivan Dorian Molnar, Ples sa zvijezdama, Rijeka",
-        "• Poduzetnici Vladi: ‘Prije novih nameta pokažite koliko ste uštedjeli n → Вже публікувалось (Економічні вимоги підприємців) | Сутності: Udruga Glas poduzetnika, Ministarstvo financija, proračun",
-        "• Platite dostavu na kućni prag, a paket završi u paketomatu; Udruga pot → Вже публікувалось (Проблеми з доставкою) | Сутності: HAKOM, dostava paketa, Udruga potrošača"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Дубль": 2,
-        "Вже публікувалось": 5,
-        "Спорт": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 2,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] OKUPITE EKIPU, SUTRA KREĆE ADVENTSKA ČAROLIJA U ZADRU Trg Petra Zoranića blista, kućice otvaraju vra",
-        "[тег RSS nogomet] Opatijski gradonačelnik sazvao presicu na stadionu: “Imamo teren kakav je htjela Uprava kluba. Na nj",
-        "[URL /sport/] VIDEO Prvi put je počeo HNL utakmicu i odmah  zabio za Rijeku: “Ovo je početak!”",
-        "[тег RSS nogomet] Lamine Yamal se nakon promašenog jedanesterca ozljedio. Neće igrati u Ligi prvaka"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 8
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5
-  },
-  {
     "timestamp": "2026-11-23 14:01:20",
     "execution_time": 40.2,
     "funnel": {
@@ -9942,5 +9824,104 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-02 15:01:26",
+    "execution_time": 118.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "КАПС у заголовку": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• O migracijama i političkim prosvjedima mladih; U Zadru se održavaju Ot → Не за тематикою (Університетські дні соціології) | Сутності: Odjel za sociologiju, Zadar, Americano bar",
+        "• Zaoštravaju se odnosi Irana i BiH. Stigla prijetnja Teherana → Геоблок (Дипломатичний конфлікт між БіГ та Іраном) | Сутності: Bosna i Hercegovina, Iran, Sarajevo",
+        "• Završeni radovi na novoj ribarnici u Čibači. Evo kada je otvaranje → Побут інших міст (Нова рибрнаця в Жупі Дубровницькій) | Сутності: Čibača, Župa dubrovačka, ribarnica",
+        "• U Opatiji predstavljanje knjige “Pisma iz zatočeništva u Krašiću” → Побут інших міст (Презентація книги в Опатії) | Сутності: Opatija, Alojzije Stepinac, Dom mučenika",
+        "• Iznajmljivači u nevjerici zbog važnog dokumenta za turizam u Dubrovnik → Побут інших міст (План управління туризмом у Дубровнику) | Сутності: Dubrovnik, Plan upravljanja, iznajmljivači",
+        "• SPH zabrinut zbog incidenta u kojem je vozač pokušao pregaziti policaj → Вже публікувалось (Реакція профспілки на наїзд у Полічніку) | Сутності: Sindikat policije Hrvatske, Poličnik, Zadar",
+        "• “Slopaganda” proglašena Oxfordovom riječi godine za 2026. → Світовий шум (Оксфордське слово року) | Сутності: Oxford University Press, slopaganda, umjetna inteligencija",
+        "• Mlinarić o filmovima: Neka proklet bude onaj tko se okoristi s ova 3.0 → Вже публікувалось (Коментар політика про фільми про війну) | Сутності: Stipo Mlinarić, Domovinski pokret, HRT",
+        "• Rimac Technology i ECOBLOX predstavili modularnu demonstracijsku jedin → Вже публікувалось (Презентация дата-центру в Римці) | Сутності: Rimac Technology, ECOBLOX, data centar",
+        "• Troje građana s područja Opatije i Krka ostali bez gotovo 50.000 eura  → Вже публікувалось (Інтернет-шахрайства в Опатії та на Крку) | Сутності: Opatija, Krk, internetske prijevare"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Геоблок": 1,
+        "Побут інших міст": 3,
+        "Вже публікувалось": 4,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
+        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
+        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
+        "[тег RSS nogomet] VIDEO Jerko Leko najavio gostovanje na Rujevici: “Idemo odigrati pravu utakmicu, na tragu ovih dosad"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Zadarski list": 5,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
