@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 11:01:20",
-    "execution_time": 167.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "URL /sport/": 1,
-        "promo": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Povodom velikog jubileja Viator je dodijelio hvalevrijednu donaciju KB → Побут інших міст (Спліт) | Сутності: Viator, KBC Split, donacija",
-        "• NZZJZ PGŽ obustavlja cijepljenje protiv gripe u prostorima Zavoda u Ri → Побут інших міст (Рієка) | Сутності: NZZJZ PGŽ, Rijeka, cijepljenje protiv gripe",
-        "• Nepalca koji je na Pagu izbo cimera nožem sumnjiči se za pokušaj ubojs → Вже публікувалось (Інцидент на Пагу вже в історії) | Сутності: Nepalac, Pag, pokušaj ubojstva",
-        "• Nova Aldo kolekcija donosi spoj starog holivudskog sjaja, upečatljivih → Світовий шум | Сутності: Aldo, kolekcija, moda",
-        "• Pijani vozač u Drnišu autom izletio s ceste, preletio prugu i zabio se → Побут інших міст (Дрніш) | Сутності: Drniš, prometna nesreća, alkohol",
-        "• U 61 prometnoj nesreći sudjelovala su i dva strana državljana, tri pje → Побут інших міст (Рієка та область) | Сутності: PU primorsko-goranska, prometne nesreće, statistika",
-        "• ‘Nismo smjeli pristati da se morska granica s Crnom Gorom odredi na št → Геоблок (Відносини Чорногорії) | Сутності: Crna Gora, Ervin Ibrahimović, granica",
-        "• Na DC 404 na čvoru Rijeka Istok upravljala taxi vozilom u suprotnom sm → Побут інших міст (Рієка) | Сутності: Rijeka, DC 404, taxi"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Вже публікувалось": 1,
-        "Світовий шум": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Agata Bjelica vratila iz iz Bara s broncom!",
-        "[promo] Zašto Santa Lucia? Kozlovići lansirali tri vina s položaja koji istražuju godinama",
-        "[promo] Božićni pokloni bez klišeja: originalne ideje za poklone koji se pamte"
-      ]
-    },
-    "backlog": {
-      "total_size": 10,
-      "sources": {
-        "023": 9,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-24 12:01:17",
     "execution_time": 159.3,
     "funnel": {
@@ -9960,5 +9867,104 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-03 13:01:28",
+    "execution_time": 135.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igračke": 1,
+        "turnir": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Rinčić obranila proračun, najavila velike planove: “Ovo nije lista pol → Побут інших міст (Рієка) | Сутності: Iva Rinčić, Rijeka, Gradsko vijeće, proračun",
+        "• Vidimo se u gradu: Matija Cvek ovog petka otvara Advent Makarska → Побут інших міст (Макарська) | Сутності: Matija Cvek, Advent Makarska, Kačićev trg",
+        "• Severina objavila pjesmu “Gdje ste, heroji?”. “Nakon što sam ju posluš → Не за тематикою (Нова пісня) | Сутності: Severina, YouTube, Gdje ste heroji, Miroslav Rus",
+        "• Pucnjava u zaleđu Zadra podsjetila na potjeru iz 2020.: Vozač pokušao  → Вже публікувалось (Інцидент у Задарі) | Сутності: Zadar, policajac, vozač, pucnjava",
+        "• Bitcoin pao na najnižu vrijednost u dvije godine, uzrok je novi dežurn → Світовий шум (Криптовалюта) | Сутності: Bitcoin, kriptovalute, umjetna inteligencija",
+        "• Marijana Biondić: Iza mene ostaju rezultati, projekti i čvrsti temelji → Побут інших міст (Цриквеница) | Сутності: Marijana Biondić, Crikvenica, Turistička zajednica",
+        "• Riječki “majstor” uzeo predujam, počeo radove u tri stana, pa nestao s → Побут інших міст (Рієка) | Сутності: Rijeka, policija, prijevara, građevinski radovi",
+        "• Prihvaćen Kolektivni ugovor za državne službenike i namještenike te do → Вже публікувалось (Колективний договір) | Сутності: Vlada, Kolektivni ugovor, Alen Ružić, sindikati",
+        "• Dječji odjel OB Gospić u blagdanskom ruhu → Побут інших міст (Госпич) | Сутності: Gospić, Opća bolnica, Dječji odjel, osnovna škola",
+        "• Bez prometne i vozačke dozvole, ali pod utjecajem alkohola i droge u r → Побут інших міст (Рієка) | Сутності: Rijeka, Nova cesta, Krnjevo, Općinski sud",
+        "• Franković: U prvoj polovici iduće godine usvajamo GUP! Možemo! dijeli  → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Mato Franković, GUP, Možemo",
+        "• Socijalistička radnička partija Hrvatske podržala radnike Rijeka Gatew → Побут інших міст (Рієка) | Сутності: SRP, Rijeka Gateway, SIKD, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 8,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 2,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
+        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra",
+        "[turnir] Trivia Troops prvi put uživo: Riječki Palach ugostio turnir nove domaće kviz-igre"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
