@@ -1,114 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 12:01:17",
-    "execution_time": 159.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Humanoidni robot Tonka educirao koprivničke gimnazijalce o sigurnosti  → Побут інших міст (Koprivnica) | Сутності: Tonka, Koprivnica, Gimnazija",
-        "• Crnogorci položili vijenac kraj spomenika ‘Konavoska mati‘ → Геоблок (Konavle) | Сутності: Konavle, JNA, Stega",
-        "• Maloljetniku oduzet neregistrirani električni motocikl nakon pokušaja  → Побут інших міст (Split) | Сутності: Split, Policija, Motocikl",
-        "• Crnogorci danas s posebnim razlogom stižu u Konavle, Lasić ganut gesto → Вже публікувалось (Konavle) | Сутності: Konavle, Branislav Radulović, Božo Lasić",
-        "• Savjeti za sigurnu kupovinu uoči Black Fridaya: Kako izbjeći lažne trg → Вже публікувалось (Black Friday) | Сутності: Black Friday, AZOP, Cyber Monday",
-        "• Savjeti za sigurnu kupovinu uoči Black Fridaya: kako izbjeći lažne trg → Дубль (ID 7) | Сутності: Black Friday, Cyber Monday, AZOP",
-        "• Oporba kritizira proračun za 2027., vladajući ga brane kao ambiciozan → Не за тематикою (Državni proračun) | Сутності: Nikola Grmoja, Most, Hrvatska",
-        "• Plenković: Iz mojih vlada otišla su četiri ministra, a ne 10 ili 30 mi → Не за тематикою (Izjave premijera) | Сутності: Andrej Plenković, Vlada, Hrvatska",
-        "• Selak Raspudić predlaže istražno povjerenstvo za Vinogradsku bolnicu → Не за тематикою (Vinogradska bolnica) | Сутності: Marija Selak Raspudić, KBC Sestre milosrdnice, Hrvatski sabor",
-        "• Grad koji je 1991. ostao bez mosta danas je na UNESCO-ovu popisu: 35 g → Вже публікувалось (Zadar 1991) | Сутності: Zadar, Maslenički most, Modrić"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Геоблок": 1,
-        "Вже публікувалось": 3,
-        "Дубль": 1,
-        "Не за тематикою": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Agata Bjelica vratila iz iz Bara s broncom!"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "023": 7,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-24 13:01:24",
     "execution_time": 24.1,
     "funnel": {
@@ -9966,5 +9857,111 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-03 14:01:42",
+    "execution_time": 132.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igračke": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Sat i pol noćne more na Smiljevcu: tinejdžeri lupali ljudima po prozor → Вже публікувалось (Інцидент з хуліганами вже був у попередніх зведеннях) | Сутності: Smiljevac, Zadar, tinejdžeri, policija",
+        "• Potrebica: ‘Kartomati su ludo bačeni novac, to je pregazilo vrijeme!‘  → Побут інших міст (Бюджет та сесія міської ради Дубровника) | Сутності: Dubrovnik, Marko Potrebica, Petra Marčinko, Dom Ragusa",
+        "• Erlić najavio kamere i propusnice za ulazak na Poluotok: automobili bi → Вже публікувалось (Оновлення правил руху на півострові вже публікувалося) | Сутності: Šime Erlić, Zadar, Poluotok, Radio Zadar",
+        "• Evo koji dio Slanog sutra neće imati vodu i kada → Побут інших міст (Відключення води в населеному пункті Слано) | Сутності: Slano, Vodovod, Rukavske vile, Mrčevo",
+        "• Križobolja i debljina u fokusu javnozdravstvene akcije KBC-a Rijeka → Побут інших міст (Медична акція у Рієці) | Сутності: KBC Rijeka, Sušak, Rijeka, fizikalna medicina",
+        "• Stariji ljudi s višom razinom vitamina D spavaju gotovo 20 minuta dulj → Світовий шум (Міжнародне наукове дослідження про сон) | Сутності: Johns Hopkins, Adam Spira, vitamin D, The Journal of Gerontology",
+        "• Iva Rinčić nadopunila Deklaraciju Petre Mandić → Побут інших міст (Політичні дебати в місті Рієка) | Сутності: Iva Rinčić, Petra Mandić, Rijeka, Gradsko vijeće",
+        "• Grlić Radman: Prijedlog Crne Gore nije prihvatljiv, a izjava njihovog  → Вже публікувалось (Реакція на пропозицію Чорногорії щодо кордону) | Сутності: Gordan Grlić Radman, Crna Gora, Dubrovnik, Hrvatska",
+        "• Župan Pezo sa suradnicima u Bruxellesu: prometna povezanost, razvoj lu → Побут інших міст (Візит жупана до Брюсселя) | Сутності: Blaž Pezo, Bruxelles, Davor Ivo Stier, Dubrovačko-neretvanska županija",
+        "• Baby Lasagna niže uspjehe na europskoj turneji, a uskoro stiže u Rijek → Побут інших міст (Турне співака без прямого зв'язку із Задаром) | Сутності: Baby Lasagna, Zagreb, Rijeka, Milan",
+        "• Zdravko Mamić objavio da mu je rak metastazirao: ‘Preda mnom je najvaž → Вже публікувалось (Стан здоров'я колишнього футбольного діяча) | Сутності: Zdravko Mamić, Dinamo Zagreb, Bosna i Hercegovina, Facebook",
+        "• Valamar kreće u velike investicije, razvijaju nove sadržaje, a ulažu i → Реклама (Інвестиції та бізнес-плани туристичної компанії) | Сутності: Valamar, Imperial Riviera, Valamar Diamant"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 4,
+        "Побут інших міст": 6,
+        "Світовий шум": 1,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
+        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
