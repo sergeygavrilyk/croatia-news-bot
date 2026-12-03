@@ -1,93 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 15:01:18",
-    "execution_time": 30.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "igrača": 1,
-        "тег RSS nogomet": 1,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 1,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koliko vode dnevno piti za stabilan krvni tlak i zašto ni višak nije bezopasan",
-        "[тег RSS lifestyle] Zašto se suhi i mokri sastojci za kolač dodaju naizmjence i kojim redoslijedom",
-        "[igrača] Malonogometna reprezentacija MUP-a osvojila zlato na Svjetskim policijskim igrama u Nizozemskoj - če",
-        "[тег RSS nogomet] Budimir na vrhu u društvu Harryja Kanea i Erlinga Haalanda. Hrvat je zabio 30 golova glavom u zadnji",
-        "[тег RSS sport] Sinner operirao koljeno, ne zna se kada se vraća na teniske terene"
-      ]
-    },
-    "backlog": {
-      "total_size": 46,
-      "sources": {
-        "023": 12,
-        "Slobodna dalmacija": 16,
-        "Zadarski list": 18
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-24 16:01:20",
     "execution_time": 119.0,
     "funnel": {
@@ -9984,5 +9896,102 @@
     "gemini_unavailable": true,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-03 17:01:23",
+    "execution_time": 22.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "oglas": 1,
+        "igračka": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Sabor: zastupnici pozdravili zakone kojima se povećavaju mirovinska pr → Вже публікувалось (Збільшення пенсій вже було в історії) | Сутності: Sabor, hrvatski branitelji, mirovine",
+        "• Znojenje, drhtavica i stalni umor ne moraju biti tjelesna bolest; Evo  → Світовий шум (Психологічна трибуна не є важливою новиною) | Сутності: Sveučilište u Zadru, Anksioznost, Marina Vidaković",
+        "• Franković nakon usvajanja proračuna za 2027. godinu: Kada odlučujemo o → Побут інших міст (Бюджет Дубровника) | Сутності: Franković, Dubrovnik, Proračun",
+        "• Gradsko vijeće Rijeke ukinulo porez na potrošnju, ugostitelji rastereć → Побут інших міст (Податки у Рієці) | Сутності: Gradsko vijeće Rijeke, Iva Rinčić, Rijeka",
+        "• Cijeli Zadar priča o ovim fritulama i germknedlama; Obišli smo advents → Реклама (Огляд новорічних кіосків та їжі) | Сутності: Zadar, Trg Petra Zoranića, adventske kućice",
+        "• Rasprava o daru za novorođeno dijete i subvencijama za najam stana mla → Побут інших міст (Виплати у Дубровнику) | Сутності: Franković, Dubrovnik, dar za novorođenče",
+        "• Studentice Sara Petrović i Dora Biloš nagrađene za pružanje podrške ko → Побут інших міст (Студентські нагороди у Рієці) | Сутності: Rijeka, Sara Petrović, UNIRI",
+        "• Pukla cijev u šibenskoj bolnici: premještaju se ambulante kirurgije i  → Побут інших міст (Аварія в лікарні Шибеника) | Сутності: Šibenik, Opća bolnica, pukla cijev",
+        "• Čak petstotinjak sudionika na “i-Festu”, smotri inkluzivnosti i kreati → Побут інших міст (Дитячий фестиваль у Рієці) | Сутності: Rijeka, i-Fest, Centar za odgoj i obrazovanje",
+        "• Tehnološki divovi upozoravaju na ranjivost enkripcije zbog umjetne int → Геоблок (Світові технологічні новини) | Сутності: OpenAI, Google, Anthropic, enkripcija",
+        "• Udruga osoba s mišićnom distrofijom predstavila rad na informativnom š → Побут інших міст (Акція у Рієці) | Сутності: Rijeka, ZTC, Udruga osoba s mišićnom distrofijom",
+        "• Manufaktura mogućnosti i dobrote pokazala veliki kreativni potencijal  → Побут інших міст (Локальна виставка у Рієці) | Сутності: Rijeka, VBZ, izložba",
+        "• Predzadnji dan IPO-a Tommy grupe iskazan interes za sve ponuđene dioni → Не за тематикою (Розміщення акцій компанії) | Сутності: Tommy Grupa, IPO, dionice",
+        "• Hanfa: Građani prepoznaju lažna investicijska obećanja → Вже публікувалось (Кампанія проти шахрайства) | Сутності: Hanfa, Jedan klik je dovoljan, Hrvatska",
+        "• Plenković: U proteklih deset godina unaprijeđen položaj osoba s invali → Вже публікувалось (Засідання у Загребі) | Сутності: Andrej Plenković, Vlada, osobe s invaliditetom"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 3,
+        "Світовий шум": 1,
+        "Побут інших міст": 8,
+        "Реклама": 1,
+        "Геоблок": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
+        "[oglas] Novi detalji o šokantnom otkriću kod Dubrovnika; 20-godišnjak planirao prodavati - bombe! Razotkrio ",
+        "[igračka] Utrostručene teške ozljede djece zbog pirotehnike. Mogu ostaviti trajne posljedice",
+        "[тег RSS nogomet] Hrvatska U-17 ostala bez četvrtfinala SP-a. Salinas zabio tri gola u drugom poluvremenu za pobjedu A"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
