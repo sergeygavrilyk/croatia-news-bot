@@ -1,134 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 10:01:18",
-    "execution_time": 128.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 13,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "URL /sport/": 1,
-        "promo": 2,
-        "sporta": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 18,
-      "rejection_reasons_list": [
-        "• Četiri ubojice u prometu: Neprilagođena brzina i nepropisno parkiranje → Побут інших міст (ДТП у Дубровнику) | Сутності: Дубровник, поліція, ДТП",
-        "• Denis Vejzović napustio bolnicu, ide u toplice. Obitelj: “Hvala svima, → Не за тематикою (Особиста історія одужання з Рієки) | Сутності: Рієка, Денис Вейзович, лікування",
-        "• FOTO Andrija Jarak stigao na suđenje Mlađanu, jedno pitanje odmah je s → Вже публікувалось (Коментар до судової справи) | Сутності: Андрія Ярак, Срджан Младян, суд",
-        "• Spremate se za uređenje doma? Donosimo popis najboljih Black Friday ul → Реклама (Рекламна акція магазину) | Сутності: Kera Term, Black Friday, ремонт",
-        "• Radnik poginuo u nesreći u Luci Ploče. Kobno je bilo mijenjanje kotača → Побут інших міст (Інцидент у порту Плоче) | Сутності: Плоче, нещасний випадок, робітник",
-        "• Human Rights Watch optužuje Hrvatsku za sustavno i nasilno protjerivan → Вже публікувалось (Звіт про мігрантів) | Сутності: Human Rights Watch, мігранти, Хорватія",
-        "• Pijani Nepalac nožem pokušao ubiti Indijca na Pagu. Žrtva s teškim ozl → Вже публікувалось (Інцидент на Пагу вже в історії) | Сутності: Паг, напад, поліція",
-        "• Pogledajte kako je zlatna retriverica spasila djevojčicu od utapanja u → Геоблок (Подія в Бразилії) | Сутності: Бразилія, собака, порятунок",
-        "• VIDEO Pucnjava u školi u Kragujevcu! Uhićen 17-godišnji učenik, ozlije → Геоблок (Подія в Сербії) | Сутності: Крагуєвац, стрілянина, школа",
-        "• U Dubrovniku trebamo imati i od čega živjeti i gdje živjeti → Побут інших міст (Політична дискусія в Дубровнику) | Сутності: Дубровник, Вікторія Кнежевич, туризм",
-        "• Naletite na divljač, a niste krivi? Novi zakon mogao bi vas ostaviti s → Не за тематикою (Загальна дискусія про закон) | Сутності: Закон про полювання, автомобілі, збитки",
-        "• Velik interes za “Mjesec domaćih okusa” u Zadarskoj županiji; Domaća h → Вже публікувалось (Повтор новини про гастро-фестиваль) | Сутності: Задарська жупанія, гастрономія, туризм",
-        "• Katarinina va Selcu: Zbog najave lošeg vremena se odgađa središnji pro → Побут інших міст (Скасування заходу в Цриквениці) | Сутності: Цриквениця, погода, захід",
-        "• Rijeka se uključuje u svjetsku kampanju protiv nasilja nad ženama, poz → Побут інших міст (Акція в Рієці) | Сутності: Рієка, насильство над жінками, кампанія",
-        "• Usred dana u Biogradu vozio s više od dva promila; Policija za 28-godi → Не за тематикою (Локальний інцидент у Біограді) | Сутності: Біоград, поліція, алкоголь",
-        "• Važan korak. Ina udvostručila proizvodnju plina na Jadranu, sada pokri → Не за тематикою (Економічна новина про видобуток газу) | Сутності: INA, газ, Адріатика",
-        "• Raste broj blokiranih tvrtki i stečajeva; Evo zašto su mali građevinar → Не за тематикою (Аналітика ринку праці) | Сутності: Хорватія, банкрутство, економіка",
-        "• Blagdan sv. Kate u Vukšiću; Svečano euharistijsko slavlje u 11 sati uz → Не за тематикою (Локальне релігійне свято) | Сутності: Вукшич, свято, церква"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Не за тематикою": 6,
-        "Вже публікувалось": 4,
-        "Реклама": 1,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Agata Bjelica vratila iz iz Bara s broncom!",
-        "[promo] Zašto Santa Lucia? Kozlovići lansirali tri vina s položaja koji istražuju godinama",
-        "[promo] Božićni pokloni bez klišeja: originalne ideje za poklone koji se pamte",
-        "[sporta] Mladi tekvondoaši iz Otočca uspješni na međunarodnim natjecanjima",
-        "[тег RSS košarka] Pacersi prekinuli niz od četiri poraza, Zubac opet odličan"
-      ]
-    },
-    "backlog": {
-      "total_size": 12,
-      "sources": {
-        "023": 11,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.1-flash-lite",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 6
-  },
-  {
     "timestamp": "2026-11-24 11:01:20",
     "execution_time": 167.7,
     "funnel": {
@@ -9990,5 +9861,104 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-03 12:01:23",
+    "execution_time": 118.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "igračke": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Koncert Branka Medaka zagrijao adventsku atmosferu na Vojnoviću → Побут інших міст (Концерт у Дубровнику) | Сутності: Branko Medak, Advent, Vojnović, Dubrovnik",
+        "• Šef policije službenim kombijem vozio namještaj u vikendicu na Pelješc → Геоблок (Поліція Боснії і Герцеговини) | Сутності: Bojan Petrović, Granična policija BiH, Pelješac",
+        "• Zdravko Mamić objavio da boluje od melanoma koji je metastazirao → Не за тематикою (Особисті нотатки Здравко Маміча) | Сутності: Zdravko Mamić, Dinamo Zagreb, melanom",
+        "• Dok gradski vijećnici raspravljaju o budućnosti dubrovačkog turizma, u → Побут інших міст (Сесія міської ради в Дубровнику) | Сутності: Dubrovnik, Gradsko vijeće, turizam",
+        "• Zimska liga Kvarnera ove nedjelje stiže u Kraljevicu – očekuje se više → Спорт (Бігова ліга в Кральєвиці) | Сутності: Zimska liga Kvarnera, Kraljevica, trkači",
+        "• Pločanski policajci obnovili znanja i praktične vještine iz prve pomoć → Побут інших міст (Навчання поліції в Плоче) | Сутності: Ploče, policija, prva pomoć",
+        "• Velik interes za upoznavanje uživo: Rijeka će 9. prosinca ugostiti zad → Побут інших міст (Подія для знайомств у Рієці) | Сутності: Rijeka, Azura Lounge Club, speed dating",
+        "• U Metkoviću i Župi dubrovačkoj trojica ‘pala‘ sa više od 9 kilograma m → Побут інших міст (Конфіскація наркотиків у Метковічі) | Сутності: Metković, Župa dubrovačka, marihuana, heroin",
+        "• Plenković danas opet u Šibeniku, sudjelovat će u tri važna događaja, e → Побут інших міст (Візит прем'єра в Шибеник) | Сутності: Andrej Plenković, Šibenik, Shadow Black Arrow",
+        "• Bonačić Obradović: ‘Ovo je bacanje pijeska u oči!‘ Franković povukao t → Побут інших міст (Дебати в міській раді Дубровника) | Сутності: Dubrovnik, Anita Bonačić Obradović, Mato Franković"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Геоблок": 1,
+        "Не за тематикою": 1,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
+        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra",
+        "[тег RSS nogomet] Jakirović ne prestaje iznenađivati u Engleskoj: “Moji igrači su bili jako dobri”",
+        "[тег RSS košarka] Ove godine je zaključio NBA karijeru, a sada je priznao: “Morao sam piti alkohol sve dok ne zaspem”",
+        "[тег RSS sport] Talijanka Sara Curtis postavila novi svjetski rekord",
+        "[тег RSS nogomet] Treća titula za Bocu Juniors u mjesec dana. Osvojili su Argentinski kup"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
