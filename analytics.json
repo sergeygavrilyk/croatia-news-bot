@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 13:01:24",
-    "execution_time": 24.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS košarka": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS košarka] Memphis ostaje bez Camerona Boozera najmanje na mjesec dana",
-        "[тег RSS nogomet] Hrvatski trener postao novi izbornik reprezentacije Malezije",
-        "[тег RSS košarka] Hrvatski košarkaši kreću po Svjetsko prvenstvo. Jedna promjena u sastavu izbornika Mijatovića, Šarić"
-      ]
-    },
-    "backlog": {
-      "total_size": 19,
-      "sources": {
-        "023": 8,
-        "Slobodna dalmacija": 4,
-        "Zadarski list": 7
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-24 14:01:14",
     "execution_time": 17.0,
     "funnel": {
@@ -9963,5 +9881,89 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-03 15:01:45",
+    "execution_time": 132.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Centar za djecu, mlade i obitelj Dubrovnik u suradnji s udrugom ANST 1 → Побут інших міст (Дубровник) | Сутності: Centar za djecu, Dubrovnik, izložba, Pitanje kulture III",
+        "• Božićna radionica velikog srca DVD-a Grada Senja → Побут інших міст (Сеню) | Сутності: DVD Senj, Senj, božićna radionica, humanitarni karakter",
+        "• Nakon odluke o Zadravec, otkaze povuklo 11 od 18 radiologa KBC-a Sestr → Вже публікувалось (Загреб) | Сутності: KBC Sestre milosrdnice, Dijana Zadravec, radiolozi, otkazi",
+        "• Nadbiskup Uzinić primio nagrađivane učenike → Побут інших міст (Рієка) | Сутності: Mate Uzinić, Rijeka, Katolička osnovna škola, učenici",
+        "• Vinodolska općina osigurala božićnice za svoje mještane → Побут інших міст (Вінодолська община) | Сутності: Vinodolska općina, božićnice, Daniel Grbić, umirovljenici"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
+        "[тег RSS košarka] Hrvatska napredovala za četiri mjesta na novoj FIBA-inoj ljestvici nakon plasmana na SP",
+        "[тег RSS sport] Nikola Miljenić u finalu Svjetskog prvenstva na 100 metara mješovito!"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
