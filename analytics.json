@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 09:01:14",
-    "execution_time": 6.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "promo": 1,
-        "sporta": 1,
-        "тег RSS košarka": 1,
-        "nogometnog": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “TIGAR OD PAPIRA” u Cinestaru Zadar",
-        "[тег RSS sport] Održan 43. Polumaraton Nin – Zadar; Pobjede i naslovi prvaka Hrvatske za Dračara i Parlov Koštro",
-        "[URL /sport/] Agata Bjelica vratila iz iz Bara s broncom!",
-        "[promo] Božićni pokloni bez klišeja: originalne ideje za poklone koji se pamte",
-        "[sporta] Mladi tekvondoaši iz Otočca uspješni na međunarodnim natjecanjima",
-        "[тег RSS košarka] Pacersi prekinuli niz od četiri poraza, Zubac opet odličan",
-        "[nogometnog] Što se događa na desnici? Dabro prozvao HDZ, Radić mu uzvratio brutalnom porukom: ‘Štakori skviče’"
-      ]
-    },
-    "backlog": {
-      "total_size": 15,
-      "sources": {
-        "023": 10,
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 4
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-24 10:01:18",
     "execution_time": 128.8,
     "funnel": {
@@ -9973,5 +9881,114 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-03 11:01:24",
+    "execution_time": 142.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igračke": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Šokantna statistika Eurostata: milijuni Europljana ne mogu si priuštit → Геоблок (Статистика ЄС про опалення) | Сутності: Eurostat, EU, Belgija, Grčka",
+        "• Grmoja potvrdio da ga je Pripuz ponovo tužio: “Imunitet očito ne služi → Не за тематикою (Судові позови політика в Загребі) | Сутності: Nikola Grmoja, Petar Pripuz, CIOS grupa, Zagrebački sud",
+        "• Nove zapljene većih količina droge na jugu; u Metkoviću pala dvojica z → Побут інших міст (Кримінал у Метковичі та Купари) | Сутності: Metković, Kupari, Policija, Marihuana",
+        "• U Opatiji ove subote počinje Advent na Ljetnoj pozornici, otvara se i  → Побут інших міст (Адвент в Опатії) | Сутності: Opatija, Ljetna pozornica, Petar Grašo, Advent",
+        "• Potpredsjednik DNP-a Zogović poručuje kako je prihvaćanje Protokola iz → Геоблок (Політичні заяви щодо Чорногорії) | Сутності: Zogović, Crna Gora, Prevlaka, Badinterova komisija",
+        "• Vijećnik Radeta snimio divlje odlagalište između Dikla i Petrčana, a t → Вже публікувалось (Вже є новини про сміттєзвалище в Дікло) | Сутності: Daniel Radeta, Diklo, Petrčane, Šime Erlić",
+        "• Najavljen doček Djeda Božićnjaka u mjesnim odborima Centar-Sušak i Ško → Побут інших міст (Новорічні заходи в Рієці) | Сутності: Rijeka, Centar-Sušak, Školjić, Djed Božićnjak",
+        "• Stojčić: ‘Plan upravljanja destinacijom nije zakon i ne bavi se promje → Побут інших міст (Управління туризмом у Дуброўніку) | Сутності: Nebojša Stojičić, Dubrovnik, Gradsko vijeće",
+        "• Predstava “Nigdje, niotkuda” sjajno prihvaćena u Parizu: dug pljesak z → Побут інших міст (Гастролі театру з Рієки в Париж) | Сутності: Rijeka, Pariz, HNK Ivana pl. Zajca, Bekim Sejranović",
+        "• Oprezno na Pločama: gradi se novi nogostup od Turističko-ugostiteljske → Побут інших міст (Ремонт дороги в Дубровнику) | Сутності: Dubrovnik, Ulica Petra Krešimira IV, Turističko-ugostiteljska škola",
+        "• Sunčan dan i do 12°C uz buru, a nakon toplijeg vikenda dnevne temperat → Вже публікувалось (Повторення прогнозу погоди для Задара) | Сутності: Zadar, Gračac, Benkovac, Biograd",
+        "• Liku su jutros zaledili minusi, najhladnije je bilo u Otočcu → Побут інших міст (Морози в регіоні Лика) | Сутності: Lika, Otočac, Udbina, Gospić",
+        "• Policija ga upucala u glavu, on preživio; liječnik otkrio što se dogod → Вже публікувалось (Дубль новини про пораненoго водія біля Полічника) | Сутності: Poličnik, Zadar, Opća bolnica Zadar",
+        "• Povjerenstvo dalo 21 preporuku DORH-u u slučaju Periš: Mjere prisile m → Вже публікувалось (Оновлення щодо інциденту в клініці Св. Івана) | Сутності: Klinika Sveti Ivan, DORH, Jankomir, Kristijan Josip Periš",
+        "• Na blagdan svetog Nikole otvara se klizalište u Delnicama → Побут інших міст (Відкриття ковзанки в Делніце) | Сутності: Delnice, Park kralja Tomislava, Klizalište"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Не за тематикою": 1,
+        "Побут інших міст": 8,
+        "Вже публікувалось": 4
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
+        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra",
+        "[тег RSS košarka] Zubac postigao 12 poena u pobjedi Indiane u Atlanti. Nije imao niti jedan promašaj"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
