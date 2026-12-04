@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 08:01:12",
-    "execution_time": 264.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 9,
-      "rejected_by_keywords": 0,
-      "rejected_by_rule": {},
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 16,
-      "rejection_reasons_list": [
-        "• CGO Lučino razdolje i dalje bez građevinske dozvole za 4. fazu! → Побут інших міст (Центр відходів у Дубровницько-Неретванській жупанії) | Сутності: CGO Lučino razdolje, SDP, Hrvatske vode",
-        "• Tko je koga promijenio? Plenković tvrdi da se DP približio HDZ-u, Pena → Не за тематикою (Політична дискусія без конкретних урядових рішень) | Сутності: Andrej Plenković, Ivan Penava, HDZ, Domovinski pokret",
-        "• \"16 dana aktivizma protiv rodno uvjetovanog nasilja“: Nasilje nad žena → Побут інших міст (Акція проти насильства у Дубровнику) | Сутності: KRUG Dubrovnik, Dubrovnik",
-        "• Krku prijeti prometni kolaps? Više od 26 tisuća vozila dnevno prelazi  → Побут інших міст (Транспортна проблема острова Крк) | Сутності: Krk, Krk most",
-        "• Godinu i pol Luke Kolovrata na čelu Imotskoga: Što je napravljeno, a š → Побут інших міст (Звіт мера міста Імотські) | Сутності: Luka Kolovrat, Imotski",
-        "• Vozači sami napravili obilaznicu jer je cesta pod vodom. Gradonačelnik → Побут інших міст (Затоплення дороги в Делницях) | Сутності: Zalesina, Stari Laz, Igor Pleše, Delnice",
-        "• Blagdan je svete Katarine, odbrojava se do Božića: Čestitamo svima koj → Світовий шум (Традиції до дня святої Катерини) | Сутності: Sveta Katarina",
-        "• Ni peticija nije pomogla. Kraljevica ostaje bez jedine bankarske poslo → Побут інших міст (Закриття банку в Кралєвиці) | Сутності: Erste banka, Kraljevica",
-        "• Njemačko društvo za zaštitu potrošača savjetuje svojim građanima što s → Побут інших міст (Штрафи за проїзд у Дубровнику) | Сутності: EVZ Deutschland, Dubrovnik",
-        "• Predstava Kazališta Marina Držića okićena Nagradama hrvatskog glumišta → Побут інших міст (Театральна премія театру з Дубровника) | Сутності: Kazalište Marina Držića, Zagreb, Dubrovnik",
-        "• Glumci Talijanske drame osvajaju Italiju i europske pozornice: ‘Naša b → Побут інших міст (Ювілей театру в Рієці) | Сутності: Talijanska drama, HNK Ivana pl. Zajca, Rijeka",
-        "• Na šibenskim dočecima nastupale su svjetske face, a nitko se cijenom n → Побут інших міст (Концерти в Спліті та Шибенику) | Сутності: Split, Šibenik, Dino Merlin",
-        "• Predstava “Nigdje, niotkuda” riječkog Zajca gostuje u Parizu s pet uza → Побут інших міст (Гастролі театру з Рієки) | Сутності: HNK Ivana pl. Zajca, Rijeka, Pariz",
-        "• Lerovci godinu zaključili premijerom ‘Cjelova od rozolina‘, predstavom → Побут інших міст (Прем'єра театру у Дубровнику) | Сутності: Teatar Lero, Davor Mojaš, Dubrovnik",
-        "• Što je stvarnost, a što san? Fotografije Ivice Nikolca brišu granicu i → Побут інших міст (Виставка фотографій у Рієці) | Сутності: Ivica Nikolac, Galerija Juraj Klović, Rijeka",
-        "• Zima se vraća na velika vrata. Vakula najavljuje snijeg i poledicu: ‘P → Побут інших міст (Прогноз снігу для гірських регіонів Хорватії) | Сутності: Zoran Vakula, Hrvatska"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 14,
-        "Не за тематикою": 1,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-25 09:01:20",
     "execution_time": 141.6,
     "funnel": {
@@ -9943,6 +9847,98 @@
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
     "errors_count": 0,
+    "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-04 10:01:24",
+    "execution_time": 95.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "košarka": 1,
+        "тег RSS košarka": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Riječki DP: Ustaške simbole osudili su jednoglasno, a komunističke zlo → Побут інших міст (Місто Рієка) | Сутності: Riječki DP, Gradsko vijeće Rijeke, Rudi Čorak, Rijeka",
+        "• Odabran izvođač radova na izgradnji sustava navodnjavanja Čarskog polj → Побут інших міст (Острів Корчула) | Сутності: Čarsko polje, Korčula, Roco Ing, Dubrovačko-neretvanska županija",
+        "• EPPO provodi hitne dokazne radnje zbog sumnje na korupciju u nabavi me → Дубль (Дубликат ID 4) | Сутності: EPPO, Zagreb, korupcija, medicinska oprema",
+        "• “Fortuna” u Galeriji Rab: članovi ULIKS-a predstavljaju svoje stvarala → Побут інших міст (Острів Раб) | Сутності: Galerija Rab, ULIKS-Rab, Grad Rab, Rab",
+        "• Gdje su novi parkinzi, je li 4 tisuće eura po kvadratu previše za obno → Побут інших міст (Місто Дубровник) | Сутності: Viktorija Knežević, Sanitat, Tabor, Dubrovnik",
+        "• VIDEO Objavljen »Još koji tren«, novi singl riječke grupe Ritam promje → Побут інших міст (Місто Рієка) | Сутності: Ritam promjena, Alen Brentini, Rijeka, Još koji tren",
+        "• Drugi tjedan Adventa u Gradu: Pogledajte koji su zabavni sadržaji u po → Побут інших міст (Місто Дубровник) | Сутності: Advent u Gradu, TZ Grada Dubrovnika, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
+        "[košarka] Zadrani se vraćaju na parket, a Modrić protiv svog bivšeg kluba traži nastavak pobjedničkog niza",
+        "[тег RSS sport] “Zločesti dečko” tenisa se vraća na teren nakon suspenzije zbog kokaina",
+        "[тег RSS košarka] Miami Heat nadoknadio zaostatak od 16 poena, Cavaliersi bez Hezonje pobijedili Bullse",
+        "[promo] Hrvatske turističke tvrtke s vrhunskom ponudom nastupile na sajmu luksuznog turizma u Cannesu"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
     "gemini_retries": 0
   }
 ]
