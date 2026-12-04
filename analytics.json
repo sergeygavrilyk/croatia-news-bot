@@ -1,122 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 20:01:12",
-    "execution_time": 232.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 19,
-      "rejection_reasons_list": [
-        "• Srđan Kovačević predstavio osječku Orqu na Wall Streetu → Побут інших міст (Презентація компанії з Осієка у Нью-Йорку) | Сутності: Srđan Kovačević, Orqa, Osijek, Wall Street, New York",
-        "• Nedjeljko Kuzma prijavio državne odvjetnike i policajce. Pritvorili ga → Побут інших міст (Місцевий конфлікт з поліцією у Рієці) | Сутності: Nedeljko Kuzma, DORH, USKOK, Rijeka, Facebook",
-        "• U Čaporicama otpad postaje energija i vrijednost za poljoprivredu → Побут інших міст (Будівництво біогазової станції у Трілі) | Сутності: Čaporice, Trilj, bioplinsko postrojenje, biootpad",
-        "• Hrstić i Tomašević dogovorili hitne mjere za Kliniku u kojoj je ubijen → Побут інших міст (Заходи у клініці Загреба) | Сутності: Irena Hrstić, Tomislav Tomašević, Kristian Periš, Klinika Sveti Ivan, Zagreb",
-        "• Zadar nagradio najbolje: Pogledajte fotogaleriju s dodjele javnih priz → Вже публікувалось (Фоторепортаж з нагородження в Задарі) | Сутності: Zadar, Dan grada Zadra, sv. Krševan, Tomislav Sorić",
-        "• Liburnijske vode ispituju izvorišta na Učki. Evo što napraviti ako vam → Побут інших міст (Тестування джерел води на Учці) | Сутності: KD Vodovod i kanalizacija, Liburnijske vode, Učka, Rijeka",
-        "• Zavod za javno zdravstvo proslavio 30. obljetnicu: Tri desetljeća stru → Побут інших міст (Ювілей установи у Дубровнику) | Сутності: Zavod za javno zdravstvo, Dubrovačko-neretvanska županija, Jele Škrabić, Dubrovnik",
-        "• Cijene nafte nadomak 90 dolara → Світовий шум (Коливальні ціни на нафту у світі) | Сутності: cijene nafte, Hormuški tjesnac, London, SAD, Iranska mornarica",
-        "• U mesu divlje svinje ulovljene kod Tribunja otkriven opasan parazit, u → Побут інших міст (Паразит у кабана біля Трибуня) | Сутності: Tribunj, Trichinella spiralis, Veterinarska ambulanta Vodice, trihineloza",
-        "• Doznajte sve o povijesti opatijskog cabareta u Sky baru Centra Gervais → Побут інших міст (Лекція про кабаре в Опатії) | Сутності: Sky bar Centra Gervais, Opatija, Tutzie, Ana Kuranda",
-        "• Odbijeno povećanje komunalne naknade u Crikvenici. Gradonačelnica: Nem → Побут інших міст (Місцевий бюджет Цриквениці) | Сутності: Crikvenica, komunalna naknada, proračun, HDZ",
-        "• Uz vrlo loš odaziv, održani mjesni izbori u Matuljima. Evo rezultata → Побут інших міст (Вибори до місцевих рад у Матулі) | Сутності: Matulji, mjesni izbori, Pužev Komun",
-        "• U izraelskom napadu ubijen šef Hamasove unutarnje sigurnosne službe u  → Геоблок (Події в Ізраїлі та Газі) | Сутності: Naim Abu Nahal, Hamas, Gaza, Benjamin Netanyahu, Izrael",
-        "• Tamikrest premijerno u Rijeci: Spoj hipnotičkog pustinjskog bluesa, ps → Побут інших міст (Концерт у клубі Рієки) | Сутності: Tamikrest, Rijeka, Pogon, Kel Tamasheq",
-        "• Fond: Nastavlja se sanacija Sovjaka, priprema se javna nabava novog iz → Побут інших міст (Очищення звалища у Вішково) | Сутності: jama Sovjak, Viškovo, Rijeka, Fond za zaštitu okoliša",
-        "• Znate li da lignja svoj plijen mora trgati na sitne zalogaje kako se n → Світовий шум (Факти про кальмарів) | Сутності: lignja, tentakule, prijanjaljke",
-        "• Raspudić: U razvijenim demokracijama za ostavku bio bi dovoljan jedan  → Не за тематикою (Політичні дискусії у Саборі без рішень) | Сутності: Nino Raspudić, Andrej Plenković, Sabor, Hrvatska",
-        "• I kraljice vole piletinu. Na ulazu u luku nasukao podlanicu težu od dv → Побут інших міст (Історія рибалки з Велі-Лошиня) | Сутності: Marko Hruby, Veli Lošinj, luka Rovenska, podlanica",
-        "• Tržnica Zamet bez struje u četvrtak do 14:30 sati → Побут інших міст (Відключення світла на ринку у Рієці) | Сутності: Tržnica Zamet, Rijeka, HEP"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 14,
-        "Вже публікувалось": 1,
-        "Світовий шум": 2,
-        "Геоблок": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Slavonski čobanac u običnom loncu: luk, mljevena paprika i do tri sata laganog kuhanja",
-        "[тег RSS lifestyle] Zašto se visok krvni tlak zove tihim ubojicom i od koje vrijednosti postaje teško povišen",
-        "[тег RSS lifestyle] Koliko vode dnevno piti za stabilan krvni tlak i zašto ni višak nije bezopasan",
-        "[тег RSS lifestyle] Zašto se suhi i mokri sastojci za kolač dodaju naizmjence i kojim redoslijedom"
-      ]
-    },
-    "backlog": {
-      "total_size": 11,
-      "sources": {
-        "Zadarski list": 9,
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-25 08:01:12",
     "execution_time": 264.0,
     "funnel": {
@@ -9969,5 +9852,97 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-04 09:01:26",
+    "execution_time": 186.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "promo": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Piše Kim Cuculić: »Otello« bez crnog lica → Геоблок (Подія в опера-хаусі Мілана) | Сутності: La Scala, Otello, Giuseppe Verdi, Milano",
+        "• Umjesto 90 spalo na 60 dana: Knežević predložila, a Franković prihvati → Побут інших міст (Рішення міськради Дубровника про шум) | Сутності: Mato Franković, Viktorija Knežević, Dubrovnik",
+        "• Koncert Riječkoga klavirskog trija u foajeu »Zajca«: S Franzom Schuber → Побут інших міст (Локальний концерт у Рієці) | Сутності: Riječki klavirski trio, HNK Zajc, Rijeka",
+        "• Zastava na Srđu na pola koplja u čast Željku Gustinu Žiki → Побут інших міст (Вшанування ветерана в Дубровнику) | Сутності: Željko Gustin Žika, Srđ, Dubrovnik",
+        "• Rusija potvrdila ozbiljan incident u nuklearnom istraživačkom centru u → Геоблок (Інцидент у ядерному центрі Росії) | Сутності: Sarov, RFNC-VNIIEF, Rusija",
+        "• Danas je blagdan svete Barbare, u Konavlima se uz taj dan vezuje lijep → Побут інших міст (Традиції свята в регіоні Конавле) | Сутності: sveta Barbara, Konavle, Hrvatska",
+        "• Riječka udruga Filmaktiv pokreće kampanju – Kultura svima: Potpiši za  → Побут інших міст (Громадська акція в Рієці) | Сутності: Filmaktiv, Rijeka, Kultura svima",
+        "• Za pet godina nestati će 128 milijuna radnih mjesta, no zato će potraž → Світовий шум (Світова аналітика ринку праці) | Сутності: World Economic Forum, 128 milijuna radnih mjesta, tržište rada",
+        "• Gradonačelnik Mato Franković čestitao Hanuku → Побут інших міст (Привітання мера Дубровника) | Сутності: Mato Franković, Sonja Horović, Dubrovnik",
+        "• Vanilin kiflice vam se raspadaju? Ovo bi mogao biti problem → Світовий шум (Поради з приготування печива) | Сутності: vanilin kiflice, recepti, blagdanski stol",
+        "• Knežević: ‘Čistoća i Sanitat vijećnicima prešutjeli nalaze državne rev → Побут інших міст (Скандал із комунальниками Дубровника) | Сутності: Viktorija Knežević, Čistoća Dubrovnik, Sanitat Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 7,
+        "Світовий шум": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[promo] Hrvatske turističke tvrtke s vrhunskom ponudom nastupile na sajmu luksuznog turizma u Cannesu",
+        "[promo] Zagrebačka banka treći put zaredom proglašena najboljom bankom u Hrvatskoj u izboru The Bankera",
+        "[тег RSS košarka] Škrljevo danas u Dubrovniku. Domaći se bore za bijeg iz zone ispadanja, Zeleni za ostanak u zoni doi"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
