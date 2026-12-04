@@ -1,132 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 17:01:20",
-    "execution_time": 148.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 18,
-      "rejection_reasons_list": [
-        "• Roboti ubojice sve su bliže. SAD i Rusija blokirali pokušaj zabrane or → Геоблок (Події за межами Хорватії та України) | Сутності: США, Росія, ООН, роботи-вбивці",
-        "• Odbijene žalbe četvorice medicinskih tehničara pritvorenih nakon Periš → Вже публікувалось (Справа про вбивство в Задарі) | Сутності: Крістіан Йосип Периш, Жупанійський суд, медичні техніки",
-        "• Od 1. do 11. prosinca; Božićne radionice izrade ukrasa i razglednica u → Вже публікувалось (Подія в Задарі) | Сутності: Народний музей Задар, різдвяні майстер-класи, Провидурова палаца",
-        "• Rješenje za divlje deponije: Centar za gospodarenje otpadom Lučino raz → Побут інших міст (Сміттєпереробка в Дубровнику) | Сутності: Лучіно роздолє, Дубровник, сміттєпереробний центр",
-        "• Počelo suđenje zbog likvidacije para u garaži zgrade na Markuševcu. An → Вже публікувалось (Судовий процес у Загребі) | Сутності: Загреб, Матія Машала, суд",
-        "• Misteriozna smrt u Luci Ploče! Golema guma usmrtila mladića, stručnjak → Побут інших міст (Інцидент у порту Плоче) | Сутності: Лука Плоче, нещасний випадок, пожежники",
-        "• Europska komisija brani svoju auto-industriju strogim kvotama na uvoz  → Світовий шум (Економічні заходи ЄС) | Сутності: Європейська комісія, автомобільна промисловість, імпортні квоти",
-        "• Dirljiv čin u Konavlima, Crnogorci se poklonili žrtvama JNA. Izrečene  → Побут інших міст (Подія в Конавле) | Сутності: Конавле, Чіліпі, Чорногорія, JNA",
-        "• Crobexi pali uz pad prometa, u fokusu Končar grupa → Світовий шум (Фінансові показники біржі) | Сутності: Загребська біржа, Crobex, Кончар група",
-        "• Deset mladih pinija na Zlatnoj luci: Sukošan sadi stabla koja će nadži → Побут інших міст (Посадка дерев у Сукошані) | Сутності: Сукошан, Златна лука, Хорватська туристична спільнота",
-        "• Bojite se napraviti prvi korak? Oni su ispričali što im se dogodilo ka → Побут інших міст (Конференція в Плоче) | Сутності: Плоче, Next Gen Neretva, конференція",
-        "• Uhićen i otac učenika koji je pucnjavi u Kragujevcu ozlijedio dvije dj → Геоблок (Подія в Сербії) | Сутності: Крагуєвац, Сербія, стрілянина в школі",
-        "• Gradonačelnik Benkovca zaposlio rođaka s bagerom, Grad mu platio 100.0 → Побут інших міст (Корупційний скандал у Бенковаці) | Сутності: Бенковац, Томіслав Буліч, Комісія з конфлікту інтересів",
-        "• Hrvatska policija sudjelovala u međunarodnoj akciji protiv ilegalnih I → Світовий шум (Міжнародна операція) | Сутності: Хорватська поліція, Europol, IPTV",
-        "• Obnovljena još dva stana u zidinama za mlade obitelji, pogledajte kako → Побут інших міст (Житлова програма в Дубровнику) | Сутності: Дубровник, Франкович, житло для молодих сімей",
-        "• Dva zlata i dva srebra za Šahovski klub Crikvenica → Спорт (Шаховий турнір) | Сутності: Цріквеніца, шаховий клуб, чемпіонат",
-        "• UN: Oko 47.000 žena i djevojčica 2025. ubili partneri ili bliski člano → Світовий шум (Глобальна статистика насильства) | Сутності: ООН, феміцид, статистика",
-        "• Ozelenjavanje Grada: Počela sadnja 62 košćele na Vojnoviću → Побут інших міст (Озеленення в Дубровнику) | Сутності: Дубровник, Войнович, посадка дерев"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Вже публікувалось": 3,
-        "Побут інших міст": 8,
-        "Світовий шум": 4,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koliko vode dnevno piti za stabilan krvni tlak i zašto ni višak nije bezopasan",
-        "[тег RSS lifestyle] Zašto se suhi i mokri sastojci za kolač dodaju naizmjence i kojim redoslijedom"
-      ]
-    },
-    "backlog": {
-      "total_size": 28,
-      "sources": {
-        "023": 9,
-        "Zadarski list": 14,
-        "Slobodna dalmacija": 5
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.1-flash-lite",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 6
-  },
-  {
     "timestamp": "2026-11-24 20:01:12",
     "execution_time": 232.3,
     "funnel": {
@@ -9986,5 +9859,115 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-04 08:01:21",
+    "execution_time": 265.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 6,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "promo": 1,
+        "тег RSS košarka": 1,
+        "тег RSS nogomet": 1,
+        "тег RSS sport": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Postavljena izložba »Anatomy of Form« umjetnika i arhitekta Alexa Knap → Побут інших міст (Виставка у Волосько) | Сутності: Volosko, Galerija Artsada, Alex Knapić",
+        "• Zasjeda Gradsko vijeće Dubrovnika: na dnevnom redu među ostalim i izvj → Побут інших міст (Засідання міськради Дубровника) | Сутності: Dubrovnik, Gradsko vijeće Dubrovnika, 15. sjednica",
+        "• Kilogram fileta hame ide u Debeljak i Zadar, a četvrti prozor adventsk → Реклама (Промо-акція та розіграш) | Сутності: 023.hr, Cromaris, Zadar, Debeljak",
+        "• Iz Vodovoda javljaju: tijekom jutra u jednom dijelu Cavtata neće biti  → Побут інших міст (Відключення води у Цавтаті) | Сутності: Cavtat, Vodovod, Sarajevsko naselje",
+        "• U Lici obvezna zimska oprema, vjetar ograničava promet na Jadranskoj m → Побут інших міст (ДТП та ситуація на дорогах Хорватії) | Сутності: HAK, Lika, Jadranska magistrala, A3 Bregana-Lipovac",
+        "• U podmorju otoka Cresa pronađeno 13 živih mladih jedinki plemenite per → Не за тематикою (Знахідка молюсків біля острова Црес) | Сутності: Cres, Pinna nobilis, JU Priroda",
+        "• Crnogorski predsjednik Milatović o izjavi hrvatskog ministra Grlića Ra → Вже публікувалось (Реакція президента Чорногорії) | Сутності: Jakov Milatović, Gordan Grlić Radman, Crna Gora, Hrvatska",
+        "• GDCK Delnice organizira humanitarnu akciju “Ubaci čokoladu, pruži nadu → Побут інших міст (Благодійна акція у Делниці) | Сутності: GDCK Delnice, Delnice, Gorski kotar, Lovran",
+        "• Biste li ga probali? Ovaj sir iz Zagore čuva se u janjećoj koži, a sad → Не за тематикою (Ініціатива захисту сиру в Загорі) | Сутності: Sir iz mišine, Zagora, Miljevci, Promina",
+        "• Libertas u 2025. zaradio manje, ali zato je vozača sve više. A kad će  → Побут інших міст (Звіт перевізника Дубровника) | Сутності: Libertas, Dubrovnik, Gradsko vijeće",
+        "• Pogledajte što sve možete pročitati u novom broju Dubrovačkog vjesnika → Побут інших міст (Анонс газети Дубровника) | Сутності: Dubrovački vjesnik, Dubrovnik, Croatia Airlines",
+        "• Otvorena izložba ‘Nevenka Đorđević-Tomašević: Donirane slike‘: Djela c → Побут інших міст (Виставка в Дубровнику) | Сутності: Galerija Dulčić Masle Pulitika, Dubrovnik, Nevenka Đorđević-Tomašević",
+        "• Privremeno se zatvara ulica Ispod Štreke u Sustjepanu → Побут інших міст (Ремонт дороги в Сустєпані) | Сутності: Sustjepan, Ispod štreke, Dubrovnik",
+        "• Bivša se studentica vratila na svoj fakultet kao profesorica: ‘Ponosna → Побут інших міст (Інтерв'ю викладачки з Дубровника) | Сутності: Sveučilište u Dubrovniku, Meri Šuman Tolić, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 10,
+        "Реклама": 1,
+        "Не за тематикою": 2,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Jug(o) otpuhao Strasbourg i zacimentirao se na vrhu skupine: koga bi Gruž želio u osmini finala?",
+        "[promo] Zagrebačka banka treći put zaredom proglašena najboljom bankom u Hrvatskoj u izboru The Bankera",
+        "[тег RSS košarka] Škrljevo danas u Dubrovniku. Domaći se bore za bijeg iz zone ispadanja, Zeleni za ostanak u zoni doi",
+        "[тег RSS nogomet] Jedan od najvećih hrvatskih nogometaša na riječkom Pravnom fakultetu: “Mi smo nacija jako nadarena z",
+        "[тег RSS sport] Momčad Rijeke poljuljana ulazi u novu reprezentativnu stanku. Neke stvari očito ne funkcioniraju",
+        "[тег RSS sport] Hrvatske rukometašice danas otvaraju Europsko prvenstvo: “Možemo napraviti više nego što ljudi misle"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
