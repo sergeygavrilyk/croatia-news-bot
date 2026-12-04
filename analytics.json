@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 17:01:22",
-    "execution_time": 14.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "košarke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Talijanski penicilin: pileća juha s orzo tjesteninom, parmezanom i limunom gotova za sat vremena",
-        "[košarke] Legendarni Pino proslavio 89. rođendan u društvu zadarskih legendi. Falio je samo Grdović, evo zašto"
-      ]
-    },
-    "backlog": {
-      "total_size": 41,
-      "sources": {
-        "Slobodna dalmacija": 12,
-        "Zadarski list": 23,
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-25 20:01:14",
     "execution_time": 164.3,
     "funnel": {
@@ -10002,5 +9920,115 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-04 20:01:20",
+    "execution_time": 300.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 14,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "тег RSS nogomet": 1,
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Predavanje „Mi smo došli kolendati“ Vicka Dragojevića u Saloči od zrca → Побут інших міст (Лекція в Дубровнику) | Сутності: Vicko Dragojević, Saloča od zrcala, Dubrovnik, Dubrovačke knjižnice",
+        "• Plenković nakon 10 godina u Predsjedništvu BiH, stigle prve reakcije → Геоблок (Візит Пленковича до Боснії і Герцеговини) | Сутності: Andrej Plenković, Predsjedništvo BiH, Sarajevo, Željko Komšić",
+        "• Izvješće o poslovanju Sanitata. Knežević: Postoje troškovi koji su nas → Побут інших міст (Міські справи Дубровника) | Сутності: Sanitat Dubrovnik, Viktorija Knežević, Dubrovnik, Državna revizija",
+        "• Vijenci i molitva za poginule pomorce → Побут інших міст (Вшанування моряків у Рієці) | Сутності: Rijeka, Robert Matić, Darko Glažar, Lučka kapetanija",
+        "• Hoće li dobre vijesti za Azil? Usvojen je proračun, na Grabovici se ‘d → Побут інших міст (Притулок для тварин у Дубровнику) | Сутності: Grabovica, Dubrovnik, Sklonište za životinje",
+        "• Pljušte reakcije na bagere na goranskoj rječici: “Uništili su mrijesti → Побут інших міст (Екологічний інцидент у Брод-на-Купі) | Сутності: Hrvatske vode, Curak, Brod na Kupi, Damir Juretić",
+        "• Klub vijećnika SDP-a u Županijskoj skupštini: Naši amandmani su odbije → Побут інших міст (Бюджет Дубровачко-Неретванської жупанії) | Сутності: SDP, Blaž Pezo, Dubrovačko-neretvanska županija",
+        "• Josip Brozović: TZ nije ni delnički ni mrkopaljski, on je goranski → Побут інших міст (Суперечка про туристичний офіс у Делниці) | Сутності: Josip Brozović, Delnice, Mrkopalj, Sunger, TZ Gorski kotar",
+        "• Otvorenje 6. međunarodne izložbe minijatura u Dubrovačkim knjižnicama → Побут інших міст (Виставка мініатюр у Дубровнику) | Сутності: Dubrovačke knjižnice, Dubrovnik, Narodna knjižnica Grad",
+        "• Sveučilište u Rijeci obilježilo 25 godina osiguravanja i razvoja kvali → Побут інших міст (Захід університету в Рієці) | Сутності: Sveučilište u Rijeci, Irena Vodopija Krstanović, Rijeka",
+        "• Zoran Krišković zamijenio Željka Šostarića Fumića na čelu Udruge Ružic → Побут інших міст (Подія спілки у Нові-Винодолськи) | Сутності: Zoran Krišković, Željko Šostarić Fumić, Novi Vinodolski, Ružica Vinodola",
+        "• Prijem opatijskog gradonačelnika: Bazen i školska dvorana najbitniji u → Побут інших міст (Прес-прийом мера Опатії) | Сутності: Fernando Kirigin, Opatija, press marenda"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 11,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Dezinficijens za ruke ne zamjenjuje sapun i vodu, objašnjava liječnik Cleveland Clinica",
+        "[тег RSS lifestyle] Kako pripremiti starinski podvarak od kiselog kupusa i dimljenih rebara u pećnici",
+        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
+        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
+        "[тег RSS nogomet] Platini tuži FIFA-u, traži više od 50 milijuna eura odštete",
+        "[тег RSS sport] Hrvatske rukometašice svladale Austriju na otvaranju EP-a, Barišić donijela slavlje nakon isteka vre",
+        "[тег RSS košarka] Škrljevčani u Dubrovniku bili nadomak preokreta, ali ostali su praznih ruku"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 3
   }
 ]
