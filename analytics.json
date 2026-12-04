@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 11:01:18",
-    "execution_time": 341.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• TZ Dubrovačko primorje u akciji „Hrvatska prirodno tvoja“ → Побут інших міст (Посадка дерев у Дубровницькому примор'ї) | Сутності: TZ Dubrovačko primorje, Hrvatska prirodno tvoja, Dubrovnik",
-        "• Plenković kreće u lov na ‘izdajice’ u samom vrhu HDZ-a? Evo tko mu je  → Не за тематикою (Внутрішньопартійні чутки HDZ) | Сутності: Andrej Plenković, HDZ, Dnevno.hr",
-        "• Poruka zadarskog Foruma žena SDP-a; Zaštita žena od nasilja mora posta → Дубль (Заява партії щодо дня боротьби з насильством) | Сутності: Forum žena SDP-a Zadar, Zadar, Međunarodni dan borbe protiv nasilja nad ženama",
-        "• Akcija Movember: na besplatnom urološkom pregledu 54 muškarca, jedan u → Вже публікувалось (Результати акції Movember у Задарі) | Сутності: Opća bolnica Zadar, Movember, 54 muškarca, Zadar",
-        "• Od utorka svaki dan novi darovi: stiže adventski kalendar 023.hr, a pr → Реклама (Промо-розіграш призів у додатку) | Сутності: 023.hr, Advent u Zadru, aplikacija",
-        "• Večer za maestroti ove subote na Zametu → Побут інших міст (Концерт у районі Замет міста Рієка) | Сутності: Zamet, Rijeka, KUD Zametski koren, Ljubomir Mulec",
-        "• Civilna zaštita izdala upozorenje za Dalmaciju, prijeti opasna kombina → Дубль (Попередження про негоду в Далмації) | Сутності: Ravnateljstvo civilne zaštite, Dalmacija, DHMZ, jugo",
-        "• Hajrudinovo Selce: umjetnik čiji je trag postao dijelom identiteta mje → Побут інших міст (Культурний захід у селищі Селце) | Сутності: Selce, Crikvenica, Hajrudin Kujundžić",
-        "• Općina Viškovo odlučila prisiliti vozače da poštuju propise. Evo što s → Побут інших міст (Регулювання руху в громаді Вішково) | Сутності: Općina Viškovo, Marčelji, MUP",
-        "• Za 150 godina baleta u Hrvatskoj, “Orašar” za djecu u HKD-u na Sušaku → Побут інших міст (Дитяча балетна вистава у Рієці) | Сутності: HKD na Sušaku, Rijeka, HNK Split, Orašar",
-        "• Nagrađen prvi animirani film Vedrana Ružića. Priča o ljudima koji se b → Побут інших міст (Кінофестиваль у Копривниці) | Сутності: Vedran Ružić, Koprivnica, Medviđa"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Не за тематикою": 1,
-        "Дубль": 2,
-        "Вже публікувалось": 1,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] U čast najvećem zadarskom velikanu; Na rođendan Kreše Ćosića u Zagrebu se otvara izložba s dosad nev",
-        "[тег RSS sport] Otkazani veleslalomi skijašica u Tremblantu. Nema dovoljno snijega"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "Zadarski list": 3,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-25 12:01:17",
     "execution_time": 144.7,
     "funnel": {
@@ -9975,6 +9876,101 @@
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
     "errors_count": 1,
+    "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-04 13:01:29",
+    "execution_time": 143.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarke": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• INTERVJU Ivana Ivanda Rožić: Društvu bih poželjela malo više empatije, → Не за тематикою (Інтерв'ю з журналісткою RTL) | Сутності: Ivana Ivanda Rožić, RTL, Bez protokola",
+        "• Pronađena žena koja je opljačkala poštanski ured u Čavlima 2017.; bila → Побут інших міст (Розкриття давнього пограбування у Чавле під Рієкою) | Сутності: Čavle, Rijeka, 2017, poštanski ured",
+        "• Lista za Rijeku: Kemijski WC-i uz Rimski luk primjer su primitivizma u → Побут інших міст (Локальна скарга щодо туалетів у Рієці) | Сутності: Lista za Rijeku, Rimski luk, Rijeka, Principij",
+        "• Muškarac osumnjičen za teško ubojstvo bliskog člana obitelji u Blatu → Дубль (Дублікат новини про вбивство на Корчулі) | Сутності: Blato, Korčula, PU dubrovačko-neretvanska",
+        "• Autorica Harryja Pottera J.K. Rowling producentica je nove sezone HBO- → Не за тематикою (Анонс британського телесеріалу) | Сутності: J.K. Rowling, HBO, Strike, BBC",
+        "• Velika tuga u Metkoviću zbog smrti dvogodišnje djevojčice, odgođen pro → Побут інших міст (Скасування адвент-програми у Метковічі) | Сутності: Metković, Advent Metković, Mostar",
+        "• Vježba evakuacije i spašavanja održana u poslovnoj zgradi Novog lista → Побут інших міст (Навчання з евакуації у будівлі в Рієці) | Сутності: Novi list, Rijeka, Storm Security",
+        "• Potrčite ‘Stazom deva‘ za ‘Posebnog prijatelja‘ → Спорт (Благодійний забіг у Дубровнику) | Сутності: Staza deva, Dubrovnik Triatlon, Poseban prijatelj",
+        "• Pet godina Čitateljskog kluba u Gospiću → Побут інших міст (Ювілей книжкового клубу в Госпичі) | Сутності: Čitateljski klub, Gospić, Nikolina Rukavina",
+        "• Šibenčanin nakon posebne nagrade: ‘Pomalo mi ‘istječe garancija‘, ali  → Спорт (Новина про футбольний клуб Шибеник) | Сутності: NK Šibenik, Marko Slavica, Vladimir Beara",
+        "• Sustav Civilne zaštite podijelo dubrovačke gradske vijećnike. Doršner  → Побут інших міст (Дискусія міської ради Дубровника) | Сутності: Civilna zaštita, Dubrovnik, Doršner, Knežević"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Побут інших міст": 6,
+        "Дубль": 1,
+        "Спорт": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
+        "[košarke] Kabić oštro udario po glavnom tajniku HKS-a: „Vrankoviću, za ozdravljenje hrvatske košarke neophodna"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
     "gemini_retries": 0
   }
 ]
