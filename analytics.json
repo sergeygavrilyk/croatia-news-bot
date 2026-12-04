@@ -1,117 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 14:01:17",
-    "execution_time": 161.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "košarke": 1,
-        "igrača": 1,
-        "igračima": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Troškovi goriva “otopili” dobit britanskog EasyJeta → Геоблок (Фінансовий звіт британської авіакомпанії) | Сутності: EasyJet, Velika Britanija, 71 milijun funti",
-        "• Mišić: Očekujem konkretne rezultate od sastanka Hrstić-Tomašević → Побут інших міст (Політичні обговорення лікарні в Загребі) | Сутності: Matej Mišić, Zagreb, Klinika Sveti Ivan",
-        "• U srcu Dubrovnika obnovljena još dva stana za mlade obitelji, pogledaj → Побут інших міст (Муніципальні квартири в Дубровнику) | Сутності: Dubrovnik, Mato Franković, obnovljena stanova",
-        "• U Kninu nestao muškarac. U subotu je trebao otputovati autobusom za Za → Побут інших міст (Пошук зниклого чоловіка в Кніні) | Сутності: Gojko Barić, Knin, Zagreb",
-        "• Važnost glagoljice približena novljanskim učenicima → Побут інших міст (Шкільний захід у Нові-Винодольські) | Сутності: Novi Vinodolski, glagoljica, Mali čuvari baštine",
-        "• Optužnica za brutalan napad na Ugljanu; Godinama zlostavljao blisku os → Вже публікувалось (Обвинувачення щодо нападу на Угляні) | Сутності: Ugljan, Zadar, Županijsko državno odvjetništvo",
-        "• Akcija “Kuglice dobrih želja” na riječkom Korzu otvorena željama za ml → Побут інших міст (Благодійна акція в Рієці) | Сутності: Rijeka, Iva Rinčić, Kuglice dobrih želja",
-        "• Poništenje natječaja u Vinogradskoj otvara put očuvanju radiologije: H → Побут інших міст (Конкурс у лікарні Загреба) | Сутності: KBC Sestre milosrdnice, Zagreb, Dijana Zadravec",
-        "• Posebna prometna regulacija u Ulici bana Josipa Jelačića → Побут інших міст (Ремонт доріг у Дубровнику) | Сутності: Dubrovnik, Ulica bana Josipa Jelačića, Montovjerna",
-        "• Pred nama je raznolik i bogat program povodom Adventa u NP Plitvička j → Побут інших міст (Адвент у Плітвіцьких озерах) | Сутності: NP Plitvička jezera, Tomislav Kovačević, Advent",
-        "• Svećenici slušali predavanja vezana uz ekologiju → Побут інших міст (Збори священників у Ґоспичі) | Сутності: Gospićko-senjska biskupija, Marko Medo, Lika",
-        "• Uhvatite najbolje ponude Crnog petka → Реклама (Знижки до Чорної п'ятниці) | Сутності: Supernova Zadar, Crni petak, Zadar",
-        "• Izraelska špijunska tvrtka Black Cube stigla i u BiH. Klijent im je Do → Геоблок (Події в Боснії і Герцеговині) | Сутності: Black Cube, Milorad Dodik, Banja Luka",
-        "• Privremeno ukidanje odlagališta otpada u Ulici bana Josipa Jelačića zb → Побут інших міст (Сміттєві баки в Дубровнику) | Сутності: Dubrovnik, Ulica bana Josipa Jelačića, Montovjerna"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 10,
-        "Вже публікувалось": 1,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 3,
-      "rejected_by_code_examples": [
-        "[košarke] Legendarni Pino proslavio 89. rođendan u društvu zadarskih legendi. Falio je samo Grdović, evo zašto",
-        "[igrača] Četvorica policajaca s juga pokorila svijet! Ono što su napravili rijetkima polazi za rukom - pogled",
-        "[igračima] Modrić je bio miran, tvrdoglav i vjerovao je igračima. Probudio je Zadar i pokazao koliko malo treba",
-        "[URL /sport/] Futsalska momčad Rijeke želi prekinuti niz poraza: “Crnica ima kvalitetu, ali mi smo snažniji i moćn"
-      ]
-    },
-    "backlog": {
-      "total_size": 18,
-      "sources": {
-        "Slobodna dalmacija": 6,
-        "Zadarski list": 8,
-        "023": 4
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-25 15:01:22",
     "execution_time": 11.0,
     "funnel": {
@@ -10001,6 +9889,109 @@
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
     "errors_count": 1,
+    "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-04 16:01:17",
+    "execution_time": 50.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "igračke": 1,
+        "тег RSS košarka": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Semafori na ulazu na zaobilaznicu na Čvoru Vežica bit će isključeni u  → Побут інших міст (Вимкнення світлофорів у Рієці) | Сутності: Čvor Vežica, Rijeka, Prometni centar grada Rijeke",
+        "• Za Neretvu bez plastike: škole, udruge i lokalna zajednica udružuju sn → Не за тематикою (Екологічна ініціатива в Метковичі) | Сутності: dolina Neretve, Udruga Impact, Metković",
+        "• Predstavljen novi prijedlog Unije Kvarnera za proračun Primorsko-goran → Побут інших міст (Бюджетний проект у жупанії Рієки) | Сутності: Unija Kvarnera, Primorsko-goranska županija, Krk",
+        "• Vlakić Djeda Mraza od sutra ponovo vozi riječkim Korzom → Побут інших міст (Святковий паровозик у Рієці) | Сутності: Vlakić Djeda Mraza, Korzo, Rijeka",
+        "• U automobilu muškarca koji je pokušao pregaziti policajca nađeni kokai → Вже публікувалось (Знайдена droga у машині нападника) | Сутності: Poličnik, Zadar, kokain, marihuana",
+        "• Cesta Grohovski put zatvorena zbog velike količine leda → Побут інших міст (Перекриття дороги через лід у Рієці) | Сутності: Grohovski put, Rijeka, Rijeka plus",
+        "• Otvorenje klizališta na Frankopanskom trgu zbog bure odgođeno za utora → Побут інших міст (Перенесення відкриття ковзанки в Сені) | Сутності: Senj, Frankopanski trg, klizalište",
+        "• Udruga umirovljenika Grada Senja obilježila 80. godina svog kontinuira → Побут інших міст (Захід асоціації пенсіонерів у Сені) | Сутності: Udruga umirovljenika, Senj, Dom kulture"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
+        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
+        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
+        "[тег RSS košarka] Raspad sistema u NBA klubu: Igrač odbio poslušati trenera, uprava povukla radikalan potez",
+        "[тег RSS nogomet] Fabregas i Campbell primljeni u Kuću slavnih Premier lige"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
     "gemini_retries": 2
   }
 ]
