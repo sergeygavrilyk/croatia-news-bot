@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 09:01:20",
-    "execution_time": 141.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Ponovno otvoren zloglasni Alcatraz: Zatvor u kojem je završio i Al Cap → Геоблок (Сан-Франциско, США) | Сутності: Alcatraz, Al Capone, San Francisco, USA",
-        "• Otac Meghan Markle službeno optužen za posjedovanje dječje pornografij → Геоблок (Лос-Анджелес, США) | Сутності: Thomas Markle, Meghan Markle, Los Angeles, FBI",
-        "• AI bi mogao preuzeti i božićnu kupnju. Meta pokreće asistenta koji oba → Світовий шум (Штучний інтелект для покупок) | Сутності: Meta, Mark Zuckerberg, AI Muse",
-        "• Astronomi pronašli tragove još jednog planeta u Sunčevu sustavu? Mogao → Світовий шум (Астрономічні дослідження) | Сутності: Neptun, Planet X2, Sunčev sustav",
-        "• ‘Plaće u javnom sektoru rasle su 72,6 posto, u privatnom 70,2 posto’.  → Вже публікувалось (Коментар щодо зростання зарплат у Хорватії) | Сутності: Ante Žigman, HNB, Vlada RH"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Світовий шум": 2,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 19,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] U subotu na Rosuljama malonogometni spektakl u čast Željku Bonatu; Stižu Poskoci, Termiti i Croatia ",
-        "[тег RSS sport] Biograd na Moru 12. prosinca domaćin jubilarne Božićne utrke; Provjerite dionice, satnicu i kako se ",
-        "[тег RSS košarka] Čudesni tinejdžer srušio Jokića i Denver, Tatum briljirao s 41 poenom"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-25 10:01:16",
     "execution_time": 184.5,
     "funnel": {
@@ -9940,5 +9855,124 @@
     "gemini_unavailable": false,
     "errors_count": 1,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-04 11:01:32",
+    "execution_time": 235.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1,
+        "košarka": 1,
+        "promo": 3,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Gradonačelnik Dalibor Milan: ‘Odgađamo adventska događanja, u ovom tre → Побут інших міст (Метковіч) | Сутності: Metković, Dalibor Milan, Advent",
+        "• Most: Osuda komunističkog režima nakon 80 godina je povijesna odluka → Побут інших міст (Рієка) | Сутності: Rijeka, Gradsko vijeće, Most",
+        "• Nick Cave održat će dva koncerta na šibenskoj tvrđavi sv. Mihovila → Побут інших міст (Шибеник) | Сутності: Nick Cave, Šibenik, tvrđava sv. Mihovila",
+        "• Nick Cave idućeg ljeta dolazi na dva samostalna koncerta na šibensku t → Дубль (Концерт у Шибенику) | Сутності: Nick Cave, Šibenik, tvrđava sv. Mihovila",
+        "• Ponos zadarskoga kraja u Lisinskom; Mladi pobjednik Leonardo Rados u z → Не за тематикою (Дитячий концерт у Загребі) | Сутності: Leonardo Rados, Lisinski, Zagreb",
+        "• Večer uz Klapu Intrade zagrijat će srca publike → Побут інших міст (Дубровник) | Сутності: Klapa Intrade, Advent na Vojnoviću",
+        "• Jadrolinija odala počast svojim pomorcima poginulima u Domovinskom rat → Побут інших міст (Рієка) | Сутності: Jadrolinija, Rijeka, Domovinski rat",
+        "• U prodaji ulaznice za veliki donacijski koncert duhovne glazbe ‘Mreža  → Побут інших міст (Дубровник) | Сутності: Gospino polje, Dubrovnik, Mreža ljubavi",
+        "• Preminula bivša zagrebačka gradonačelnica Marina Matulović Dropulić → Побут інших міст (Загреб) | Сутності: Marina Matulović Dropulić, Zagreb",
+        "• Franković o udruzi Domino: Dojenje psa nije kultura, njima je mjesto n → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, udruga Domino",
+        "• Objavljen drugi nosač zvuka zadarske grupe Seven and Counting: pjesme  → Не за тематикою (Музичний альбом) | Сутності: Seven and Counting, Zadar",
+        "• Danas je sprovod Željka Gustina Žike, u čast junaku zastave u Gradu na → Побут інших міст (Дубровник) | Сутності: Željko Gustin Žika, Dubrovnik, Srđ",
+        "• Povlače se serije lijeka: Obratite se liječniku! → Вже публікувалось (Дубль новини 1) | Сутності: Belupo, Razagilin, HALMED",
+        "• Analizirati ćemo dodjelu državnog poljoprivrednog zemljišta, pojedine  → Вже публікувалось (Засідання уряду) | Сутності: Andrej Plenković, Vlada, poljoprivredno zemljište"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 9,
+        "Дубль": 1,
+        "Не за тематикою": 2,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
+        "[URL /sport/] Učenici OŠ Mokošica prvaci Hrvatske u judu: dvije ekipe osvojile zlato, mješovitoj ekipi treće mjest",
+        "[košarka] Zadrani se vraćaju na parket, a Modrić protiv svog bivšeg kluba traži nastavak pobjedničkog niza",
+        "[promo] Advent u Toweru – blagdanska atmosfera, druženja i program za najmlađe",
+        "[promo] Finalisti otkrivaju turističko bogatstvo kontinentalne Hrvatske",
+        "[тег RSS nogomet] Odličan ždrijeb za Rijeku. Bijeli u četvrtfinalu Kupa igraju protiv osme momčadi Prve NL koju vodi –",
+        "[promo] DONO! stiže na tri lokacije: Na dan otvorenja isprobajte döner za samo jedan euro"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 3,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
