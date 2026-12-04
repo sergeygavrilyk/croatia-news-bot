@@ -1,88 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 13:01:32",
-    "execution_time": 13.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "igrača": 1,
-        "igračima": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[igrača] Četvorica policajaca s juga pokorila svijet! Ono što su napravili rijetkima polazi za rukom - pogled",
-        "[igračima] Modrić je bio miran, tvrdoglav i vjerovao je igračima. Probudio je Zadar i pokazao koliko malo treba",
-        "[URL /sport/] Futsalska momčad Rijeke želi prekinuti niz poraza: “Crnica ima kvalitetu, ali mi smo snažniji i moćn"
-      ]
-    },
-    "backlog": {
-      "total_size": 24,
-      "sources": {
-        "Slobodna dalmacija": 8,
-        "Zadarski list": 10,
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-25 14:01:17",
     "execution_time": 161.6,
     "funnel": {
@@ -9978,5 +9895,112 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-04 15:01:24",
+    "execution_time": 115.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "igračke": 1,
+        "тег RSS nogomet": 1,
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Deutsche Welle predstavio Dubrovnik kao primjer dobre prakse u razvoju → Побут інших міст (Туризм у Дубровнику) | Сутності: Deutsche Welle, Dubrovnik, Tampere, HTZ",
+        "• HDZ: Tako je Benčić tvrdila da se u Aferi Hipodrom radi o “političkom  → Не за тематикою (Політична суперечка в Загребі) | Сутності: HDZ, Sandra Benčić, Goran Đulić, Afera Hipodrom",
+        "• Poznato je što je točno pronađeno u automobilu 25-godišnjaka koji je t → Вже публікувалось (Полічник ДТП і наркотики) | Сутності: Poličnik, Policijska uprava zadarska, kokain, marihuana",
+        "• Potvrđena optužnica protiv Đulića, jedinog preostalog optuženika u afe → Побут інших міст (Судова справа в Загребі) | Сутності: Goran Đulić, USKOK, Afera Hipodrom, Županijski sud u Zagrebu",
+        "• U Rijeku je stigao BYD, globalni automobilski lider koji mijenja pravi → Реклама (Автосалон у Рієці) | Сутності: BYD, Rijeka, Osječka 37",
+        "• Od danas je u akciji šibenski Lamborghini! Evo koliko košta i koliko t → Побут інших міст (Атракціон у Шибенику) | Сутності: Šibenik, Poljana, Adventure",
+        "• Ana Katarina i Petar Zrinski opet u Kraljevici: Slika “Povijesno vjenč → Побут інших міст (Захід у Кралєвиці) | Сутності: Kraljevica, Ana Katarina, Petar Zrinski, Krešimir Nikšić",
+        "• Šest konavoskih OPG-ova na Danima konavoske zelene menestre → Побут інших міст (Гастрономія Конавле) | Сутності: Konavle, Dubrovnik, OPG, Zelena menestra",
+        "• The Times uvrstio Rovinj i Zagreb na popis “29 of the best Christmas m → Побут інших міст (Рейтинг ярмарків Ровіня та Загреба) | Сутності: The Times, Rovinj, Zagreb, HTZ",
+        "• CARNET: U sigurnosnom incidentu kompromitirani podaci 24.545 korisnika → Вже публікувалось (Витік даних CARNET) | Сутності: CARNET, 24.545 korisnika, OIB"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 2,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
+        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
+        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
+        "[тег RSS nogomet] Fabregas i Campbell primljeni u Kuću slavnih Premier lige",
+        "[тег RSS sport] Miljenić deveti na 100 metara mješovito na SP-u. Pali i novi rekordi"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 2
   }
 ]
