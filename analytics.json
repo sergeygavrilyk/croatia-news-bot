@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 10:01:16",
-    "execution_time": 184.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 3,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Uhićen vlasnik Informera: Vučićeviću na teret stavljaju kaznena djela  → Геоблок (Арешт медіавласника в Сербії) | Сутності: Dragan J. Vučićević, Informer, Beograd, Srbija",
-        "• Živimo li ili samo ponavljamo pokrete? Plesna predstava THE ONE(s) WHO → Побут інших міст (Танцювальна вистава у Рієці) | Сутності: HKD na Sušaku, Rijeka, THE ONE(s) WHO NEVER LIVED",
-        "• Isprobali smo panoramski kotač, novu adventsku atrakciju → Дубль (Огляд оглядового колеса в Задарі) | Сутності: Pozdrav suncu, Zadar, panoramski kotač",
-        "• “Čudesni svjetovi Sunčeva sustava” Ante Radonića u četvrtak na Učki → Світовий шум (Лекція з астрономії) | Сутності: Ante Radonić, Učka, Centar Poklon",
-        "• “Slavimo bez straha”: Prijatelji životinja pozivaju gradove da novac z → Не за тематикою (Заклик зоозахисників щодо феєрверків) | Сутності: Prijatelji životinja, Hrvatska, vatrometi",
-        "• Riječki Možemo! neće podržati Deklaraciju Petre Mandić. “Osudimo i nas → Побут інших міст (Суперечка міськради Рієки) | Сутності: Možemo!, Petra Mandić, Rijeka, Most",
-        "• Lana Lourdes Rupić uskoro u Rovinju predaje krunu svojoj nasljednici → Побут інших міст (Конкурс краси у Ровіні) | Сутності: Lana Lourdes Rupić, Rovinj, Kraljica Hrvatske",
-        "• Na Rijeka Tattoo Expo stiže više od 120 artista, evo svih detalja → Побут інших міст (Тату-фестиваль у Кострені) | Сутності: Rijeka Tattoo Expo, Kostrena, Rijeka",
-        "• Na kuću direktora srpske državne tvrtke noćas bačena bomba. Optuživan  → Геоблок (Напад з бомбою в Сербії) | Сутності: Slobodan Vujičić, Pro TENT, Obrenovac, Srbija"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 4,
-        "Дубль": 1,
-        "Світовий шум": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] U čast najvećem zadarskom velikanu; Na rođendan Kreše Ćosića u Zagrebu se otvara izložba s dosad nev",
-        "[тег RSS sport] U subotu na Rosuljama malonogometni spektakl u čast Željku Bonatu; Stižu Poskoci, Termiti i Croatia ",
-        "[тег RSS sport] Biograd na Moru 12. prosinca domaćin jubilarne Božićne utrke; Provjerite dionice, satnicu i kako se ",
-        "[тег RSS košarka] U Zagrebu se otvara izložba posvećena velikanu hrvatske košarke"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-25 11:01:18",
     "execution_time": 341.1,
     "funnel": {
@@ -9974,5 +9881,100 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-04 12:01:21",
+    "execution_time": 136.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1,
+        "promo": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Tradicionalni humanitarni koncert Linđa → Побут інших міст (концерт у Дубровнику) | Сутності: Linđo, Dubrovnik, Kazalište Marina Držića",
+        "• “Plodovi plodova” – HRT prikazuje dokumentarac o svojoj dugovječnoj ne → Не за тематикою (документальний фільм про телепередачу) | Сутності: HRT, Plodovi plodova, Plodovi zemlje",
+        "• Franković se ražestio: ‘Ta žena doji psa, to nije kultura, to je nastr → Побут інших міст (скандал на міськраді Дубровника) | Сутності: Mato Franković, Dubrovnik, udruga Domino",
+        "• Sveti Nikola stiže u Fužine: Vikend za obiteljski izlet, a špilja Vrel → Побут інших міст (ярмарок у Фужине) | Сутності: Fužine, špilja Vrelo, jezero Bajer",
+        "• Šimi Buterinu i Nerminu Spahiću plakete Plave vrpce Vjesnika za hrabro → Не за тематикою (вручення морської премії) | Сутності: Plava vrpca Vjesnika, Šime Buterin, Nermin Spahić",
+        "• Plenković: “Kopnena granica s Crnom Gorom je neosporna, neka međunarod → Вже публікувалось (коментар Пленковича щодо кордону) | Сутності: Andrej Plenković, Crna Gora, Hrvatska",
+        "• Električni romobili jači od zakonski dopuštenih: Policija ih oduzela m → Дубль (дублікат ID 4) | Сутності: Zadar, Postaja pomorske i aerodromske policije, Zrinsko-Frankopanska ulica"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Не за тематикою": 2,
+        "Вже публікувалось": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
+        "[URL /sport/] Učenici OŠ Mokošica prvaci Hrvatske u judu: dvije ekipe osvojile zlato, mješovitoj ekipi treće mjest",
+        "[promo] Advent u Toweru – blagdanska atmosfera, druženja i program za najmlađe",
+        "[promo] Finalisti otkrivaju turističko bogatstvo kontinentalne Hrvatske",
+        "[тег RSS nogomet] Odličan ždrijeb za Rijeku. Bijeli u četvrtfinalu Kupa igraju protiv osme momčadi Prve NL koju vodi –"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 0
   }
 ]
