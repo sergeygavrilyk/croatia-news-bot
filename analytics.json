@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 12:01:17",
-    "execution_time": 144.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 11,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "igračima": 1,
-        "košarkaša": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Njemačka policija razbila organizaciju “Terror 18”. Tinejdžeri priprem → Геоблок (Затримання підлітків у Німеччині) | Сутності: Karlsruhe, Terror 18, Njemačka policija",
-        "• Osnivačice ŽEN-a u Rijeci predstavile fanzin “ŽENEMAŠINE”, pa zasviral → Побут інших міст (Презентація фанзину в Рієці) | Сутності: Rijeka, ŽENEMAŠINE, Galerija IVEX, Zagreb",
-        "• Policija ga snimila presretačem: Nećete vjerovati kojom je brzinom jur → Дубль (Дублікат детальнішої новини №7) | Сутності: Donje Biljane, DC-502, Postaja prometne policije Zadar",
-        "• Ladies’ Brunch & Cars: “Uz brunch učimo o autu, a sav prihod ide žrtva → Побут інших міст (Локальний благодійний захід у Вішково) | Сутності: Viškovo, Gornji Jugi, Rotary klub Karolina Riječka",
-        "• Manifestacija koja okuplja ljubitelje književnosti, glazbe i umjetnost → Побут інших міст (Культурний захід у Цріквениці) | Сутності: Crikvenica, dvorana Zora, Denis Beganović",
-        "• Povjereni alat nije vratio: Radnik osumnjičen za pronevjeru veću od ti → Вже публікувалось (Інцидент із привласненням інструменту вже є в історії) | Сутності: Benkovac, Obrovac, 30-godišnjak",
-        "• Vejanke obljetničkim koncertom oduševile krčku publiku. Pogledajte → Побут інших міст (Концерт на острові Крк) | Сутності: Krk, Vejanke, Naše pjesme, naši snovi",
-        "• Dubrovački SDP: Tražimo pet posto gradskog proračuna svake godine za s → Побут інших міст (Міська політика Дубровника) | Сутності: Dubrovnik, SDP, Anita Bonačić Obradović",
-        "• Uhićen šef Informera, Vučićev propagandist “izazivao paniku i nered u  → Геоблок (Арешт медіа-власника в Белграді) | Сутності: Beograd, Dragan J. Vučićević, Informer, Srbija",
-        "• U Bribiru potpisani ugovori o stipendiranju → Побут інших міст (Стипендії у Брибірі) | Сутності: Bribir, Vinodolska općina, Daniel Grbić",
-        "• Rijetke bolesti, stvarni životi: podržite snimanje filma ‘’Hodajući s  → Побут інших міст (Благодійна ініціатива в Дубровнику) | Сутності: Dubrovnik, Palčići, Hodajući s divovima",
-        "• Uvode se promjene u određivanju novčanih potpora za novorođeno dijete → Дубль (Частина загального засідання Уряду з новини №8) | Сутності: Vlada RH, Ivan Šipić, Zakon o rodiljnim i roditeljskim potporama",
-        "• Jutarnji prvi doznaje: Dijana Zadravec neće biti šefica radiologije! → Дубль (Неофіційний дублікат офіційної новини №18) | Сутності: Dijana Zadravec, KBC Sestre milosrdnice, Jutarnji list",
-        "• Dubrovačke kazne najčitanija tema ECC-a; Nijemci upozoravaju svoje gra → Побут інших міст (Штрафи за в'їзд у Дубровник) | Сутності: Dubrovnik, EVZ Njemačka, ECC-Net"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 8,
-        "Дубль": 3,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] U čast najvećem zadarskom velikanu; Na rođendan Kreše Ćosića u Zagrebu se otvara izložba s dosad nev",
-        "[igračima] Modrić je bio miran, tvrdoglav i vjerovao je igračima. Probudio je Zadar i pokazao koliko malo treba",
-        "[košarkaša] Predstavljena knjiga o temeljima razvoja mladog košarkaša Tomislava Uzelca-Šćirana"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "Slobodna dalmacija": 3,
-        "Zadarski list": 4,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-25 13:01:32",
     "execution_time": 13.2,
     "funnel": {
@@ -9972,5 +9871,112 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-04 14:01:24",
+    "execution_time": 87.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "igračke": 1,
+        "košarke": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Novi detalji teškog ubojstva na Korčuli: svađa dvojice braće završila  → Вже публікувалось (Вбивство на Корчулі вже є в історії) | Сутності: Korčula, Blato, ubojstvo, policija",
+        "• MVEP poslao prosvjednu notu Crnoj Gori zbog svojatanja hrvatskog katol → Вже публікувалось (Дипломатична нота Чорногорії вже згадувалась) | Сутності: MVEP, Crna Gora, Gospa od Škrpjela, diplomatska nota",
+        "• Izvješće o radu JU Rezervat Lokrum za ‘25. Savjet aktualnoj ravnatelji → Побут інших міст (Звіт про роботу заповідника в Дубровнику) | Сутності: Dubrovnik, Lokrum, gradsko vijeće",
+        "• Benčić o slučaju Đulić: Riječ je o montiranom procesu, ostaje u stranc → Побут інших міст (Політичні справи в Загребі) | Сутності: Sandra Benčić, Možemo, Goran Đulić, Zagreb",
+        "• Druga ledena berba u godini: Vinarija Kutjevo ponovno bere zaleđenu gr → Не за тематикою (Сільськогосподарська новина з Кутєво) | Сутності: Kutjevo, vinarija, ledena berba"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 2,
+        "Побут інших міст": 2,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 2,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
+        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
+        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
+        "[košarke] Kabić oštro udario po glavnom tajniku HKS-a: „Vrankoviću, za ozdravljenje hrvatske košarke neophodna"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
