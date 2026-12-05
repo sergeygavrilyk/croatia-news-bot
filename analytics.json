@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26 08:01:21",
-    "execution_time": 313.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 6,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "nogometnih": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Projekt za jedan euro i utrka s vremenom. Danas se očekuje ključna odl → Побут інших міст (Бізнес-рішення щодо марини в Рієці) | Сутності: ACI, Porto Baroš, Rijeka, Ankica Kruljac",
-        "• Obitelj iza domaćih proizvoda na Tommyjevim policama: „Ne bismo kupcu  → Реклама (Промоція товарів мережі супермаркетів Tommy) | Сутності: Tommy, Poljoprivreda, Hrvatska",
-        "• U Gospiću obilježen Međunarodni dan borbe protiv nasilja nad ženama → Побут інших міст (Локальна акція в місті Госпич) | Сутності: Gospić, Ličko-senjska županija, Međunarodni dan borbe protiv nasilja nad ženama",
-        "• Deset godina je imala kućicu u Gradu, a sad odustaje: ‘Mislila sam da  → Побут інших міст (Організація Адвенту в Дубровнику) | Сутності: Advent, Dubrovnik, Stradun, Gruž",
-        "• Na Virskom lignjolovu za pobjednike izvanbrodski motor i gumenjak, pri → Спорт (Змагання з лову кальмарів на острові Вір) | Сутності: Virski lignjolov, Vir, Honda, Garmin",
-        "• Musk dijeli gotovo 18 milijardi dolara. Kaže da će svako dijete u SAD- → Геоблок (Події в США, що не стосуються українців) | Сутності: Elon Musk, SpaceX, SAD, Anthropic",
-        "• Uz očuvanje baštine ide i zaštita prirode: ‘Kad vidite sliku ‘otoka‘ o → Побут інших міст (Екологічні питання півдня Хорватії) | Сутності: Dubrovačko primorje, Plastika, Kulturna baština",
-        "• Različite slike u očima Vile Velebita. Refleksije Dana hrvatskog turiz → Вже публікувалось (Реакція Лики на результати туристичного форуму) | Сутності: Dani hrvatskog turizma, Poreč, Lika, Ernest Petry",
-        "• Jakov Milatović o graničnom pitanju s Hrvatskom: Nemojte očekivati od  → Вже публікувалось (Коментар президента Чорногорії щодо кордону) | Сутності: Jakov Milatović, Crna Gora, Hrvatska, EU",
-        "• Pad čovjeka kojeg nazivaju srpskim Goebbelsom: ‘Ovo nije uhićenje novi → Геоблок (Арешт медійника в Сербії) | Сутності: Dragan J. Vučićević, Informer, Srbija, Beograd",
-        "• “Ki gre, ki ne gre, ja gren”: Neobična izložba riječkog fotografa stiž → Побут інших міст (Локальна виставка фотографа в Рієці) | Сутності: Karlo Čargonja, Rijeka, Galerija Kortil, Grobnik",
-        "• Jedna fotografija izdvojila se među 848 radova. Ovo je pobjednik riječ → Побут інших міст (Фотоконкурс у місті Рієка) | Сутності: Dražen Tirić, Rijeka, Salon crno-bijele fotografije, Galerija Pasaž",
-        "• Riječki muzeji mijenjaju način posjeta. Uvode senzorne ruksake i prila → Побут інших міст (Інклюзивні проєкти в музеях Рієки) | Сутності: Rijeka, MMSU, Muzej grada Rijeke, Branka Benčić"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Реклама": 1,
-        "Спорт": 1,
-        "Геоблок": 2,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 2,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Bužimljani zauzeli prva dva mjesta među slijepima, Vlado Juratovac najbolji među slabovidnima na Mem",
-        "[nogometnih] Nadbiskup Uzinić majkama poginulih branitelja darovao potpisani dres Luke Modrića",
-        "[тег RSS košarka] VIDEO LeBron James je izazvao potpunu euforiju u Philadelphiji. Zabio je ludih 14 poena zaredom!"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-26 09:01:18",
     "execution_time": 121.1,
     "funnel": {
@@ -10016,6 +9918,112 @@
     ],
     "exhausted_models": [],
     "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-05 09:01:18",
+    "execution_time": 297.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Svečanom sjednicom Općinskog vijeća Tribunj proslavio 20. rođendan: ‘B → Побут інших міст (Трібунь) | Сутності: Tribunj, Općinsko vijeće, Dan Općine",
+        "• VIDEO Cvetojević i Horvat u “Špici s Macanom”: ‘Najbolje godine smo sp → Світовий шум (Економічне шоу) | Сутності: Berislav Horvat, Saša Cvetojević, Špica s Macanom",
+        "• Ne izlazi iz ateljea: Jedan od najstarijih domaćih likovnih umjetnika, → Не за тематикою (Столітній художник) | Сутності: Emil Bobanović Ćolić, Pelješac, stoti rođendan",
+        "• Iranci potvrdili: ‘Mi smo srušili američki borbeni zrakoplov F-16 izna → Геоблок (Збитий літак) | Сутності: Iran, Hormuz, F-16, SAD",
+        "• Nakon zlata u Cordobi, Sirana MIH s Paga osvojila i srebrnu medalju na → Дубль (Дублює новину 5) | Сутності: Sirana MIH, Kolan, London Tasting Awards",
+        "• Granica ujedinila vlast i oporbu. Hajdaš Dončić: ‘Što se tiče Crne Gor → Вже публікувалось (Переговори з Чорногорією) | Сутності: Hajdaš Dončić, Crna Gora, Andrej Plenković",
+        "• Kojoti zasvirali na Tržnici u petak navečer, u sklopu Adventa u Zadru → Вже публікувалось (Концерт у Задарі) | Сутності: Kojoti, Tržnica, Advent u Zadru",
+        "• Šibenska regata krstaša ovog vikenda na rivi, top će označiti start → Побут інших міст (Шибеник) | Сутності: Šibenik, Šibenska regata, Peškarija",
+        "• Crna Gora ispunila samo tri od osam hrvatskih zahtjeva: Granica, nesta → Вже публікувалось (Переговори з Чорногорією) | Сутності: Crna Gora, Hrvatska, EU",
+        "• FOTO Bura je preuzela ulogu stilistice: Pogledajte kako su se Riječani → Побут інших міст (Рієка) | Сутності: Rijeka, Korzo, bura",
+        "• Svi njezini strahovi imaju isto lice – očevo: Riječanka Dora Šustić pr → Побут інших міст (Книга в Рієці) | Сутності: Dora Šustić, Banjin, Rijeka",
+        "• Dva brata, ljubav i zamjeranje: Kain i Abel u novoj plesnoj priči o ra → Побут інших міст (Плесна вистава у Рієці) | Сутності: YAC, Hrvatski kulturni dom, Sušak",
+        "• Kako je izgledao život u riječkom 3. maju? U muzeju prikazuju filmsku  → Побут інших міст (Виставка у Рієці) | Сутності: MMSU Rijeka, 3. maj, Petar Trinajstić",
+        "• Dvije glave riječkog orla izlaze na pozornicu: Fifi i Riri postaju jun → Побут інших міст (Комедія в Опатії) | Сутності: Laura Marchig, Opatija, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Світовий шум": 1,
+        "Не за тематикою": 1,
+        "Геоблок": 1,
+        "Дубль": 1,
+        "Вже публікувалось": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Alkar je na Višnjiku ubacio 31 poen u prvoj četvrtini i do posljednjih sekundi mučio Zadar, koji ost",
+        "[URL /sport/] Potvrđeno: Četiri dana nogometnog festivala, stiže 2.000 djece, a evo gdje će se igrati!",
+        "[URL /sport/] Troje hrvatskih plivača nastupilo u kvalifikacijama i svo troje ostalo bez polufinala"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
     "translate_budget_deferred": [],
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
