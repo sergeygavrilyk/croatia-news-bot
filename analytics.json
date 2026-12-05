@@ -1,127 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 20:01:14",
-    "execution_time": 164.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 14,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 16,
-      "rejection_reasons_list": [
-        "• Zaboravite Temu; Evo što Hrvati zapravo najviše traže na akciji na Goo → Світовий шум (Дослідження пошукових запитів в інтернеті) | Сутності: Hrvati, Google, Kuponi.hr, Temu",
-        "• Opet dostavljač s tajanstvenim paketom! Donio je ženi tri para istih c → Світовий шум (Фейлетон про онлайн-шопінг) | Сутності: Internet, Butiga, Kauč",
-        "• Zastupnice upozorile na raširenost nasilja nad ženama i nedovoljnu zaš → Вже публікувалось (Заява щодо дня боротьby з насильством) | Сутності: Dragana Jeckov, SDSS, Sabor, Hrvatska",
-        "• Zadrani u velikoj prednosti pred ostatkom Hrvatske; Na putu s posla po → Світовий шум (Тривалість світлового дня взимку) | Сутності: Zadrani, Ilok, Vukovar, Osijek",
-        "• Velika Onofrijeva fontana u narančastoj boji u znak podrške kampanji „ → Побут інших міст (Подія у Дубровнику) | Сутності: Velika Onofrijeva fontana, Dubrovnik, Orange the World",
-        "• Centar predlaže novi, tripartitni model izbora ustavnih sudaca → Не за тематикою (Модель вибору уstavnih sudaca) | Сутності: Marijana Puljak, Centar, GLAS, Sabor",
-        "• Europska unija ima sve više zakona i propisa. Posljednjih petnaest god → Світовий шум (Статистика законів ЄС) | Сутності: EU, Indeks birokracije, Bruxelles",
-        "• KUZ: Nakon poništenja natječaja ključno je zadržati radiologe u Vinogr → Вже публікувалось (Повтор скандалу в лікарні Загреба) | Сутності: KUZ, Dijana Zadravec, KBC Sestre milosrdnice",
-        "• Evaluacija Programa ruralnog razvoja RH – isplaćeno više od 3,2 mlrd.  → Не за тематикою (Оцінка програми сільського розвитку) | Сутності: Ministarstvo poljoprivrede, Hrvatska, Programa ruralnog razvoja",
-        "• Novi model gospodarenja otpadom: manje miješanog otpada, veća kontrola → Побут інших міст (Сміття в Конавле) | Сутності: Konavle, Komunalni otpad, Hrvatska",
-        "• Milatović: “Ovo što radi Hrvatska oko graničnog pitanja pomalo izgleda → Геоблок (Заява президента Чорногорії) | Сутності: Jakov Milatović, Crna Gora, Hrvatska, Bruxelles",
-        "• Hoće li nam gosti okrenuti leđa? Stručnjaci upozoravaju na novu eru u  → Світовий шум (Загальні тренди в європейському туризмі) | Сутності: Europska putnička komisija, Europa, Turizam",
-        "• Ružić: Svaka žena mora znati da u borbi za svoju sigurnost nije sama → Вже публікувалось (Коментар міністра щодо насильства над жінками) | Сутності: Alen Ružić, Ministarstvo, Hrvatska",
-        "• Slao ljudima telefonske imenike na CD-ovima i paprene račune! Bivšeg v → Вже публікувалось (Розшук колишнього вільника) | Сутності: Dušan Oluić, Zadarska županija, Interpol, Srbija",
-        "• Slovenska Ilirika postala članica Zagrebačke burze → Не за тематикою (Співпраця бірж Загреба та Любляни) | Сутності: Zagrebačka burza, Ilirika, Ljubljana, SKDD",
-        "• Nakon pet sati rasprave o slučaju Jankomir zaključak naknadno: policij → Побут інших міст (Комітет у Загребі щодо справи Янкомір) | Сутності: Jankomir, Ivana Kekin, Zagreb, Sabor"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 5,
-        "Вже публікувалось": 4,
-        "Побут інших міст": 3,
-        "Не за тематикою": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 1,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Domaća sarma s kiselim kupusom i suhim rebrima: recept i pogreške koje kvare okus",
-        "[тег RSS lifestyle] Držati bojler stalno uključenim ili ga paliti po potrebi: sve ovisi o načinu grijanja vode",
-        "[тег RSS lifestyle] Kada prehlada prelazi u upalu sinusa i koji znakovi traže hitan odlazak liječniku",
-        "[тег RSS lifestyle] Talijanski penicilin: pileća juha s orzo tjesteninom, parmezanom i limunom gotova za sat vremena",
-        "[URL /sport/] Šahovski klub Dubrovnik na Pojedinačnom ubrzanom i brzopoteznom prvenstvu Hrvatske za mlade. Matea R"
-      ]
-    },
-    "backlog": {
-      "total_size": 37,
-      "sources": {
-        "Zadarski list": 23,
-        "Slobodna dalmacija": 12,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-26 08:01:21",
     "execution_time": 313.7,
     "funnel": {
@@ -10030,5 +9908,118 @@
     "gemini_unavailable": false,
     "errors_count": 1,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-05 08:01:36",
+    "execution_time": 348.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 5,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS lifestyle": 1,
+        "URL /sport/": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• Predavanje ‘Mi smo došli kolendati‘ Vicka Dragojevića u Saloči od zrca → Побут інших міст (Лекція про традиції у Дубровнику) | Сутності: Vicko Dragojević, Saloča od zrcala, Dubrovnik",
+        "• Umjetna inteligencija probila naprednu enkripciju. Trebamo li se bojat → Світовий шум (Дослідження штучного інтелекту) | Сутності: Anthropic, AI, enkripcija",
+        "• Pjesme „Božić dolazi” i „Božić u Zadru” donijele su darove u Zadar i B → Реклама (Промо-розіграш адвент-календаря) | Сутності: 023.hr, Zadar, Bibinje",
+        "• Novi sustav oborinske odvodnje Montovjerna- Batala, nastavak Adventa u → Побут інших міст (Ремонт зливової каналізації у Дубровнику) | Сутності: Montovjerna, Batala, Dubrovnik",
+        "• Pada li testosteron kod muškaraca s godinama? Novo istraživanje donosi → Світовий шум (Американське дослідження тестостерону) | Сутності: Northwestern, Stanford, SAD",
+        "• U automobilu vozača na kojeg su policajci pucali kod Poličnika pronađe → Вже публікувалось (Подія про затримання та наркотики у Поличнику) | Сутності: Poličnik, Ivica Škara, Zadar",
+        "• Besplatna edukacija Digitalne Dalmacije: naučite koristiti e-Građane b → Побут інших міст (Навчання для пенсіонерів у Спліті) | Сутності: Digitalna Dalmacija, Split, e-Građani",
+        "• Pojavila se nova teorija o tome kako nastaju alergije, uzrok je drugač → Світовий шум (Наукове дослідження про алергії) | Сутності: mitohondriji, Allergy, imunološki sustav",
+        "• Loše vrijeme pravom ribolovcu nije prepreka. Zaronio pa s četiri hica  → Не за тематикою (Розповідь про підводну риболовлю) | Сутності: Marko Biserko, Ugljan, Neocarbone",
+        "• Za Dan dubrovačkih branitelja posebna rasvjeta nad Stradunom → Побут інших міст (Святкове освітлення у Дубровнику) | Сутності: Stradun, Mato Franković, Dubrovnik",
+        "• Znate li pravu namjenu feeder štapova u ribolovu? Donosimo pregled nek → Не за тематикою (Поради для любителів риболовлі) | Сутності: feeder štapovi, ribolov, ješka",
+        "• Blagdanski ugođaj uz koncert Klape Intrade. Klapska pjesma zagrijala s → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Klapa Intrade, Vojnović, Dubrovnik",
+        "• Arheolozi uvjereni da su otkrili točno mjesto gdje je pokopan Aleksand → Геоблок (Археологічні розкопки в Єгипті) | Сутності: Aleksandar Makedonski, Kalliopi Limnaiou-Papakosta, Aleksandrija",
+        "• Čudan natječaj u Centru za starije Ragusa za mjesto na kojem je ranija → Побут інших міст (Кадровий конкурс у Дубровнику) | Сутності: Centar za starije Ragusa, Marko Radić, Dubrovnik",
+        "• Rijeka umirovljenicima isplaćuje božićnice od 130 do 150 eura. Rekorde → Вже публікувалось (Тема виплат різдвяних премій пенсіонерам) | Сутності: Rijeka, Umag, božićnice",
+        "• Što je to iscurilo iz puknutih cijevi u šibenskoj bolnici? Smrdi, peče → Побут інших міст (Проблема з каналізацією в лікарні Шибеника) | Сутності: šibenska bolnica, Šibenik, Poliklinika",
+        "• Sinjani u bučnoj atmosferi namučili neporažene Zadrane → Спорт (Баскетбольний матч за участю Задара) | Сутності: KK Zadar, Alkar, Sinj"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Світовий шум": 3,
+        "Реклама": 1,
+        "Вже публікувалось": 2,
+        "Не за тематикою": 2,
+        "Геоблок": 1,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Alkar je na Višnjiku ubacio 31 poen u prvoj četvrtini i do posljednjih sekundi mučio Zadar, koji ost",
+        "[тег RSS lifestyle] Neugodan miris vlage u ormaru možete ublažiti posudom krupne soli iz kuhinje",
+        "[URL /sport/] Potvrđeno: Četiri dana nogometnog festivala, stiže 2.000 djece, a evo gdje će se igrati!",
+        "[URL /sport/] Rijeka u ponedjeljak dočekuje Lokomotivu. U prodaji su ulaznice za taj ogled na Rujevici",
+        "[тег RSS košarka] Cooper Flagg se priključio LeBronu Jamesu. Evo što je napravio tinejdžer Dallasa"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
