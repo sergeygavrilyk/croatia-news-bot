@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26 09:01:18",
-    "execution_time": 121.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "promo": 1,
-        "nogometnih": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Djeca sad moraju i na klanjanje u crkvu? Roditelji zaratili zbog pravi → Не за тематикою (Релігійні правила для першопричасників) | Сутності: першопричасники, церква, Хорватія, батьки",
-        "• OVO MORATE PROBATI! U “Slatkoj tajni” pronađite Cinnmon Roll palačinke → Реклама (Промо-акція закладу громадського харчування) | Сутності: Слатка тайна, Задар, палачинки",
-        "• Od Kronen Zeitunga do kineskih influencera: Zadarsku županiju ove su g → Не за тематикою (Статистика туристичних візитів) | Сутності: Задарська жупанія, туристична спілка, журналісти, агенти"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Bužimljani zauzeli prva dva mjesta među slijepima, Vlado Juratovac najbolji među slabovidnima na Mem",
-        "[promo] BLACK FRIDAY U FASHION&FRIENDS I FASHION COMPANY TRGOVINAMA: 30 % POPUSTA NA SVE!",
-        "[nogometnih] Nadbiskup Uzinić majkama poginulih branitelja darovao potpisani dres Luke Modrića",
-        "[тег RSS košarka] VIDEO LeBron James je izazvao potpunu euforiju u Philadelphiji. Zabio je ludih 14 poena zaredom!"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "023": 3,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5
-  },
-  {
     "timestamp": "2026-11-26 10:01:29",
     "execution_time": 190.6,
     "funnel": {
@@ -9988,6 +9886,103 @@
       "og_images_found": 3,
       "sources": {
         "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-05 10:01:18",
+    "execution_time": 298.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "utakmice": 1,
+        "тег RSS sport": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Iranci povukli objavu da su srušili američki F-16: ‘Greškom ga je obor → Геоблок (Інцидент зі знищенням літака в Ірані) | Сутності: Іран, США, F-16, CENTCOM",
+        "• Polaganjem vijenaca na spomenicima na gradskom području odana počast s → Побут інших міст (Покладання вінків у Дубровнику) | Сутності: Дубровник, День захисників, Анте Войдович",
+        "• Dvadeset umjetnika i najmlađi stvaratelji na jednom mjestu: U Gospiću  → Побут інших міст (Виставка в Госпичі) | Сутності: Госпич, LikArt 12, Літко-сенська жупанія",
+        "• Uskoro “Najljepši glas za Pčelice” → Побут інших міст (Благодійна акція в Госпичі) | Сутності: Госпич, Пчеліце, Кіно Корзо",
+        "• Što je to toliko užasnulo Udrugu ‘Spasimo male obiteljske iznajmljivač → Побут інших міст (Дискусія про туризм у Дубровнику) | Сутності: Дубровник, План управління, Орендарі",
+        "• Dvorana u Gospiću bila je premala za sve posjetitelje: Pogledajte kako → Побут інших міст (Концерт фольклору в Госпичі) | Сутності: Госпич, Шірока Кула, Культурне товариство"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 5
+      },
+      "updates_marked": 1,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[utakmice] Maloljetnik u Zadru zatečen s petardama kategorije F3, mladić na Višnjiku palio bengalke za vrijeme ",
+        "[тег RSS sport] Alkar je na Višnjiku ubacio 31 poen u prvoj četvrtini i do posljednjih sekundi mučio Zadar, koji ost",
+        "[тег RSS nogomet] Upitno odigravanje utakmice Slaven Belupa i Hajduka. Koprivnički travnjak je djelomično zaleđen"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 1
       }
     },
     "models_used": {
