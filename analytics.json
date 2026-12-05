@@ -1,110 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26 13:01:21",
-    "execution_time": 209.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS zabava": 1,
-        "sport": 1,
-        "тег RSS sport": 1,
-        "utakmica": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Kako pametnije raspolagati novcem u vrijeme rasta cijena? EFRI organiz → Побут інших міст (Фінансова лекція в Рієці) | Сутності: EFRI, Gradska knjižnica Rijeka, Ornella Jadreškić, Rijeka",
-        "• Ovo razdoblje može trajati i deset godina, a mnoge žene nisu pripremlj → Не за тематикою (Медична подія про менопаузу) | Сутності: Poliklinika Affidea Vita, Affidea Care Talk, Marijana Gulin, menopauza",
-        "• Plenković detaljno objasnio stav o granici s Crnom Gorom: “Arbitraža z → Вже публікувалось (Коментар щодо кордону з Чорногорією) | Сутності: Andrej Plenković, Crna Gora, Hrvatska, Badinterova komisija",
-        "• Europski parlament aklamacijom usvojio rezoluciju o Vukovaru, dvoranom → Вже публікувалось (Резолюція про Vukovar) | Сутності: Europski parlament, Vukovar, Strasbourg",
-        "• Ovaj studeni je po količini kiše u Rijeci postao apsolutni rekorder, b → Побут інших міст (Рекорд опадів у Рієці) | Сутності: Rijeka, Danijela Vlašić, studeni, kiša",
-        "• Andrea Šušnjara u novoj pjesmi “Lista čekanja”: Svatko može pronaći sv → Не за тематикою (Нова пісня Андреа Шушняри) | Сутності: Andrea Šušnjara, Lista čekanja, Magazin",
-        "• Za Dan dubrovačkih branitelja na Stradunu će pjevati Miroslav Škoro → Побут інших міст (Концерт Шкори в Дубровнику) | Сутності: Miroslav Škoro, Dubrovnik, Stradun, Dan dubrovačkih branitelja",
-        "• Povjerenstvo za sukob interesa kaznilo Ivanu Kekin s 900 eura: umanjil → Вже публікувалось (Штраф Івані Кекин) | Сутності: Ivana Kekin, Povjerenstvo za sukob interesa, Igor Peternel, Zagreb",
-        "• Slobodna Dalmacija pokreće foto-natječaj ‘Jadran iz vašeg objektiva u  → Реклама (Фотоконкурс) | Сутності: Slobodna Dalmacija, ACI, Jadran",
-        "• Registar peći na drva davno je trebalo uvesti! Puno je ovakvih slučaje → Не за тематикою (Колонка про печі на дрова) | Сутності: Registar peći na drva, Dalmacija, Zakon o zaštiti zraka",
-        "• Trokut Akademija – Poduzetnički RAST 2.0 donosi temu od koje zapravo s → Реклама (Бізнес-лекція в Задарі) | Сутності: Trokut, Tanja Šincek, Zadar"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Не за тематикою": 3,
-        "Вже публікувалось": 3,
-        "Реклама": 2
-      },
-      "updates_marked": 2,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS zabava] Lunapark Madi ove godine na novoj lokaciji na Višnjiku: službeno otvorenje danas u 16 sati",
-        "[sport] Više od milijun eura za sport u kvartovima; Grad Zadar gradi i obnavlja igrališta u Crnom, Arbanasim",
-        "[тег RSS sport] Marko Popović i Ive Ivanov na terenu s djecom; U petak na Višnjiku turnir u inkluzivnoj košarci",
-        "[utakmica] Legenda HNL-a uvjerljivo odvela Šibenik do titule jesenskog prvaka: ‘Ovo je tek početak našeg trnovi",
-        "[тег RSS nogomet] Uprava Bayerna namjerava smanjiti plaću igraču koju pamti od neuroloških problema. Javio se dokapeta"
-      ]
-    },
-    "backlog": {
-      "total_size": 13,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "023": 7,
-        "Zadarski list": 4
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-26 14:01:14",
     "execution_time": 14.1,
     "funnel": {
@@ -9963,5 +9858,97 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-05 14:01:13",
+    "execution_time": 187.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 27,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "utakmice": 1,
+        "URL /sport/": 1,
+        "utakmici": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• U Hrvatskoj već vrijedi šest milijardi eura, a od ostataka piva i džin → Не за тематикою (Конференція про біоекономіку) | Сутності: Smart Agrar, Tugomir Majdak, Ministarstvo poljoprivrede, Hrvatska, biogospodarstvo",
+        "• Tragičan kraj nesreće u Međimurju: Biciklistica preminula nakon tjedan → Побут інших міст (ДТП у Меджимур'ї) | Сутності: Vratišinec, Čakovec, Međimurje, biciklistica, prometna nesreća",
+        "• Zagrebački HDZ proziva Tomaševića zbog – poledice: ‘Iznenadio ih je le → Побут інших міст (Ожеледиця у Загребі) | Сутності: Zagrebački HDZ, Tomislav Tomašević, Zagreb, poledica"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 1,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[utakmice] Maloljetnik u Zadru zatečen s petardama kategorije F3, mladić na Višnjiku palio bengalke za vrijeme ",
+        "[URL /sport/] Dubrovkinja Iva Oberan peta na Grand Slamu u Tokiju",
+        "[utakmici] Policija maloljetniku oduzela pirotehnička sredstva, na utakmici 20-godišnjak prijavljen zbog paljen",
+        "[тег RSS nogomet] Definitivno odgođena utakmica Slaven Belupa i Hajduka. Novi termin odredit će se naknadno"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
