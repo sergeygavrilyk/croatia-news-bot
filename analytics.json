@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26 16:01:17",
-    "execution_time": 216.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS zabava": 1,
-        "sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• Al Pacino ne posustaje ni s 87: Pogledajte ga u traileru za nadolazeći → Геоблок (Голлівудський фільм) | Сутності: Al Pacino, Killing Castro, SAD",
-        "• Veganske kobasice i biljni čvarci umjesto tradicionalnog kolinja? Prij → Світовий шум (Зоозахисна ініціатива) | Сутності: Prijatelji životinja, Hrvatska",
-        "• Rasprava u slučaju Revelin odgođena, Vlahušićev odvjetnik imao prometn → Побут інших міст (Суд у Спліті) | Сутності: Andro Vlahušić, Split, Dubrovnik, USKOK",
-        "• Riječki kapucini prisjetili se fra Ante Tomičića: Odlikovale su ga jed → Побут інших міст (Церковна подія в Рієці) | Сутності: Rijeka, fra Ante Tomičić, Gospe Lurdske",
-        "• Europski parlament usvojio prvu rezoluciju o Vukovaru, a Škabrnji u nj → Вже публікувалось (Резолюція про Вуковар) | Сутності: Vukovar, Škabrnja, Strasbourg, Europski parlament",
-        "• U prometnoj nesreći na Ilijinoj glavici ozlijeđena pješakinja → Побут інших міст (ДТП у Дуброўніку) | Сутності: Dubrovnik, Ilijina glavica, Ulica Vladimira Nazora",
-        "• Izabran novi sastav svećeničkog vijeća u Riječkoj nadbiskupiji → Побут інших міст (Рієцька наддієцезія) | Сутності: Rijeka, Riječka nadbiskupija, Prezbitersko vijeće",
-        "• Koliko košta zadarski Advent? Donosimo iznose honorara svih izvođača i → Вже публікувалось (Витрати на задрський Адвент) | Сутності: Zadar, Tržnica Zadar, Advent",
-        "• Francuski glumac Gérard Depardieu morat će na suđenje zbog optužbe za  → Геоблок (Суд у Франції) | Сутності: Gérard Depardieu, Charlotte Arnould, Pariz",
-        "• Projekti, turističke zone i gospodarenje otpadom u fokusu kolegija žup → Побут інших міст (Колегія жупана в Дубровнику) | Сутності: Blaž Pezo, Dubrovnik, Dubrovačko-neretvanska županija",
-        "• Drugo Vijeće građana Rijeke: Provjerite svoje poštanske sandučiće i pr → Побут інших міст (Рада громадян у Рієці) | Сутності: Rijeka, Iva Rinčić",
-        "• Krenuli u \"šoping\" na Voštarnici, ali zaštitar im pokvario planove... → Вже публікувалось (Крадіжка на Воштарніці) | Сутності: Zadar, Voštarnica",
-        "• Pioniri grindcore metala Carcass u Hrvatskoj nastupaju prvi put nakon  → Побут інших міст (Концерт у Загребі) | Сутності: Carcass, Zagreb, Boogaloo",
-        "• Odbio testiranje na droge i ostao bez vozačke: 28-godišnjak kažnjen vi → Вже публікувалось (Порушення ПДР у Біограді) | Сутності: Biograd, Jankolovica",
-        "• Što u Crnoj Gori govore o razgraničenju na Prevlaci 24 godine nakon po → Світовий шум (Історія розмежування на Превлаці) | Сутності: Prevlaka, Crna Gora, Tonino Picula"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Світовий шум": 2,
-        "Побут інших міст": 7,
-        "Вже публікувалось": 4
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS zabava] Lunapark Madi ove godine na novoj lokaciji na Višnjiku: službeno otvorenje danas u 16 sati",
-        "[sport] Više od milijun eura za sport u kvartovima; Grad Zadar gradi i obnavlja igrališta u Crnom, Arbanasim"
-      ]
-    },
-    "backlog": {
-      "total_size": 16,
-      "sources": {
-        "Zadarski list": 8,
-        "Slobodna dalmacija": 4,
-        "023": 4
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-26 17:01:16",
     "execution_time": 119.2,
     "funnel": {
@@ -9946,5 +9842,101 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-05 17:01:28",
+    "execution_time": 193.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS lifestyle": 1,
+        "igračaka": 1,
+        "URL /sport/": 1,
+        "utakmici": 1,
+        "sporta": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Hakeri povezani s Kinom koristili AI da probiju računalne sustave amer → Геоблок (Кібератака на урядові агентства США) | Сутності: Hakeri, SAD, Kina, CIA, FBI",
+        "• Planula šuma i makija u Novoj Mokošici, požar brzom akcijom ugašen → Побут інших міст (Гасіння лісової пожежі в Дубровнику) | Сутності: Nova Mokošica, Dubrovački vatrogasci, Dubrovnik",
+        "• TZ Ičići poziva na otkrivanje čarolije Najmanjeg Adventa na moru → Побут інших міст (Локальний Адвент у селищі Ічічі) | Сутності: TZ Ičići, Ičići, Park Tivoli",
+        "• Kamenjem i bocama napadnuta kolona vozila venezuelske oporbene čelnice → Геоблок (Напад на опозиціонерку у Венесуелі) | Сутності: Maria Corina Machado, Venezuela, Portuguesa",
+        "• U Kostreni otvorene izložbe radova u keramici i makete kostrenskih jed → Побут інших міст (Локальна виставка у Кострені) | Сутності: Kostrena, Kuća kostrenskih pomoraca, Udruga Vali",
+        "• Dvije stotine ronilaca zaronilo u čast sv. Nikoli → Побут інших міст (Місцева подія дайверів у Кралєвиці) | Сутності: Kraljevica, KPA Adria, Mikuljna va Kraljevici",
+        "• Grad Zagreb: Od 15 sati na posipavanje soli izašlo 189 vozila zimske s → Побут інших міст (Робота комунальних служб у Загребі) | Сутності: Grad Zagreb, Zimska služba, Zagreb",
+        "• TIN Express dovezao riječku djecu na Delničku adventsku bajku → Побут інших міст (Святковий поїзд між Рієкою та Делнице) | Сутності: Delnice, Rijeka, TIN Express, HŽ"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 6
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar protiv najmlađe momčadi ABA lige traži uzvrat za poraz koji ga je u Beogradu skupo stajao",
+        "[тег RSS lifestyle] Spuštene rolete noću smanjuju gubitak topline kroz prozor za oko 20 posto",
+        "[igračaka] Svatko pronašao nešto za sebe, a dječji osmijesi nikad širi: Božićni loppis nadmašio je sva očekivan",
+        "[URL /sport/] Dubrovkinja Iva Oberan peta na Grand Slamu u Tokiju",
+        "[utakmici] Policija maloljetniku oduzela pirotehnička sredstva, na utakmici 20-godišnjak prijavljen zbog paljen",
+        "[sporta] Raspisan natječaj za novog direktora Rijeka sporta. Butorac nam je potvrdio da se neće kandidirati"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
