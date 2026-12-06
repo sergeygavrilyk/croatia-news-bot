@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 10:01:20",
-    "execution_time": 176.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "oglasi": 1,
-        "URL /sport/": 1,
-        "košarkaška": 1,
-        "sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Ovo je nevjerojatno! Potpuno suludi pokušaj srpske propagande još jedn → Не за тематикою (Дубровник) | Сутності: Dubrovnik, Dubrovačka Republika, Aleksandar Aco Apolonija, propaganda",
-        "• Jesu li interesi ribarskog sektora važniji od očuvanja mora? Prijatelj → Не за тематикою (екологічна ініціатива ГО) | Сутності: Prijatelji životinja, pridneno koćarenje, ribarski sektor, javno savjetovanje",
-        "• Kako i za koga se to u Šibeniku kroje prostorni planovi? Zelena površi → Побут інших міст (Шибеник) | Сутності: Šibenik, prostorni planovi, Zelena površina, vrtić",
-        "• »The Journey« je novo izdanje majstorice jazza Lele Kaplowitz: Blues a → Не за тематикою (музичний альбом) | Сутності: Lela Kaplowitz, The Journey, blues album, jazz",
-        "• Voda i dalje zamućena, evo gdje su danas cisterne s pitkom vodom → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Palata, Zavrelje, cisterne s pitkom vodom",
-        "• Muškarac (31) u Vodicama udario šakom u glavu policajca na zadatku. Pr → Побут інших міст (Водиці) | Сутності: Vodice, 31-godišnjak, napad na policajca, Prisila prema službenoj osobi",
-        "• Okusi koji Advent u Hrvatskoj čine posebnim → Світовий шум (гастрономічний огляд) | Сутності: Advent, Hrvatska, fritule, sarma",
-        "• Pavil1on – topla adventska oaza za sve generacije → Побут інших міст (Рієка) | Сутності: Rijeka, Pavil1on, tržnica, Advent",
-        "• »Čarolija Varoša« obogaćuje program Najljepšeg otočnog adventa → Побут інших міст (острів Раб) | Сутності: Rab, Najljepši otočni advent, Čarolija Varoša",
-        "• Dora Ruždjak Podolski: “Svi u sebi nosimo neku dječju ranu” → Не за тематикою (театральне інтерв'ю) | Сутності: Dora Ruždjak Podolski, Arterarij, kazalište, Zagreb",
-        "• Bogat adventski program oživjet će cijelu crikveničku rivijeru → Побут інших міст (Цриквениця) | Сутності: Crikvenica, Advent, Dramalj, Selce",
-        "• Nove atrakcije, koncerti i panoramski pogled na grad → Вже публікувалось (Задар концерт Грдовича) | Сутності: Zadar, Advent u Zadru, Mladen Grdović, Dan grada"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 4,
-        "Побут інших міст": 6,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[oglasi] Zbog jedne greške pri online kupnji danas možete ostati bez svega; Policija objavila ključna pravila",
-        "[URL /sport/] Studeni za povijest u Judo klubu Fortitudo!",
-        "[košarkaška] Hrvatska večeras lovi plasman na Svjetsko prvenstvo, a reprezentaciju krasi i snažan zadarski potpis",
-        "[sport] Sport koji ne poznaje granice stiže u Zadar: Na Višnjiku će se igrati inkluzivni Baskin"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-27 11:01:22",
     "execution_time": 247.1,
     "funnel": {
@@ -9930,5 +9833,99 @@
     "gemini_unavailable": true,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-06 11:01:22",
+    "execution_time": 214.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 26,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 2,
+        "utakmica": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• U očekivanju svetog Nikole, najmlađe Dubrovčane zabavljao je mađioniča → Побут інших міст (Дитяче свято в Дубровнику) | Сутності: Дубровник, Святий Миколай, мажіонічар Спартанко",
+        "• Argola uspješna na Kupu Zagreb 2026.: četiri medalje i tri posebne nag → Побут інших міст (Змагання макетістів у Загребі) | Сутності: Рієка, Куп Загреб 2026, Аргола",
+        "• Zadranke oštro prozvale Severinu: ‘Pitate se gdje su. Mi ćemo vam reći → Вже публікувалось (Реакція на пісню співачки) | Сутності: Задар, Северина, Жене у Домівському рату",
+        "• U moru u Prtlogu u Istri pronađeno tijelo muškarca → Побут інших міст (Тіло чоловіка в Істрії) | Сутності: Істрія, Пртлог, поліція",
+        "• MVEP demantira: Hrvatska do sada nije protjerala osobe s diplomatskim  → Вже публікувалось (Спростування висилки дипломата) | Сутності: Загреб, Іран, МВЄП",
+        "• Umjetna inteligencija stigla na fakultete, pravila su različita: U Rij → Не за тематикою (Правила ШІ у вишах) | Сутності: Загреб, Рієка, Штучний інтелект"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Вже публікувалось": 2,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
+        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
+        "[тег RSS nogomet] Hajduk i Istra 1961 su objavili priopćenje nakon odgoda utakmica, reagirao je povjerenik SuperSport ",
+        "[URL /sport/] David Benavidez prekidom u trećoj rundi osvojio WBC naslov u kruzer kategoriji"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
