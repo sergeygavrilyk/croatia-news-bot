@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 09:01:22",
-    "execution_time": 156.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "URL /sport/": 1,
-        "košarkaška": 1,
-        "sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Advent na Lošinju – u znaku zajedništva i blagdanske čarolije → Побут інших міст (Адвент у Малі-Lošinj) | Сутності: Lošinj, Mali Lošinj, Ciplići, Advent",
-        "• Silente otvara Advent u Gradu, evo što nas sve čeka u prvom tjednu! → Побут інших міст (Адвент у Дубровнику) | Сутності: Silente, Advent u Gradu",
-        "• Grad na Rječini mjesec dana živjet će u blagdanskom duhu: Više lokacij → Побут інших міст (Адвент у Рієці) | Сутності: Rijeka, Rijeka Advent, Korzo",
-        "• Bogat program u novoj adventskoj zoni: Arena, Titov park i Kaštel → Побут інших міст (Адвент у Пулі) | Сутності: Pula, Arena Pula, Kaštel",
-        "• Četiri novogodišnja dočeka, za različite generacijame i glazbene ukuse → Побут інших міст (Адвент у Поречі) | Сутності: Poreč, Advent Poreč, Trg Matije Gupca",
-        "• Poduzetnička četvorka sumnjiči se za 19 kaznenih djela, oteli više od  → Не за тематикою (Економічний злочин у Б'єловарі) | Сутності: Bjelovar, Prozorje, Porezna uprava, 1.16 milijuna eura",
-        "• U Lici palo nešto snijega i već otežalo promet preko planinskih prijev → Побут інших міст (Погода та підтоплення в Ліці) | Сутності: Gospić, Lika, Donje Pazarište, Ličko Lešće",
-        "• Interpretacijski centar pomorske baštine otoka Krka: impresivno blago  → Побут інших міст (Музей спадщини на острові Крк) | Сутності: Krk, Željko Skomeršić, Interpretacijski centar",
-        "• Jeste li znali da je lov kančenicom jedan od najstarijih udičarskih pr → Світовий шум (Поради та факти про риболовлю) | Сутності: kančenica, ribolovna tehnika"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Не за тематикою": 1,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Studeni za povijest u Judo klubu Fortitudo!",
-        "[košarkaška] Hrvatska večeras lovi plasman na Svjetsko prvenstvo, a reprezentaciju krasi i snažan zadarski potpis",
-        "[sport] Sport koji ne poznaje granice stiže u Zadar: Na Višnjiku će se igrati inkluzivni Baskin"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-27 10:01:20",
     "execution_time": 176.9,
     "funnel": {
@@ -9920,5 +9829,106 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-06 10:01:16",
+    "execution_time": 248.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1,
+        "utakmica": 1,
+        "turniru": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Dječji advent u Velom Lošinju donosi jedanaest dana veselja za djecu → Побут інших міст (Дитячий адвент у Великому Лошині) | Сутності: Veli Lošinj, Veloselski dječji advent, udruga Relive, Magic Leon",
+        "• Danas se s dubokim pijetetom sjećamo svih poginulih branitelja i civil → Побут інших міст (День захисників у Дубровнику) | Сутності: Dubrovnik, Mato Franković, Dan dubrovačkih branitelja, 6. prosinca 1991.",
+        "• Rekordnih 45 momčadi po buri i hladnoći izvuklo više od 41 kilograma l → Спорт (Змагання з лову кальмарів на Вірі) | Сутності: Vir, Virski lignjolov, Josip Bašić, udruga Zaratinići",
+        "• Splitski TBF zatvorio subotnju adventsku večer na Trgu Petra Zoranića → Вже публікувалось (Концерт TBF у Задарі вже публікувався) | Сутності: TBF, Zadar, Trg Petra Zoranića, Mia Dimšić",
+        "• Emin Teskeredžić – zagrebački znanstvenik s riječkom praksom → Побут інших міст (Некролог науковця з Загреба та Рієки) | Сутності: Emin Teskeredžić, Zagreb, Rijeka, Veli Srakane",
+        "• Mia Dimšić prvim koncertom na Forumu otvorila novu adventsku lokaciju  → Вже публікувалось (Концерт Мії Дімшич у Задарі вже публікувався) | Сутності: Mia Dimšić, Zadar, Forum, TBF",
+        "• U subotu, 12. prosinca, u Bilaju se održava komemoracija za poginule r → Побут інших міст (Комеморація у Білаї) | Сутності: Bilaj, Rijeka, Gospić, UHDDR Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Спорт": 1,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 1,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
+        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
+        "[turniru] Više od 200 djece igralo na Belvederu na Memorijalnom turniru „Tonči Smolčić – Smola”"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
