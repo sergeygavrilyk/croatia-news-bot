@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 17:01:26",
-    "execution_time": 244.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "nogometaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Prvi Dan otvorenih vrata Sveučilišta u Rijeci: Informacije o uvjetima  → Побут інших міст (День відкритих дверей у Рієці) | Сутності: Sveučilište u Rijeci, Rijeka, UNIRI",
-        "• Deset mladih poljskih jasena zasađeno ispred Zdravstvenog centra u Mat → Побут інших міст (Озеленення території у Матулі) | Сутності: Matulji, Parkovi d.o.o. Opatija, Croatia naturally yours",
-        "• Anušić: Mikulandru sam zaposlio zbog prosjeka 5.0, a ne iskaznice HDZ- → Не за тематикою (Коментар міністра щодо кадрового призначення) | Сутності: Ivan Anušić, Nina Mikulandra, HDZ, Ministarstvo obrane",
-        "• AI agenti mogli bi već 2027. preuzimati kupnju, rezervacije i korisnič → Світовий шум (Прогнози щодо розвитку штучного інтелекту) | Сутності: Infobip, UI agenti, 2027",
-        "• Nakon višegodišnje obnove, otvoren Kulturni centar Susajda, mjesto sus → Побут інших міст (Відкриття культурного центру на острові Црес) | Сутності: Cres, Kulturni centar Susajda, Toni Štimac, Marin Gregorović",
-        "• Rijeka Tattoo Expo otvoren plesom među štandovima → Побут інших міст (Тату-виставка у Кострені) | Сутності: Rijeka Tattoo Expo, Kostrena, Mia Mohorić Stipanić",
-        "• Predstavljene mogućnosti zapošljavanja osoba s invaliditetom → Побут інших міст (Семінар щодо працевлаштування в Рієці) | Сутності: Rijeka, Primorsko-goranska županija, Mirela Smojver, Crikvenica",
-        "• Crna Gora odobrila 18 milijuna eura odštete hrvatskim zatočenicima Mor → Вже публікувалось (Компенсація в'язням табору Морінь) | Сутності: Crna Gora, Morinj, 18 milijuna eura, Hrvatska"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Не за тематикою": 1,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Zašto je mokraća ponekad jarko žuta i kada se zbog toga treba javiti liječniku",
-        "[nogometaši] Ovi mladi navijači ‘potegli‘ su iz doline Neretve do Poljuda; pogledajte kako su navijali, snimile s"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-27 20:01:17",
     "execution_time": 241.2,
     "funnel": {
@@ -9855,5 +9757,119 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-06 20:01:29",
+    "execution_time": 177.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 11,
+      "rejected_by_keywords": 13,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 5,
+        "sporta": 1,
+        "igrač": 1,
+        "turniru": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Jedna osoba poginula u prometnoj nesreći kod Gračaca → Дубль (Дублікат новини ID 2 про ДТП біля Грачаця) | Сутності: Gračac, Štikada, zadarske oznake, Novi list",
+        "• Doznali smo zašto je skraćena šibenska Adventura: ‘Smatramo odgovornim → Побут інших міст (Скорочення різдвяної програми у Шибенику) | Сутності: Šibenik, Adventura, Poljana, Park",
+        "• Sveti Nikola razveselio najmlađe, a trg ispred crkve sv. Mateja zasjao → Побут інших міст (Локальне свято Миколая у Вішково) | Сутності: Viškovo, crkva sv. Mateja, Sveti Nikola",
+        "• Za Karate klub Bibinje 25 medalja i četiri ukupna pobjednika lige u Bi → Спорт (Результати турніру з карате) | Сутності: Karate klub Bibinje, Biograd na Moru, Dalmatinska karate liga",
+        "• Izmjena polazaka na linijama 18, 18B i 18C → Побут інших міст (Зміна графіків міських автобусів у Рієці) | Сутності: Rijeka, Autotrolej, Kastav, Rubeši",
+        "• Dva zlata i titula najboljeg boksača na prvenstvu Dalmacije za zadarsk → Спорт (Результати чемпіонату Далмації з боксу) | Сутності: Ares Diabolik, Domagoj Kurtov, Hrvoje Rados, Primorski Dolac",
+        "• Ugašen požar u napuštenoj zgradi bivšeg Dalmacijavina → Побут інших міст (Дрібна пожежа сміття у Спліті) | Сутності: Split, Dalmacijavino, JVP Split, DVD Split",
+        "• Bakljada na Kapelici, Srđu i Belvedereu u čast dubrovačkih branitelja → Побут інших міст (Місцевий захід пам'яті у Дубровнику) | Сутності: Dubrovnik, Kapelica, Srđ, Belvedere",
+        "• Što je zapravo promijenio izbor Darijane Filipović? Politolog upozorav → Геоблок (Аналітика політики у Боснії та Герцеговині) | Сутності: Darijana Filipović, Ivan Kraljević, Bosna i Hercegovina, Mostar"
+      ],
+      "rejected_by_reason": {
+        "Дубль": 1,
+        "Побут інших міст": 5,
+        "Спорт": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako u prosincu obuzdati želju za slatkim bez strogih zabrana i odricanja",
+        "[тег RSS lifestyle] Kalendar blagdana za 2027.: četiri prilike za devet slobodnih dana uz samo četiri dana godišnjeg",
+        "[тег RSS lifestyle] Masnoća nakon pečenja ne ide u sudoper: kako je skupiti uz pomoć aluminijske folije",
+        "[тег RSS lifestyle] Domaća orahnjača po starinski: kako dobiti mekano tijesto i sočan nadjev od oraha",
+        "[тег RSS lifestyle] Zašto grah u ekspres loncu ostaje tvrd, a umak zagori i kako to izbjeći",
+        "[sporta] U istoj „ravnini“ Abeceda i Raštane završili polusezonu!",
+        "[igrač] Neretvanac nosi bod u Opuzen! Dobro je i prošlo jer je Primorac do poluvremena dva puta vadio loptu ",
+        "[turniru] Na Božićnom turniru u Splitu Zadranima čak 11 odličja!",
+        "[URL /sport/] Kad ih ide, ide ih: Lucija Ćirić Bagarić osvojila svoj četvrti WTA turnir, smiješi joj se Grand Slam",
+        "[тег RSS nogomet] Bilić nakon ždrijeba: “Zadovoljan sam. O Austriji sve znamo, vaga tu ide na našu stranu…”",
+        "[тег RSS nogomet] Dinamo zabio sedam komada Osijeku i zasjeo na vrh s utakmicom više od Hajduka",
+        "[тег RSS sport] Hrvatske rukometašice pobijedile Češku i osigurale plasman u drugi krug EP-a",
+        "[тег RSS košarka] Oslabljeni FSV s praktički juniorskom ekipom namučio Rajkovićevu Ragusu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
