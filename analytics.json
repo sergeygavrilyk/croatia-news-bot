@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 15:01:24",
-    "execution_time": 140.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "oglasi": 1,
-        "nogometaši": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Zimska priča iz Benčića donosi Cirkus na 100 načina i još štošta. Otkr → Побут інших міст (Локальний різдвяний захід у Рієці) | Сутності: Benčić, Rijeka, Gradska knjižnica Rijeka",
-        "• Stanovnici Elafita dva dana odsječeni od svijeta iako se vrijeme smiri → Побут інших міст (Паромне сполучення в регіоні Дубровника) | Сутності: Elafiti, Dubrovnik, Jadrolinija",
-        "• Studenti prava upoznali se s policijskim projektima → Побут інших міст (Захід для студентів у Рієці) | Сутності: Pravni fakultet u Rijeci, PU primorsko-goranska, Rijeka",
-        "• Počela sadnja košćela na Vojnoviću → Побут інших міст (Озеленення вулиці в Дубровнику) | Сутності: Ulica Iva Vojnovića, Dubrovnik, košćela",
-        "• Krk u 2027. s proračunom od 23,7 milijuna eura: manje prostora za nove → Побут інших міст (Міський бюджет острова Крк) | Сутності: Krk, Darijo Vasilić, Dubravka Dijanić",
-        "• Anita Bonačić Obradović objasnila zašto na kotarskim izborima nema str → Побут інших міст (Районні вибори в Дубровнику) | Сутності: Anita Bonačić Obradović, SDP, Dubrovnik",
-        "• Robert Funčić i Tina Vukov ponovo u duetu: “Ljubav nije ovdje slučajno → Не за тематикою (Презентація пісні місцевого дуету) | Сутності: Robert Funčić, Tina Vukov, Chansonfest",
-        "• Zadar tijekom Adventa uvodi dvije noćne autobusne linije: prijevoz će  → Вже публікувалось (Новина про автобуси в Задарі вже публікувалась) | Сутності: Zadar, Advent, Liburnija",
-        "• U nedjelju hodočašće pomoraca u Kraljevicu → Побут інших міст (Релігійна подія в Кралєвиці) | Сутності: Kraljevica, Rijeka, Lučka kapetanija",
-        "• Zadar raspisuje novi natječaj za socijalne stanove, uređuje Sinjoretov → Вже публікувалось (Про соцжитло в Задарі вже публікувалось) | Сутності: Šime Erlić, Zadar, Sinjoretovo",
-        "• Najavljen Novi Advent: Grad Vinodolskog zakona i ove će godine zasjati → Побут інших міст (Адвент у Нові-Винодолські) | Сутності: Novi Vinodolski, Novi Advent, Trg Vinodolskog zakona",
-        "• Predstavljene “Hreljanske besede” – Rječnik hreljinske čakavštine → Побут інших міст (Презентація книги в Хрелїні) | Сутності: Hreljin, Bakarski zbornik, Marina Tijan Hajdinić",
-        "• Skup “Zajedno jači” za hrvatske branitelje: “Naša je želja bila da se  → Побут інших міст (Захід для ветеранів у Рієці) | Сутності: Claudio Vukonić, Rijeka, hrvatski branitelji",
-        "• Udruga Vida o izazovima resocijalizacije ovisnika: “Drogiranje je u po → Побут інших міст (Конференція про залежності в Рієці) | Сутності: Udruga Vida, Rijeka, Hrvatski zavod za socijalni rad"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Zašto je mokraća ponekad jarko žuta i kada se zbog toga treba javiti liječniku",
-        "[oglasi] Zbog jedne greške pri online kupnji danas možete ostati bez svega; Policija objavila ključna pravila",
-        "[nogometaši] Ovi mladi navijači ‘potegli‘ su iz doline Neretve do Poljuda; pogledajte kako su navijali, snimile s",
-        "[URL /sport/] Hrvatske rukometašice u Labinu se pripremaju za EP. Slijedi novi test ogled protiv Slovenije"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-27 16:01:33",
     "execution_time": 206.7,
     "funnel": {
@@ -9879,5 +9778,101 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-06 16:01:14",
+    "execution_time": 32.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 3,
+        "URL /sport/": 1,
+        "тег RSS sport": 3,
+        "тег RSS nogomet": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Položeni vijenci u pločanski akvatorij za poginule, umrle i nestale po → Побут інших міст (Локальний захід у місті Плоче) | Сутності: Ploče, Sindikat pomoraca Hrvatske, Sveti Nikola",
+        "• Sveti Nikola razveselio najmlađe Riječane na Korzu → Побут інших міст (Локальне святкування у місті Рієка) | Сутності: Rijeka, Korzo, Sveti Nikola",
+        "• Tisuće ljudi na plaži Bondi odale počast žrtvama antisemitskog napada → Геоблок (Подія в Австралії) | Сутності: Bondi, Sydney, Anthony Albanese, Hanuka",
+        "• Čelnik demokrata u američkom Senatu Chuck Schumer povlači se 2028. → Геоблок (Політичні новини США) | Сутності: Chuck Schumer, Senat SAD, New York Times"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Masnoća nakon pečenja ne ide u sudoper: kako je skupiti uz pomoć aluminijske folije",
+        "[тег RSS lifestyle] Domaća orahnjača po starinski: kako dobiti mekano tijesto i sočan nadjev od oraha",
+        "[тег RSS lifestyle] Zašto grah u ekspres loncu ostaje tvrd, a umak zagori i kako to izbjeći",
+        "[URL /sport/] Kad ih ide, ide ih: Lucija Ćirić Bagarić osvojila svoj četvrti WTA turnir, smiješi joj se Grand Slam",
+        "[тег RSS sport] VIDEO Matjaž Kek uoči sutrašnje utakmice: “U nogometu treba gledati optimistično i prema naprijed”",
+        "[тег RSS nogomet] Ante Budimir zabio svoj stoti gol u dresu Osasune",
+        "[тег RSS sport] Kozala bolja od Buzeta unatoč snažnom otporu gostujuće momčadi",
+        "[тег RSS sport] Max Verstappen pobjednik posljednje utrke sezone. Antonelli treći u Abu Dhabiju",
+        "[тег RSS košarka] FOTO Kvarner se vratio pobjedama rutinskim slavljem nad Samoborom"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3-flash-preview": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3-flash-preview",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
