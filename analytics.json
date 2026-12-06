@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 08:01:23",
-    "execution_time": 248.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 6,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sport": 1,
-        "тег RSS nogomet": 3,
-        "тег RSS košarka": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Pariz i Berlin do kraja godine žele dogovor o proračunu EU-a “otporan  → Вже публікувалось (Обговорення бюджету ЄС та фінансування України) | Сутності: Pariz, Berlin, Europska unija, Ukrajina",
-        "• Nova cesta u dolini Neretve, 30 stanova u Metkoviću i dulji lukobran u → Побут інших міст (Меткович та Приградиця) | Сутності: dolina Neretve, Metković, Prigradica, Dubrovačko-neretvanska županija",
-        "• Mještani traže javnu sjednicu Općinskog vijeća Brod Moravica, u fokusu → Побут інших міст (Брод Моравиці) | Сутності: Brod Moravice, Mario Šutej, Općinsko vijeće",
-        "• Pogledajte što sve možete pročitati u novom broju Dubrovačkog vjesnika → Побут інших міст (Дубровник) | Сутності: Dubrovački vjesnik, Stradun, Miomir Žužul, Dubrovnik",
-        "• VIDEO Kad vozila putuju po vodi: pogledajte nestvarne prizore na mostu → Побут інших міст (Новиград та Пореч) | Сутності: DC75, most Antenal, Novigrad, Poreč, Istra",
-        "• Ako nemate ovoliku plaću i partnera, nemojte uopće ulaziti u banku! → Побут інших міст (Дубровник) | Сутності: Dubrovačko-neretvanska županija, Dubrovnik, DZS",
-        "• Saznali smo koliko Grad Rijeku košta novogodišnja disco groznica na Ko → Побут інших міст (Рієка) | Сутності: Grad Rijeka, Korzo, Rijeka",
-        "• Riječki neboder već tjednima nema grijanje, “zaleđena” jedna od najpoz → Побут інших міст (Рієка) | Сутності: Riječki neboder, Trpimirova ulica, Energo, Rijeka",
-        "• Zaklada Hanžeković dodijelila nagradu za najbolji znanstveni rad iz po → Не за тематикою | Сутності: Zaklada Hanžeković, Marko Ledić, Ivica Rubil",
-        "• Reakcije na polaganje vijenaca crnogorske delegacije u Konavlima: ‘Ovi → Побут інших міст (Конавле) | Сутності: Konavle, Čilipi, Dragan Samardžić, Crna Gora"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 1,
-        "Побут інших міст": 8,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Tri zlata za Titan na Malti, Niku Grubiću finale u najjačoj kategoriji izmaklo za jedan bod",
-        "[sport] Sport koji ne poznaje granice stiže u Zadar: Na Višnjiku će se igrati inkluzivni Baskin",
-        "[тег RSS nogomet] VIDEO Nekoliko navijača Levskog završilo u bolnici. Brojniji Francuzi su ih napali na tribinama Velo",
-        "[тег RSS nogomet] Trener Osijeka o radu Matjaža Keka: “Vedran Jugović puno mi je govorio o njemu”",
-        "[тег RSS nogomet] Legenda Osijeka s Rijekom je osvojila duplu krunu: “Sviđa mi se Bessone, ali ako Fruk bude imao svoj",
-        "[тег RSS košarka] Hrvatski košarkaši večeras mogu matematički osigurati plasman na Svjetsko prvenstvo u Katar",
-        "[URL /sport/] Futsalska momčad Rijeke večeras protiv Crnice: “Moramo se nametnuti posjedom i energijom”"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 6,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-27 09:01:22",
     "execution_time": 156.5,
     "funnel": {
@@ -9922,5 +9818,107 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-06 09:01:20",
+    "execution_time": 337.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1,
+        "utakmica": 1,
+        "turniru": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Sastaju se Meloni i Le Pen: tema je stvaranje blokirajuće manjine u Vi → Геоблок (Зустріч політиків у Римі) | Сутності: Marine Le Pen, Giorgia Meloni, Rim, Vijeće EU-a",
+        "• Neki trenuci se ne planiraju: ročnici morali nazad u vojarnu, Daleka o → Побут інших міст (Концерт у Кніні) | Сутності: Knin, Daleka obala, ročnici, Advent",
+        "• Iva Rinčić o prosvjedu pod njezinim prozorom: “Keleminec zastrašuje, a → Побут інших міст (Протест під будинком у Рієці) | Сутності: Iva Rinčić, Dražen Keleminec, Rijeka, prosvjed",
+        "• Mia Dimišić pjevala na Forumu, TBF nastupili na Trgu Petra Zoranića → Вже публікувалось (Концерти в Задарі) | Сутності: Mia Dimšić, TBF, Forum, Trg Petra Zoranića",
+        "• Slovenci danas glasaju na referendumu o Janšinim reformama, on traži l → Геоблок (Референдум у Словенії) | Сутності: Janez Janša, Slovenija, referendum, Ljubljana",
+        "• Trag u beskraju Straduna: Dubrovčani su sinoć uživali u vječnim hitovi → Побут інших міст (Концерт у Дубровнику) | Сутності: Dubrovnik, Stradun, Oliver Dragojević, Zorica Kondža",
+        "• Zadranin Vito Cicero prešao u Mladost iz Bjelovara! → Спорт (Трансфер ватерполіста) | Сутності: Vito Cicero, VK Mladost Bjelovar, VK Zadar, vaterpolo",
+        "• Slave se dvije velike obljetnice: stručno vodstvo ‘Korijeni nastanka M → Побут інших міст (Екскурсія в музеї Шибеника) | Сутності: Muzej grada Šibenika, Šibenik, obljetnica"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 4,
+        "Вже публікувалось": 1,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
+        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
+        "[turniru] Više od 200 djece igralo na Belvederu na Memorijalnom turniru „Tonči Smolčić – Smola”",
+        "[тег RSS košarka] Boston i Memphis kompletirali polufinalne parove NBA kupa. Detroit i Portland ispali"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
   }
 ]
