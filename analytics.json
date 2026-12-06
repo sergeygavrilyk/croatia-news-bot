@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 11:01:22",
-    "execution_time": 247.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "oglasi": 1,
-        "URL /sport/": 2,
-        "košarkaška": 1,
-        "sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Terminal Jadranska vrata na Brajdici otvorio vrata najmlađima → Побут інших міст (Захід для дітей у Рієці) | Сутності: Jadranska vrata, Brajdica, Rijeka",
-        "• Marin Krstulović, Srđ je Grad: ‘Pred birače idem kao građanin, kad puk → Побут інших міст (Місцева політика Дубровника) | Сутності: Marin Krstulović, Srđ je Grad, Dubrovnik",
-        "• Ukinuta preporuka prokuhavanja vode na području Rijeke i riječkog prst → Побут інших міст (Скасування обмежень щодо води в Рієці) | Сутності: KD Vodovod i kanalizacija, Rijeka, питна вода",
-        "• Ni pješački više nisu sigurni! Vozač udario 71-godišnjakinju i teško j → Побут інших міст (ДТП у Дубровнику) | Сутності: Dubrovnik, Ulica Vladimira Nazora, ДТП",
-        "• Gorivo bi od utorka trebalo pojeftiniti, za dizel se spominje sedam ce → Вже публікувалось (Про зміну цін на пальне вже повідомлялося) | Сутності: ціни на пальне, дизель, євросупер, Хорватія",
-        "• U središtu Rijeke 73-godišnji vozač izazvao nesreću, žena teško ozlije → Побут інших міст (ДТП у Рієці) | Сутності: Rijeka, Cambierieva ulica, ДТП",
-        "• Tko danas gradi Dubrovnik za našu djecu? → Побут інших міст (Міська забудова Дубровника) | Сутності: Dubrovnik, Lapad, Gruž",
-        "• Piše Kim Cuculić: 80 godina Talijanske drame → Побут інших міст (Ювілей театру в Рієці) | Сутності: Talijanska drama, HNK Ivana pl. Zajca, Rijeka",
-        "• Otvorena izložba fotografija »Priče koje nas povezuju – Talijanska dra → Побут інших міст (Виставка у Рієці) | Сутності: Talijanska drama, HNK Ivana pl. Zajca, Rijeka",
-        "• Dubrovački računalni stručnjak savjetuje kako kupovati online i upozor → Побут інших міст (Поради з онлайн-покупок з Дубровника) | Сутності: Dubrovnik, Crni petak, онлайн-покупки"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 9,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[oglasi] Zbog jedne greške pri online kupnji danas možete ostati bez svega; Policija objavila ključna pravila",
-        "[URL /sport/] Studeni za povijest u Judo klubu Fortitudo!",
-        "[košarkaška] Hrvatska večeras lovi plasman na Svjetsko prvenstvo, a reprezentaciju krasi i snažan zadarski potpis",
-        "[sport] Sport koji ne poznaje granice stiže u Zadar: Na Višnjiku će se igrati inkluzivni Baskin",
-        "[URL /sport/] VIDEO Matjaž Kek najavio gostovanje na Opus Areni: “Jedna utakmica gdje je puno toga u igri…”"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 2,
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-27 12:01:18",
     "execution_time": 134.5,
     "funnel": {
@@ -9927,5 +9826,90 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-06 12:01:15",
+    "execution_time": 156.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 2,
+        "utakmica": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Prijatelji životinja gradonačelniku Frankoviću: ‘Nastrano je da pas pi → Побут інших міст (Локальна дискусія довкола перформансу в Дубровнику) | Сутності: Mate Franković, Prijatelji životinja, Dubrovnik",
+        "• Loparsko vijeće u petak o proračunu za 2027., komunalnim ulaganjima i  → Побут інших міст (Місцевий бюджет громади Лопар) | Сутності: Općina Lopar, Općinsko vijeće, proračun 2027",
+        "• VIDEO Kakav moment na kninskom adventu! Ročnici krenuli natrag u vojar → Побут інших міст (Локальний концерт на адвенті в Кніні) | Сутності: Advent u Kninu, Daleka obala, Knin",
+        "• Svestrana ekonomistica Senka Rupić: “Moje je srce na daskama koje živo → Побут інших міст (Локальна монодрама та інтерв'ю у Рієці) | Сутності: Senka Rupić, Rijeka, Zagreb",
+        "• VIDEO Duh doba swinga u Kraljevici: Marko Tolja zabavio publiku progra → Побут інших міст (Місцевий концерт у Кралєвиці) | Сутності: Marko Tolja, Kraljevica, Sinatrovo"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5
+      },
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
+        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
+        "[тег RSS nogomet] Hajduk i Istra 1961 su objavili priopćenje nakon odgoda utakmica, reagirao je povjerenik SuperSport ",
+        "[URL /sport/] David Benavidez prekidom u trećoj rundi osvojio WBC naslov u kruzer kategoriji"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
