@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26 20:01:26",
-    "execution_time": 385.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "URL /sport/": 3,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Upoznajte Tajne agente 010: Vraćaju se na mjesto radnje, ovaj put može → Побут інших міст (Культурна подія в Рієці) | Сутності: Tajne agente 010, Rijeka, klub Crkva, Devet i pol dejtova",
-        "• Mitomanija ‘Srpske diplomatije‘ i Treće Dubrovačke Republike: Njima je → Геоблок (Історично-політичні дебати про Дубровник) | Сутності: Dubrovnik, Dubrovačka Republika, Cavtat, Srpska diplomatija",
-        "• Počeo kongres SSSH, Novosel ponovno kandidat za predsjednika → Не за тематикою (Конгрес профспілок у Тухельських Топлицях) | Сутності: SSSH, Mladen Novosel, Tuheljske Toplice, Sindikat",
-        "• Evo tko će sutra biti bez vode zbog radova → Побут інших міст (Відключення води в Дубровнику) | Сутності: Dubrovnik, Vodovod, Ulica Vladimira Nazora",
-        "• Skup o prevenciji femicida: Za unaprjeđenje sustava zaštite žena → Не за тематикою (Науковий круглий стіл у Загребі) | Сутності: Zagreb, Pravni fakultet, Femicid, Paritet",
-        "• Viktor Matić: Oni koji koriste Dubrovačku Republiku kao krunski argume → Не за тематикою (Лекція про історію Дубровника) | Сутності: Viktor Matić, Matica hrvatska, Dubrovnik, Dalmacija",
-        "• Obustavljen postupak izdavanja dozvole za najvažniju fazu CGO-a Lučino → Побут інших міст (Центр утилізації відходів у Дубровнику) | Сутності: Blaž Pezo, Lučino razdolje, Hrvatske vode, Magnum Supra",
-        "• Mladi dubrovački autori oživjeli priče o letećim knjigama, zavičajnim  → Побут інших міст (Дитячий літературний захід у Дубrovнику) | Сутності: Dubrovnik, Narodna knjižnica Grad, Forum mladih, Saloča od zrcala",
-        "• Privremeno zatvoren prolaz na plaži Vila Ružić → Побут інших міст (Ремонт пляжу в Рієці) | Сутності: Rijeka, Plaža Vila Ružić, Pajol, Pomorsko dobro",
-        "• U Zagrebu održan Promilje Fest, festival tradicijskih proizvoda Promin → Побут інших міст (Регіональний фестиваль продуктів у Загребі) | Сутності: Zagreb, Promilje Fest, Drniš, Hotel Dubrovnik",
-        "• Ventex Business Day: Umjetna inteligencija mijenja pravila igre → Побут інших міст (Бізнес-конференція в Бакарі) | Сутності: Kukuljanovo, Ventex, Bakar, Danko Venturini",
-        "• Novi udarac za zadarski SDP: Ivica Ošap odlazi i proziva vodstvo Erola → Вже публікувалось (Внутрішньопартійна криза в задарському SDP) | Сутності: Ivica Ošap, SDP, Zadar, Erol Gaši",
-        "• Ranko Mladenić, Ivana Liverić i Dorotea Kundić dobili povelje Obrtničk → Побут інших міст (Захід ремісників у Вишково) | Сутності: Viškovo, Ranko Mladenić, Obrtnička komora PGŽ, Kastav",
-        "• Za novu zamjenicu pučke pravobraniteljice predložena Nikolina Patalen. → Не за тематикою (Призначення заступника омбудсмена) | Сутності: Tena Šimonović Einwalter, Nikolina Patalen, Hrvatski sabor, Ministarstvo pravosuđa"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Геоблок": 1,
-        "Не за тематикою": 4,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pretraga kolesterola i triglicerida: kada na vađenje krvi treba doći natašte",
-        "[тег RSS lifestyle] Odzračite radijatore prije zime: tijekom sezone grijanja mogli biste uštedjeti oko 100 eura",
-        "[URL /sport/] Dubrovčanin Toni Ruso s tri pogotka predvodio mini Vatrene do uvjerljive pobjede protiv Kube na SP-u",
-        "[URL /sport/] Jug AO izgubio nakon dramatične završnice i peteraca",
-        "[тег RSS nogomet] Jerko Leko doživio prvi poraz na klupi Modrih, Dinamo je izgledao kao nedorasli suparnik",
-        "[URL /sport/] Mladost i Jadran izborili finale Kupa. Žapci lako protiv Solarisa, Splićanima peterci protiv Juga"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-27 08:01:23",
     "execution_time": 248.0,
     "funnel": {
@@ -9940,5 +9826,101 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1
+  },
+  {
+    "timestamp": "2026-12-06 08:01:19",
+    "execution_time": 144.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 7,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1,
+        "тег RSS nogomet": 3,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Na svetog Nikolu otvoren je šesti prozorčić adventskog kalendara 023.h → Реклама (Промо-акція та розіграш подарунків від місцевого порталу) | Сутності: 023.hr, Zadar, Donji Zemunik",
+        "• Franković digao buru zbog umjetnice koja doji psa, ona mu uzvraća: ‘Tk → Побут інших міст (Локальний культурно-політичний конфлікт у Дубровнику) | Сутності: Mato Franković, Dubrovnik, Udruga Domino",
+        "• Ministar obrane Ivan Anušić podržao Frankovića: ‘Izgleda da ja i grado → Побут інших міст (Реакція міністра на події в Дубровнику) | Сутності: Ivan Anušić, Mato Franković, Dubrovnik",
+        "• Vrijeme je da uđemo u MUO Galeriju: mjesto gdje grad ostaje prisutan i → Побут інших міст (Відкриття філії музею в Загребі) | Сутності: MUO Galerija, Zagreb, Ilica",
+        "• Dnevnik Džemile Bukovice najbolje govori o tom užasu u prosincu 1991.: → Побут інших міст (Історичні спогади про облогу Дубровника) | Сутності: Džemila Bukovica, Dubrovnik, Stradun",
+        "• Prihvaćen zagrebački proračun “težak” 3,3 milijardi eura: amandman o k → Побут інших міст (Ухвалення міського бюджету Загреба) | Сутності: Tomislav Tomašević, Zagreb, proračun",
+        "• Danas obilježavamo dan dubrovačkih branitelja → Побут інших міст (День захисників міста Дубровник) | Сутності: Dubrovnik, branitelji, 6. prosinca",
+        "• Dubrovnik obilježava 35. obljetnicu herojske obrane grada; u rano jutr → Побут інших міст (Річниця оборони Дубровника) | Сутності: Dubrovnik, tvrđava Imperial, Srđ",
+        "• Danas sunčano i hladno: nova kiša dolazi krajem idućeg tjedna → Дубль (Загальний прогноз, є детальніший для Задара (ID 15)) | Сутності: DHMZ, Jadran, Hrvatska",
+        "• Velik odaziv Dubrovčana na projekciji dokumentarnog serijala „Zagonetk → Побут інших міст (Кінопоказ документального серіалу в Дубровнику) | Сутності: Dubrovnik, hotel Adria, Oliver Pezo",
+        "• Mato Franković pred kamerama obećao ostavku pa se predomislio: ‘Nije a → Побут інших міст (Політичні обіцянки мера Дубровника) | Сутності: Mato Franković, Dubrovnik, GUP",
+        "• Upaljena druga adventska svijeća - svijeća mira → Побут інших міст (Запалення адвентської свічки в Дубровнику) | Сутності: Marko Potrebica, Dubrovnik, Knežev dvor"
+      ],
+      "rejected_by_reason": {
+        "Реклама": 1,
+        "Побут інших міст": 10,
+        "Дубль": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[тег RSS košarka] Boston i Memphis kompletirali polufinalne parove NBA kupa. Detroit i Portland ispali",
+        "[тег RSS nogomet] Vatreni će danas saznati koje prepreke moraju preskočiti da bi izborili osmi nastup na EURO-u",
+        "[тег RSS nogomet] Marko Vešović dolazi na Rujevicu u dresu Lokomotive: “Između Rijeke i moje obitelji postoji posebna ",
+        "[URL /sport/] Hrvatske rukometašice danas pobjedom nad domaćinom EP-a mogu izboriti drugi krug natjecanja",
+        "[тег RSS nogomet] Vodeća Lokomotiva primila čak pet pogodaka od Banjola, Cres pobjedom do jesenske titule"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3-flash-preview": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3-flash-preview",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0
   }
 ]
