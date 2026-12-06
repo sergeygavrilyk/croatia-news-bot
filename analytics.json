@@ -1,99 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 12:01:18",
-    "execution_time": 134.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "oglasi": 1,
-        "nogometaši": 2,
-        "URL /sport/": 3,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Dubrovački uzgajivači ptica osvojili 28 medalja na prestižnoj međunaro → Побут інших міст (Успіхи птахівників з Дубровника) | Сутності: Dubrovnik, Udruga za zaštitu i uzgoj ptica Dubrovnik, Modena, Italija",
-        "• Zdravstvena ispravnost vode potvrđena i u Crikvenici i Vinodolu → Побут інших міст (Якість питної води у Кріквениці та Винодолі) | Сутності: Crikvenica, Vinodol, VIO Žrnovnica Crikvenica Vinodol",
-        "• Dan D za Sućuraj! Divlje svinje uništavaju maslinike i vrtove, lovci k → Побут інших міст (Полювання на кабанів на острові Хвар) | Сутності: Sućuraj, Hvar, maslinici",
-        "• Ružičasti advent Udruge Srce za nju ove subote donosi gastro ponudu kv → Побут інших міст (Локальний захід у Рієці) | Сутності: Rijeka, Ružičasti advent, Udruga Srce za nju, Trg 128. brigade HV-a",
-        "• Vozač u Dubrovniku na pješačkom prijelazu udario pješakinju, s teškim  → Побут інших міст (ДТП з пішоходом у Дубровнику) | Сутності: Dubrovnik, Ulica Vladimira Nazora, pješakinja",
-        "• U Dvorani kulture Yoga u svakodnevnom životu u Rijeci ove subote preze → Побут інших міст (Танцювальний проект у Рієці) | Сутності: Rijeka, Dvorana kulture Yoga, Izvan okvira, OŠ Vežica"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6
-      },
-      "updates_marked": 1,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[oglasi] Zbog jedne greške pri online kupnji danas možete ostati bez svega; Policija objavila ključna pravila",
-        "[nogometaši] Ovi mladi navijači ‘potegli‘ su iz doline Neretve do Poljuda; pogledajte kako su navijali, snimile s",
-        "[nogometaši] Ovi mladi navijači ‘potegli‘ su iz doline Neretve do Poljuda; pogledajte kako su navijali, snimile s",
-        "[URL /sport/] Studeni za povijest u Judo klubu Fortitudo!",
-        "[тег RSS nogomet] Carlos Tevez organizira “oproštajku”. Moguć je posljednji sudar Lionela Messija i Cristiana Ronalda",
-        "[URL /sport/] Odbojkaši Rijeke saznali suparnika u četvrtfinalu Kupa Vinka Dobrića",
-        "[URL /sport/] VIDEO Matjaž Kek najavio gostovanje na Opus Areni: “Jedna utakmica gdje je puno toga u igri…”"
-      ]
-    },
-    "backlog": {
-      "total_size": 10,
-      "sources": {
-        "Zadarski list": 4,
-        "Slobodna dalmacija": 1,
-        "023": 5
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-27 13:01:23",
     "execution_time": 150.7,
     "funnel": {
@@ -9911,5 +9817,104 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0
+  },
+  {
+    "timestamp": "2026-12-06 13:01:14",
+    "execution_time": 305.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Muškarac poginuo u padu s električnog romobila u Baškoj Vodi → Побут інших міст (ДТП у Башкій Воді) | Сутності: Baška Voda, električni romobil, policija",
+        "• Komemorativni skup na Srđu uz Dan dubrovačkih branitelja → Побут інших міст (Захід у Дубровнику) | Сутності: Srđ, Dubrovnik, Dan dubrovačkih branitelja",
+        "• Skijanje sve skuplje, a Kronplatz opet pun Hrvata: “Zagoreni pomfri je → Геоблок (Лижний сезон в Італії) | Сутності: Kronplatz, Dolomiti, Hrvatska",
+        "• Šibenski pomorci položili vijence u more u spomen poginulim i nestalim → Побут інших міст (Подія у Шибенику) | Сутності: Šibenik, blagdan sv. Nikole, pomorci",
+        "• Tesa je prva beba rođena na blagdan sv. Nikole u KBC-u Rijeka: Zajedni → Побут інших міст (Події в пологовому будинку Рієки) | Сутності: Rijeka, KBC Rijeka, Domovinski rat",
+        "• FOTOGALERIJA Pogledajte tko se sve sredio za šetnju gradom. Šibenska š → Побут інших міст (Прогулянка у Шибенику) | Сутності: Šibenik, gradska jezgra, Cropix",
+        "• Otočac je zahvalio svojim brojnim volonterima → Побут інших міст (Нагородження волонтерів у Оточаці) | Сутності: Otočac, Gacko pučko otvoreno učilište, volonteri",
+        "• ‘Zahvaljujući našim braniteljima, križ je ostao na Srđu i zaštitio gra → Побут інших міст (Крісний шлях на Srđu) | Сутності: Srđ, Dubrovnik, Policijska škola Josip Jović"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
+        "[URL /sport/] Formula 1 uvodi niz promjena. Utrke će biti kraće, a TV gledatelji moći će pratiti otkucaje srca voz"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
