@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 13:01:23",
-    "execution_time": 150.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "oglasi": 1,
-        "nogometaši": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Uspješni na festivalima, snimani kod nas: U Art-kinu sedmi Kvarner u k → Побут інших міст (Кінопоказ у Рієці) | Сутності: Art-kino, Kvarnerska filmska komisija, Primorsko-goranska županija, Kvarner u kratkom",
-        "• Županija povećava satnicu pomoćnicima u nastavi → Побут інших міст (Підвищення зарплат у Дубровнику) | Сутності: Dubrovačko-neretvanska županija, Blaž Pezo, Dubrovnik",
-        "• Riječka luka investicijom uz bok Barcelone i Hamburga: “Čemu sva ulaga → Побут інших міст (Інфраструктурний проєкт у Рієці) | Сутності: Lučka uprava Rijeka, Končar, Oleg Butković, Rijeka",
-        "• Konačno se zna kada električni busevi stižu u Šibenik, Bulat odgovorio → Побут інших міст (Міський транспорт у Шибенику) | Сутності: Šibenik, Bulat, električni autobusi",
-        "• Nađeno rješenje za čuvanje djece → Побут інших міст (Дитячий садок у Ґоспичі) | Сутності: Gospić, Darko Milinović, Dječji vrtić Pahuljica",
-        "• Zadarska pravnica: ‘Sve više žena nam se obraća zbog nasilja. A ovo su → Вже публікувалось (Коментар до дня боротьби з насильством) | Сутності: Zadar, Međunarodni dan borbe protiv nasilja nad ženama, zadarska pravnica",
-        "• Aquatika nakon prvog desetljeća: Gotovo 680.000 posjetitelja, rast pri → Побут інших міст (Результати акваріуму в Карловаці) | Сутності: Aquatika, Karlovac, Slatkovodne ribe Hrvatske",
-        "• Enu će svladati emocije, a zatim chefovi preuzimaju glavnu riječ u kuh → Не за тематикою (Телешоу MasterChef) | Сутності: MasterChef, Ena, Jakov, Stjepan",
-        "• U ponedjeljak povremeni prekidi isporuke toplinske energije na Turniću → Побут інших міст (Відключення опалення у Рієці) | Сутності: Turnić, Energo, Rijeka",
-        "• Čudesni svjetovi Sunčeva sustava Ante Radonića zaključili ovogodišnji  → Побут інших міст (Лекція в парку Учка) | Сутності: Ante Radonić, Park prirode Učka, Poklon"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Вже публікувалось": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[oglasi] Zbog jedne greške pri online kupnji danas možete ostati bez svega; Policija objavila ključna pravila",
-        "[nogometaši] Ovi mladi navijači ‘potegli‘ su iz doline Neretve do Poljuda; pogledajte kako su navijali, snimile s",
-        "[nogometaši] Ovi mladi navijači ‘potegli‘ su iz doline Neretve do Poljuda; pogledajte kako su navijali, snimile s"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 4,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-27 14:01:23",
     "execution_time": 297.5,
     "funnel": {
@@ -9916,5 +9823,92 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-06 14:01:16",
+    "execution_time": 95.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Dubrovački branitelji obilježavaju 35. obljetnicu herojske obrane Grad → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Miroslav Škoro, Stradun, Srđ",
+        "• Policija noćas u Ravnoj Gori reagirala na požar krova. Pod njim je spa → Побут інших міст (Равна Гора) | Сутності: Ravna Gora, Policija, Vatrogasci, Delnice",
+        "• Hladni val zapljusnuo je i sunčani Dubrovnik, no što je, tu je. Šetati → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Bura, Srđ, Stradun",
+        "• Blagdan sv. Nikole obilježen na creskom lungomaru → Побут інших міст (Црес) | Сутності: Cres, Saša Ilijić, Frane Sučić",
+        "• Sveti Nikola u promenadi Poluotokom, najviše se veselila djeca, a bilo → Вже публікувалось (Проведіть святого Миколая) | Сутності: Zadar, Poluotok, Trg Petra Zoranića, Sveti Nikola",
+        "• Vijencem u moru i misom Rab obilježio Dan pomoraca i brodaraca → Побут інших міст (Раб) | Сутності: Rab, Vela riva, Nenad Šimičić, Dragan Vrtodušić",
+        "• Druga adventska subota i Virski lignjolov - nadmašena sva očekivanja,  → Спорт (Риболовні змагання) | Сутності: Vir, Virski lignjolov, Zadar",
+        "• Preminuo je svećenik preč. Luka Blažević, župnik Ličkog Osika i Široke → Побут інших міст (Лицький Осиїк) | Сутності: Luka Blažević, Lički Osik, Široka Kula, Gospićko-senjska biskupija",
+        "• Oživjela lijepa tradicija: Pozdrav brodovima s Danača na blagdan sveca → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Danče, Sveti Nikola",
+        "• Tina Šolja, prva dobitnica u povijesti Plave vrpce Vjesnika: “Imala sa → Вже публікувалось (Стара морська подія) | Сутності: Tina Šolja, Kaštela, Hvar, Splitska vrata",
+        "• FOTO Pogledajte kako se feštalo na pelješkim Danima vina. Atmosfera iz → Побут інших міст (Пельєшац) | Сутності: Pelješac, Ston, Potomje, Vinarija Vukas"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 8,
+        "Вже публікувалось": 2,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Zašto grah u ekspres loncu ostaje tvrd, a umak zagori i kako to izbjeći",
+        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
+        "[URL /sport/] Formula 1 uvodi niz promjena. Utrke će biti kraće, a TV gledatelji moći će pratiti otkucaje srca voz"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1
   }
 ]
