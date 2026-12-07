@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 17:01:26",
-    "execution_time": 61.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "igrač": 1,
-        "тег RSS nogomet": 4,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Maslina želja krije urnebesne poruke! Nećete vjerovati što je jedan dj → Побут інших міст (Подія у місті Опузен, що не стосується Задара) | Сутності: Опузен, Maslina želja, Хорватське дерево 2026",
-        "• ‘Neki balunjer potegne visokim tenorom ‘Čija je ono divojka koja rano  → Світовий шум (Абстрактні роздуми про культурні особливості та співи) | Сутності: Далмація, традиційні пісні, туристи",
-        "• Policija u Tirani upotrijebila suzavac i vodene topove za vrijeme prov → Геоблок (Політичні протести в Албанії) | Сутності: Тирана, Албанія, протести",
-        "• 30-godišnjak osumnjičen za 41 provalu, šteta veća od 13.000 eura → Побут інших міст (Локальна кримінальна хроніка міста Загреб) | Сутності: Загреб, загребська поліція, серія крадіжок"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Світовий шум": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Moljci u ormaru: zaraženu odjeću zamrznite na minus 18 stupnjeva najmanje dva tjedna",
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[тег RSS nogomet] Mario Vušković se vratio i odmah odigrao cijelu utakmicu protiv Bayerna. Završilo je bez golova",
-        "[тег RSS sport] Ljutić deveta nakon prve vožnje veleslaloma, Shiffrin vodeća",
-        "[тег RSS nogomet] Lokomotiva pobijedila Slaven Belupo i prekinula negativan niz",
-        "[тег RSS nogomet] Oslabljeni Grobničan primio četiri pogotka u Križevcima i doživio četvrti uzastopni poraz",
-        "[тег RSS nogomet] Rayo Vallecano nakon 14 godina pobijedio Betis u Sevilli"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-28 20:01:15",
     "execution_time": 163.8,
     "funnel": {
@@ -9891,5 +9799,129 @@
     "gemini_unavailable": true,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-07 20:01:16",
+    "execution_time": 291.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 5,
+        "тег RSS sport": 3,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 21,
+      "rejection_reasons_list": [
+        "• Naznaka promjena u odlascima iz Hrvatske: svjedočimo li privremenom za → Не за тематикою (Конференція про міграцію у Загребі) | Сутності: Zagreb, Josip Lasić, konferencija Migracije i identitet",
+        "• Fukuyama se nije složio s Plenkovićem oko pozadine prosvjeda u Srbiji: → Не за тематикою (Дискусія про євробюджет та Сербію) | Сутності: Andrej Plenković, Francis Fukuyama, Zagreb, Economist Croatia Summit",
+        "• Dan pomorstva obilježen u Rijeci i Opatiji, predstavljen novi GIS port → Побут інших міст (День моряка в Рієці та Опатії) | Сутності: Rijeka, Opatija, Dan pomorstva, GIS portal",
+        "• Sprema li zima novi desant na Hrvatsku? Šolić otkriva hoće li uskoro b → Побут інших міст (Прогноз погоди у регіоні Спліта) | Сутності: Split, Šolić, prognoza",
+        "• Bolji uvjeti za uzgoj laboratorijskih miševa: Medicinski fakultet u Ri → Побут інших міст (Енергореновація будівлі в Рієці) | Сутності: Rijeka, Medicinski fakultet u Rijeci, LAMRI, NPOO",
+        "• Benzin od utorka skuplji za tri centa, cijena dizela ostaje ista, a po → Вже публікувалось (Рішення про нові ціни на пальне) | Сутності: Vlada RH, benzin, eurosuper, dizel",
+        "• Božo Svetac zatvara butigu ribomaterijala, udice će zamijeniti cipele: → Побут інших міст (Закриття крамниці в Дубровнику) | Сутності: Božo Svetac, Dubrovnik, Stradun",
+        "• Općina Jelenje ima 54 stipendista, povećani su im iznosi stipendija → Побут інших міст (Стипендії у громаді Єленє) | Сутності: Jelenje, Dražice, stipendije",
+        "• Crnogorski zastupnici predložili rezoluciju o razgraničenju s Hrvatsko → Не за тематикою (Ініціатива депутатів Чорногорії) | Сутності: Crna Gora, Hrvatska, rezolucija o razgraničenju",
+        "• Rapskim umirovljenicima besplatno parkiranje na „Brdu” do kraja travnj → Побут інших міст (Пільгове паркування для пенсіонерів Раба) | Сутності: Rab, Palit, Dundovo",
+        "• Erlić nije prihvatio nijedan od 15 SDP-ovih amandmana na proračun: svi → Вже публікувалось (Дебати щодо бюджету Задара) | Сутності: Šime Erlić, Zadar, SDP, proračun",
+        "• Dubrovački kulturnjaci uz Frankovića: ‘Sve performativne umjetnosti su → Побут інших міст (Фінансування культури в Дубровнику) | Сутності: Mato Franković, Dubrovnik, Domino",
+        "• Vrtićarci Pahuljice i djelatnici Dundova zajedno ukrašavaju božićno dr → Побут інших міст (Прикрашання ялинки на острові Раб) | Сутності: Rab, Dječji vrtić Pahuljica, Trg svetog Kristofora",
+        "• Vijećnica Dunatov gradonačelniku predložila slogan “Zadar 200%”, Erlić → Вже публікувалось (Суперечка про комунальні тарифи в Задарі) | Сутності: Zadar, Šime Erlić, Dunatov",
+        "• Od Stona do Orebića velika fešta u slavu plavca malog → Побут інших міст (Винне свято на Пелєшаці) | Сутності: Pelješac, Ston, Orebić, plavac mali",
+        "• Rapski bendovi i 4 Tenora predvode adventski glazbeni vikend na Rabu → Побут інших міст (Концертна програма на острові Раб) | Сутності: Rab, 4 Tenora, Tike Myson, Purple Orange",
+        "• Nastavlja se zabava na Adventu na Vojnoviću. Evo ovotjednog programa → Побут інших міст (Адвентська програма в Дубровнику) | Сутності: Vojnović, Dubrovnik, Giuliano & Diktatori",
+        "• Kako brže ugrijati motor vozila zimi? Pomoći će ako nakratko isključit → Світовий шум (Поради щодо прогреву двигуна) | Сутності: motor vozila, savjeti, zima",
+        "• Vijećnica tvrdi da je vršiteljica dužnosti ravnateljice novog gradskog → Вже публікувалось (Політичні суперечки на сесії в Задарі) | Сутності: Zadar, Šime Erlić, Sanja Barić, Vukoša",
+        "• Čudan natječaj za važno mjesto u Centru za starije Ragusa; zašto se mi → Побут інших міст (Конкурс на посаду в Дубровнику) | Сутності: Dubrovnik, Centar za starije osobe Ragusa, Marko Radić",
+        "• Krčke odgojiteljice preuzele pozornicu i odglumile djeci ”Ogledalce” → Побут інших міст (Вистава для дітей на острові Крк) | Сутності: Krk, Dječji vrtić Katarina Frankopan, Ogledalce"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Побут інших міст": 13,
+        "Вже публікувалось": 4,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 0,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Prhki linzeri za blagdane: od hladnog maslaca do pečenja na 180 °C",
+        "[тег RSS lifestyle] Zelene ili zrele banane: kako zrelost mijenja škrob, šećer i glikemijski indeks",
+        "[тег RSS lifestyle] Topla salata od graha, kelja i krumpira gotova je za 25 minuta i može biti cijeli ručak ili večera",
+        "[тег RSS sport] Plivači Zadra s 81 medaljom bili najuspješniji klub na regionalnom prvenstvu na Poljudu",
+        "[тег RSS lifestyle] Kristalizirani med siguran je za jelo, a u toploj vodi za 45 minuta opet postaje tekuć",
+        "[тег RSS lifestyle] Kako za manje od pet minuta sušilom za kosu očistiti prašinu iz radijatora",
+        "[тег RSS sport] Matjaž Kek: “Ovo je katastrofa, sami sebi uzimamo bodove”",
+        "[тег RSS nogomet] Talijanski mediji: Allegri je uskoro bivši u Napoliju, Tudor ozbiljna opcija",
+        "[тег RSS sport] FOTO Rujevicu su počeli parati zvižduci. Pred sjevernom tribinom je grmjelo: “Hoćemo pobjede!”"
+      ]
+    },
+    "backlog": {
+      "total_size": 53,
+      "sources": {
+        "Zadarski list": 36,
+        "Slobodna dalmacija": 16,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3
   }
 ]
