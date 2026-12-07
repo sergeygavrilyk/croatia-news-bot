@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 08:01:16",
-    "execution_time": 230.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 5,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaš": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Povijesni politički zaokret. Krajnja desnica mogla bi ući u španjolsku → Геоблок (Вибори в Іспанії) | Сутності: Španjolska, PSOE, Vox, Pedro Sánchez",
-        "• Drama na letu Croatia Airlinesa, avion za Dubrovnik se vratio za Zagre → Дубль (Подія з літаком у новині №2) | Сутності: Croatia Airlines, Zagreb, Dubrovnik, OU664",
-        "• Ospice bi se mogle vratiti, a u jednoj nama susjednoj zemlji prvu dozu → Світовий шум (Загальна статистика ВООЗ про кір) | Сутності: WHO, ospice, Sjeverna Amerika, Europa",
-        "• Avion za Dubrovnik u zadnji tren se vratio u Zagreb: putnici ostavljen → Дубль (Подія з літаком у новині №2) | Сутності: Croatia Airlines, Zagreb, Dubrovnik, OU664",
-        "• Pirandello progovorio riječki. Slavna drama dobila hrvatski, talijansk → Побут інших міст (Театральна прем'єра в Рієці) | Сутності: Rijeka, HNK Ivana pl. Zajca, Luigi Pirandello",
-        "• Jeste li pripremili auto za zimu? Dubrovački automehaničar otkriva na  → Світовий шум (Поради щодо підготовки авто до зими) | Сутності: Dubrovnik, automehaničar, zimska oprema",
-        "• FOTO Korzo je ponovno modna pista! Pogledajte zanimljive odjevne kombi → Побут інших міст (Вулична мода Рієки) | Сутності: Rijeka, Korzo, moda",
-        "• Dio Obale kneza Branimira danas je zatvoren za sav promet, vozači mora → Вже публікувалось (Перекриття Браннімірової вже є в історії) | Сутності: Zadar, Obala kneza Branimira, Filius d.o.o.",
-        "• Koncertom Magazina počeo Advent na Vojnoviću: Večer ispunjena glazbom, → Побут інших міст (Концерт у Дубровнику) | Сутності: Dubrovnik, Magazin, Advent na Vojnoviću",
-        "• Svjedočenje Andrije Jarka ima težinu koja nadilazi zidove varaždinske  → Побут інших міст (Судовий процес у Вараждині) | Сутності: Varaždin, Andrija Jarak, Marko Franić",
-        "• Istraživanje otkriva što se događa u zagrebačkim klubovima. Četvrtina  → Побут інших міст (Дослідження наркоспоживання в клубах Загреба) | Сутності: Zagreb, Institut Ivo Pilar, kokain",
-        "• ‘Tražimo primjenu prava Europske unije i učinkovitu pravnu zaštitu‘ → Побут інших міст (Протести робітників у Плоче) | Сутності: Ploče, Plobest, azbest",
-        "• Izložba plakata i programskih knjižica Kolarina → Побут інших міст (Виставка в Дубровнику) | Сутності: Dubrovnik, Kolarin, ART UP galerija"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Дубль": 2,
-        "Світовий шум": 2,
-        "Побут інших міст": 7,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 2,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Hrvatski košarkaši nakon 13 godina idu na Svjetsko prvenstvo, u Poljskoj su igrali i Zadrani Dominik",
-        "[košarkaš] Proslavljeni srpski košarkaš podnio ostavku na zastupničku dužnost. Objasnio zašto se povlači",
-        "[URL /sport/] Odbojkaši Rijeke dočekuju europski moćnu Mladost: “Želimo pokazati naše pravo lice”",
-        "[тег RSS košarka] VIDEO Victor Wembanyama izbacio Luku Dončića iz NBA kupa. Ivica Zubac uhvatio 16 skokova protiv LeBr",
-        "[тег RSS nogomet] Nogometaši Orijenta na gostovanju kod posljednje momčadi lige žele izbjeći treći uzastopni poraz"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-28 09:01:23",
     "execution_time": 289.6,
     "funnel": {
@@ -9856,6 +9752,101 @@
     ],
     "exhausted_models": [],
     "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-07 09:01:25",
+    "execution_time": 294.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "košarkaši": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• \"Koji Mato Franković govori istinu? Onaj koji je 2023. najavljivao uki → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, apartmani",
+        "• Fiskalizacija 2.0 i sustav e-građani – od osnova do primjene → Побут інших міст (Шибеник) | Сутності: Šibenik, Trokut, Fiskalizacija 2.0",
+        "• Nakon puštene snimke Radeta traži ton jer se “čuje da me guše”, Erlić  → Вже публікувалось (Скандал у міській раді) | Сутності: Daniel Radeta, Gradsko vijeće, Zadar, Ivica Žuvela",
+        "• Zaleđen je pločnik u Vukovarskoj, dobro se pazite! → Не за тематикою (Дрібний побут) | Сутності: Vukovarska, Zadar, pločnik, led",
+        "• Radeta tražio da se pusti snimka izbacivanja, Žuvela mu čitao poslovni → Вже публікувалось (Дубль про міську раду) | Сутності: Daniel Radeta, Gradsko vijeće, Zadar, Šime Erlić",
+        "• Metamorfoze u crkvi Sv. Nikole: Zadarski plesni ansambl u utorak izvod → Вже публікувалось (Анонс події з історії) | Сутності: Zadarski plesni ansambl, crkva Sv. Nikole, Zadar, Metamorfoze",
+        "• Šuma između Dikla i Kožina pretvorena u divlje odlagalište, građani u  → Не за тематикою (Прибирання лісу) | Сутності: Diklo, Kožino, Zadar, RED"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 3,
+        "Не за тематикою": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[košarkaši] Mladost protiv Puntamike došla do prve pobjede u sezoni, Jazine na fenomenalnom drugom mjestu",
+        "[košarkaši] Zadrani protiv Mege žele naplatiti stare dugove i produžiti seriju pobjeda"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
     "translate_budget_deferred": [],
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
