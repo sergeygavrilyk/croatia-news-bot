@@ -140,7 +140,7 @@ MODEL_MEMORY_LOOKBACK_SECONDS = 24 * 60 * 60
 # «Раз на 3 години»: остання спроба о 09:01 → відкладена о 10:01 і 11:01, пробна спроба о 12:01.
 # Мінус 10 хв — запас на «плаваючий» старт запусків (cron-job.org + черга GitHub Actions).
 MODEL_PROBE_INTERVAL_SECONDS = 3 * 60 * 60 - 10 * 60
-MODEL_FAILURE_OUTCOMES = {"unavailable", "timeout", "quota"}
+MODEL_FAILURE_OUTCOMES = {"unavailable", "deadline", "timeout", "quota"}
 # Денний бюджет моделі, що стоїть в обох каскадах (зараз gemini-3.6-flash, D-14): її free tier
 # (20 запитів/добу) — спільний для фільтра й перекладу. Lite-моделі (500 запитів/добу — AI Studio,
 # 31.10) під бюджет не потрапляють (`has_small_daily_quota()`). Рішення власника 31.10 (R-16): квоту береже
@@ -649,8 +649,7 @@ def _models_line(stats: dict) -> str:
 
 def _model_attempts_summary(stats: dict) -> str:
     """«3-flash-preview ✅ | 3.8-flash 503×2 | 3.6-flash ✅» — every model call of the run."""
-    marks = {"ok": "✅", "quota": "⛽", "unavailable": "503", "timeout": "⏱",
-             "bad_response": "⚠️", "location": "🌍", "error": "❌"}
+    marks = {"ok": "✅", **OUTCOME_MARKS}
     counts: dict[tuple[str, str], int] = {}
     for attempt in stats.get("model_attempts", []):
         key = (_short_model(attempt.get("model")), attempt.get("outcome", "error"))
@@ -682,7 +681,7 @@ def send_analytics_to_admin(stats: dict) -> None:
         + ("🧪 <b>ТЕСТОВИЙ ЗАПУСК (DRY_RUN)</b> — у канал нічого не опубліковано, "
            "файли стану не змінено\n\n" if DRY_RUN else "") +
         f"⏱ Час виконання: {stats['execution_time']} сек\n"
-        f"⚠️ Помилок: {stats['errors_count']} | Повторних спроб Gemini: {stats['gemini_retries']}\n\n"
+        f"⚠️ Помилок: {stats['errors_count']} | Невдалих викликів Gemini: {stats['gemini_retries']}\n\n"
         + ("🌍 <b>Gemini API недоступний з регіону раннера GitHub</b> (400 «location») — "
            "новини лишились у беклозі до наступного запуску\n\n" if stats.get("gemini_region_blocked") else "")
         + ("☁️ <b>Gemini недоступний</b> (усі моделі 503 / 504 / квота) — "
@@ -1014,13 +1013,17 @@ def is_quota_error(exc: Exception) -> bool:
 
 def classify_model_error(exc: Exception) -> str:
     """Type of a failed model call for the admin report:
-    location | quota | unavailable | timeout | bad_response | error."""
+    location | quota | deadline | unavailable | timeout | bad_response | error.
+    «deadline» — 504 DEADLINE_EXCEEDED: the model kept us waiting and then refused (02.12: a run took
+    100 s instead of 10 s, and the report showed it as an ordinary «503»)."""
     code = _exception_status_code(exc)
     text = str(exc).lower()
     if is_location_error(exc):
         return "location"
     if is_quota_error(exc):
         return "quota"
+    if code == 504 or "deadline_exceeded" in text or "deadline exceeded" in text:
+        return "deadline"
     if (code is not None and code >= 500) or "unavailable" in text or "high demand" in text:
         return "unavailable"
     if "timeout" in type(exc).__name__.lower() or "timed out" in text or "timeout" in text \
@@ -2355,8 +2358,8 @@ def _enter_dry_run_sandbox() -> str:
 # -> «Тижневий звіт» (only the report, no news), or locally: python news_bot.py --weekly-report.
 # It only reads analytics.json (the last 100 runs ≈ 9 days at 11 runs a day).
 WEEKLY_REPORT_DAYS = 7
-OUTCOME_MARKS = {"unavailable": "503", "quota": "⛽", "timeout": "⏱", "bad_response": "⚠️",
-                 "location": "🌍", "error": "❌"}
+OUTCOME_MARKS = {"unavailable": "503", "deadline": "⏱ 504", "quota": "⛽", "timeout": "⏱",
+                 "bad_response": "⚠️", "location": "🌍", "error": "❌"}
 
 
 def weekly_report_due(runs: list[dict], now: float | None = None) -> bool:
