@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 12:01:27",
-    "execution_time": 130.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "URL /sport/": 2,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• FOTO Parni valjak, S.A.R.S. i Peki stižu u Crikvenicu: Otvoren Advent  → Побут інших міст (Crikvenica) | Сутності: Advent u Crikvenici, Crikvenica, Parni valjak, S.A.R.S.",
-        "• Prestalo je zamućenje Šumeta i Zavrelja, ali ne i na izvorištu Palata. → Побут інших міст (Dubrovnik) | Сутності: Vodovod Dubrovnik, Šumet, Zavrelje, Palata",
-        "• 525 tisuća eura godišnje za privezani brod. Domovinski pokret traži re → Побут інших міст (Rijeka) | Сутності: Domovinski pokret, Ivica Kukavica, brod Galeb, Rijeka",
-        "• Franković: Dok je SDP u Dubrovniku bio na vlasti, građanima je bilo on → Побут інших міст (Dubrovnik) | Сутності: Mato Franković, Dubrovnik, SDP, kotarski izbori",
-        "• Uređen Trg Nikole Tesle ispred Kulturno-informativnog centra Gospić → Побут інших міст (Gospić) | Сутності: Trg Nikole Tesle, KIC Gospić, Gospić",
-        "• Putnici spavali na klupama, nisu dobili ni vodu. Iz Croatia Airlinesa  → Вже публікувалось (Croatia Airlines) | Сутності: Croatia Airlines, Zagreb, Dubrovnik, let OU664",
-        "• Croatia Airlines objasnio zašto putnicima nije osigurao hotel: ‘Polici → Вже публікувалось (Croatia Airlines) | Сутності: Croatia Airlines, Zagreb, Dubrovnik, let OU664"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[URL /sport/] Grmi podno Srđa, večeras svi u Gospino polje: Square ide po skalp Torcide!",
-        "[URL /sport/] Tysonu Furyju odobren nastup protiv Anthonyja Joshue. Ipak ne boluje od shizofrenije",
-        "[тег RSS košarka] Trener FSV-a uoči domaćeg susreta s Plamen Požegom: “Na domaćem terenu ne smijemo se nikoga bojati”",
-        "[тег RSS nogomet] Lionel Messi je i drugi put u tri nastupa ispao u prvom krugu doigravanja MLS lige"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-28 13:01:20",
     "execution_time": 24.0,
     "funnel": {
@@ -9874,5 +9783,86 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-07 13:01:26",
+    "execution_time": 87.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski Optimist sa završnog kola Dalmatinske karate lige vratio se s 22 medalje"
+      ]
+    },
+    "backlog": {
+      "total_size": 23,
+      "sources": {
+        "Slobodna dalmacija": 9,
+        "023": 4,
+        "Zadarski list": 10
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
