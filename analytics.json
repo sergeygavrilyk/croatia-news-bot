@@ -1,86 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 13:01:20",
-    "execution_time": 24.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 28,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "URL /sport/": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 2,
-      "rejection_reasons_list": [
-        "• Advent na Vojnoviću nastavlja donositi blagdansku atmosferu, druženje  → Побут інших міст (Захід у Дубровнику) | Сутності: Advent na Vojnoviću, Dubrovnik, Studentski centar",
-        "• Može li burger postati gastronomska senzacija? Šibenski chef Dino Bebi → Побут інших міст (Локальна новина Шибеника) | Сутності: Dino Bebić, Šibenik, burger"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 20,
-      "rejected_by_code_examples": [
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[URL /sport/] Grmi podno Srđa, večeras svi u Gospino polje: Square ide po skalp Torcide!",
-        "[URL /sport/] Tysonu Furyju odobren nastup protiv Anthonyja Joshue. Ipak ne boluje od shizofrenije",
-        "[тег RSS košarka] Trener FSV-a uoči domaćeg susreta s Plamen Požegom: “Na domaćem terenu ne smijemo se nikoga bojati”"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-28 14:01:15",
     "execution_time": 116.6,
     "funnel": {
@@ -9864,5 +9783,99 @@
     "gemini_unavailable": true,
     "errors_count": 0,
     "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-07 14:01:22",
+    "execution_time": 15.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 3,
+        "nogometnog": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako za manje od pet minuta sušilom za kosu očistiti prašinu iz radijatora",
+        "[тег RSS sport] Zadarski Optimist sa završnog kola Dalmatinske karate lige vratio se s 22 medalje",
+        "[URL /sport/] RIJEKA – LOKOMOTIVA 18 SATI Bijeli traže povratak pobjedama i bodove za bijeg sa šeste pozicije",
+        "[URL /sport/] Marcel Hirscher se nakon dvije godine vraća skijanju: “Ovo je pokušaj – test u stvarnim uvjetima”",
+        "[тег RSS nogomet] Konzorcij Jeffa Bezosa dobio je odobrenje regulatora za kupnju udjela u Liverpoolu",
+        "[тег RSS nogomet] Osječani se žale na suđenje nakon sedmice u Maksimiru: “Sudac je pogriješio kada je isključio Heiste",
+        "[тег RSS nogomet] Poznat je točan raspored utakmica Vatrenih u kvalifikacijama za EURO 2028.",
+        "[nogometnog] HNK Rijeka razveselio najmlađe pacijente i unio radost u njihove blagdanske dane"
+      ]
+    },
+    "backlog": {
+      "total_size": 30,
+      "sources": {
+        "Slobodna dalmacija": 12,
+        "023": 4,
+        "Zadarski list": 14
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 3
   }
 ]
