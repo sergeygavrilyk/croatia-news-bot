@@ -1,77 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 15:01:17",
-    "execution_time": 8.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 28,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Snažna bura srušila štandove pripremljene za Ružičasti advent → Побут інших міст (Локальний інцидент у Рієці) | Сутності: Рієка, Ružičasti advent, бура, Udruga Srce za nju",
-        "• Zubato sunce i bura: Na Stradunu nijedan sloj odjeće danas nije bio vi → Побут інших міст (Опис погоди у Дубровнику) | Сутності: Дубровник, Страдун, бура, погода",
-        "• Krenule su prijave timova koji će se natjecati u pripremi “ušćipaka” → Побут інших міст (Локальний захід в місті Оточаць) | Сутності: Оточаць, Zlatni ušćipak, Адвент в Оточці, кулінарне змагання"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 20,
-      "rejected_by_code_examples": [
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[URL /sport/] Grmi podno Srđa, večeras svi u Gospino polje: Square ide po skalp Torcide!",
-        "[тег RSS nogomet] Nogometaši Orijenta pali s desetoricom u 88. minuti i doživjeli treći uzastopni poraz",
-        "[URL /sport/] Tysonu Furyju odobren nastup protiv Anthonyja Joshue. Ipak ne boluje od shizofrenije"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-28 16:01:28",
     "execution_time": 96.0,
     "funnel": {
@@ -9832,6 +9760,88 @@
         "Slobodna dalmacija": 15,
         "023": 4,
         "Zadarski list": 23
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.1-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-07 16:01:31",
+    "execution_time": 5.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 1,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Topla salata od graha, kelja i krumpira gotova je za 25 minuta i može biti cijeli ručak ili večera",
+        "[тег RSS lifestyle] Kristalizirani med siguran je za jelo, a u toploj vodi za 45 minuta opet postaje tekuć",
+        "[тег RSS lifestyle] Kako za manje od pet minuta sušilom za kosu očistiti prašinu iz radijatora"
+      ]
+    },
+    "backlog": {
+      "total_size": 56,
+      "sources": {
+        "Slobodna dalmacija": 18,
+        "023": 6,
+        "Zadarski list": 32
       }
     },
     "published": {
