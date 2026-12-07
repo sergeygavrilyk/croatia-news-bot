@@ -1,93 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 10:01:17",
-    "execution_time": 252.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 1,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Raspisana međunarodna tjeralica za bivšim zapovjednikom Armije BiH. Os → Геоблок (Подія в Боснії і Герцеговині) | Сутності: Šerif Patković, Armija BiH, Sud BiH, HVO, Bosna i Hercegovina",
-        "• U ĐEVRSKAMA SE JOŠ PLEŠE TANGO Daniela je napustila Zadar i vratila se → Побут інших міст (Локальні культурні ініціативи села Ђеврске) | Сутності: Daniela, Zadar, Đevrske, Arsen Dedić, Kistanje",
-        "• Grad Dubrovnik zaustavio radove na Gorici nakon prijave građana → Побут інших міст (Зупинка будівельних робіт у Дубровнику) | Сутності: Grad Dubrovnik, Gorica sv. Vlaha, Komunalno redarstvo, Dubrovnik",
-        "• Trideset godina su crnogorske vlasti kao ‘đavo od krsta‘ bježale od te → Не за тематикою (Аналітична колонка про минуле Чорногорії) | Сутності: Dubrovnik, Crna Gora, Ratka Jovanović-Vukotić, Vijesti.me, Pobjeda"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 2,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[URL /sport/] Grmi podno Srđa, večeras svi u Gospino polje: Square ide po skalp Torcide!"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-28 11:01:18",
     "execution_time": 183.6,
     "funnel": {
@@ -9862,5 +9774,91 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-07 11:01:22",
+    "execution_time": 183.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaši": 2,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski Optimist sa završnog kola Dalmatinske karate lige vratio se s 22 medalje",
+        "[košarkaši] Mladost protiv Puntamike došla do prve pobjede u sezoni, Jazine na fenomenalnom drugom mjestu",
+        "[košarkaši] Zadrani protiv Mege žele naplatiti stare dugove i produžiti seriju pobjeda",
+        "[URL /sport/] CRO Race i Riječanin Vladimir Miholjević na audijenciji kod pape Lava XIV. u Vatikanu",
+        "[тег RSS nogomet] Španjolski mediji tvrde da su Atletico i Betis odigrali utakmicu stoljeća. Palo je čak 11 golova"
+      ]
+    },
+    "backlog": {
+      "total_size": 14,
+      "sources": {
+        "Zadarski list": 7,
+        "023": 4,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
   }
 ]
