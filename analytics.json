@@ -1,110 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 20:01:17",
-    "execution_time": 241.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "sporta": 1,
-        "nogometnog": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Provjerite jeste li na popisu! → Побут інших міст (Відключення електроенергії в селищі Радовчичі) | Сутності: Elektrojug, Radovčići, prekid opskrbe, Dubrovnik",
-        "• Loparski advent donosi radionice, koncert, sajam i žive jaslice → Побут інших міст (Локальна святкова програма в містечку Лопар) | Сутності: Lopar, Advent u Loparu, Rab, Sorinj",
-        "• Evo koliko je kazni i protupravno stečene imovinske koristi oduzeto Du → Побут інших міст (Штрафи за нелегальне здавання житла в Дубровнику) | Сутності: Dubrovnik, Državni inspektorat, nekomercijalni smještaj, kazne",
-        "• VW odao počast kultnom Golfu GTI iz 1976.-e obljetničkim modelom u lim → Геоблок (Презентація ювілейного авто Volkswagen на автосалоні в Німеччині) | Сутності: Volkswagen, Golf GTI, Essen, Sajam u Essenu",
-        "• Plenković i Medved u Škabrnji: ‘Učenici osmih razreda obilazit će novo → Вже публікувалось (Візит Пленковича до Шкабрні вже висвітлювався в історії) | Сутності: Andrej Plenković, Tomo Medved, Škabrnja, Memorijalni centar",
-        "• Za otvorenje Adventa u Rabu posebna regulacija prometa i besplatan pri → Побут інших міст (Зміна схеми руху під час святкувань на острові Раб) | Сутності: Rab, Advent u Rabu, Željko Bebek, regulacija prometa",
-        "• Grad Zagreb: Zbog klizišta na području ulica Bijenik i Podfuščak poduz → Побут інших міст (Локальний зсув ґрунту в Загребі) | Сутності: Grad Zagreb, Bijenik, Podfuščak, klizište",
-        "• Udruga Žmergo bila domaćin sastanka velikog Erasmus projekta o otporno → Побут інших міст (Зустріч учасників проєкту Erasmus в Опатії) | Сутності: Udruga Žmergo, Opatija, Erasmus+, Ready-for-Crisis",
-        "• Domaće underground pop snage Mate Ponjević i Reper iz Sobe nastupaju z → Побут інших міст (Концерт місцевих виконавців у клубі Загреба) | Сутності: Mate Ponjević, Reper iz Sobe, Vintage Industrial Bar, Zagreb",
-        "• U Nadbiskupiji susreti za rastavljene i ponovno civilno vjenčane osobe → Побут інших міст (Заходи єпархіального розраду в Рієці) | Сутності: Riječka nadbiskupija, Mate Uzinić, Rijeka, pastoralni program",
-        "• Tomašević u Klinici Sv. Ivan o sigurnosnim mjerama i nedostatku kadra → Побут інших міст (Інспекція мера Загреба в місцевій клініці) | Сутності: Tomislav Tomašević, Klinika Sveti Ivan, Zagreb, Kristian Josip Periš"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 9,
-        "Геоблок": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Parenje lica kod kuće: kozmetičarka objašnjava kako pomaže koži i tko ga treba izbjegavati",
-        "[тег RSS lifestyle] Kako luksuzni hoteli zadržavaju toplinu u sobama i što od toga možete primijeniti kod kuće",
-        "[тег RSS lifestyle] Zašto je mokraća ponekad jarko žuta i kada se zbog toga treba javiti liječniku",
-        "[sporta] Pri odabiru sadnica stabala vodilo se računa o autohtonim vrstama",
-        "[nogometnog] Sve o ‘novom Šubićevcu‘: 5625 sjedećih mjesta. Pod krovom! I hibridni travnjak s grijanjem... Cijena",
-        "[URL /sport/] FOTO Đorđe Rosić s pet pogodaka odveo Riječane do pobjede protiv Crnice. Bijeli prekinuli mini niz p",
-        "[тег RSS nogomet] Istra 1961 na krilima Nika Škafara Žužića slomila Varaždince i stigla na treću poziciju"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-28 08:01:16",
     "execution_time": 230.6,
     "funnel": {
@@ -9867,6 +9762,101 @@
     "translate_budget_deferred": [
       "gemini-3.6-flash"
     ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-07 08:01:24",
+    "execution_time": 280.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 6,
+      "rejected_by_keywords": 0,
+      "rejected_by_rule": {},
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Hrvatska se smrzava, čak i na jugu moguća je pokoja pahuljica. Znate l → Дубль (Загальний прогноз погоди, є детальніший для Задара) | Сутності: Hrvatska, jug, zimski val",
+        "• “Galeb” napokon otvara vrata. Dosad je “progutao” 17 milijuna €, održa → Побут інших міст (Рієка, музейний закладення та бюджет) | Сутності: brod Galeb, Grad Rijeka, Hrvatski registar brodova",
+        "• Prizori iz Dubrovnika za pamćenje: Bakljada na zidinama, ratne snimke  → Побут інших міст (Заходи та концерти в Дубровнику) | Сутності: Dubrovnik, Stradun, Miroslav Škoro",
+        "• Predstava koja gledatelju ne dopušta da ostane samo promatrač: Jesmo l → Побут інших міст (Локальна вистава у Рієці) | Сутності: TranziT festival, Rijeka Calling, Rijeka",
+        "• Čizmica puna slatkiša i šalovi koje je isplela baka donijeli darove še → Реклама (Промо-розіграш подарунків порталом) | Сутності: 023.hr, Sugared&Co, Zadar",
+        "• Žestok istup Marka Jelića nakon uhićenja gradonačelnika Knina: ‘Marijo → Побут інших міст (Політичний конфлікт у Кніні) | Сутності: Marko Jelić, Marijo Ćaćić, Knin",
+        "• FOTO/VIDEO Škoro prepunio Stradun,nikome nije smetala zima; pogledajte → Дубль (Дублікат новини про концерт у Дубровнику) | Сутності: Stradun, Miroslav Škoro, Dubrovnik",
+        "• Tri predstave, izložba i susret tridesetak stručnjaka. Osijek otvara K → Побут інших міст (Локальний театральний захід в Осієку) | Сутності: Osijek, Krležini dani, HNK Osijek",
+        "• Velika većina čitatelja želi da Grad Zadar organizira besplatan prijev → Не за тематикою (Опитування читачів сайту без рішення міськради) | Сутності: Grad Zadar, 023.hr, Advent",
+        "• Nagrade stižu, ali Gorski kotar čeka investicije: “Ne nedostaje nam id → Побут інших міст (Туризм та інвестиції в Горскому Котарі) | Сутності: Gorski kotar, Dani hrvatskog turizma, Green Destination",
+        "• Od gradskog trga do vatrogasnog doma: Što Delnice planiraju s 9,3 mili → Побут інших міст (Місцевий бюджет Делницев) | Сутності: Delnice, Igor Pleše, Proračun",
+        "• Upoznajte Baku Mraz iz Delnica: “Jedan dječji zagrljaj daje mi svu sna → Побут інших міст (Локальний репортаж про жительку Делницев) | Сутності: Dina Štimac, Baka Mraz, Delnice",
+        "• Doček Nove godine usred dana, jaslice u špilji i šetnja pod bakljama.  → Побут інших міст (Локальна програма адвенту у Фужине) | Сутності: Fužine, Adventsko selo, Silvija Sobol",
+        "• U zgradi Pivarne uređuje se općinski stan: Evo koliko stoje radovi i k → Побут інших міст (Ремонт комунального житла у Фужине) | Сутності: Pivarna, Fužine, Baufill",
+        "• Fužine ponovno dobivaju autobusno stajalište u središtu mjesta: Radovi → Побут інших міст (Будівництво зупинки у Fužine) | Сутності: Fužine, Zidar Tršće, autobusno stajalište"
+      ],
+      "rejected_by_reason": {
+        "Дубль": 2,
+        "Побут інших міст": 11,
+        "Реклама": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 5
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 1,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
     "errors_count": 0,
