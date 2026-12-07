@@ -1,93 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 16:01:28",
-    "execution_time": 96.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 4,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• HDZ izmijenio Statut, uvodi nove stegovne mjere i mijenja pravila povr → Не за тематикою (Зміни внутрішнього статуту партії HDZ) | Сутності: HDZ, Krunoslav Katičić, Opći sabor HDZ-a, Statut",
-        "• Večeras se pali prva adventska svijeća → Побут інших міст (Початок адвенту в Дубровнику) | Сутності: Stradun, Advent, Dubrovnik, grupa Silente",
-        "• Jandroković pozvao desnicu da ne omogući ‘lijevim radikalima’ odlučiva → Не за тематикою (Політична заява щодо опозиції та виборів) | Сутності: Gordan Jandroković, HDZ, Sabor, Hrvatska"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[URL /sport/] Grmi podno Srđa, večeras svi u Gospino polje: Square ide po skalp Torcide!",
-        "[тег RSS nogomet] Oslabljeni Grobničan primio četiri pogotka u Križevcima i doživio četvrti uzastopni poraz",
-        "[тег RSS nogomet] Rayo Vallecano nakon 14 godina pobijedio Betis u Sevilli",
-        "[тег RSS nogomet] Dva gola i dvije asistencije Brekala u uvjerljivoj pobjedi Herthe",
-        "[URL /sport/] Italija i Španjolska igrat će u finalu Davis Cupa. Talijani su dobili prošlogodišnji dvoboj istih su",
-        "[тег RSS sport] OSIJEK – RIJEKA 18 SATI Bijeli gostuju kod Osijeka u derbiju susjeda na ljestvici",
-        "[тег RSS nogomet] Nogometaši Orijenta pali s desetoricom u 88. minuti i doživjeli treći uzastopni poraz"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-28 17:01:26",
     "execution_time": 61.5,
     "funnel": {
@@ -9883,6 +9795,95 @@
     "demoted_models": [
       "filter: gemini-3-flash-preview",
       "filter: gemini-3.6-flash",
+      "filter: gemini-3.1-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4
+  },
+  {
+    "timestamp": "2026-12-07 17:01:23",
+    "execution_time": 5.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "тег RSS sport": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 0,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Zelene ili zrele banane: kako zrelost mijenja škrob, šećer i glikemijski indeks",
+        "[тег RSS lifestyle] Topla salata od graha, kelja i krumpira gotova je za 25 minuta i može biti cijeli ručak ili večera",
+        "[тег RSS sport] Plivači Zadra s 81 medaljom bili najuspješniji klub na regionalnom prvenstvu na Poljudu",
+        "[тег RSS lifestyle] Kristalizirani med siguran je za jelo, a u toploj vodi za 45 minuta opet postaje tekuć",
+        "[тег RSS lifestyle] Kako za manje od pet minuta sušilom za kosu očistiti prašinu iz radijatora",
+        "[тег RSS nogomet] VIDEO Žestoki sukob navijača u Španjolskoj. Letjele šake i baklje, neki teško ozlijeđeni",
+        "[тег RSS sport] Hrvatske rukometašice protiv Nizozemki idu po pobjedu i drugi krug: “Ne moramo se ničega bojati”"
+      ]
+    },
+    "backlog": {
+      "total_size": 67,
+      "sources": {
+        "Slobodna dalmacija": 20,
+        "023": 8,
+        "Zadarski list": 39
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
       "filter: gemini-3.1-flash-lite"
     ],
     "translate_budget_deferred": [],
