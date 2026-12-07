@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 09:01:23",
-    "execution_time": 289.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "тег RSS sport": 1,
-        "košarkaš": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Ruski diplomat tvrdi da je svijet sve bliže nuklearnom ratu i optužuje → Геоблок (Заяви російського дипломата у Відні) | Сутності: Dmitrij Poljanski, NATO, Beč, OESS",
-        "• Leteći odred rasplesao Zadar: Večer ispunjena hitovima i odličnom atmo → Вже публікувалось (Звіт про концерт уже є в історії) | Сутності: Leteći odred, Zadar, Advent",
-        "• Mladi riječki kipar Juraj Makarun osvojio prvu nagradu za spomenik Mil → Побут інших міст (Конкурс скульптури у Вараждині) | Сутності: Juraj Makarun, Varaždin, Miljenko Stančić",
-        "• Ivan Viđen održao predavanje o gradskom župniku dum Niku Gjivanoviću,  → Побут інших міст (Локальна лекція в Дубровнику) | Сутності: Ivan Viđen, Dubrovnik, Niko Gjivanović",
-        "• VIDEO Može li Hrvatska postati globalni tehnološki čimbenik? Kod Macan → Не за тематикою (Обговорення в телепередачі) | Сутності: Infobip, Damir Prusac, Marin Trošelj, Špica s Macanom",
-        "• Policija traži nepoznatog vozača koji je autom usmrtio pješaka u Samob → Побут інших міст (ДТП у Самоборі) | Сутності: Samobor, Zagrebačka policija, Ulica Ludvić",
-        "• Musk ima plan za milijun satelita oko Zemlje. Znanstvenici upozoravaju → Геоблок (Космічний проект у США) | Сутності: Elon Musk, SpaceX, FCC, Starmind",
-        "• Američka vojska intervenirala zbog šest dronova iznad britanske baze.  → Геоблок (Інцидент з дронами у Британії) | Сутності: RAF Lakenheath, Financial Times, Iran, SAD"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 3,
-        "Вже публікувалось": 1,
-        "Побут інших міст": 3,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[тег RSS sport] Hrvatski košarkaši nakon 13 godina idu na Svjetsko prvenstvo, u Poljskoj su igrali i Zadrani Dominik",
-        "[košarkaš] Proslavljeni srpski košarkaš podnio ostavku na zastupničku dužnost. Objasnio zašto se povlači"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-28 10:01:17",
     "execution_time": 252.0,
     "funnel": {
@@ -9811,6 +9716,111 @@
       "sources": {
         "Zadarski list": 1,
         "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2
+  },
+  {
+    "timestamp": "2026-12-07 10:01:29",
+    "execution_time": 156.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "košarkaši": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Kod Gospića zabilježena brzina na autocesti od 230 km/h → Побут інших міст (Поліцейські зведення та порушення в Ліці) | Сутності: Gospić, Senj, autocesta A1, policija",
+        "• Kićenje gruške i lapadske rive usporile kiše i kvarovi, a na Stradunu  → Побут інших міст (Прикрашання та прибирання в Дубровнику) | Сутності: Dubrovnik, Stradun, Lapadska riva, Franković",
+        "• Upaljena je druga svijeća na božićnom vijencu u Gospiću → Вже публікувалось (Паління другої свічки в Госпичі) | Сутності: Gospić, Katedrala, HKUD Široka Kula, adventski vijenac",
+        "• Zagrebačka zračna luka zatvorena zbog prijetnje bombom u zrakoplovu iz → Геоблок (Загроза бомбою в аеропорту Загреба) | Сутності: Zagreb, Zračna luka Franjo Tuđman, Turkish Airlines, Istanbul",
+        "• Tri psa u Šibeniku napala muškarca i njegovog psa. Pas uginuo, on je t → Побут інших міст (Напад собак на людину в Шибенику) | Сутності: Šibenik, policija, bolnica, psi",
+        "• Srbin s 1,27 promila sletio u dvorište na Rabu, putnik lakše ozlijeđen → Побут інших міст (ДТП на острові Раб) | Сутності: Rab, policija, prometna nesreća",
+        "• Knjižnica i čitaonica u TUP-a vrijedna 2,7 milijuna eura bit će dio no → Побут інших міст (Нова бібліотека в Дубровнику) | Сутності: Dubrovnik, Gruž, TUP, knjižnica",
+        "• Krešimirovom ulicom u Rijeci vozio 115 kilometara na sat. Tamo je ogra → Побут інших міст (Порушення швидкості в Рієці) | Сутності: Rijeka, Krešimirova ulica, policija, Primorsko-goranska županija",
+        "• Voditelj projekta CGO Biljane Donje i dugogodišnji direktor tvrtke Eko → Не за тематикою (Інтерв'ю про центр управління відходами) | Сутності: Zadar, Eko d.o.o., Dino Perović, CGO Biljane Donje",
+        "• Pijani vozač u Senju napuhao 2,91 promila → Дубль (Дублює інформацію з новини ID 0) | Сутності: Senj, policija, alkohol",
+        "• Ako vam je preša, u Gruž su već stigle božićne jelke → Побут інших міст (Продаж ялинок у Дубровнику) | Сутності: Dubrovnik, Gruž, božićne jelke",
+        "• Zatvoren zagrebački aerodrom; zaprimljena dojava o bombi! → Дубль (Дублює новину ID 4) | Сутності: Zagreb, Zračna luka, Turkish Airlines",
+        "• Upaljena je druga svijeća na božićnom vijencu → Дубль (Дублює новину ID 3) | Сутності: Gospić, katedrala, adventska svijeća",
+        "• Klub Sušačana poziva na Večer čakavske besede i predstavljanje novog d → Побут інших міст (Подія клубу в Рієці) | Сутності: Rijeka, Klub Sušačana, Sušačka revija"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 8,
+        "Вже публікувалось": 1,
+        "Геоблок": 1,
+        "Не за тематикою": 1,
+        "Дубль": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[košarkaši] Mladost protiv Puntamike došla do prve pobjede u sezoni, Jazine na fenomenalnom drugom mjestu",
+        "[košarkaši] Zadrani protiv Mege žele naplatiti stare dugove i produžiti seriju pobjeda",
+        "[тег RSS nogomet] Španjolski mediji tvrde da su Atletico i Betis odigrali utakmicu stoljeća. Palo je čak 11 golova"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
       }
     },
     "models_used": {
