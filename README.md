@@ -14,13 +14,14 @@ cron-job.org ──(HTTP POST, щогодини вдень)──▶ GitHub Acti
                                                 ├─ python news_bot.py
                                                 │    1. scrape_feeds()    → нові статті в news_backlog.json
                                                 │       (вік ≤ 12 год, стоп-слова, спорт/реклама, повний текст зі сторінки)
-   RSS: 023.hr · Slobodna Dalmacija ·           │    2. process_backlog() → до 25 кандидатів → Gemini-редактор (JSON)
-        Zadarski list ─────────────────────────▶│       → до 3 новин → переклад українською → перевірка → Telegram
+   RSS: 023.hr · Slobodna Dalmacija ·           │    2. process_backlog() → до 25 кандидатів (40)* → Gemini-редактор (JSON)
+        Zadarski list ─────────────────────────▶│       → до 3 новин (12)* → переклад частинами по 3 → перевірка → Telegram
    Google Gemini (AI Studio) ◀──────────────────│    3. finally: analytics.json, звіт адміну в Telegram
    Telegram Bot API ◀───────────────────────────│
                                                 └─ git commit + push файлів стану
                                                    (posted_news.txt, posted_titles.txt, news_backlog.json, analytics.json, rejected_news.json)
 ```
+\* У дужках — під час надолуження: після запусків із «☁️ Gemini недоступний» партія +3 за кожен такий запуск поспіль, до 12 (R-27).
 
 Детально — у [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 

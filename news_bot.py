@@ -86,6 +86,17 @@ BATCH_SIZE = 3
 PRE_TRANSLATION_DELAY_SECONDS = 15
 POST_PUBLICATION_DELAY_SECONDS = 45
 MAX_CANDIDATES_PER_FILTER = 25
+# Надолуження (T-34, R-27, як молдовський R-17): за кожен попередній запуск поспіль із «☁️ Gemini
+# недоступний» (R-22) партія більша на BATCH_SIZE, але не більше MAX_BATCH_SIZE; фільтр тоді бачить
+# CATCH_UP_CANDIDATES_PER_FILTER кандидатів замість MAX_CANDIDATES_PER_FILTER.
+MAX_BATCH_SIZE = 12
+CATCH_UP_CANDIDATES_PER_FILTER = 40
+# Переклад частинами: один запит до Gemini на TRANSLATE_CHUNK_SIZE новин (як у молдовському боті).
+TRANSLATE_CHUNK_SIZE = 3
+# Після стількох секунд від старту запуску нові частини перекладу й нові пости не беремо —
+# решта лишається в беклозі (workflow: timeout-minutes 20).
+RUN_TIME_BUDGET_SECONDS = 13 * 60
+RUN_STARTED: float | None = None  # час старту запуску; задає main()
 MAX_TRANSLATION_FAILURES = 5
 # L5 (CODE_REVIEW): фільтру достатньо заголовка й початку опису; переклад отримує повний текст
 FILTER_DESCRIPTION_CHARS = 600
@@ -525,6 +536,17 @@ def gemini_unavailable_streak(runs: list[dict]) -> int:
     return streak
 
 
+def choose_batch_size(runs: list[dict]) -> int:
+    """T-34 (R-27): BATCH_SIZE + BATCH_SIZE for every latest run in a row with «Gemini unavailable»,
+    but not more than MAX_BATCH_SIZE. Such a run publishes nothing (R-22)."""
+    return min(MAX_BATCH_SIZE, BATCH_SIZE * (1 + gemini_unavailable_streak(runs)))
+
+
+def time_budget_left() -> bool:
+    """T-34: False once the run has been going for RUN_TIME_BUDGET_SECONDS (no limit outside main())."""
+    return RUN_STARTED is None or time.time() - RUN_STARTED <= RUN_TIME_BUDGET_SECONDS
+
+
 def quota_day_start(now: float | None = None) -> float:
     """Epoch of the last midnight in QUOTA_RESET_TZ — when Gemini daily quotas reset."""
     now = time.time() if now is None else now
@@ -719,6 +741,16 @@ def send_analytics_to_admin(stats: dict) -> None:
         + (f"\n💰 Переклад: {html.escape(', '.join(_short_model(m) for m in stats['translate_budget_deferred']))} "
            f"— у кінці каскаду, денну квоту береже фільтр (бюджет перекладу {SHARED_MODEL_TRANSLATE_BUDGET} викликів)"
            if stats.get("translate_budget_deferred") else "")
+        + (f"\n⏩ Надолуження: партія до {stats['batch_size']} новин, фільтр — до "
+           f"{stats.get('filter_candidates_limit', CATCH_UP_CANDIDATES_PER_FILTER)} кандидатів "
+           f"(попередні запуски — Gemini недоступний)"
+           if stats.get("batch_size", BATCH_SIZE) > BATCH_SIZE else "")
+        + (f"\n⏸ Переклад відкладено (Gemini недоступний посеред партії): "
+           f"{stats['translation_deferred']} новин лишились у черзі"
+           if stats.get("translation_deferred") else "")
+        + (f"\n⏱ Запуск довше {RUN_TIME_BUDGET_SECONDS // 60} хв: {stats['time_budget_deferred']} новин "
+           f"лишились у черзі до наступного запуску"
+           if stats.get("time_budget_deferred") else "")
         + (f"\n🔤 Переклад відхилено, буде повторено: "
            f"{html.escape('; '.join(stats['translation_rejected']))}"
            if stats.get("translation_rejected") else "")
@@ -2050,7 +2082,8 @@ def _build_translation_prompt(batch: list[dict]) -> str:
 
 
 def send_dry_run_filter_report(candidates: list[dict], approved: list[dict],
-                               rejected_items: list[dict], stats: dict | None) -> None:
+                               rejected_items: list[dict], stats: dict | None,
+                               batch_size: int = BATCH_SIZE) -> None:
     """DRY_RUN: what the filter kept, rejected (with reasons) and did not classify — to judge
     prompt or model changes. Sent to the admin chat only in a test run."""
     if not ADMIN_CHAT_ID or not TELEGRAM_BOT_TOKEN:
@@ -2060,7 +2093,7 @@ def send_dry_run_filter_report(candidates: list[dict], approved: list[dict],
 
     model = ((stats or {}).get("models_by_task") or {}).get("filter")
     lines = [f"🧪 <b>ТЕСТ: фільтр Gemini</b> ({esc(_short_model(model))})", "",
-             f"✅ <b>Залишено {len(approved)}</b> (у пости підуть перші {BATCH_SIZE}):"]
+             f"✅ <b>Залишено {len(approved)}</b> (у пости підуть перші {batch_size}):"]
     for number, item in enumerate(approved, 1):
         mark = "🔄 " if item.get("is_update") else ""
         lines.append(f"{number}. {mark}{esc(item['title'][:110])} <i>({esc(item.get('source'))})</i>")
@@ -2120,6 +2153,20 @@ def process_backlog(stats: dict | None = None) -> None:
     if not all_sources:
         raise RuntimeError("Немає жодного джерела для обробки беклогу")
 
+    # T-34 (R-27): after runs with «Gemini unavailable» — a bigger batch and a wider filter window.
+    try:
+        batch_size = choose_batch_size(load_analytics())
+    except Exception:
+        logging.exception("Не вдалося визначити розмір партії; беремо звичайний")
+        batch_size = BATCH_SIZE
+    max_candidates = CATCH_UP_CANDIDATES_PER_FILTER if batch_size > BATCH_SIZE else MAX_CANDIDATES_PER_FILTER
+    if stats is not None:
+        stats["batch_size"] = batch_size
+        stats["filter_candidates_limit"] = max_candidates
+    if batch_size > BATCH_SIZE:
+        logging.info("⏩ Надолуження: попередні запуски — Gemini недоступний; партія до %s новин, "
+                     "фільтр — до %s кандидатів", batch_size, max_candidates)
+
     ordered_sources = all_sources.copy()
     random.shuffle(ordered_sources)
     candidate_batch = []
@@ -2130,14 +2177,14 @@ def process_backlog(stats: dict | None = None) -> None:
         if is_ukraine_priority(item) and item["url"] not in used_urls:
             candidate_batch.append(item)
             used_urls.add(item["url"])
-            if len(candidate_batch) >= MAX_CANDIDATES_PER_FILTER:
+            if len(candidate_batch) >= max_candidates:
                 break
 
     # Fill remaining slots with round-robin source selection.
-    while len(candidate_batch) < MAX_CANDIDATES_PER_FILTER:
+    while len(candidate_batch) < max_candidates:
         added_this_round = False
         for source in ordered_sources:
-            if len(candidate_batch) >= MAX_CANDIDATES_PER_FILTER:
+            if len(candidate_batch) >= max_candidates:
                 break
             next_item = next((
                 item for item in ready_backlog
@@ -2170,9 +2217,9 @@ def process_backlog(stats: dict | None = None) -> None:
         # Not critical: without the memory the article may be judged again next run.
         logging.exception("Не вдалося запам'ятати відхилені новини")
     if DRY_RUN:
-        send_dry_run_filter_report(candidate_batch, approved_articles, rejected_items, stats)
+        send_dry_run_filter_report(candidate_batch, approved_articles, rejected_items, stats, batch_size)
 
-    batch = approved_articles[:BATCH_SIZE]
+    batch = approved_articles[:batch_size]
     add_og_images(batch, stats)
     sent_urls = set()  # Must exist before any successful Telegram send.
 
@@ -2184,105 +2231,139 @@ def process_backlog(stats: dict | None = None) -> None:
         "Для перекладу вибрано %s новин; джерела: %s",
         len(batch), ", ".join(dict.fromkeys(item.get("source", "Джерело") for item in batch)),
     )
-    prompt = _build_translation_prompt(batch)
-    expected_ids = set(range(len(batch)))
-
-    try:
-        # Restore the original pacing before the translation request.
-        time.sleep(PRE_TRANSLATION_DELAY_SECONDS)
-        translations = generate_news_texts_json(
-            prompt, expected_ids, stats, id_aliases=_url_number_aliases(batch)
-        )
-    except GeminiUnavailable:
-        # D-13, R-22: the runner's region or Google's outage, not the articles — the translation
-        # failure counter is not raised.
-        _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
-        raise
-    except Exception as exc:
-        for item in batch:
-            record_translation_failure(item, str(exc))
-        _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
-        send_alert_to_admin(f"Переклад Gemini не вдався; погоджені новини залишені в беклозі: {exc}")
-        if stats is not None:
-            stats["errors_count"] += 1
-        raise RuntimeError("Translation failed; approved news preserved for retry") from exc
-
-    translations_by_id = {translation["id"]: translation for translation in translations}
     history_urls = load_history(HISTORY_FILE, is_urls=True)
     history_titles = load_history(TITLES_FILE)
+    posted_in_run = False
 
-    for idx, item in enumerate(batch):
-        translation = translations_by_id.get(idx)
-        if translation is None:
-            record_translation_failure(item, f"Відсутній переклад із ID {idx}")
-            if stats is not None:
-                stats["errors_count"] += 1
-            continue
+    # T-34: translation in chunks of TRANSLATE_CHUNK_SIZE (one Gemini request per chunk). What is not
+    # translated or posted in this run stays in the backlog without a translation failure.
+    for start in range(0, len(batch), TRANSLATE_CHUNK_SIZE):
+        chunk = batch[start:start + TRANSLATE_CHUNK_SIZE]
+        if start > 0 and not time_budget_left():
+            _defer_rest(stats, "time_budget_deferred", len(batch) - start)
+            break
+        prompt = _build_translation_prompt(chunk)
+        expected_ids = set(range(len(chunk)))
 
-        if not validate_translation_strict(translation, item):
-            reason = translation.get("rejection_reason")
-            record_translation_failure(
-                item, f"Не пройдено сувору перевірку перекладу ({reason})" if reason
-                else "Не пройдено сувору перевірку перекладу"
-            )
-            if stats is not None:
-                stats["errors_count"] += 1
-                if reason:
-                    stats.setdefault("translation_rejected", []).append(
-                        f"{reason} — {str(item.get('title', ''))[:70]}"
-                    )
-            continue
-
-        title_prefix = UPDATE_PREFIX if item.get("is_update") else ""
-        formatted_text = (
-            f"<b>{title_prefix}{translation['title']}</b>\n\n"
-            f"{translation['content']}\n\n"
-            f"{translation['hashtags']}"
-        )
-        images = item.get("image_urls", []) or ([item["image_url"]] if item.get("image_url") else [])
-        success, pub_type = send_to_telegram(
-            formatted_text, item["url"], item.get("source", "Джерело"), images
-        )
-
-        if not success:
-            record_translation_failure(item, "Telegram не підтвердив публікацію")
-            if stats is not None:
-                stats["errors_count"] += 1
-            continue
-
-        # Telegram confirmed a post. Mark it as sent before state writes so cleanup can
-        # avoid leaving it in backlog if a subsequent history write fails.
-        sent_urls.add(item["url"])
         try:
-            history_urls = save_to_history(history_urls, item["url"], HISTORY_FILE)
-            history_titles = save_to_history(history_titles, item["title"], TITLES_FILE)
-        except Exception as exc:
-            _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
-            send_alert_to_admin(
-                f"Повідомлення опубліковано, але історію не вдалося повністю зберегти. "
-                f"Щоб не дублювати пост, URL вилучено з беклогу. Помилка: {exc}"
+            # Restore the original pacing before the translation request.
+            time.sleep(PRE_TRANSLATION_DELAY_SECONDS)
+            translations = generate_news_texts_json(
+                prompt, expected_ids, stats, id_aliases=_url_number_aliases(chunk)
             )
-            raise
+        except GeminiUnavailable:
+            # D-13, R-22: the runner's region or Google's outage, not the articles — the translation
+            # failure counter is not raised.
+            _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
+            if start == 0:
+                raise
+            # T-34: part of the batch is already published — the run is not an outage; the rest waits.
+            _defer_rest(stats, "translation_deferred", len(batch) - start)
+            return
+        except Exception as exc:
+            for item in chunk:
+                record_translation_failure(item, str(exc))
+            _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
+            send_alert_to_admin(f"Переклад Gemini не вдався; погоджені новини залишені в беклозі: {exc}")
+            if stats is not None:
+                stats["errors_count"] += 1
+            raise RuntimeError("Translation failed; approved news preserved for retry") from exc
 
-        item.pop("translation_failures", None)
-        item.pop("retry_after", None)
-        item.pop("last_translation_error", None)
-        if stats is not None:
-            stats["published"]["total"] += 1
-            if is_ukraine_priority(item):
-                stats["published"]["ukraine_priority"] += 1
-            if pub_type == "image":
-                stats["published"]["with_images"] += 1
-            else:
-                stats["published"]["text_only"] += 1
-            source = item.get("source", "Джерело")
-            stats["published"]["sources"][source] = stats["published"]["sources"].get(source, 0) + 1
-        # Pause between posts (Telegram limits); nothing to wait for after the last one (L8).
-        if idx < len(batch) - 1:
-            time.sleep(DRY_RUN_POST_DELAY_SECONDS if DRY_RUN else POST_PUBLICATION_DELAY_SECONDS)
+        translations_by_id = {translation["id"]: translation for translation in translations}
+        out_of_time = False
+
+        for idx, item in enumerate(chunk):
+            translation = translations_by_id.get(idx)
+            if translation is None:
+                record_translation_failure(item, f"Відсутній переклад із ID {idx}")
+                if stats is not None:
+                    stats["errors_count"] += 1
+                continue
+
+            if not validate_translation_strict(translation, item):
+                reason = translation.get("rejection_reason")
+                record_translation_failure(
+                    item, f"Не пройдено сувору перевірку перекладу ({reason})" if reason
+                    else "Не пройдено сувору перевірку перекладу"
+                )
+                if stats is not None:
+                    stats["errors_count"] += 1
+                    if reason:
+                        stats.setdefault("translation_rejected", []).append(
+                            f"{reason} — {str(item.get('title', ''))[:70]}"
+                        )
+                continue
+
+            if posted_in_run:
+                if not time_budget_left():
+                    _defer_rest(stats, "time_budget_deferred", len(batch) - start - idx)
+                    out_of_time = True
+                    break
+                # Pause between posts (Telegram limits); nothing to wait for after the last one (L8).
+                time.sleep(DRY_RUN_POST_DELAY_SECONDS if DRY_RUN else POST_PUBLICATION_DELAY_SECONDS)
+
+            title_prefix = UPDATE_PREFIX if item.get("is_update") else ""
+            formatted_text = (
+                f"<b>{title_prefix}{translation['title']}</b>\n\n"
+                f"{translation['content']}\n\n"
+                f"{translation['hashtags']}"
+            )
+            images = item.get("image_urls", []) or ([item["image_url"]] if item.get("image_url") else [])
+            success, pub_type = send_to_telegram(
+                formatted_text, item["url"], item.get("source", "Джерело"), images
+            )
+
+            if not success:
+                record_translation_failure(item, "Telegram не підтвердив публікацію")
+                if stats is not None:
+                    stats["errors_count"] += 1
+                continue
+
+            # Telegram confirmed a post. Mark it as sent before state writes so cleanup can
+            # avoid leaving it in backlog if a subsequent history write fails.
+            sent_urls.add(item["url"])
+            posted_in_run = True
+            try:
+                history_urls = save_to_history(history_urls, item["url"], HISTORY_FILE)
+                history_titles = save_to_history(history_titles, item["title"], TITLES_FILE)
+            except Exception as exc:
+                _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
+                send_alert_to_admin(
+                    f"Повідомлення опубліковано, але історію не вдалося повністю зберегти. "
+                    f"Щоб не дублювати пост, URL вилучено з беклогу. Помилка: {exc}"
+                )
+                raise
+
+            item.pop("translation_failures", None)
+            item.pop("retry_after", None)
+            item.pop("last_translation_error", None)
+            if stats is not None:
+                stats["published"]["total"] += 1
+                if is_ukraine_priority(item):
+                    stats["published"]["ukraine_priority"] += 1
+                if pub_type == "image":
+                    stats["published"]["with_images"] += 1
+                else:
+                    stats["published"]["text_only"] += 1
+                source = item.get("source", "Джерело")
+                stats["published"]["sources"][source] = stats["published"]["sources"].get(source, 0) + 1
+
+        if out_of_time:
+            break
 
     _save_postprocessing_backlog(backlog, evaluated_urls, approved_urls, sent_urls)
 
+
+def _defer_rest(stats: dict | None, key: str, count: int) -> None:
+    """T-34: the rest of the batch stays in the backlog for the next run (no translation failure)."""
+    if key == "time_budget_deferred":
+        logging.warning("⏱ Запуск триває понад %s хв — решта партії (%s) лишається в беклозі",
+                        RUN_TIME_BUDGET_SECONDS // 60, count)
+    else:
+        logging.warning("☁️ Gemini недоступний посеред партії (503 / 504 / квота / регіон) — решта (%s) "
+                        "лишається в беклозі", count)
+    if stats is not None:
+        stats[key] = count
 
 # ---------------------------------------------------------------------------
 # Entry point
@@ -2568,7 +2649,7 @@ def send_weekly_report(on_demand: bool = False) -> bool:
 
 
 def main() -> None:
-    global client
+    global client, RUN_STARTED
     # Weekly report only (manual run): no news, no posts, no state writes.
     if "--weekly-report" in sys.argv:
         if not TELEGRAM_BOT_TOKEN or not ADMIN_CHAT_ID:
@@ -2593,6 +2674,7 @@ def main() -> None:
     logging.info("Моделі фільтра: %s", ", ".join(FILTER_MODELS))
     logging.info("Моделі перекладу: %s", ", ".join(TRANSLATE_MODELS))
     start_time = time.time()
+    RUN_STARTED = start_time
     stats = _empty_stats()
     critical_error = False
     try:
