@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 13:01:15",
-    "execution_time": 97.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "derbiju": 1,
-        "URL /sport/": 4,
-        "igrač": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• U Cresu počeo Advent, najavljen niz događaja i bogat glazbeni program → Побут інших міст (Црес) | Сутності: Cres, Turistička zajednica, Marin Gregorović, Advent",
-        "• Zbogom brdima smeća na Bikarcu! Slijedi gorući korak oko kojeg se lome → Побут інших міст (Шибеник) | Сутності: Šibenik, Bikarac, Gradska uprava",
-        "• Vokalna skupina Lira svečanim koncertom obilježila 30 godina djelovanj → Побут інших міст (Концерт у Пулі) | Сутності: Circolo, Vokalna skupina Lira, Frane Frleta",
-        "• FOTO/VIDEO Grobnik dobio jezero: obilna kiša na Kikovici stvorila priz → Побут інших міст (Гробник) | Сутності: Grobnik, Kikovica, Podhum, Soboli",
-        "• Hrvatski kukuruz završava u Italiji, a naši poljoprivrednici sve teže  → Вже публікувалось (Статистика сільського господарства) | Сутності: Državni zavod za statistiku, Italija, poljoprivreda",
-        "• Lažni liječnik prevario 84-godišnjakinju, nepoznatom je dala novac lij → Вже публікувалось (Шахрайство в Загребі) | Сутності: Zagreb, Trešnjevka, policija"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 4,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
-        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
-        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
-        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto",
-        "[тег RSS nogomet] Hrvatska U-17 igra šesnaestinu finala SP-a u Dohi: “Imamo veliko poštovanje prema Urugvaju”",
-        "[URL /sport/] Hrvatska saznala prvog suparnika u Davis Cupu iduće sezone. Taj sudar na rasporedu je u veljači",
-        "[тег RSS nogomet] Napadač Vatrenih stigao i do 24. pogotka ove sezone i prošao u četvrtfinale doigravanja",
-        "[URL /sport/] Njemački boksač obranio WBC naslov u teškoj kategoriji pred 53 tisuće gledatelja"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-29 14:01:15",
     "execution_time": 31.5,
     "funnel": {
@@ -10018,5 +9927,126 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-08 14:01:21",
+    "execution_time": 98.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "sporta": 1,
+        "sportaša": 1,
+        "URL /sport/": 2,
+        "sportu": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Zimski kupači posebna su ekipa; otkrivaju nam taktiku ulaska, u čemu j → Вже публікувалось (Подія про зимових плавців у Задарі вже висвітлювалася) | Сутності: Zadar, Dalmacija, zimski kupači",
+        "• Šest ozlijeđenih na primorsko-goranskom području tijekom prošlih blagd → Побут інших міст (Травмування від пиротехніки у Приморсько-Горанській жупанії) | Сутності: Primorsko-goranska županija, policija, Mir i dobro",
+        "• Završeno uređenje dječjeg igrališta u Luci Šipanskoj → Побут інших міст (Ремонт дитячого майданчика на острові Шіпан) | Сутності: Luka Šipanska, Šipan, Ministarstvo demografije",
+        "• Dubrovački tate pokrenuli veliki humanitarni projekt: ‘Želimo obitelji → Побут інших міст (Локальний гуманітарний проєкт у Дубровнику) | Сутності: Tata je Tata, Dubrovnik, Zagreb, Split",
+        "• Pogledajte kakva skulptura je osvanula na šibenskoj Adventuri! Posveće → Побут інших міст (Встановлення скульптури на адвенті в Шибенику) | Сутності: Šibenik, Adventura, Ivan Vitić",
+        "• Poskupljenje kerozina “otopilo” dobit zrakoplovnih tvrtki. Najžešći ud → Не за тематикою (Глобальний звіт про прибутки світових авіакомпаній) | Сутності: IATA, kerozin, zrakoplovne tvrtke",
+        "• SDP o aferi u Varaždinu: To je obrazac HDZ-ova upravljanja zdravstvom → Вже публікувалось (Політична реакція на корупційний скандал у Вараждині) | Сутності: SDP, Možemo, Varaždin, EPPO",
+        "• Podravka pristupila globalnoj inicijativi za održivu poljoprivredu → Не за тематикою (Приєднання компанії до міжнародної ініціативи) | Сутності: Podravka, SAI Platform",
+        "• Čudesni lijek za debljinu Wegovy u Hrvatskoj uskoro dostupan i u table → Реклама (Презентація фармпрепарату компанії Novo Nordisk) | Сутності: Novo Nordisk, Wegovy, Hrvatska",
+        "• Habijan: Možemo traži povjerenstvo za policajca, a ne i za afere u Zag → Вже публікувалось (Коментар міністра щодо справи про витік інформації) | Сутності: Damir Habijan, Možemo, Varaždin, Zagreb"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 3,
+        "Побут інших міст": 4,
+        "Не за тематикою": 2,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
+        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
+        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
+        "[URL /sport/] Miho Miloglav uvjerljivo slavio u klasi Optimist na 35. regati sv. Nikole u Puli",
+        "[URL /sport/] Stolnoteniski spektakl stiže u Gospino polje!",
+        "[sportu] Možemo! predlaže zakonske izmjene za hitnu zaštitu od zlostavljanja za djecu u sportu"
+      ]
+    },
+    "backlog": {
+      "total_size": 11,
+      "sources": {
+        "Zadarski list": 8,
+        "023": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
