@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 15:01:16",
-    "execution_time": 48.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "derbiju": 1,
-        "URL /sport/": 2,
-        "turnir": 1,
-        "тег RSS nogomet": 1,
-        "oglas": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Posljednja nedjelja u studenom sunčana je i - studena! Hladnoća diktir → Побут інших міст (Прогулянки та погода у Дубровнику) | Сутності: Stradun, Dubrovnik, bura, studeni",
-        "• Pomorci hodočastili brodovima u Kraljevicu u čast sv. Nikoli, pogledaj → Побут інших міст (Паломництво моряків у Кралєвиці) | Сутності: Kraljevica, Rijeka, sv. Nikola, Dalibor Čandrlić",
-        "• Rapski učenici izrađivali digitalne karte svojeg otoka → Побут інших міст (Шкільні воркшопи на острові Раб) | Сутності: Rab, Osnovna škola Ivana Rabljanina, Mate Torlak, QGIS"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 19,
-      "rejected_by_code_examples": [
-        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
-        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
-        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
-        "[turnir] Dobrinjci prvi put osvojili ”Andrinju”",
-        "[тег RSS nogomet] Opatija u sučevoj nadoknadi prokockala dva boda u Vinkovcima. Miškulinov prvijenac",
-        "[oglas] Dvojica prijatelja pokrenula Panetto: pekarnica zbog koje Riječani dolaze na Pećine"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-29 16:01:22",
     "execution_time": 123.5,
     "funnel": {
@@ -10046,5 +9955,153 @@
     "gemini_retries": 4,
     "batch_size": 9,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-08 16:01:31",
+    "execution_time": 420.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "sporta": 1,
+        "sportaša": 1,
+        "turniru": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 16,
+      "rejection_reasons_list": [
+        "• Hrvatski restauratorski zavod organizira Dan otvorenih vrata Restaurat → Побут інших міст (День відкритих дверей у Дубровнику) | Сутності: Hrvatski restauratorski zavod, Dubrovnik, ljetnikovac Stay",
+        "• Nagrada Suncokret ruralnog turizma za Premužićevu stazu → Побут інших міст (Туристична нагорода для стежки на Велебіті) | Сутності: Premužićeva staza, Sjeverni Velebit, Varaždinske Toplice",
+        "• Tragedija kod Skradina, muškarac poginuo tijekom pilanja stabla; iz po → Побут інших міст (Трагічний інцидент під час спилювання дерева) | Сутності: Skradin, Rupe, Policijska uprava šibensko-kninska",
+        "• Pobjedničkim timovima jubilarnog Realizatora po 900 eura nagrade → Побут інших міст (Студентський конкурс у Рієці) | Сутності: Realizator, Rijeka, Zaklada Sveučilišta u Rijeci",
+        "• Studenti RIT Croatia prikupili 14.500 eura za Centar za pružanje uslug → Побут інших міст (Благодійна акція студентів у Дубровнику) | Сутності: RIT Croatia, Centar Maslina, Dubrovnik",
+        "• Iz podstanarstva, Lučka uprava u Bakru uselila u vlastiti dom uz more → Побут інших міст (Відкриття будівлі портового управління в Бакарі) | Сутності: Lučka uprava Bakar, Kraljevica, Kostrena",
+        "• Medicinski fakultet obilježio 71. godišnjicu: “Rijeka je uvijek imala  → Побут інших міст (Річниця факультету в Рієці) | Сутності: Medicinski fakultet Sveučilišta u Rijeci, Rijeka, Josip Španjol",
+        "• Brončano priznanje za Međunarodni senjski ljetni karneval → Побут інших міст (Нагорода за карнавал у Сені) | Сутності: Senjski ljetni karneval, Senj, Varaždinske Toplice",
+        "• Jedro DS: Za tvornicu za preradu litija ishodit ćemo i procjenu utjeca → Побут інших міст (Будівництво заводу в Госпичі) | Сутності: Jedro DS Innovation, Gospić, Smiljansko polje",
+        "• Gdje je Zrinjski? gostuje u Bribiru → Побут інших міст (Театральна вистава у Брибірі) | Сутності: HNK Ivana pl. Zajca, Bribir, Nikola Šubić Zrinjski",
+        "• Crikvenica ima plan za savršen prosinac – od S.A.R.S.-a i Parnog valjk → Побут інших міст (Різдвяна програма в Цріквениці) | Сутності: Crikvenica, Trg Stjepana Radića, Parni valjak",
+        "• Dva Suncokreta ruralnog turizma stigla i u Novi Vinodolski → Побут інших міст (Нагороди для заходів у Нові Винодолські) | Сутності: Novi Vinodolski, Okolotorno, Varaždinske Toplice",
+        "• “The Dark Side Of The Moon” prvi je album u povijesti koji je proveo 1 → Світовий шум (Музичний рекорд альбому в США) | Сутності: Pink Floyd, The Dark Side of the Moon, Billboard 200",
+        "• TZ Rijeke poziva na Fritulijadu → Побут інших міст (Кулінарний конкурс у Рієці) | Сутності: TZG Rijeke, Fritulijada, Trsatski kaštel",
+        "• Jedan od najuzbudljivijih pijanista današnjice Alexander Gadjiev ove n → Побут інших міст (Концерт піаніста у Загребі) | Сутності: Alexander Gadjiev, Zagreb, Hrvatski državni arhiv",
+        "• Kristina Dundović nova predsjednica Gradskog vijeća Raba → Побут інших міст (Кадрові зміни у міськраді Раба) | Сутності: Kristina Dundović, Gradsko vijeće Raba, Rab"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 15,
+        "Світовий шум": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Voćna mađarica na gotovim korama: krema od soka naranče, pudinga i 300 grama voća",
+        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
+        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
+        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
+        "[turniru] Ekipa Gacke ponovno ostvarila odličan uspjeh i kući donijela ukupno 10 medalja",
+        "[тег RSS nogomet] Haaland razmišlja o odlasku iz Manchester Cityja? Navodno je već odabrao klub u kojem želi nastaviti"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Zadarski list": 8
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 1,
+      "with_images": 5,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.1-flash-lite",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 12,
+    "filter_candidates_limit": 40,
+    "translation_deferred": 6
   }
 ]
