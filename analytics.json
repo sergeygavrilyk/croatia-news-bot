@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 08:01:13",
-    "execution_time": 215.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 12,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS košarka": 2,
-        "тег RSS nogomet": 2,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Šibenčanin dobio najveće priznanje Hrvatskog vaterpolo saveza: \"Kad ve → Спорт (Шибеник, ватерполо) | Сутності: Šibenik, Hrvatski vaterpolski savez, Tomislav Cico Ninić",
-        "• Švicarci odlučuju o ograničenjima izvoza oružja i zabrani vatrometa → Геоблок (Швейцарія, референдум про зброю та феєрверки) | Сутності: Švicarska, Ženeva, referendum",
-        "• Ovo je pitanje na koje odgovor traže deseci korisnika kabina na Jadrij → Побут інших міст (Шибеник, кабіни на пляжі Ядрія) | Сутності: Šibenik, Jadrija, Obala i plaže",
-        "• Kako je krenulo, i srdela će postati luksuz na stolu! Na snazi je dugo → Не за тематикою (Загальна розповідь про ціни на рибу) | Сутності: Hrvatska, srdela, lovostaj",
-        "• Najveći dom za starije na jugu Dalmacije izazvao pomamu! Evo koliko ko → Побут інших міст (Дубровник, дім для літніх людей) | Сутності: Dubrovnik, Centar za starije osobe Ragusa, smještaj",
-        "• Portreti fotografa Hassana Abdelghanija otkrivaju glumce iza uloga: Ka → Не за тематикою (Виставка портретів акторів) | Сутності: Hassan Abdelghani, Iva Prosoli, izložba",
-        "• Zdenko Bulić o crnogorskoj odšteti bivšim logorašima Morinja: ‘Došli s → Вже публікувалось (Коментар щодо відшкодування за Моринь) | Сутності: Crna Gora, Hrvatska, Morinj, Zdenko Bulić",
-        "• Španjolska izlazi na izbore: moguć poraz i pad jednog od posljednjih l → Геоблок (Вибори в Іспанії) | Сутності: Španjolska, Madrid, Pedro Sanchez",
-        "• Dubrovački mali iznajmljivači u strahu: ‘Grad planira ukinuti gotovo 7 → Побут інших міст (Дубровник, приватне житло) | Сутності: Dubrovnik, Hana Matić, SMOi",
-        "• Danas pretežno sunčano: idućeg tjedna stabilno i sve hladnije, minusi  → Вже публікувалось (Загальний прогноз погоди дублює наявний) | Сутності: DHMZ, Hrvatska, Jadran",
-        "• Iz županijske Lige protiv raka poslali važnu poruku: \"Prevencija spaša → Побут інших міст (Шибеник, чоловіче здоров'я) | Сутності: Šibenik, Liga protiv raka, Movember",
-        "• Počeo koncert grupe Silente, upaljena je i blagdanska rasvjeta → Побут інших міст (Дубровник, відкриття Адвенту) | Сутності: Dubrovnik, Stradun, Silente",
-        "• ‘Pitanje nije dolazi li Bog, pitanje je jesmo li ga spremni prepoznati → Побут інших міст (Дубровник, запалювання першої свічки) | Сутності: Dubrovnik, Knežev dvor, Ante Burić"
-      ],
-      "rejected_by_reason": {
-        "Спорт": 1,
-        "Геоблок": 2,
-        "Побут інших міст": 6,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS košarka] Ivica Zubac ostvario “double-double” učinak u porazu Pacersa u Chicagu",
-        "[тег RSS nogomet] Opatija gostuje u Vinkovcima. Crno bijeli se nadaju produžiti niz uspjeha na gostovanjima",
-        "[тег RSS nogomet] U Maksimiru je u tijeku maksimalna mobilizacija prvo za Goricu, a onda – Rijeku i Osijek",
-        "[URL /sport/] Zabio je pet golova u pobjedi protiv Crnice: “U napadu uvijek imamo što ponuditi…”",
-        "[тег RSS košarka] Mundijal je tu! Hrvatska košarkaška reprezentacija okončala 13 godina čekanja na SP"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-29 09:01:16",
     "execution_time": 34.3,
     "funnel": {
@@ -9930,6 +9816,98 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-08 09:01:22",
+    "execution_time": 266.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "КАПС у заголовку": 1,
+        "тег RSS sport": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Dvadeset godina dubrovačkog turizma: desetljeće rasta između dvije sta → Побут інших міст (Аналіз туризму в Дубровнику) | Сутності: Dubrovnik, Andro Vlahušić, turistički promet, 2005.-2025.",
+        "• SDP poslao “dosje” o klizalištu na Forumu, gradonačelnik već ranije po → Вже публікувалось (Політична заява щодо ковзанки) | Сутності: SDP Zadar, klizalište na Forumu, Poljana Ivana Pavla II, Wonderland Factory",
+        "• U Gospiću će na Adventu nastupiti Lidija Bačić Lille i klapa Bonaca → Побут інших міст (Концерт у Ґоспичі) | Сутності: Gospić, Ličko-senjska županija, Lidija Bačić Lille, klapa Bonaca",
+        "• Jake Gyllenhaal nabacio još malo mišića za drugi dio akcijskog hita Ro → Світовий шум (Трейлер до фільму) | Сутності: Jake Gyllenhaal, Road House 2, Prime Video, Patrick Swayze",
+        "• Kako spriječiti da božićno drvce izgubi iglice prije nego što blagdani → Світовий шум (Поради щодо догляду за ялинкою) | Сутності: božićno drvce, iglice, blagdani, njega biljaka",
+        "• Zaboravite na klasične božićne kolače: ovaj talijanski desert pun je o → Світовий шум (Рецепт тосканського десерту) | Сутності: Panforte, Toskana, Siena, talijanski desert",
+        "• Kozmetika bez vode: što su waterless beauty proizvodi i jesu li doista → Світовий шум (Поради про косметичні тренди) | Сутності: waterless beauty, kozmetika bez vode, serumi, okoliš",
+        "• Jednostavna crna haljina može izgledati potpuno drugačije uz ovih pet  → Світовий шум (Поради щодо вибору одягу) | Сутності: mala crna haljina, modni dodaci, nakit, stil",
+        "• Kupujete božićnu zvijezdu? Na ove detalje obratite pozornost prije kup → Світовий шум (Поради з вибору кімнатної рослини) | Сутності: božićna zvijezda, biljke, cvjetovi, savjeti za kupnju"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1,
+        "Світовий шум": 6
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Izvana lička kućica, iznutra dom za osmero: Mali Medo u Bužimu gostima nudi saunu, grijani bazen i a",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “ASTERIX: KRALJEVSTVO NUBIJE” u Cinestaru Zada",
+        "[тег RSS sport] EUSA-ini inspektori obišli Višnjik, Forum i dvorane: Zadar sljedećeg srpnja dočekuje najbolje sveuči",
+        "[promo] Pandroba ispod peke i zadnje dvije sarme na dnu lonca osvojile darove sedmog dana, danas se traži na"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
