@@ -1,95 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 12:01:18",
-    "execution_time": 159.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "derbiju": 1,
-        "URL /sport/": 3,
-        "igrač": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Glavne nagrade brazilskom dokumentarcu “Film-Copacabana”, te poljskim  → Побут інших міст (студентський кінофестиваль у Рієці) | Сутності: STIFF, Rijeka, Film-Copacabana, Sofia Leao",
-        "• Požar u skladištu drvene građe na platou bivše koksare u Bakru je ugaš → Побут інших міст (пожежа на складі в Бакарі) | Сутності: Bakar, Koksara, požar, JVP Rijeka",
-        "• Kiparica i restauratorica Zvonimira Obad: “Ribar, težak i pastir priča → Побут інших міст (локальний мистецький проєкт у Башці) | Сутності: Zvonimira Obad, Baška, Zagreb, ALU"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 19,
-      "rejected_by_code_examples": [
-        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
-        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
-        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
-        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto",
-        "[тег RSS nogomet] Napadač Vatrenih stigao i do 24. pogotka ove sezone i prošao u četvrtfinale doigravanja",
-        "[URL /sport/] Njemački boksač obranio WBC naslov u teškoj kategoriji pred 53 tisuće gledatelja"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 1,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-29 13:01:15",
     "execution_time": 97.2,
     "funnel": {
@@ -9987,6 +9897,125 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-08 13:01:23",
+    "execution_time": 56.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "sporta": 1,
+        "sportaša": 1,
+        "URL /sport/": 2,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Opet popadali dileri u Dubrovniku; žena i muškarac dilali amfetamin i  → Побут інших міст (Кримінальна хроніка в Дубровнику) | Сутності: Dubrovnik, policija, droga, amfetamin",
+        "• Mađarska i BiH nakon odlaska Orbána obnavljaju odnose → Геоблок (Відносини Угорщини та Боснії) | Сутності: Mađarska, BiH, András Baka, Viktor Orbán",
+        "• Pala petorka: Dva odvojena istraživanja otkrila mrežu preprodaje amfet → Дубль (Дублікат новини 0) | Сутності: Dubrovnik, policija, droga",
+        "• Kultni Planinarski dom Paklenica stavio ključ u bravu, evo što je razl → Не за тематикою (Закриття гірського притулку) | Сутності: Paklenica, Velebit, planinarski dom",
+        "• Dubrovački pomorski policajci nagrađeni za sudjelovanje u međunarodnim → Побут інших міст (Нагороди поліції в Дубровнику) | Сутності: Dubrovnik, policija, FRONTEX",
+        "• Zviždačica Adrijana Cvrtila: Punih pet godina čekam djelotvornu sudsku → Побут інших міст (Судова справа в Кутині) | Сутності: Adrijana Cvrtila, Eko Moslavina, Ustavni sud",
+        "• Dubrovački pomorski policajci nagrađeni za sudjelovanje u međunarodnim → Дубль (Дублікат новини 6) | Сутності: Dubrovnik, policija, FRONTEX",
+        "• Rijeka financijski podržava izvođenje sveučilišnog programa Urbani stu → Побут інших міст (Фінансування університету в Рієці) | Сутності: Rijeka, DeltaLab, Sveučilište u Rijeci",
+        "• I zubaci se love na 100 metara dubine. Ribari povukli koću pa izvukli  → Світовий шум (Рибальська історія) | Сутності: ribari, zubatac, koća",
+        "• Što ove godine staviti pod bor? Olival donosi nekoliko odličnih opcija → Реклама (Поради щодо подарунків) | Сутності: Olival, kozmetika, pokloni",
+        "• Klub Akcije mladih podnio 23 amandmana na Proračun PGŽ-a → Побут інших міст (Бюджетні поправки в Рієці) | Сутності: Primorsko-goranska županija, Akcija mladih, proračun"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Геоблок": 1,
+        "Дубль": 2,
+        "Не за тематикою": 1,
+        "Світовий шум": 1,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
+        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
+        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
+        "[URL /sport/] Miho Miloglav uvjerljivo slavio u klasi Optimist na 35. regati sv. Nikole u Puli",
+        "[URL /sport/] Stolnoteniski spektakl stiže u Gospino polje!",
+        "[promo] Novo Nordisk u Hrvatskoj predstavio novi brend Novo kojim će dodatno približiti znanost ljudima"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Zadarski list": 5,
+        "023": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
