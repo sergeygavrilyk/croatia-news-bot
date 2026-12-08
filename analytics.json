@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28 20:01:15",
-    "execution_time": 163.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "igrač": 1,
-        "тег RSS sport": 3,
-        "тег RSS košarka": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Milijuni Jemenaca gladuju na sjeveru zemlje koji je pod kontrolom huti → Геоблок (Події в Ємені) | Сутності: Ємен, хутити, Jan Egeland, NRC",
-        "• Mladi izvođači “Glazbenog stvaralaštva Ilkiv” sutra nastupaju u Lisins → Побут інших міст (Дитячий фестиваль у Загребі) | Сутності: Ліка, Загреб, Lisinski, Hrvatski dječji festival",
-        "• Anketa među više od 4.000 vlasnika pokazala je koliko dometa baterije  → Світовий шум (Опитування про батареї електромобілів) | Сутності: Which? Car Survey, електромобілі, батареї",
-        "• VIDEO Riječki vatrogasci gase požar na Belvederu; plamen je krenuo iz  → Побут інших міст (Пожежа в Рієці) | Сутності: Рієка, Belveder, Побут, пожежа",
-        "• Odvezla auto u zadarski servis, tvrdi da su je oderali i izvarali: ‘U  → Вже публікувалось (Конфлікт із автосервісом у Задарі) | Сутності: Задар, Renault, AC RB Auto, Danijela Antunović",
-        "• Paljenjem prve svijeće na Koblerovom trgu započeo Rijeka Advent → Побут інших міст (Адвент у Рієці) | Сутності: Рієка, Rijeka Advent, Koblerov trg, Ružičasti prosinac",
-        "• Današnjim borcima za svaki ‘pedalj‘ Crne Gore, posebno onaj koji joj n → Геоблок (Колонка про Чорногорію) | Сутності: Чорногорія, Balša Brković, Vijesti.me, Загреб",
-        "• Dorian Kraševec-Miljas izložio svoj Grad od legića na Međunarodnoj izl → Побут інших міст (Виставка Lego у Загребі) | Сутності: Загреб, Family Mall, Brickshow 2026, Lego"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 4,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Moljci u ormaru: zaraženu odjeću zamrznite na minus 18 stupnjeva najmanje dva tjedna",
-        "[igrač] Netko je sinoć pogodio svih sedam brojeva i postao bogatiji za 10 milijuna eura",
-        "[тег RSS sport] Kek nakon novog gostujućeg poraza: “Stvarno nas neće, ne mogu puno zamjeriti igračima”",
-        "[тег RSS sport] Riječanima nikako ne ide u gostima ove sezone. Vrbančić kaznio riječke promašaje na Opus Areni",
-        "[тег RSS košarka] Košarkašice FSV-a kontrolirale rezultat pa pale u crnu rupu. Požežanke serijom 23:1 u posljednjoj če",
-        "[тег RSS sport] Odlična Zrinka Ljutić četvrta u veleslalomu. Postolje joj je izmaklo za 13 stotinki",
-        "[тег RSS košarka] Crikveničani boljim drugim poluvremenom došli do pete ovosezonske pobjede"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-29 08:01:13",
     "execution_time": 215.7,
     "funnel": {
@@ -9923,5 +9817,120 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3
+  },
+  {
+    "timestamp": "2026-12-08 08:01:25",
+    "execution_time": 254.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 6,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "КАПС у заголовку": 1,
+        "тег RSS sport": 2,
+        "promo": 1,
+        "horoskop": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• “Mladi plaćaju cijenu sustava koji ih zanemaruje”: Fukuyama upozorava  → Не за тематикою (Політична конференція у Загребі) | Сутності: Andrej Plenković, Francis Fukuyama, Zagreb, Economist Croatia Summit",
+        "• U Narodnoj knjižnici Grad otvorena 6. Međunarodna izložba minijatura:  → Побут інших міст (Виставка у Дубровнику) | Сутності: Dubrovačke knjižnice, Narodna knjižnica Grad, Dubrovnik",
+        "• Slučaj Zec uzdrmao vladajuću koaliciju. Doznajemo da Plenković ne podr → Не за тематикою (Політичні суперечки у коаліції) | Сутності: Andrej Plenković, Ivan Penava, Domovinski pokret, Slučaj Zec",
+        "• Pet ”Suncokreta” stiže u našu županiju, među njima zlato i prestižna N → Побут інших міст (Туристичні нагороди Дубровницько-Неретванської жупанії) | Сутності: Dubrovačko-neretvanska županija, Suncokret ruralnoga turizma, Varaždinske Toplice",
+        "• Severina otkrila tko su heroji iz pjesme koja je uzburkala javnost: ‘N → Вже публікувалось (Коментар Северини щодо нової пісні) | Сутності: Severina, RTL Direkt, Gdje ste, heroji",
+        "• Mr. Postman u petak otvara „Zimu na 33 i 45“ setom „Dubrovačka scena s → Побут інших міст (Локальний музичний захід у Дубровнику) | Сутності: Love Bar, Dubrovnik, Ivica Maslać, Dubrovnik Vinyl DJ Fest",
+        "• Avion američke Vlade sletio u Moskvu drugi put u samo tri dana. Što je → Геоблок (Політ урядового літака США до Москви) | Сутності: Moskva, SAD, Vnukovo, Boeing 757-200",
+        "• Znanstvenici prvi put iznose zapanjujuće podatke istraživanja do kojih → Побут інших міст (Рух річкового сміття біля Брача та Хвара) | Сутності: Neretva, Brač, Hvar, Omiš",
+        "• Rafael Škibola i Petra Dijan najbrži na 10 kilometara, Toni Baljak sla → Спорт (Спортивні змагання у Полічнику) | Сутності: Poličnik, Rafael Škibola, Petra Dijan, Toni Baljak",
+        "• Pariški kritičari oduševljeni riječkom predstavom: “Ovo kazalište dola → Побут інших міст (Гастролі театру з Рієки у Парижі) | Сутності: HNK Ivana pl. Zajca, Rijeka, Pariz, Bekim Sejranović",
+        "• Različita tijela, jedan ples. Rijeka pokazala kako umjetnost ruši gran → Побут інших міст (Танцювальний проект у Рієці) | Сутності: Rijeka, Magija, OŠ Vežica, Izvan okvira",
+        "• Koji je najružniji hrvatski grad na moru? Na Redditu se jedno ime stal → Не за тематикою (Обговорення користувачів у соцмережах) | Сутності: Reddit, Hrvatska obala, Jadransko more",
+        "• Riječki liječnik desetljećima je istraživao tajne Stradivarijevih viol → Побут інших міст (Виставка у Рієці) | Сутності: Rijeka, Franjo Kresnik, Stradivari, Pomorski i povijesni muzej",
+        "• Jelena Barčot i Đani Radovanović na prijemu kod Peza i Cebala → Побут інших міст (Прийом марафонців у Дубровнику) | Сутності: Blaž Pezo, Jelena Barčot, Đani Radovanović, Dubrovnik",
+        "• Crvena jakna iz “Thrillera” Michaela Jacksona prodana za nevjerojatnih → Геоблок (Аукціон у Абу-Дабі) | Сутності: Michael Jackson, Thriller, Abu Dhabi, Julien's",
+        "• Zadar ne staje! Modrićeva momčad, nošena Williamsom, srušila Megu, upi → Спорт (Баскетбольний матч БК Задар) | Сутності: KK Zadar, Mega, ABA liga, Dvorana Krešimir Ćosić",
+        "• Ovogodišnji El Niño mogao bi biti najjači u povijesti. Europi je donio → Світовий шум (Глобальні кліматичні аномалії) | Сутності: El Niño, Balkan, Turska, Australija"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Побут інших міст": 8,
+        "Вже публікувалось": 1,
+        "Геоблок": 2,
+        "Спорт": 2,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Izvana lička kućica, iznutra dom za osmero: Mali Medo u Bužimu gostima nudi saunu, grijani bazen i a",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “ASTERIX: KRALJEVSTVO NUBIJE” u Cinestaru Zada",
+        "[тег RSS sport] EUSA-ini inspektori obišli Višnjik, Forum i dvorane: Zadar sljedećeg srpnja dočekuje najbolje sveuči",
+        "[promo] Pandroba ispod peke i zadnje dvije sarme na dnu lonca osvojile darove sedmog dana, danas se traži na",
+        "[тег RSS sport] Zadar uzvratio Megi za poraz iz prvog kruga i popeo se na četvrto mjesto Skupine B",
+        "[horoskop] Ne znate što kupiti za Božić? Horoskop otkriva kakav će poklon najviše razveseliti svaki znak"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
