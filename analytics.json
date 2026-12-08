@@ -1,99 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 14:01:15",
-    "execution_time": 31.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "derbiju": 1,
-        "URL /sport/": 3,
-        "igrač": 1,
-        "тег RSS nogomet": 2,
-        "oglas": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Istraživanje Sveučilišta u Kopenhagenu: redovito pijenje kave povezano → Світовий шум (Дослідження про вплив кави на травлення) | Сутності: Sveučilište u Kopenhagenu, kava, Danska",
-        "• Znate li što su u ronjenju samba i black out? Bilo bi idealno da ih ni → Світовий шум (Пояснення симптомів при зануренні під воду) | Сутності: ronjenje, samba, black out",
-        "• Mato Franković: ‘O ukusima se ne raspravlja‘ → Побут інших міст (Заяви мера Дубровника щодо Адвенту) | Сутності: Mato Franković, Dubrovnik, Stradun",
-        "• „Duboke razlike”: Pregovori između Netanyahua i Eisenkota završili bez → Геоблок (Політичні переговори у Єрусалимі) | Сутності: Benjamin Netanyahu, Gadi Eisenkot, Jeruzalem",
-        "• Drveni stupovi i kabeli noćas padali po krovovima i okućnicama na Ploč → Побут інших міст (Повалені через буру стовпи у Дубровнику) | Сутності: Ploče, Cavtatska ulica, Lokrumska ulica",
-        "• Zbog najave bure u jačanju otkazan današnji program otvorenja Novi Adv → Побут інших міст (Скасування адвент-програми у Нові-Винодолскі) | Сутності: Novi Advent, Novi Vinodolski, bura"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 2,
-        "Побут інших міст": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
-        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
-        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
-        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto",
-        "[тег RSS nogomet] Opatija u sučevoj nadoknadi prokockala dva boda u Vinkovcima. Miškulinov prvijenac",
-        "[oglas] Dvojica prijatelja pokrenula Panetto: pekarnica zbog koje Riječani dolaze na Pećine",
-        "[тег RSS nogomet] Hrvatska U-17 igra šesnaestinu finala SP-a u Dohi: “Imamo veliko poštovanje prema Urugvaju”",
-        "[URL /sport/] Hrvatska saznala prvog suparnika u Davis Cupu iduće sezone. Taj sudar na rasporedu je u veljači"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-29 15:01:16",
     "execution_time": 48.6,
     "funnel": {
@@ -10047,6 +9953,98 @@
     "errors_count": 0,
     "gemini_retries": 5,
     "batch_size": 6,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-08 15:01:26",
+    "execution_time": 10.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "sporta": 1,
+        "sportaša": 1,
+        "тег RSS košarka": 1,
+        "turniru": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
+        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
+        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
+        "[тег RSS sport] Hrvatske vaterpolistice poražene od Francuske u Svjetskom kupu",
+        "[тег RSS košarka] U Zagrebu obilježeno 30 godina od prijema Krešimira Ćosića u Košarkašku kuću slavnih",
+        "[turniru] Četrnaestogodišnji David Barbiš u juniorskoj reprezentaciji Hrvatske"
+      ]
+    },
+    "backlog": {
+      "total_size": 21,
+      "sources": {
+        "Zadarski list": 15,
+        "023": 1,
+        "Slobodna dalmacija": 5
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 9,
     "filter_candidates_limit": 40
   }
 ]
