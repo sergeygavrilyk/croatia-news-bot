@@ -1,91 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 10:01:10",
-    "execution_time": 28.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "URL /sport/": 1,
-        "igrač": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Kapelin Josipe Lisac na humanitarnoj licitaciji → Побут інших міст (Дубровник) | Сутності: Josipa Lisac, Marija Kisić Kamić, Dubrovnik, Udruga Rina Mašera",
-        "• Lovačko društvo Lika iz Gospića slavi prvih 100 godina postojanja → Побут інших міст (Госпіч) | Сутності: Lovačko društvo Lika, Gospić, Ivan Čorak",
-        "• Donosimo i drugu stranu \"vruće\" priče: Na temelju kojeg su prava sadaš → Побут інших міст (Шибеник) | Сутності: Jadrija, Šibenik",
-        "• “Naša djeca plaćat će današnje dugove”: Ekonomist upozorava na opasnos → Не за тематикою (економічний аналіз держбюджету) | Сутності: Emil Pavić, Centar za javne politike, BDP, Francuska, Poljska",
-        "• Delnička Adventska bajka ponovo blista: Baka Mraz dočekuje djecu, kren → Побут інших міст (Дельниці) | Сутності: Delnice, Gorski kotar, Baka Mraz"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 4,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 21,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Godina koja je ispisala najljepše stranice, slijedi festa na Lapadu!",
-        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-29 11:01:16",
     "execution_time": 52.6,
     "funnel": {
@@ -9916,6 +9830,113 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-08 11:01:20",
+    "execution_time": 401.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS lifestyle": 1,
+        "КАПС у заголовку": 1,
+        "košarkaški": 1,
+        "sponzora": 1,
+        "igrač": 1,
+        "prvenstvo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Poznata pulska plesačica i mladi glumac potvrdili ljubavnu vezu → Не за тематикою (Новини шоу-бізнесу та романтичних стосунків у Пулі) | Сутності: Helena Janjušević, Lovro Juraga, Pula, Ples sa zvijezdama",
+        "• Dubrovačke Tate pokreću veliki humanitarni projekt za djecu na liječen → Побут інших міст (Місцевий благодійний проєкт у Дубровнику) | Сутності: Tata je Tata Dubrovnik, Dubrovnik, Zagreb, Split",
+        "• Eva Rac: Nastojim uživati i razvijati se kroz ljubav prema glazbi → Не за тематикою (Інтерв'ю співачки з Рієки про сольну кар'єру) | Сутності: Eva Rac, Rijeka, Grupa 777",
+        "• Torta Party ove subote na Stradunu za Udrugu „Rina Mašera“ → Побут інших міст (Локальний святковий захід у Дубровнику) | Сутності: Torta Party, Stradun, Dubrovnik, Rina Mašera",
+        "• Treći susret za rastavljene i ponovno civilne vjenčane → Побут інших міст (Локальна зустріч пасторальної програми у Рієці) | Сутності: Rijeka, Škurinje, Riječka nadbiskupija",
+        "• Lidl Hrvatska i ove godine za blagdane bez pirotehnike → Реклама (Корпоративна PR-заява мережі супермаркетів) | Сутності: Lidl Hrvatska, пиротехника, Хорватія",
+        "• Mandić o Deklaraciji: To je bio nužni preduvjet kako bismo se bavili s → Побут інших міст (Дискусії у міській раді Рієки) | Сутності: Petra Mandić, Most, Rijeka, Gradsko vijeće",
+        "• Ploče domaćin promocije romana „Tajna Rogotinskog mosta“ → Побут інших міст (Презентація книги у місті Плоче) | Сутності: Ploče, Tajna Rogotinskog mosta, Neretva",
+        "• Rapski učenici o ovisnostima uče kroz radionice, predavanja i izložbe → Побут інших міст (Шкільні освітні заходи на острові Раб) | Сутності: Rab, OŠ Ivana Rabljanina, Mjesec borbe protiv ovisnosti"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Побут інших міст": 6,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Plovanija sezonu zatvorila s pet zlata na Jastreb Openu, Stipan Atelj peti put zaredom najbolji dječ",
+        "[тег RSS lifestyle] Izvana lička kućica, iznutra dom za osmero: Mali Medo u Bužimu gostima nudi saunu, grijani bazen i a",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “ASTERIX: KRALJEVSTVO NUBIJE” u Cinestaru Zada",
+        "[košarkaški] Dva zadarska brenda nastavljaju suradnju: Maraska povećala izdvajanja za KK Zadar",
+        "[sponzora] Šibenčani su stvorili nešto posebno, na njihovo Stipanje stiže se i iz Zagreba! I sve bez sponzora, ",
+        "[igrač] Umro je najstariji igrač DOŠK-a, šjor Stanko Petranović (Školovani): ‘Otišao je dobri duh našeg Drni",
+        "[prvenstvo] Traži se nova “Arena paklena”: RTL raspisao natječaj za novu navijačku pjesmu"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Slobodna dalmacija": 4,
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
