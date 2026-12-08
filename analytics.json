@@ -1,92 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 09:01:16",
-    "execution_time": 34.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "igrač": 1,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Pag odsječen od kopna, vjetar zatvorio A1 između Svetog Roka i Posedar → Вже публікувалось (Текст про ураганну буру та закриття трас уже був учора) | Сутності: Pag, A1, Sveti Rok, Posedarje",
-        "• „Ljubav na prvi trag olovke“: Dino Dević stvara portrete koji izgledaj → Не за тематикою (Локальний художник) | Сутності: Dino Dević, Zadar",
-        "• Nikad manje amandmana na državni proračun: samo njih 5 ima sigurne izg → Не за тематикою (Аманди до державного бюджету) | Сутності: Zagreb, Most, Sabor",
-        "• Autocestom do Delnica idu samo osobna vozila: zbog vjetra u prekidu ni → Вже публікувалось (Загальна ситуація з вітром на дорогах Хорватії вже публікувалась) | Сутності: Zagreb, Delnice, HAK, A1",
-        "• Olujna bura ne popušta, a temperatura u srijedu ujutro pada ispod nule → Вже публікувалось (Погода у Задарі вже описувалася у попередніх зведеннях) | Сутності: Zadar, Velebit, bura",
-        "• Preminuo Mike Love, frontman grupe The Beach Boys → Геоблок (Смерть американського музиканта) | Сутності: Mike Love, The Beach Boys, Los Angeles, Variety",
-        "• Talijani se vraćaju na Kvarner, ali imaju ozbiljnu zamjerku na naš tur → Не за тематикою (Статистика іноземного туризму на Кварнері) | Сутності: Kvarner, Italija, Hrvatska"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Не за тематикою": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 19,
-      "rejected_by_code_examples": [
-        "[igrač] Zadar osigurao jesenski naslov, Posedarje čvrsto drži četvrto mjesto",
-        "[тег RSS košarka] Ivica Zubac ostvario “double-double” učinak u porazu Pacersa u Chicagu",
-        "[тег RSS nogomet] Opatija gostuje u Vinkovcima. Crno bijeli se nadaju produžiti niz uspjeha na gostovanjima"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-29 10:01:10",
     "execution_time": 28.8,
     "funnel": {
@@ -9877,6 +9790,101 @@
       "sources": {
         "Slobodna dalmacija": 1,
         "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-08 10:01:26",
+    "execution_time": 239.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS lifestyle": 1,
+        "КАПС у заголовку": 1,
+        "sponzora": 1,
+        "igrač": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Misteriozna Njemica pokrenula bitku za 11 hrvatskih marina, pročitajte → Вже публікувалось (Позов громадянки Німеччини щодо марин ACI) | Сутності: Kathrine Weber-Höft, ACI marine, Vlada RH, Zadar, Rijeka",
+        "• Izgrađena nova prometna poveznica s parkiralištem “Gornje igralište” u → Побут інших міст (Будівництво дороги в Матулях) | Сутності: Matulji, Gornje igralište, Ulica Dalmatinskih brigada",
+        "• Talijanska dinastija gradi hotelsko carstvo kod Dubrovnika uz pomoć Hi → Побут інших міст (Будівництво готелю біля Дубровника) | Сутності: Hilton Lopud Beach Resort, Lopud, Dubrovnik, Anker Grupa",
+        "• Djevojčice i mame mažoretkinja pomele su konkurenciju u Crikvneici → Спорт (Змагання мажореток у Crikvenici) | Сутності: Crikvenica, Perušić, Christmas Fairytail, мажоретки",
+        "• Zagreb pokreće projekt najveće podzemne garaže: U Klaićevoj će biti 86 → Побут інших міст (Будівництво гаража в Загребі) | Сутності: Zagrebački holding, Klaićeva ulica, Zagreb, EBRD",
+        "• Vozio Adamićevom s 1,84 promila, bez dozvole i u neregistriranom autu. → Побут інших міст (Водіння у сп'янінні в Рієці) | Сутності: Rijeka, Adamićeva ulica, 1.84 promila, спеціальна поліція"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 4,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Plovanija sezonu zatvorila s pet zlata na Jastreb Openu, Stipan Atelj peti put zaredom najbolji dječ",
+        "[тег RSS lifestyle] Izvana lička kućica, iznutra dom za osmero: Mali Medo u Bužimu gostima nudi saunu, grijani bazen i a",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “ASTERIX: KRALJEVSTVO NUBIJE” u Cinestaru Zada",
+        "[тег RSS sport] EUSA-ini inspektori obišli Višnjik, Forum i dvorane: Zadar sljedećeg srpnja dočekuje najbolje sveuči",
+        "[sponzora] Šibenčani su stvorili nešto posebno, na njihovo Stipanje stiže se i iz Zagreba! I sve bez sponzora, ",
+        "[igrač] Umro je najstariji igrač DOŠK-a, šjor Stanko Petranović (Školovani): ‘Otišao je dobri duh našeg Drni"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 2
       }
     },
     "models_used": {
