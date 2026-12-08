@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 17:01:16",
-    "execution_time": 40.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "derbiju": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• “Eglen od fajde” u Crikvenici okupio književnike, glazbenike, umjetnik → Побут інших міст (Цриквениця) | Сутності: Crikvenica, Denis Beganović, Eglen od fajde, Centar za kulturu dr. Ivan Kostrenčić",
-        "• Vatrogasci satima gasili požar na platou bivše koksare u Bakru → Побут інших міст (Бакар) | Сутності: Bakar, Bakarski zaljev, JVP Grada Rijeke, Belveder",
-        "• Spriječimo nastanak požara u vrijeme blagdana! Neopreznost s adventski → Світовий шум (поради з пожежної безпеки) | Сутності: Advent, božićna drvca, električne instalacije",
-        "• Zgarište garaže u Brajšinoj dan nakon požara pružalo stravičnu sliku → Побут інших міст (Рієка) | Сутності: Rijeka, Belveder, Brajšina ulica",
-        "• “Što još uopće može kulturna politika?”: Razgovor s Mirkom Petrićem u  → Побут інших міст (Рієка) | Сутності: Mirko Petrić, Filodrammatica, Rijeka, Korzo",
-        "• Audicija za grupu Let 333 izazvala velik interes: “Spreman sam preseli → Побут інших міст (Рієка) | Сутності: Let 3, Let 333, Rječina, Osijek",
-        "• Parkić „Lino“ na Školjiću zasjao u posebnom blagdanskom duhu → Побут інших міст (Рієка) | Сутності: Školjić, Osnovna škola Nikola Tesla, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Namočeni grah manje nadima i brže se kuha, ali samo ako prolijete vodu od namakanja",
-        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
-        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
-        "[тег RSS nogomet] Gostujuća pobjeda Hulla, Vušković skrivio jedanaesterac i ozlijedio se u porazu Brightona",
-        "[тег RSS nogomet] Dinamo u završnici slomio Goricu, Hoxha dvostruki strijelac",
-        "[тег RSS nogomet] Budimir igrao 87 minuta u remiju Osasune i Valencije"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-29 20:01:13",
     "execution_time": 117.2,
     "funnel": {
@@ -10131,5 +10040,127 @@
     "gemini_retries": 5,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-08 20:01:24",
+    "execution_time": 548.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 3,
+        "тег RSS sport": 1,
+        "sporta": 1,
+        "sportaša": 1,
+        "nogometnih": 1,
+        "utakmica": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Stara fotografija misteriozne ljepotice u Zadru očarala mnoge: ‘To je  → Світовий шум (Обговорення архівного фото у соцмережах) | Сутності: Zadar, Forum, Kalelarga Zadar, Facebook",
+        "• Ove nedjelje Klanjska božićna bajka → Побут інших міст (Різдвяне свято у Клани) | Сутності: Klana, Općina Klana, Djed Mraz",
+        "• Dvije prometne nesreće na području grada. Ima ozlijeđenih → Побут інших міст (ДТП у Дубровнику) | Сутності: Dubrovnik, Ilijina glavica, Ulica dr. A",
+        "• Predsjednik Studentskog zbora Sveučilišta u Dubrovniku, Mato Šundrica: → Побут інших міст (Студентське життя у Дубровнику) | Сутності: Sveučilište u Dubrovniku, Mato Šundrica, Dubrovnik",
+        "• Djeca iz Kampora sa svetim Nikolom posjetila Mali Kartec i darivala ko → Побут інших міст (Місцева подія на острові Раб) | Сутності: Kampor, Rab, Mali Kartec, sveti Nikola",
+        "• U četvrtak Trsačka večer posvećena Stjepanu Vadlji i Igoru Bezinoviću → Побут інших міст (Культурний вечір у Рієці) | Сутності: Trsat, Rijeka, Stjepan Vadlja, Igor Bezinović",
+        "• “Fortuna” u Galeriji Rab: More, nevere i otočni motivi u radovima član → Побут інших міст (Виставка на острові Раб) | Сутності: Galerija Rab, ULIKS-Rab, Rab, Nada Perčinić",
+        "• Značajno priznanje stiglo je u Lovran → Побут інших міст (Нагорода у сфері туризму Ловрана) | Сутності: Lovran, Suncokret ruralnog turizma, Varaždinske Toplice"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Побут інших міст": 7
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Brašna koliko primi: kako stare bakine recepte pretvoriti u grame i mililitre",
+        "[тег RSS lifestyle] Veterinar objasnio pri kojim temperaturama psu zimska šetnja postaje rizična i kako ga zaštititi",
+        "[тег RSS lifestyle] Voćna mađarica na gotovim korama: krema od soka naranče, pudinga i 300 grama voća",
+        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
+        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
+        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
+        "[nogometnih] Mlada slastičarka Ana Bilandžija radi čuda od medenjaka: ‘Privlači me njihov miris, a odlični su jer",
+        "[utakmica] Rapski vatrogasci i ronioci odmjerit će snage na ledu"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 6
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
