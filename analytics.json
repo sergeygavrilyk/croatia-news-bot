@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 16:01:34",
-    "execution_time": 203.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Uskok: Podignuta optužnica zbog krijumčarenja 940 kilograma droge i pr → Геоблок (Кримінал на національному рівні без зв'язку із Задаром) | Сутності: Uskok, Osijek, Hrvatska, Srbija",
-        "• U petak u DV Sabunić; Udruga ANA organizira besplatnu radionicu za dje → Не за тематикою (Локальна дитяча подія в околицях) | Сутності: Privlaka, DV Sabunić, Udruga ANA",
-        "• ‘Igra prijestolja‘ davno je snimljena u Gradu, a ova neobična fotogale → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Igra prijestolja",
-        "• Predstavljena knjiga “Pomalo – Mediteransko umijeće življenja” → Не за тематикою (Презентация книги) | Сутності: Vida Demarin, HAZU, Zagreb",
-        "• Sve više oboljelih od gripe uoči zime; Evo koliko cjepivu treba da poč → Вже публікувалось (Ситуація з грипом в країні) | Сутності: HZJZ, Hrvatska",
-        "• Od stogodišnjeg silvanca do babice i grka → Не за тематикою (Огляди вин) | Сутності: Hrvatska, Vino, Slavonija",
-        "• Vlada predlaže prihvaćanje sedam oporbenih amandmana na proračun za 20 → Вже публікувалось (Обговорення держбюджету) | Сутності: Vlada, Sabor, Hrvatska",
-        "• Počeli zahtjevni radovi u omiljenoj dubrovačkoj uvali, u akciji alpini → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Uvala Miramare",
-        "• Oporba poručila premijeru: Opasni otpad u Lici nije sitnica → Вже публікувалось (Коментарі опозиції щодо сміття в Ліці) | Сутності: Andrej Plenković, Lika, Šibenik, Mihael Zmajlović",
-        "• Božićna bajka vraća se na Učku: Tri dana adventske čarolije na 922 met → Побут інших міст (Учка) | Сутності: Učka, Poklon, Park prirode"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Не за тематикою": 3,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koliko dugo mogu stajati božićni kolači i koje od njih možete zamrznuti",
-        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C",
-        "[тег RSS nogomet] Hrvatska nakon drame penala prošla u osminu finala Svjetskog U-17 prvenstva"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-30 17:01:32",
     "execution_time": 71.9,
     "funnel": {
@@ -10156,6 +10060,98 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-09 17:01:30",
+    "execution_time": 31.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "тег RSS sport": 2,
+        "sportom": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Popularizacija talijanskog jezika i kulture: učenici OŠ Pehlin napravi → Побут інших міст (Локальна шкільна подія в Рієці) | Сутності: OŠ Pehlin, Rijeka, talijanski jezik, radionica",
+        "• Zračna luka Rijeka najbolja je ove godine u Hrvatskoj po jednome: ukup → Побут інших міст (Статистика аеропорту Рієки) | Сутності: Zračna luka Rijeka, DZS, statistika putnika, Hrvatska",
+        "• Nova analiza otkrila velike razlike. PGŽ najmanje ovisan o turizmu, a  → Не за тематикою (Аналіз економічної залежності від туризму) | Сутності: PGŽ, turizam, BDP, Zadarska županija"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 19,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Tamna čokolada bolji je izbor od mliječne, ali dijetetičarka savjetuje porciju od 20 do 30 grama",
+        "[тег RSS lifestyle] Namještaj odmaknut deset centimetara od zida pomaže spriječiti plijesan tijekom zime",
+        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
+        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
+        "[sportom] Završena obnova sportskog terena u Trstenom",
+        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
+        "[URL /sport/] Hrvatske rukometašice stigle u Poljsku: “Sad nas čeka glavni dio prvenstva”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
