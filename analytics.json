@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 08:01:18",
-    "execution_time": 260.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 9,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "nogometu": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Gotovo tisuću učenika u Kaštelu učilo glagoljicu. Grobnišćina čuva svo → Побут інших міст (Культурний захід у Гробніщині) | Сутності: Kaštel, Grobnišćina, Ivo Bogović, Čakavski sabor",
-        "• VIDEO Obožavateljica Harryja Stylesa popela se na ogradu zbog selfieja → Геоблок (Інцидент на концерті в Мельбурні) | Сутності: Harry Styles, Melbourne, Australija, koncert",
-        "• Majka i kći sedam godina brane planinu od vojnog poligona. Ovaj film o → Побут інших міст (Кінофестиваль у Загребі) | Сутності: Zagreb, Human Rights Film Festival, Hrvatska",
-        "• Gružani će biti oduševljeni ekološkom taksom. Pun im je kokot kruzersk → Побут інших міст (Екологічний збір у Дубровнику) | Сутності: Dubrovnik, Gruž, kruzeri, ekološka taksa",
-        "• Na riječkom festivalu nagrađen film koji otvara neugodno pitanje. Što  → Побут інших міст (Студентський кінофестиваль у Рієці) | Сутності: Rijeka, STIFF festival, Sofia Leão, Jakub Michnikowski",
-        "• FOTO: Svečana promocija 35 prvostupnica psihologije u Zadru: “Sačuvajt → Вже публікувалось (Випуск психологів у Задарі вже є в історії) | Сутності: Zadar, Sveučilište u Zadru, Irena Burić, psihologija",
-        "• Stariji će moći besplatno naručiti kombi do liječnika ili ljekarne, st → Побут інших міст (Бюджет та соціальні послуги громади Вішково) | Сутності: Viškovo, Sanja Udović, Općinsko vijeće",
-        "• Božićni vlak, čarobni kaštel i gotovo 30 događanja: Bakar priprema adv → Побут інших міст (Різдвяна програма у місті Бакар) | Сутності: Bakar, Božić u Bakru, Turistička zajednica",
-        "• Bura ne popušta ni u prosincu, Zadar i okolicu čekaju sunčani dani i j → Вже публікувалось (Прогноз погоди та бури в Задарі вже висвітлювався) | Сутності: Zadar, bura, Velebit, vremenska prognoza"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Геоблок": 1,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Požurite po svoj paket; “Advent uz KK Zadar” donosi četiri utakmice na Višnjiku po sniženim cijenama",
-        "[тег RSS sport] Sjajan uspjeh zadarske badmintonašice; Lea Šimurina osvojila zlato na zimskom turniru u Poličniku",
-        "[nogometu] Član Uprave Podravke bivši je dubrovački student: Moj posao sličan je nogometu - kao da ste u klubu ",
-        "[URL /sport/] Riječka rukometašica uoči EP-a: “Utakmica protiv Austrije u skupini bit će ključna”",
-        "[тег RSS košarka] VIDEO Luka Dončić u završnici ukrotio Grizzliese. Wembanyama opet briljirao"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 6,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-11-30 09:01:20",
     "execution_time": 158.8,
     "funnel": {
@@ -10159,6 +10058,99 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-09 09:01:25",
+    "execution_time": 171.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "sportaše": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Turistička zajednica Zadarske županije predstavila gastronomsku baštin → Спорт (Захід у Загребі на честь спортсмена) | Сутності: Turistička zajednica Zadarske županije, Zagreb, Krešimir Ćosić",
+        "• Švedska ima samo 3,7 posto svakodnevnih pušača: Može li njezin model b → Геоблок (Конференція в Лондоні про Швецію) | Сутності: Švedska, London, Quit Like Sweden, EU",
+        "• Dabro ponovno o Paveliću, napao Pupovca i Mesića: ‘Je li nam država po → Не за тематикою (Політичні суперечки депутатів) | Сутності: Josip Dabro, Milorad Pupovac, Stjepan Mesić, Ante Pavelić",
+        "• Branka se vratila iz Australije, a ono što danas radi malo tko bi oček → Побут інших міст (Локальна історія з Метковича) | Сутності: Branka Pratežina, Australija, Metković, Neretva",
+        "• Udruge stale uz ministra Vlajčića: “U Domovinskom ratu ubijeno je 402  → Вже публікувалось (Реакція та коментарі до заяв міністра) | Сутності: David Vlajčić, Aleksandra Zec, Zajednica udruga hrvatskih civilnih stradalnika",
+        "• Kako nositi metalik komade, a da ne izgledate kao da ste krenuli na no → Світовий шум (Поради з моди) | Сутності: metalik odjeća, blagdani, iStock",
+        "• Kako pripremiti kožu za blagdanski make up ako je već nadražena od hla → Світовий шум (Поради з догляду за шкірою) | Сутності: koža, make up, zima",
+        "• Gljive, karamelizirani luk i lisnato tijesto: jednostavno predjelo za  → Світовий шум (Кулінарний рецепт) | Сутності: gljive, lisnato tijesto, karamelizirani luk",
+        "• Je li bolje jesti cijele orašaste plodove ili maslac od orašastih plod → Світовий шум (Поради щодо харчування) | Сутності: orašasti plodovi, maslac od orašastih plodova, Real Simple"
+      ],
+      "rejected_by_reason": {
+        "Спорт": 1,
+        "Геоблок": 1,
+        "Не за тематикою": 1,
+        "Побут інших міст": 1,
+        "Вже публікувалось": 1,
+        "Світовий шум": 4
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
