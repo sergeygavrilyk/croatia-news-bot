@@ -1,116 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 11:01:20",
-    "execution_time": 236.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "тег RSS sport": 1,
-        "nogometu": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• RITEH Racing Team na regionalnom okupljanju Formula Student Alpe Adria → Побут інших міст (Рієка) | Сутності: RITEH Racing Team, Sveučilište u Rijeci, Mičevac, Formula Student",
-        "• Posljedice blokade u Bruxellesu; Prijeti nam gašenje obiteljskih farmi → Геоблок (Євросоюз) | Сутності: Bruxelles, Europsko vijeće, Andrej Plenković, poljoprivrednici",
-        "• Ova zima mogla bi biti neusporedivo hladnija od mnogih koje pamtimo → Не за тематикою (Прогноз погоди в Ліці) | Сутності: Lika, meteorolozi, zima",
-        "• Vozio drogiran i bez vozačke dozvole! Za dlaku je izbjegao zatvor, ali → Побут інших міст (Меткович) | Сутності: Metković, policija",
-        "• Zastupnici u slobodnim govorima o raznim temama od priuštivog stanovan → Вже публікувалось (Сміття в Ліці) | Сутності: Sabor, Ivana Kekin, Nikola Mažar, HDZ",
-        "• Objavljen popis najboljih doktorica i doktora, među njima su i poznata → Вже публікувалось (Найкращі лікарі) | Сутності: najdoktor.com, Dubrovačko-neretvanska županija",
-        "• Protekli vikend ličko-senjskoj policiji ponovno bio u znaku alkohola i → Побут інших міст (Ліка-Сень) | Сутності: Ličko-senjska županija, policija, Gospić, Senj",
-        "• Preraspodjela moći u Bruxellesu: U središtu cijele priče je bivša grad → Геоблок (Єврокомісія) | Сутності: Ursula von der Leyen, Dubravka Šuica, Bruxelles, Mediteran",
-        "• Umro je Željko Gustin - Žika, najveći heroj obrane Dubrovnika. Andrija → Вже публікувалось (Смерть захисника) | Сутності: Željko Gustin Žika, Dubrovnik, Srđ, Andrija Jarak",
-        "• Nije važno samo što jedete, već i ovo: neurologinja upozorava na navik → Світовий шум (Поради про харчування) | Сутності: neurologinja, mozak, crijeva",
-        "• Ovo će se pamtiti! Skupljen novac za Dina Merlina, koncert na Rivi sve → Вже публікувалось (Концерт у Спліті) | Сутності: Dino Merlin, Split, Riva"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 2,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 4,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “HAJKA” u Cinestaru Zadar",
-        "[тег RSS sport] Veliko finale lige parova TK Zara; Titule za parove Petani/Alavanja i Vidaković/Krekić",
-        "[nogometu] Član Uprave Podravke bivši je dubrovački student: Moj posao sličan je nogometu - kao da ste u klubu "
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-30 12:01:26",
     "execution_time": 122.5,
     "funnel": {
@@ -10154,6 +10043,95 @@
     "translate_budget_deferred": [],
     "gemini_region_blocked": false,
     "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-09 12:01:18",
+    "execution_time": 95.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "sportaše": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
+        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij",
+        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
+        "[тег RSS nogomet] VIDEO Layecova komisija zaključila da igrač Osijeka nije trebao biti isključen u Maksimiru",
+        "[URL /sport/] U prodaji su ulaznice za navijače Rijeke koji će bodriti Bijele na Poljudu. Cijena? Pet eura!",
+        "[URL /sport/] Ivica Tucak objavio popis reprezentativaca za Svjetski kup u Istanbulu. Pozvana su i tri riječka vat"
+      ]
+    },
+    "backlog": {
+      "total_size": 14,
+      "sources": {
+        "Slobodna dalmacija": 6,
+        "Zadarski list": 7,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
     "errors_count": 0,
     "gemini_retries": 4,
     "batch_size": 3,
