@@ -1,122 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 15:01:35",
-    "execution_time": 249.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS nogomet": 1,
-        "sportom": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• DUB-ovci u Malinskoj ugostili 300 strijelaca i osvojili pet medalja → Спорт (Стрілецький турнір у Малінській) | Сутності: Malinska, Josip Ćuk, Športski streljački klub DUB",
-        "• Sve o zelenoj energiji u posebnom prilogu koji vam darujemo ove srijed → Реклама (Промо-додаток про зелену енергію) | Сутності: Slobodna Dalmacija, Zelena energija, obnovljivi izvori",
-        "• Pritvoren 40-godišnjak: Krao gorivo i parfeme u Matuljima i Rijeci te  → Побут інших міст (Кримінал у Рієці та Матулях) | Сутності: Rijeka, Matulji, krađa goriva",
-        "• Posjetile smo ROZ100, novi matuljski lokal koji spaja vrhunsku pizzu i → Побут інших міст (Новий заклад у Матулях) | Сутності: Matulji, ROZ100, Kvarner, Paola Nikolac",
-        "• Veliki obrat: evo zašto osumnjičenima za smrt Kristiana Josipa Periša  → Вже публікувалось (Коментар або повторення справи лікарів) | Сутності: Kristian Josip Periš, Ivan Turudić, Zagreb",
-        "• Općinsko vijeće Omišlja jednoglasno izglasalo proračun za 2027. od 11, → Побут інших міст (Бюджет Омішля) | Сутності: Omišalj, Mirela Ahmetović, proračun",
-        "• Što se događa na nebu iznad Zadra? Avioni iz Srbije lete neobičnim put → Не за тематикою (Невизначені польоти над Задаром) | Сутності: Zadar, Srbija, Flightradar24, MORH"
-      ],
-      "rejected_by_reason": {
-        "Спорт": 1,
-        "Реклама": 1,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C",
-        "[тег RSS nogomet] Hrvatska nakon drame penala prošla u osminu finala Svjetskog U-17 prvenstva",
-        "[sportom] Zalandovo istraživanje otkriva sportske navike u Hrvatskoj: gotovo tri četvrtine građana redovito se"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1,
-        "023": 4
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-30 16:01:34",
     "execution_time": 203.1,
     "funnel": {
@@ -10159,5 +10042,121 @@
     "gemini_retries": 3,
     "batch_size": 12,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-09 16:01:16",
+    "execution_time": 226.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "тег RSS sport": 2,
+        "sportom": 1,
+        "URL /sport/": 1,
+        "derbiju": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Apostolski nuncij u Republici Hrvatskoj mons. Leopoldo Girelli govorio → Вже публікувалось (Підготовка до візиту Папи вже згадувалась) | Сутності: Leopoldo Girelli, Papa, Zagreb, Hrvatska",
+        "• Inženjer koji je gradio Pelješki most objasnio zašto su se pojavile pu → Вже публікувалось (Технічні деталі ремонту мосту) | Сутності: Pelješki most, Index, sanacija",
+        "• Prosinačka kupnja na riječkoj placi: Što se nalazi na štandovima i po  → Побут інших міст (Ціни на продукти в Рієці) | Сутності: Rijeka, tržnica, cijene",
+        "• Dugo ga nitko nije vidio, onda je uslijedilo šokantno otkriće: muškara → Побут інших міст (Кримінал у місті Опузен) | Сутності: Opuzen, policija, mrtvo tijelo",
+        "• Pupovac o suradnji s HDZ-om: Nemamo komunikaciju po tom pitanju → Вже публікувалось (Політичні коментарі щодо коаліції) | Сутності: Milorad Pupovac, HDZ, Sabor",
+        "• Dugo ga nitko nije vidio, onda je uslijedilo šokantno otkriće: muškara → Дубль (Дублікат новини 4) | Сутності: Opuzen, policija, mrtvo tijelo",
+        "• Turudić: Državno odvjetništvo je zaprimilo nalaz obdukcije u slučaju J → Вже публікувалось (Коментар прокурора щодо справи) | Сутності: Ivan Turudić, Jankomir, obdukcija",
+        "• Potvrđena zdravstvena ispravnost vode za piće na području Ličko-senjsk → Побут інших міст (Якість води в інших регіонах) | Сутності: Ličko-senjska županija, Pag, Rab, voda"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 4,
+        "Побут інших міст": 3,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Tamna čokolada bolji je izbor od mliječne, ali dijetetičarka savjetuje porciju od 20 do 30 grama",
+        "[тег RSS lifestyle] Namještaj odmaknut deset centimetara od zida pomaže spriječiti plijesan tijekom zime",
+        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
+        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
+        "[sportom] Završena obnova sportskog terena u Trstenom",
+        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
+        "[derbiju] Rukometaši Zameta u subotnjem derbiju protiv Umaga prikupljaju blagdanske darove za djecu na riječko",
+        "[тег RSS nogomet] Dani Alves je proveo 14 mjeseci iza rešetaka, sada je potvrđeno da ipak nije kriv za seksualno zlost"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
