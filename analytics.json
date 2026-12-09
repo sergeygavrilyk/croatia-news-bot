@@ -1,112 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29 20:01:13",
-    "execution_time": 117.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "derbiju": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Zašto plaćati tako sulude iznose za novogodišnju zabavu? Dovesti glazb → Не за тематикою (Коментар щодо новорічних гонорарів) | Сутності: Nova godina, Stradun, Hrvatska",
-        "• Opatijski Ambasador bio je prvi luksuzni hotel s pet zvjezdica na Jadr → Побут інших міст (Ювілей готелю в Опатії) | Сутності: Hotel Ambasador, Opatija, Vila Angiolini",
-        "• Gen Z i povratak u dalmatinsko zaleđe: Anja i Mihajlo najmlađi su par  → Побут інших міст (Життя молоді в далматинському запіччі) | Сутності: Bezbradice, Kistanje, Arsen Dedić",
-        "• Vučković: Pljeskala sam Plenkoviću zbog govora o otpadu u Gospiću → Вже публікувалось (Реакція міністра на скандал у Госпичі) | Сутності: Marija Vučković, Andrej Plenković, Gospić",
-        "• Neredi na ulicama drugog dana protuvladinih prosvjeda u Albaniji. Bije → Геоблок (Протести в Албанії) | Сутності: Tirana, Edi Rama, Albanija",
-        "• Španjolska desnica na putu osvajanja većine na izborima. Pada li Sanch → Геоблок (Вибори в Іспанії) | Сутності: Španjolska, Narodna stranka, Vox, Sanchez",
-        "• Advent zasjao na Plitvičkim jezerima → Побут інших міст (Адвент на Плитвицьких озерах) | Сутності: Plitvička jezera, Hotel Jezero, Advent",
-        "• Udruga Ognjišće već 20 godina čuva baštinu pod motom “da se užanci ne  → Побут інших міст (Ювілей асоціації в Лігні) | Сутності: Udruga Ognjišće, Liganj, Patricia Jakupec",
-        "• Josip Ostrogović: Besramno od Marina Miletića! → Вже публікувалось (Політична перепалка в Рієці) | Сутності: Josip Ostrogović, Marin Miletić, Andrej Plenković, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Побут інших міст": 4,
-        "Вже публікувалось": 2,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Porcija od 85 grama šampinjona izloženih UV svjetlu može pokriti dnevnu potrebu za vitaminom D",
-        "[тег RSS lifestyle] Kad pas izgubi psećeg prijatelja: zašto treba sačuvati rutinu, a s novim psom pričekati",
-        "[тег RSS lifestyle] Namočeni grah manje nadima i brže se kuha, ali samo ako prolijete vodu od namakanja",
-        "[derbiju] Jazine uvjerljive u gradskom derbiju: mladi zadarski bekovski duo predvodio ih do pobjede",
-        "[URL /sport/] Square nadigrao Torcidu i približio se lideru na samo tri boda!",
-        "[тег RSS nogomet] Hajduk zabio četiri komada Rudešu i učvrstio se na vrhu ljestvice",
-        "[тег RSS nogomet] Gvardiol asistent u remiju Manchester Cityja i Arsenala"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-11-30 08:01:18",
     "execution_time": 260.8,
     "funnel": {
@@ -10162,5 +10055,111 @@
     "gemini_retries": 4,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-09 08:01:17",
+    "execution_time": 245.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 9,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "sportaše": 1,
+        "sponzorstvo": 1,
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Krajnja desnica prvi put na vlasti u Njemačkoj nakon 1945.: Najavljuju → Геоблок (Політика та вибори в Німеччині) | Сутності: Njemačka, AfD, Ulrich Siegmund, Saska-Anhalt",
+        "• Franković kritizira novinare: \"Dovoljna je jedna poštena rečenica na p → Побут інших міст (Заява мера Дубровника) | Сутності: Mato Franković, Dubrovnik, apartmani",
+        "• Tko je čovjek koji uzdrmava francusku predsjedničku utrku? Mogao bi ča → Геоблок (Президентська кампанія у Франції) | Сутності: David Lisnard, Cannes, Francuska, Marine Le Pen",
+        "• Otkrivene stotine internetskih mreža za silovanje žena. Tisuće počinit → Геоблок (Звіт британського кримінального агентства) | Сутності: NCA, Velika Britanija, ODFSA",
+        "• Provjerili smo koji su hoteli na dubrovačkom području pripremili organ → Побут інших міст (Новорічні пропозиції готелів Дубровника) | Сутності: Dubrovnik, Stradun, hoteli",
+        "• Francuska neslavno prednjači u Europi: Novinari su ondje tijekom prosv → Геоблок (Міжнародний звіт про напади на журналістів) | Сутності: Reporteri bez granica, RSF, Francuska",
+        "• Prizor koji topi srce: pogledajte kako su vatrogasci spasili malog psa → Побут інших міст (Порятунок собаки у Піровці) | Сутності: Pirovac, vatrogasci, pas",
+        "• Od blazinica nastali anđeli: Mali Loparani stvarali u blagdanskoj radi → Побут інших міст (Дитяча майстерня у Лопарі) | Сутності: Lopar, Iva Dumičić, Andrea Deželjin",
+        "• Kuhano vino na Pet bunara i tišina Perivoja Vladimira Nazora donijeli  → Реклама (Промо-розіграш подарунків) | Сутності: 023.hr, Sugared&Co, Locanda, Zadar",
+        "• Otvorena izložba Domagoja Perkića ‘Vilina špilja iznad izvora Omble -  → Побут інших міст (Локальна виставка в Дубровнику) | Сутності: Domagoj Perkić, Knežev dvor, Dubrovnik, Vilina špilja",
+        "• Trka za sir donijela priznanje Dubašnici: Festival Sensa osvojio bronč → Побут інших міст (Нагородження фестивалю на острові Крк) | Сутності: Dubašnica, Krk, Festival Sensa",
+        "• Učenik osmislio novi vizualni identitet škole, a kolege snimili report → Побут інших міст (День школи в Малому Лошині) | Сутності: Mali Lošinj, Srednja škola Ambroza Haračića, Jelena Bralić",
+        "• Koliko će Fužinari plaćati odvoz otpada? Objavljeni novi iznosi računa → Побут інших міст (Комунальні тарифи у Фужине) | Сутності: Fužine, komunalni otpad, Općina Fužine"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 4,
+        "Побут інших міст": 8,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij",
+        "[sponzorstvo] Tko peče najbolje fritule na otoku? Deset ekipa u subotu staje uz tavu, a pobjednika čeka aparat za ",
+        "[тег RSS sport] Nekoliko dana do jubilarne Božićne utrke u Biogradu: Već 110 prijavljenih, pridružite se!",
+        "[тег RSS košarka] Celticsi i Spursi pobjedama nad Hawksima i Grizzliesima izborili finale NBA kupa u Indianapolisu"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 3,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
