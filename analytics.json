@@ -1,121 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 14:01:19",
-    "execution_time": 178.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "URL /sport/": 1,
-        "sportom": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 17,
-      "rejection_reasons_list": [
-        "• Plenković o otpadu u Gospiću: Država će sanirati nezakonito odloženi o → Побут інших міст (Очищення відходів у Госпичі) | Сутності: Plenković, Gospić, HDZ, Šibenik",
-        "• Počinju radovi na izgradnji novog nogostupa u Ulici Petra Krešimira IV → Побут інших міст (Ремонт тротуару в Дубровнику) | Сутності: Dubrovnik, Ulica Petra Krešimira IV, Turistička škola",
-        "• Pinezić: Predlažemo mjere za pomoć u kriznom stanju inflacije → Побут інших міст (Пільги для орендодавців у Малому Лошині) | Сутності: Pinezić, Unija Kvarnera, Mali Lošinj, Primorsko-goranska županija",
-        "• Microsoft gasi aplikaciju To Do 30. lipnja 2027., a Super Productivity → Світовий шум (Закриття додатку Microsoft To Do) | Сутності: Microsoft, To Do, Super Productivity, Windows 11",
-        "• Sveučilište u Dubrovniku uspostavilo institucionalnu suradnju s UNIDO- → Побут інших міст (Співпраця університету Дубровника) | Сутності: Sveučilište u Dubrovniku, UNIDO, Nebojša Stojčić, Beč",
-        "• Peršurić: Paus je ostavio IDS u dugovima, ulazak u većinu za stranku n → Не за тематикою (Партійній конфлікт в Істрії) | Сутності: Loris Peršurić, Dalibor Paus, IDS, HDZ",
-        "• Promocija monografije ‘100 godina Očnog odjela u Dubrovniku‘ Antonele  → Побут інших міст (Презентація книги в Дубровнику) | Сутності: Antonela Gverović Antunica, Dubrovnik, Očni odjel, Sveučilište u Dubrovniku",
-        "• Plenković: Hrvatski zahtjev Crnoj Gori neusporediv sa slovenskom bloka → Вже публікувалось (Коментар Пленковича щодо кордону з Чорногорією) | Сутності: Andrej Plenković, Crna Gora, Slovenija, EU",
-        "• Turistička zajednica Općine Konavle i akcija ‘Budi kao Cvijeto’: Ususr → Побут інших міст (Дитяча вистава в Конавле) | Сутності: Konavle, Aster Dubrovnik, Cavtat, sveti Nikola",
-        "• Uređeno i opremljeno igralište “Poli mora” u Selcu → Побут інших міст (Майданчик у Селце) | Сутності: Selce, Poli mora, Crikvenica",
-        "• Na popisu najliječnika u Hrvatskoj više od 20 ih je sa zadarskog podru → Вже публікувалось (Список найкращих лікарів Задара) | Сутності: Najdoktor.com, Zadar, Zadarska županija",
-        "• Katarinina va Selcu ove srijede: Dječji nastupi, glazba i druženje → Побут інших міст (Свято в Селце) | Сутності: Selce, Crikvenica, Katarinina va Selcu",
-        "• Libertas obogatio vozni park novim vozilom: Ne prevozi putnike, ali je → Побут інших міст (Транспорт Дубровника) | Сутності: Libertas, Mato Franković, Dubrovnik",
-        "• Svi crikvenički korisnici mirovine i nacionalne naknade za starije oso → Побут інших міст (Виплати пенсіонерам Crikvenica) | Сутності: Crikvenica, FINA, Ivona Matošić Gašparović",
-        "• Dodjela Plave vrpce Vjesnika ove godine u Dubrovniku, a među nominiran → Не за тематикою (Церемонія нагородження моряків у Дубровнику) | Сутності: Plava vrpca Vjesnika, Dubrovnik, Šime Buterin, Rijeka",
-        "• Grad Crikvenica nagradio izvrsnost: Dodijeljeno 67 stipendija, 14 više → Побут інших міст (Стипендії у Цриквениці) | Сутності: Crikvenica, Ivona Matošić Gašparović",
-        "• Vlada odredila najviše maloprodajne cijene goriva i plina za idućih tj → Дубль (Дублікат новини про ціни на пальне) | Сутності: Vlada RH, Eurosuper, Eurodizel"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Світовий шум": 1,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 2,
-        "Дубль": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Članovi Judo kluba Župa dubrovačka vratili se iz Tivta s devet medalja",
-        "[sportom] Zalandovo istraživanje otkriva sportske navike u Hrvatskoj: gotovo tri četvrtine građana redovito se",
-        "[тег RSS nogomet] Neymar  postigao 500. pogodak u karijeri: “Sretan sam što sam dosegnuo tako značajnu brojku”"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 6,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-11-30 15:01:35",
     "execution_time": 249.0,
     "funnel": {
@@ -10141,6 +10025,139 @@
     "errors_count": 0,
     "gemini_retries": 3,
     "batch_size": 9,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-09 15:01:26",
+    "execution_time": 303.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 2,
+        "sportaše": 1,
+        "sportom": 1,
+        "URL /sport/": 1,
+        "derbiju": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 16,
+      "rejection_reasons_list": [
+        "• Sveta Luce u nedjelju dolazi na Trg Gornja vrata, Sukošan sprema adven → Побут інших міст (Локальна подія в Сукошані) | Сутності: Sukošan, Sveta Luce, Advent",
+        "• Dodjeljena godišnja posebna priznanja – povelje Obrtničke komore Primo → Побут інших міст (Нагородження в Опатії) | Сутності: Opatija, Matulji, Obrtnička komora",
+        "• Gradonačelnik Knina i još trojica osumnjičenih za gospodarski kriminal → Побут інших міст (Місцевий кримінал у Кніні) | Сутності: Knin, Mario Ćaćić, USKOK",
+        "• Zagrebačka izložba Yoko Ono svjedoči o moći pojedinca da napravi promj → Вже публікувалось (Подія вже є в історії) | Сутності: Zagreb, Yoko Ono, MSU",
+        "• Sjajna prilika za mlade obitelji, u Biogradu niče čitavo POS naselje;  → Побут інших міст (Будівництво житла в Біограді) | Сутності: Biograd na Moru, POS, APN",
+        "• Zastupnici: DP neće izaći iz vlasti, a ako ode, Plenković ima dovoljno → Вже публікувалось (Політичні коментарі щодо коаліції) | Сутності: Andrej Plenković, DP, Sabor",
+        "• Dječji zbor \"Dubrovnik\" održao tradicionalni koncert \"Od kupanja do Bo → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Dubrovnik, Dječji zbor, Koncert",
+        "• Potpisan Ugovor za odvoz 4 500 tona opasnog otpada iz Gospića → Побут інших міст (Утилізація відходів у Госпичі) | Сутності: Gospić, Opasni otpad, Ličko-senjska županija",
+        "• Zoranu Tikvici i Lukši Čupiću dodijeljena priznanja za kontinuirani, v → Побут інших міст (Нагородження поліцейських у Дубровнику) | Сутності: Dubrovnik, MUP, Zoran Tikvica",
+        "• Jamstva za plaće i stroži nadzor: što bi nova pravila mogla donijeti d → Вже публікувалось (Дискусія про права доставників) | Сутності: Wolt, Zagreb, Zakon o radu",
+        "• Obijali bankomate u našoj županiji: Prihvaćen prijedlog USKOK-a te odr → Побут інших міст (Кримінальна справа в Рієці) | Сутності: Rijeka, USKOK, Bankomati",
+        "• Hrvatski izvoz u prvih 10 mjeseci uvećan devet posto, uvoz 8,4 posto → Не за тематикою (Статистика зовнішньої торгівлі) | Сутності: DZS, Izvoz, Uvoz",
+        "• Ni grobovi više nisu sigurni! Tko ne plati ostaje bez počivališta svoj → Вже публікувалось (Повторення теми про гроби) | Сутності: Dubrovnik, Zadar, Groblja",
+        "• Štednja koncentrirana u rukama malobrojnih. Jedan posto najbogatijih d → Не за тематикою (Економічне дослідження) | Сутності: HNB, Depoziti, Ivana Vidaković",
+        "• Jadrolinija u utrci s vremenom. Nacionalnom brodaru prijete zastarjeli → Не за тематикою (Корпоративні плани компанії) | Сутності: Jadrolinija, Flota, Trajekti",
+        "• Ljudi, čudo ste! Pogledajte koliko je novca za malenu Cvitu uplaćeno u → Побут інших міст (Збір коштів у Мірловіч Загорі) | Сутності: Mirlović Zagora, Humanitarna akcija, Cvita"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 9,
+        "Вже публікувалось": 4,
+        "Не за тематикою": 3
+      },
+      "updates_marked": 1,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Namještaj odmaknut deset centimetara od zida pomaže spriječiti plijesan tijekom zime",
+        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
+        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
+        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij",
+        "[sportom] Završena obnova sportskog terena u Trstenom",
+        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
+        "[derbiju] Rukometaši Zameta u subotnjem derbiju protiv Umaga prikupljaju blagdanske darove za djecu na riječko",
+        "[тег RSS nogomet] Dani Alves je proveo 14 mjeseci iza rešetaka, sada je potvrđeno da ipak nije kriv za seksualno zlost",
+        "[тег RSS nogomet] Eriksen nakon sporazumnog raskida ugovora s Wolfsburgom odlučio prekinuti karijeru"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 5,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.1-flash-lite",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 12,
     "filter_candidates_limit": 40
   }
 ]
