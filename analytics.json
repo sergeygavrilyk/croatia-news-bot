@@ -1,105 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 12:01:26",
-    "execution_time": 122.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Od Velebita do krškog podzemlja: Hrvatska dobila digitalnu kartu svog  → Світовий шум (Цифрова карта біорізноманіття) | Сутності: BioData Hrvatska, znanstvenici, bioraznolikost",
-        "• U Galeriji Dulčić Masle otvara se izložba ‘Nevenka Đorđević-Tomašević  → Побут інших міст (Виставка в Дубровнику) | Сутності: Galerija Dulčić Masle, Dubrovnik, Nevenka Đorđević-Tomašević",
-        "• Svinjokolja pod državnom zaštitom? Prijatelji životinja zgroženi: „Zar → Не за тематикою (Дискусія про статус свиноколу) | Сутності: David Vlajčić, Stari Mikanovci, Prijatelji životinja",
-        "• Plenković o otpadu u Gospiću: Država će riješiti problem → Вже публікувалось (Реакція на проблему сміття в Госпичі) | Сутності: Andrej Plenković, Gospić, otpad",
-        "• Anna i David Papik iz Siverića krstili svoje šesto dijete, malenu Rafa → Не за тематикою (Хрестини в Сіверічі) | Сутності: Siverić, Rafaela Papik, Tomislav Subotičanec",
-        "• Adventski kalendar 023.hr otvara se u ponoć: 24 dana pitanja i darova, → Реклама (Розіграш призів у додатку) | Сутності: 023.hr, Zadar, adventski kalendar",
-        "• Znanstvena monografija SJP \"Grof\" i \"Zagonetka pobjede\" Olivera Peza p → Побут інших міст (Презентація книг у Загребі) | Сутності: Zagreb, Oliver Pezo, Jakša Raguž",
-        "• Franković o prenamjeni apartmana: ‘Prepolovili smo rok, pet godina u ž → Вже публікувалось (Коментар щодо оренди квартир) | Сутності: Mato Franković, Dubrovnik, Sabor",
-        "• Na Karasovićima ‘pala‘ 45-godišnja Francuzica; u automobilu joj otkril → Вже публікувалось (Повторна новина про затримання на кордоні) | Сутності: Karasovići, Francuska, kokain"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Побут інших міст": 2,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 3,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “HAJKA” u Cinestaru Zadar",
-        "[URL /sport/] Članovi Judo kluba Župa dubrovačka vratili se iz Tivta s devet medalja",
-        "[URL /sport/] Predrag Sloboda i Sara Kolak među dobitnicima Državne nagrade za sport – Franjo Bučar"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-11-30 13:01:19",
     "execution_time": 126.6,
     "funnel": {
@@ -10136,5 +10036,97 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-09 13:01:27",
+    "execution_time": 53.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "sportaše": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
+        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
+        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij",
+        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
+        "[тег RSS nogomet] VIDEO Layecova komisija zaključila da igrač Osijeka nije trebao biti isključen u Maksimiru",
+        "[URL /sport/] U prodaji su ulaznice za navijače Rijeke koji će bodriti Bijele na Poljudu. Cijena? Pet eura!",
+        "[URL /sport/] Ivica Tucak objavio popis reprezentativaca za Svjetski kup u Istanbulu. Pozvana su i tri riječka vat"
+      ]
+    },
+    "backlog": {
+      "total_size": 20,
+      "sources": {
+        "Slobodna dalmacija": 11,
+        "Zadarski list": 8,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.1-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
