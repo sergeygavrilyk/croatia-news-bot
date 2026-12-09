@@ -1,89 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 17:01:32",
-    "execution_time": 71.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Za novu školsku dvoranu OŠ Gelsi odobreno gotovo 1,85 milijuna eura be → Побут інших міст (Шкільна зала в Рієці) | Сутності: ОШ Gelsi, Рієка, Іва Рінчіч, Марін Корва",
-        "• Pogledajte kako su najmlađi u Dubrovačkim knjižnicama izrađivali adven → Побут інших міст (Дитячий майстер-клас у Дубровнику) | Сутності: Дубровник, Адвент у місті, Дитячий відділ",
-        "• Irena Miličević svjedočila tri sata: “Čudi da nije bilo vještačenja tr → Побут інших міст (Судовий процес у Рієці) | Сутності: Рієка, Войко Оберснел, Жупанський суд, Ірена Мілічевіч",
-        "• Laganim priborom na cara. Kad se pametno poslože karte tada padaju vel → Світовий шум (Історія про риболовлю на Пазі) | Сутності: Паг, Анте Пекас, Риболовля"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 21,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koliko dugo mogu stajati božićni kolači i koje od njih možete zamrznuti",
-        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C",
-        "[тег RSS nogomet] Hrvatska nakon drame penala prošla u osminu finala Svjetskog U-17 prvenstva"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-11-30 20:01:14",
     "execution_time": 217.4,
     "funnel": {
@@ -10152,6 +10068,116 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-09 20:01:21",
+    "execution_time": 316.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 11,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "тег RSS sport": 1,
+        "sportom": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Evo i to sam izgovorio: Vratite nam adventske kućice na Stradun! Fale  → Побут інших міст (Дубровник) | Сутності: Stradun, Dubrovnik, adventske kućice",
+        "• Rapski vijećnici o prijedlogu proračuna: planira se 22,46 milijuna eur → Побут інших міст (Острів Раб) | Сутності: Grad Rab, proračun, 22.46 milijuna eura",
+        "• Možda ste i vi na njima: u arhivi smo pronašli super fotke sa dočeka n → Побут інших міст (Дубровник) | Сутності: Stradun, Dubrovnik, doček Nove godine 1995.",
+        "• Gradskoj knjižnici Rijeka 2028. stiže novi bibliobus → Побут інших міст (Рієка) | Сутності: Gradska knjižnica Rijeka, bibliobus, Rijeka",
+        "• Godišnja priznanja Josipu Oriškoviću i Petri Fredrović na skupštini Ud → Побут інших міст (Опатія) | Сутності: Udruženje obrtnika Liburnije, Opatija, Bregi",
+        "• Retrospektiva Romane Milutin Fabris uskoro u Umjetničkoj galeriji Dubr → Побут інших міст (Дубровник) | Сутності: Romana Milutin Fabris, Umjetnička galerija Dubrovnik, Jelena Tamindžija",
+        "• Zlatnoj ribici i OŠ Pećine računala za širenje znanja i društvene uklj → Побут інших міст (Рієка) | Сутності: DV Zlatna ribica, OŠ Pećine, Rijeka, Kostrena",
+        "• Prazni grobovi uzburkali duhove: Knežević za rješavanje manjka mjesta  → Побут інших міст (Дубровник) | Сутності: Zakon o grobljima, Knežević, Potrebica, Dubrovnik",
+        "• Tko ne govori istinu o građevinskoj dozvoli za tvornicu litija u Gospi → Побут інших міст (Госпич) | Сутності: tvornica litija, Gospić, Ivica Kovačević",
+        "• Ulaznice za Nicka Cavea planule za minutu: dodan treći koncert u Šiben → Вже публікувалось (Концерт у Шибенику) | Сутності: Nick Cave, Tvrđava sv. Mihovila, Šibenik",
+        "• Teolog o Papinu dolasku: ‘Prilika je to da se malo otrijeznimo, neke v → Вже публікувалось (Коментар щодо візиту Папи) | Сутності: Papa Lav XIV., Tonči Matulić, Duhovi",
+        "• Damir Urban uz pratnju gudačkog orkestra dobit će 45.000 eura za doček → Побут інших міст (Загреб) | Сутності: Damir Urban, Zagreb, doček Nove godine, 45.000 eura",
+        "• Uprava Novog lista o otkazima: “Cilj je restrukturiranje radi dugoročn → Побут інших міст (Рієка) | Сутності: Novi list, Rijeka, Hrvoje Zovko, HND"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 11,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako složiti hladnjak pred Božić: gdje držati puricu, sir i umake, a što izvaditi",
+        "[тег RSS lifestyle] Kako od kore naranče napraviti kandirani arancin, slatkiš koji traje tjednima",
+        "[тег RSS lifestyle] Tamna čokolada bolji je izbor od mliječne, ali dijetetičarka savjetuje porciju od 20 do 30 grama",
+        "[тег RSS lifestyle] Namještaj odmaknut deset centimetara od zida pomaže spriječiti plijesan tijekom zime",
+        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
+        "[sportom] Završena obnova sportskog terena u Trstenom",
+        "[тег RSS košarka] Škrljevčani pobijedili Virtus u Zagrebu i izborili Final Eight Kupa “Krešimir Ćosić”!"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
