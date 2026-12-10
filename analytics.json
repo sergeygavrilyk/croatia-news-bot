@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 11:01:24",
-    "execution_time": 206.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "nogomet": 1,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "košarke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Obdukcija potvrdila crne sumnje obitelji; Uzrok smrti Kristiana Josipa → Вже публікувалось (Справа про смерть у клініці) | Сутності: Kristian Josip Periš, Klinika Sveti Ivan, Jankomir, Zavod za sudsku medicinu",
-        "• Životno ugroženi pacijent u Konavlima ostao bez hitnog medicinskog pri → Побут інших міст (Проблеми у Конавалах) | Сутності: Konavle, Cavtat, Hitna medicinska služba",
-        "• Vlajčić odgovorio Prijateljima životinja oko kolinja: “Tko u svinjokol → Вже публікувалось (Коментар міністра про свиноріз) | Сутності: David Vlajčić, Ministarstvo poljoprivrede, Prijatelji životinja",
-        "• Policija za pijanog vozača bez vozačke iz Nina tražila 60 dana zatvora → Дубль (Дрібне затримання п'яного водія) | Сутності: Nin, Zadar, Policijska postaja",
-        "• Nacionalni avioprijevoznik izgubi više nego što šest zračnih luka zaje → Вже публікувалось (Криза авіакомпанії) | Сутності: Croatia Airlines, Hrvatski zrakoplovni holding, Peović",
-        "• Matuljski SDP-ovci sarkastično komentirali rebalans proračuna. Što ih  → Побут інших міст (Бюджет Матулій) | Сутності: Matulji, SDP, Vedran Kinkela",
-        "• Kako do održive gradnje stanova? → Побут інших міст (Конференція в Госпичі) | Сутності: Gospić, DOOR, Konferencija o održivoj gradnji"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Побут інших міст": 3,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[nogomet] Nogomet robotima, dronovi, VR i promatranje Sunca; Ovog vikenda u OŠ Zadarski otoci veliki sajam zna",
-        "[sporta] Zadar voli kvizove, ali koliko znamo o onome što nam je pred nosom? Stiže Plavi pub kviz: pitanja iz",
-        "[URL /sport/] Zlato, ekipna bronca i dva pojedinačna postolja za Streljačko društvo Župa dubrovačka na turniru u M",
-        "[košarke] Hrvatska ponovno na svjetskoj sceni: Mijatović je stvorio momčad, a iz zadarske košarke dolazi „more"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 4
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-01 12:01:17",
     "execution_time": 119.6,
     "funnel": {
@@ -10193,5 +10095,118 @@
     "gemini_retries": 5,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-10 12:01:27",
+    "execution_time": 81.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "igrač": 1,
+        "sponzorima": 1,
+        "URL /sport/": 1,
+        "derbi": 1,
+        "košarkaši": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Putin ne odustaje: “Naše oružane snage napreduju, tempo ofenzive se ub → Вже публікувалось (Новина про війну в Україні) | Сутності: Володимир Путін, Москва, Донбас, AFP",
+        "• Policija kod Permana uhitila Indijca koji je za novac prevozio migrant → Побут інших міст (Затримання нелегальних мігрантів біля Опатії) | Сутності: Опатія, Пермани, Індієць",
+        "• Direktor Viktor Šober: \"Ono najvažnije je da smo ljude koji su godinam → Побут інших міст (Подія в аеропорту Дубровника) | Сутності: Віктор Шобер, Аеропорт Руджер Бошкович, Дубровник",
+        "• Sinoć u Gospiću otvorena izložba slika Lika Art 12 → Побут інших міст (Виставка в Госпичі) | Сутності: Госпич, Лика, Крістіна Шимон Старчевич",
+        "• Hajdaš Dončić povezao Jakuševac i Jadroliniju: “Plenkoviću i Turudiću, → Побут інших міст (Політична заява в Загребі) | Сутності: Синіша Хайдаш Дончич, Загреб, Якушевац, Ядролінія",
+        "• Nosivost Pelješkog mosta već je narušena, a plaćen je pola milijarde e → Побут інших міст (Коментаря архітектора про Пелєцький міст) | Сутності: Пелєцький міст, Ігор Ваврица, Сідней",
+        "• Burić: “Broj vaših ugrađenih prozora je impozantan”. Lukanović: “Cres  → Побут інших міст (Проблема з дорогою в Рієці) | Сутності: Рієка, Івана Цвитан Полич, Приморсько-горанська жупанія",
+        "• Riječanin napuhao 2,43 promila alkohola, auto je morao ostaviti i pres → Побут інших міст (Затримання п'яного водія в Рієці) | Сутності: Рієка, Мосорська вулиця, поліція"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 7
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
+        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
+        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
+        "[derbi] Lani je puklo zadarsko trogodišnje kraljevstvo, a večeras je na rasporedu prvi obračun s novim prvak",
+        "[košarkaši] Jazine namučile premijerligaša, ali nisu uspjele izboriti četvrtfinale Kupa Krešimira Ćosića",
+        "[тег RSS nogomet] “The Special One” je odradio 200. utakmicu na klupi Kraljevskog kluba. Izgubio je samo 25 puta!"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.1-flash-lite",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "translation_rejected": [
+      "чужий алфавіт: п'ятницו — Kiša u petak ujutro donosi više od 11 mm, a nedjelja počinje s tek 2,5"
+    ]
   }
 ]
