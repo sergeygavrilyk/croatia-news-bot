@@ -1,105 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 09:01:19",
-    "execution_time": 234.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• U Zagrebu su prosječne plaće 200 eura više nego u PGŽ-u, ali Rijeka je → Не за тематикою (Статистика зарплат по жупаніях) | Сутності: Zagreb, Rijeka, Državni zavod za statistiku, Zadarska županija",
-        "• Sutra uz Slobodnu Dalmaciju darujemo dalmatinski katolički kalendar → Реклама (Промо-акція газети з календарем) | Сутності: Slobodna Dalmacija, Katolički kalendar, Dalmacija",
-        "• Zbog vjetra ograničen promet na A6, od Kikovice do Delnica mogu samo o → Побут інших міст (Обмеження руху на дорогах) | Сутності: A6 Rijeka-Zagreb, HAK, Gorski kotar, Jadranska magistrala",
-        "• Blagdanska čarolija stiže u Supernovu Zadar → Реклама (Промо торгового центру) | Сутності: Supernova Zadar, Djed Mraz, Advent",
-        "• Zoran Jelenković večera na Adventu u Zadru; Večer uz pjesme koje Zadra → Вже публікувалось (Дублює анонси концертів на адвенті в Задарі) | Сутності: Zoran Jelenković, Advent u Zadru, Trg Petra Zoranića",
-        "• 80 banera za 80 godina: Riječki umjetnici preuzimaju balkon Filodramma → Побут інших міст (Культурна подія в Рієці) | Сутності: Rijeka, HDLU Rijeka, Filodrammatica",
-        "• Srpski predsjednički kandidat otkrio tko mu je vojni uzor. To ime dobr → Геоблок (Вибори та інтерв'ю в Сербії) | Сутності: Radomir Saičić, Srbija, Dubrovnik",
-        "• Odlazak Pausa mogao bi promijeniti odnose na političkoj sceni. Plenkov → Вже публікувалось (Політичні зміни в парламенті) | Сутності: Gordan Jandroković, Dalibor Paus, Hrvatski sabor, IDS",
-        "• Par iz Škabrnje proziva svog zeta, načelnika zadarske policije: ‘Preva → Вже публікувалось (Кримінальна історія) | Сутності: Škabrnja, Kristina Dražina, Zadar"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Реклама": 2,
-        "Побут інших міст": 2,
-        "Вже публікувалось": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[sporta] Zadar voli kvizove, ali koliko znamo o onome što nam je pred nosom? Stiže Plavi pub kviz: pitanja iz",
-        "[тег RSS sport] Zadarski skakači u vodu najuspješniji na državnom prvenstvu u Rijeci, Mikula Miočić i Ivor Majica os"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-01 10:01:14",
     "execution_time": 34.9,
     "funnel": {
@@ -10180,6 +10080,94 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-10 10:01:31",
+    "execution_time": 9.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "igračke": 1,
+        "derbi": 1,
+        "košarkaši": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[igračke] Menadžer četvrte najveće tvrtke za igračke na svijetu iznenadio sedamdesetak mališana iz virskog vrt",
+        "[derbi] Lani je puklo zadarsko trogodišnje kraljevstvo, a večeras je na rasporedu prvi obračun s novim prvak",
+        "[košarkaši] Jazine namučile premijerligaša, ali nisu uspjele izboriti četvrtfinale Kupa Krešimira Ćosića",
+        "[promo] Laser House Rijeka – europski standardi laserskog uklanjanja dlačica na Kvarneru"
+      ]
+    },
+    "backlog": {
+      "total_size": 16,
+      "sources": {
+        "023": 6,
+        "Zadarski list": 7,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
