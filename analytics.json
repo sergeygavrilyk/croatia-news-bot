@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30 20:01:14",
-    "execution_time": 217.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 10,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 5
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 17,
-      "rejection_reasons_list": [
-        "• Na balkonu Filodrammatice bit će predstavljeno 80 banera riječkih umje → Побут інших міст (Рієка) | Сутності: Filodrammatica, HDLU Rijeka, Rijeka",
-        "• Ivo Mikuličin: ‘Zadnju klapsku serenadu otpjevao sam Mesićevoj supruzi → Не за тематикою (Ностальгічна музична історія) | Сутності: Ivo Mikuličin, Đorđe Novković, Milka Mesić, Brijuni",
-        "• Mali odaziv u Malom Lošinju na izbore za vijeća MO, Jerko Kušeta pobje → Побут інших міст (Малі Лошинь) | Сутності: Mali Lošinj, Jerko Kušeta, Veli Lošinj, Cres",
-        "• Veliko priznanje za OŠ Primorje: Emanuela Noković najbolja na međunaro → Побут інших міст (Шкільний конкурс) | Сутності: OŠ Primorje, Emanuela Noković, Sanja Atanasov, Smokovljani",
-        "• Crikveničkim vatrogascima predano novo vatrogasno vozilo → Побут інших міст (Цриквеница) | Сутності: Crikvenica, JVP Crikvenica, Robert Hrelja, Flammifer",
-        "• Otvorena izložba ‘Prvih petnaest godina Kolarina‘: Plakati i programsk → Побут інших міст (Дубровник) | Сутності: Galerija ART UP, Kolarin, Dubrovnik",
-        "• Čestitke i zahvalnice za pedesetak volontera s područja Liburnije → Побут інших міст (Ловран) | Сутності: Lovran, Opatija, Liburnija, Crveni križ",
-        "• Usvojen Proračun za 2027. godinu težak 272,3 milijuna eura. Evo o koji → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Dubrovačko-neretvanska županija, Županijska skupština",
-        "• Inspekcija istražuje moguće onečišćenje Save, Dogan prijavila Tomaševi → Побут інших міст (Загреб) | Сутності: Zagreb, Dina Dogan, Tomislav Tomašević, Sava, DORH",
-        "• ‘Žika je bio povučen u miroljubljiv mladić, no rat je iz njega izvukao → Вже публікувалось (Дубровник) | Сутності: Željko Gustin Žika, Dubrovnik, Tvrđava Imperial, Srđ",
-        "• Dubrovnik tuguje za herojem: ‘Taj dan je goloruk istrčao pred neprijat → Вже публікувалось (Дубровник) | Сутності: Željko Gustin Žika, Dubrovnik, Tvrđava Imperial, Srđ",
-        "• Objavljen prvi trailer za film Star Wars: Starfighter s Ryanom Gosling → Геоблок (Голлівудський фільм) | Сутності: Lucasfilm, Star Wars: Starfighter, Ryan Gosling, Shawn Levy",
-        "• U Čajkovićima sudar više vozila → Побут інших міст (ДТП у Дубровнику) | Сутності: Čajkovići, OB Dubrovnik, Dubrovnik",
-        "• „Knjiga, škare i grančica“: u Narodnoj knjižnici Grad održana kreativn → Побут інших міст (Дубровник) | Сутності: Narodna knjižnica Grad, Dubrovnik, Advent u Gradu",
-        "• Beogradski Vizelj najavili najveći samostalni zagrebački koncert dosad → Побут інших міст (Загреб) | Сутності: Vizelj, Zagreb, Tvornica kulture, Močvara",
-        "• Veliki problem i na šibenskom sudu: ‘Više im se isplati ići na bolovan → Побут інших міст (Шибеник) | Сутності: Šibenik, Ljubo Pavasović Visković, HRT",
-        "• ‘Kantafižani‘ bez gradskog parkinga iz bizarnog razloga: ‘Od kružnog t → Побут інших міст (Дубровник) | Сутності: Kantafig, Sanitat, Batahovina, Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 13,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Žarbo ploške: tri kore prhkog tijesta s orasima, pekmezom i čokoladnom glazurom",
-        "[тег RSS lifestyle] Zagorska juha s krumpirom, gljivama i dimljenom slaninom: recept za četiri do šest osoba",
-        "[тег RSS lifestyle] Domaći paprenjaci s medom i orasima: tijesto odmara dva sata, a peče se do 15 minuta",
-        "[тег RSS lifestyle] Koliko dugo mogu stajati božićni kolači i koje od njih možete zamrznuti",
-        "[тег RSS lifestyle] Profesionalni kušač Martin Isark: čaj ne prelijevajte vodom toplijom od 80 °C"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-01 08:01:19",
     "execution_time": 258.1,
     "funnel": {
@@ -10178,6 +10068,116 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-10 08:01:24",
+    "execution_time": 143.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 10,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "igračke": 1,
+        "URL /sport/": 2,
+        "utakmica": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Nesuđeni 007 Idris Elba kao astronaut u oceanu besmisla → Геоблок (Кіноновина про британського актора) | Сутності: Idris Elba, Robert Pattinson, agent 007",
+        "• Bijes mještana Grobnišćine zbog raskopanih cesta urodio plodom. Polici → Побут інших міст (Ремонт доріg у місті Рієка) | Сутності: Grobnišćina, Strabag, GP Mikić, Rijeka",
+        "• Koga je to Rezervat Lokrum podupirao proteklih godina: među brojnima i → Не за тематикою (Туристична статистика острова Локрум) | Сутності: Lokrum, Pelješac",
+        "• Ne vole umjetnu inteligenciju, ali je ipak slušaju. Istraživanje otkri → Світовий шум (Дослідження про штучний інтелект) | Сутності: UK, USA, University of London",
+        "• Giuliano i Diktatori zagrijali publiku na Adventu na Vojnoviću → Побут інших міст (Концерт у Дубровнику) | Сутності: Giuliano, Diktatori, Dubrovnik",
+        "• Netanyahu pred odlaskom s vlasti. Izraelski parlament danas odlučuje o → Геоблок (Політичні події в Ізраїлі) | Сутності: Benjamin Netanyahu, Gadi Eisenkot, BBC",
+        "• Predsjednik Crne Gore: ‘Zagrebu ne treba popustiti ni milimetra! Što j → Геоблок (Заяви президента Чорногорії про Хорватію) | Сутності: Jakov Milatović, Zagreb, Crna Gora",
+        "• Božićna produkcija danas i sutra u opatijskom Centru »Gervais« → Побут інших міст (Дитячий балет у Опатії) | Сутності: Opatija, Centar Gervais, Rijeka",
+        "• Osvrt na “Josephine”. Otac joj je govorio da se nema čega bojati. Onda → Не за тематикою (Літературна рецензія) | Сутності: Josephine"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 3,
+        "Не за тематикою": 2,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[igračke] Menadžer četvrte najveće tvrtke za igračke na svijetu iznenadio sedamdesetak mališana iz virskog vrt",
+        "[URL /sport/] Hrvatska pregazila Litvu, a večer u Osijeku posebno će pamtiti Marko Kuraja – evo i zašto!",
+        "[utakmica] NBA zvijezda na sudu priznala namještanje utakmica. Trebao mu je novac za pokrivanje kockarskih dugo",
+        "[тег RSS nogomet] Talijani su ogorčeni nakon što je Niko Kovač povukao potez iz “trenerskih udžbenika” i režirao preok",
+        "[URL /sport/] Španjolski mediji slave povijesnu pobjedu Reala, Mbappe ponovo očarao nogometni svijet",
+        "[тег RSS nogomet] FIFA još uvijek nije isplatila novac navijačima koji su preprodali ulaznice za SP putem njezine plat"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 4,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
