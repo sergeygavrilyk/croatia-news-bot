@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 16:01:18",
-    "execution_time": 36.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "trener": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Grad Kraljevica umirovljenicima daje božićnice u iznosu od 40 do 100 e → Побут інших міст (Kraljevica) | Сутності: Grad Kraljevica, božićnice, umirovljenici",
-        "• Niste dosad iznajmljivali u Dubrovniku, ali možda biste htjeli? Evo ko → Вже публікувалось (Zakon o nekretninama i ugostiteljstvu) | Сутності: Hrvatska Vlada, Dubrovnik, Zakon o ugostiteljskoj djelatnosti",
-        "• Svi pričaju o ovom skrivenom kutku zadarskog Adventa; Pogledajte kakve → Вже публікувалось (Zadarski advent) | Сутності: Advent u Zadru, tržnica, Zlatarska ulica",
-        "• U Kostreni podjela darova u povodu blagdana sv. Nikole i Dana Općine → Побут інших міст (Kostrena) | Сутності: Općina Kostrena, sveti Nikola, darovi",
-        "• Gradsko vijeće Delnica izglasalo povećanje komunalne naknade → Побут інших міст (Delnice) | Сутності: Gradsko vijeće Delnica, komunalna naknada, Igor Pleše",
-        "• Italija osudila otvoreni progon Palestinaca na Zapadnoj obali. Izraelc → Геоблок (Bliski istok) | Сутності: Italija, Antonio Tajani, Zapadna obala, Izrael",
-        "• Šteta od požara u skladištu u Bakru čak 500.000 eura, izgorjeli i jet- → Побут інших міст (Bakar) | Сутності: Bakar, JVP Rijeka, skladište",
-        "• Riječki i-Fest okuplja više od 500 sudionika, pokazat će svoja umijeća → Побут інших міст (Rijeka) | Сутності: Rijeka, i-Fest, Hrvatski kulturni dom",
-        "• “Ubojita ljubav, uzvišena smrt” Jelene Dunato: Spaja povijest istočnog → Побут інших міст (Rijeka) | Сутності: Jelena Dunato, Gradska knjižnica Rijeka, knjiga"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Вже публікувалось": 2,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
-        "[trener] Interventni policajac Ante Verunica primio čestitke župana nakon osvajanja naslova europskog prvaka"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "Zadarski list": 6,
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-01 17:01:23",
     "execution_time": 235.9,
     "funnel": {
@@ -10106,6 +10005,97 @@
         "task": "filter",
         "model": "gemini-3-flash-preview",
         "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.1-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 12,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-10 17:01:40",
+    "execution_time": 99.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "igrač": 1,
+        "sponzorima": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 3,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Božićnu zvijezdu maknite s prozorske daske jer joj i kratka hladnoća može naškoditi",
+        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
+        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
+        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
+        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
+        "[URL /sport/] Dagur Sigurdsson objavio širi popis igrača za prvu fazu priprema za SP u Njemačkoj"
+      ]
+    },
+    "backlog": {
+      "total_size": 40,
+      "sources": {
+        "Zadarski list": 26,
+        "023": 4,
+        "Slobodna dalmacija": 10
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
       },
       {
         "task": "filter",
