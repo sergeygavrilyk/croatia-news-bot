@@ -1,125 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 13:01:24",
-    "execution_time": 249.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "trener": 1,
-        "URL /sport/": 1,
-        "nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 17,
-      "rejection_reasons_list": [
-        "• Natalija Mladenić iz Crvenog križa Rijeka dobitnica Državne nagrade za → Побут інших міст (Волонтерська нагорода в Рієці) | Сутності: Natalija Mladenić, Crveni križ Rijeka, Državna nagrada, Zagreb",
-        "• Evo tko je sve od “oporbenjaka” digao ruku za Plenkovićev proračun za  → Вже публікувалось (Голосування за бюджет вже висвітлено) | Сутності: Hrvatski sabor, Andrej Plenković, Državni proračun, 2027",
-        "• Zbog parkiranog vozila učenici Pomorsko-tehničke škole ostali bez škol → Побут інших міст (Проблема паркування в Дубровнику) | Сутності: Pomorsko-tehnička škola, Dubrovnik, Jerko Strgar, Parking",
-        "• HUP traži trećinu europskog novca za poduzetnike, a uz javne milijarde → Не за тематикою (Загальні вимоги бізнес-асоціації) | Сутності: HUP, Europski fondovi, Poduzetnici, Hrvatska",
-        "• Zadar uređuje Dražanicu i Maestral: Planirano čak 672 veza, novi lukob → Дубль (Дублює новину про плани реконструкції) | Сутності: Grad Zadar, Dražanica, Maestral, Trpimirova obala",
-        "• Zastupnici podržali Zakon o hrvatskom investicijskom računu → Не за тематикою (Фінансове законодавство) | Сутності: Hrvatski investicijski račun, Ministarstvo financija, Europska komisija",
-        "• ‘Tigar od papira‘ ima dobro pogođen naslov: Krimić od kojega se puno o → Світовий шум (Рецензія на іноземний фільм) | Сутності: Tigar od papira, New York, Ruska mafija, Film",
-        "• Dani kvarnerskog turizma počeli radionicama u ugostiteljskim i turisti → Побут інших міст (Туристичний захід в Опатії) | Сутності: Dani kvarnerskog turizma, Opatija, Kvarner, UN Tourism",
-        "• Bogat program u Kazalištu Marina Držića: Od istarske tradicionalne gla → Побут інших міст (Культурна подія в Дубровнику) | Сутності: Kazalište Marina Držića, Dubrovnik, Grupa Veja, Koncert",
-        "• Završnica showa “Tko to tamo pjeva?”: Gošća emisije Maja Šuput → Світовий шум (Розважальне телешоу) | Сутності: Tko to tamo pjeva, Maja Šuput, Nova TV, Show",
-        "• Momo je pronađen izgladnjen, u strahu, na rubu života. Spasile ga dvij → Не за тематикою (Локальна історія порятунку тварини) | Сутності: Šibenik, Pas Momo, Udruga",
-        "• Grad Bakar stipendira 73 srednjoškolca i studenta, potpisali su ugovor → Побут інших міст (Стипендії в місті Бакар) | Сутності: Grad Bakar, Tomislav Klarić, Stipendije",
-        "• Policija se oglasila o privođenju kninskog gradonačelnika: ‘Provedena  → Побут інших міст (Кримінальне розслідування в Кніні) | Сутності: Knin, Gradonačelnik, Policija, Šibenik",
-        "• Produženo radno vrijeme ugostitelja tijekom Rijeka Adventa → Побут інших міст (Робочий час закладів у Рієці) | Сутності: Rijeka, Rijeka Advent, Ugostitelji",
-        "• Potvrđeno od čega je umro Kristian Josip Periš. Bolnica tvrdila da je  → Дубль (Дублює новину про результати розслідування) | Сутності: Kristian Josip Periš, Klinika Sveti Ivan, Obdukcija",
-        "• “Vi biste pravdu, al’ ne biste buku”: Poznati glumci u novom Severinin → Світовий шум (Музичний кліп) | Сутності: Severina, Rade Šerbedžija, Gdje ste heroji, Spot",
-        "• SDP i Možemo!: Ako odbiju zaključak, to znači da Vlada ne želi protiv  → Вже публікувалось (Повтор ініціативи щодо імпорту відходів) | Сутності: SDP, Možemo, Otpad, Vlada"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Вже публікувалось": 2,
-        "Не за тематикою": 3,
-        "Дубль": 2,
-        "Світовий шум": 3
-      },
-      "updates_marked": 1,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[trener] Interventni policajac Ante Verunica primio čestitke župana nakon osvajanja naslova europskog prvaka",
-        "[URL /sport/] Zlato, ekipna bronca i dva pojedinačna postolja za Streljačko društvo Župa dubrovačka na turniru u M",
-        "[nogomet] VIDEO Smijeh u studiju: Hrvatski trener nazvao voditelje u emisiju uživo"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-01 14:01:17",
     "execution_time": 259.0,
     "funnel": {
@@ -10199,5 +10079,98 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-10 14:01:28",
+    "execution_time": 20.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "igrač": 1,
+        "sponzorima": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
+        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
+        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
+        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
+        "[тег RSS nogomet] Lionel Messi u reklami za novu HBO-ovu seriju “Harry Potter i Kamen mudraca”",
+        "[promo] Mlinar parkirao božićni kamion u srcu Rijeke i počastio građane omiljenim blagdanskim kolačima – dar",
+        "[тег RSS nogomet] FIFA odustala od dodjele nagrade za mir. Infantino ju je prošle godine uručio Donaldu Trumpu"
+      ]
+    },
+    "backlog": {
+      "total_size": 20,
+      "sources": {
+        "Zadarski list": 12,
+        "023": 3,
+        "Slobodna dalmacija": 5
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.1-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
