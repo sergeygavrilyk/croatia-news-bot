@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 08:01:19",
-    "execution_time": 258.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 10,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Sve više mogućnosti za nautičare: ACI marina Rab posluje cijele godine → Реклама (Промоційних матеріалах про послуги марини) | Сутності: ACI marina Rab, Rab, Jadran",
-        "• TikTok postaje TixToxic, PayPal PayPain. Riječka plesna predstava prog → Побут інших міст (Локальна вистава у Рієці) | Сутності: Rijeka, Toni Flego, TranziT",
-        "• Otvoren je prvi prozor adventskog kalendara 023.hr: do ponoći odgovori → Реклама (Розіграш подарунків у додатку) | Сутності: 023.hr, Zadar, Optika Sedić",
-        "• Giacomo Scotti slavi 98. rođendan. U Rijeku je stigao kao 19-godišnjak → Побут інших міст (Ювілей місцевого діяча Рієки) | Сутності: Giacomo Scotti, Rijeka",
-        "• Primorcima stižu obavijesti: vlasnike zemljišta između Visočana i Čepi → Побут інших міст (Водопровід у Дубровацькому примор'ї) | Сутності: Visočani, Čepikuće, Vodovod Dubrovnik",
-        "• Spor oko plaća u Rijeka Gatewayu mogao bi završiti štrajkom. Sindikat  → Побут інших міст (Трудовий спір у порту Рієки) | Сутності: Rijeka Gateway, SIKD, Vedran Sabljak",
-        "• Komorni orkestar Tijardović u Glazbenoj dvorani Kneževa dvora: Sat vre → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Komorni orkestar Tijardović, Dubrovnik, Knežev dvor",
-        "• Cavtat i Konavle ovise o jednom hitnom medicinskom timu, statistika ka → Побут інших міст (Медична служба в Цавтаті) | Сутності: Cavtat, Konavle, hitna pomoć",
-        "• Pao je politički zid star pola stoljeća: Krajnja desnica ulazi u vlast → Геоблок (Вибори в Іспанії) | Сутності: Španjolska, Pedro Sánchez, Franco",
-        "• Kako je pao “slovenski Bandić”? Ljevičar Mesec Ljubljanu je osvojio uz → Геоблок (Вибори мера Любляни) | Сутності: Ljubljana, Luka Mesec, Zoran Janković",
-        "• Estonija zatvorila četiri granična prijelaza s Rusijom: Strahuje od no → Геоблок (Закриття кордону Естонії з РФ) | Сутності: Estonija, Rusija, Narva",
-        "• Od otpada iz Jadrana napravila je haljinu. Studentica iz Rijeke predst → Не за тематикою (Конкурс краси Miss Earth) | Сутності: Paola Hrdas, Rijeka, Miss Earth"
-      ],
-      "rejected_by_reason": {
-        "Реклама": 2,
-        "Побут інших міст": 6,
-        "Геоблок": 3,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski skakači u vodu najuspješniji na državnom prvenstvu u Rijeci, Mikula Miočić i Ivor Majica os",
-        "[тег RSS košarka] Naturalizirani Amerikanac bio je oduševljen atmosferom u Draženovu domu: “Možemo biti iznenađenje na"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-01 09:01:19",
     "execution_time": 234.0,
     "funnel": {
@@ -10178,6 +10077,109 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-10 09:01:25",
+    "execution_time": 124.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "igračke": 1,
+        "košarkaši": 1,
+        "utakmica": 1,
+        "тег RSS nogomet": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Komercijalni smještaj u listopadu i prvih 10 mjeseci donio više turist → Не за тематикою (Статистика туризму в Хорватії) | Сутності: Državni zavod za statistiku, Zagreb, listopad, turisti",
+        "• Grinchovanje na Lovrjencu treću godinu zaredom! Rezervirajte ovaj vike → Побут інших міст (Дитяча вистава в Дубровнику) | Сутності: Grinchovanje, Lovrjenac, Dubrovnik, Saša Božić",
+        "• Općina Čavle donirala ABI uređaj Domu zdravlja → Побут інших міст (Медичне обладнання в Чавлах) | Сутності: Općina Čavle, Dom zdravlja, ABI uređaj, Ivana Cvitan Polić",
+        "• Na pošti Lapad ‘old school‘ čekanje autobusa na zidiću: uklonjene sve  → Побут інших міст (Лавки на зупинці в Дубровнику) | Сутності: Lapad, Dubrovnik, autobusna stanica",
+        "• Pehlin će i ove godine zasjati u božićnom izdanju → Побут інших міст (Адвент на Пехлині в Рієці) | Сутності: Pehlin, Rijeka, Advent, Fritulijada",
+        "• Luka Modrić kupio vilu u istarskom kompleksu od 38 milijuna eura, a do → Спорт (Віла футболіста в Істрії) | Сутності: Luka Modrić, San Canzian, Buje, Grožnjan"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Побут інших міст": 4,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[igračke] Menadžer četvrte najveće tvrtke za igračke na svijetu iznenadio sedamdesetak mališana iz virskog vrt",
+        "[košarkaši] Jazine namučile premijerligaša, ali nisu uspjele izboriti četvrtfinale Kupa Krešimira Ćosića",
+        "[utakmica] NBA zvijezda na sudu priznala namještanje utakmica. Trebao mu je novac za pokrivanje kockarskih dugo",
+        "[тег RSS nogomet] Talijani su ogorčeni nakon što je Niko Kovač povukao potez iz “trenerskih udžbenika” i režirao preok",
+        "[URL /sport/] Španjolski mediji slave povijesnu pobjedu Reala, Mbappe ponovo očarao nogometni svijet"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 4,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
