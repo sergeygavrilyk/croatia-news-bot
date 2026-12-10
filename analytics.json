@@ -1,112 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 15:01:23",
-    "execution_time": 34.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "trener": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Novo istraživanje potvrdilo: Rijeka je najmanje usamljeni hrvatski gra → Побут інших міст (Рієка) | Сутності: Rijeka, Pula, Hrvatska, istraživanje",
-        "• Hussar u Zagrebu: Bili smo primorani zatvoriti granicu s Rusijom → Геоблок (Естонія і закриття кордону) | Сутності: Lauri Hussar, Zagreb, Gordan Jandroković, Estonija",
-        "• Riječki znanstvenici istražuju uzroke Alzheimerove i Parkinsonove bole → Побут інших міст (Рієка) | Сутності: Rijeka, Medicinski fakultet, Zaklada Volkswagen, Ilija Brizić",
-        "• Nastavlja se obnova Poljane Marina Držića, radovi iza Katedrale počinj → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Poljana Marina Držića, Zavod za obnovu Dubrovnika",
-        "• Kastav raste, ali čuva kvalitetu života → Побут інших міст (Кастав) | Сутності: Kastav, Primorsko-goranska županija, Matej Mostarac",
-        "• Evo koga se sve i zašto sumnjiči u kninskoj aferi! Jedan od aktera je  → Побут інших міст (Книн та Шибеник) | Сутності: Knin, Šibenik, Policija",
-        "• Grad ugodan za život privlačan je i turistima → Побут інших міст (Цриквениця) | Сутності: Crikvenica, Šibenik, Poreč",
-        "• Na području Pakoštana nelegalno iskopano više od 800 kubika kamena: dr → Вже публікувалось (Нелегальний видобуток каменю) | Сутності: Pakoštane, Zadarska županija, kamen",
-        "• Visoki životni standard i održivi turizam naši su razvojni prioriteti → Побут інших міст (Опатія) | Сутності: Opatija, Fernando Kirigin, turizam",
-        "• Spoj tradicije i inovacija otvara razvojne prilike → Побут інших міст (Опатія та Кварнер) | Сутності: Opatija, Novi list, Kvarner",
-        "• STEM(AJMO!) u prosincu: Od božićnih robota i ukrasa do pametnih biljak → Побут інших міст (Рієка) | Сутності: Rijeka, Sveučilište u Rijeci, STEM(AJMO!)",
-        "• Invazivne kornjače ugrožavaju zaštićene zavičajne vrste → Побут інших міст (Дубровник) | Сутності: Dubrovačko-neretvanska županija, kornjače, Javna ustanova",
-        "• Olujna bura u Senju praši na sve strane, pomela je sve što joj se našl → Побут інших міст (Сень) | Сутності: Senj, bura, vjetar",
-        "• Tri milijuna eura za film o Blagi Zadri. Domovinski pokret izborio nov → Не за тематикою (Фільм про Благу Задру) | Сутності: Blago Zadro, Vukovar, Trpinjska cesta, Stipe Mlinarić, Vlada"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Геоблок": 1,
-        "Вже публікувалось": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
-        "[trener] Interventni policajac Ante Verunica primio čestitke župana nakon osvajanja naslova europskog prvaka"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 3,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-01 16:01:18",
     "execution_time": 36.5,
     "funnel": {
@@ -10151,6 +10044,98 @@
     "errors_count": 0,
     "gemini_retries": 4,
     "batch_size": 9,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-10 16:01:39",
+    "execution_time": 9.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "igrač": 1,
+        "sponzorima": 1,
+        "URL /sport/": 2,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
+        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
+        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
+        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
+        "[URL /sport/] Dagur Sigurdsson objavio širi popis igrača za prvu fazu priprema za SP u Njemačkoj",
+        "[promo] Dječja predstava Vilibaldovo božićno čudo stiže u Tower ovu nedjelju 13.12."
+      ]
+    },
+    "backlog": {
+      "total_size": 32,
+      "sources": {
+        "Zadarski list": 20,
+        "023": 3,
+        "Slobodna dalmacija": 9
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.1-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 12,
     "filter_candidates_limit": 40
   }
 ]
