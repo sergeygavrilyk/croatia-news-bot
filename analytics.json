@@ -1,121 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 17:01:23",
-    "execution_time": 235.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "nogometaši": 1,
-        "тег RSS nogomet": 1,
-        "promo": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Zelenskij: Rusija želi slomiti Ukrajinu napadima na infrastrukturu → Вже публікувалось (Нова атака на Київ) | Сутності: Володимир Зеленський, Росія, Київ, Україна",
-        "• Plenković u intervjuu francuskom L’Expressu: Zapadni Balkan ne smije o → Не за тематикою (Інтерв'ю про Балкани) | Сутності: Андрей Пленкович, L’Express, Західний Балкан, Євросоюз",
-        "• Inflacija u eurozoni u studenom usporila na 3,7 posto → Геоблок (Інфляция в єврозоні загалом) | Сутності: Євростат, єврозона, інфляция",
-        "• Od životopisa do razgovora za posao; učenice iz Vela Luke zakoračile u → Побут інших міст (Вела Лука) | Сутності: Вела Лука, Підприємницький інкубатор, економіка",
-        "• Ovog tjedna na Adventu na Vojnoviću nastupaju Branko Medak, Klapa Intr → Побут інших міст (Адвент у Дубровнику) | Сутності: Войнович, Бранко Медак, Адвент",
-        "• Njemački Isar Aerospace najavljuje raketu nosivosti 50 tona. Pogonski  → Геоблок (Німецький космічний стартап) | Сутності: Isar Aerospace, Мюнхен, ESA",
-        "• Ovo su imena novih šibenskih pročelnika - a što se događalo iza zatvor → Побут інших міст (Шибеник) | Сутності: Шибеник, конкурс, прочани",
-        "• JPS: Naša flota već sada znatno premašuje potrebe riječke luke, možemo → Побут інших міст (Порт у Рієці) | Сутності: JPS, Рієка, ДКОМ",
-        "• Nagrade Premium 2026.:Filip Bach osoba godine u turizmu, posebno prizn → Вже публікувалось (Туристичні нагороди в Задарі) | Сутності: Задарська жупанія, Провидурова палача, Філіп Бах",
-        "• Vešligaj: Tražimo najmanje 433 milijarde eura za poljoprivredu → Не за тематикою (Звіт євродепутата) | Сутності: Марко Вешлігай, Європарламент, сільське господарство"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 2,
-        "Не за тематикою": 2,
-        "Геоблок": 2,
-        "Побут інших міст": 4
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Čarape u krevetu mogu pomoći da brže zaspite i dulje spavate, objašnjava specijalistica za san",
-        "[nogometaši] Nogometaši sukošanske Zlatne luke pred Božić skupljaju slatkiše i igračke za djecu u zadarskoj bolni",
-        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
-        "[тег RSS nogomet] Glavni instruktor HNS-a o uspjehu U-17 reprezentacije: “Radimo jednu lijepu priču…”",
-        "[promo] Sv. Nikola nam stiže, a Novi list darove niže!",
-        "[URL /sport/] Izbornik hrvatskih rukometašica objavio konačan popis igračica za EURO koji počinje u petak",
-        "[URL /sport/] Mirko Filipović se vraća u ring: “Nikad strast prema borbama nije umrla u meni”"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-01 20:01:18",
     "execution_time": 122.9,
     "funnel": {
@@ -10127,5 +10011,159 @@
     "gemini_retries": 4,
     "batch_size": 12,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-10 20:01:18",
+    "execution_time": 590.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 14,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "igrač": 1,
+        "URL /sport/": 1,
+        "turniru": 1,
+        "тег RSS nogomet": 1,
+        "oglas": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 28,
+      "rejection_reasons_list": [
+        "• Tomašević pustio u promet novu tramvajsku prugu na Sarajevskoj cesti → Побут інших міст (Zagreb nova tramvajska pruga) | Сутності: Tomislav Tomašević, Sarajevska cesta, Novi Zagreb, tramvajska pruga",
+        "• Kako prepoznati lažnog prodavača na Amazonu i sličnim platformama prij → Світовий шум (Поради щодо kupnje na internetu) | Сутності: Which?, Amazon, Božić, lažni prodavači",
+        "• Zlatna večer matematike u Dubrovniku. Učenici pokazali znanje rješavaj → Побут інших міст (Dubrovnik matematiki event) | Сутності: Dubrovnik, Zlatna večer matematike, Zadar, Šibenik",
+        "• Ulica Šumci na Gornjem Zametu postaje jednosmjerna → Побут інших міст (Rijeka regulacija prometa) | Сутності: Rijeka, Ulica Šumci, Gornji Zamet, Rijeka plus",
+        "• I u našoj županiji nastupila nestašica cjepiva protiv gripe: 65 + gene → Побут інших міст (Dubrovnik nestašica cjepiva) | Сутності: Dubrovačko-neretvanska županija, Zavod za javno zdravstvo, cjepivo protiv gripe",
+        "• Otvorena izložba Yoko Ono u MSU: “Poruka ‘Peace is the Power’ ima odje → Побут інших міст (Zagreb izložba Yoko Ono) | Сутності: Yoko Ono, MSU Zagreb, Davor Žuljević, izložba",
+        "• Nadbiskup Uzinić posjetio Dječji vrtić Rukavac, djeca mu postavljala p → Побут інших міст (Matulji posjet dječjem vrtiću) | Сутності: Mate Uzinić, Dječji vrtić Rukavac, Matulji, Župa sv. Luke",
+        "• Neugodno iskustvo iz dubrovačke privatne poliklinike: Konavljanin poru → Побут інших міст (Dubrovnik privatna poliklinika) | Сутності: Dubrovnik, Konavle, Trebinje, Herceg Novi",
+        "• Riječani sudjeluju u razvoju Einsteinova teleskopa → Побут інших міст (Rijeka sveučilišni projekt) | Сутності: Sveučilište u Rijeci, Einsteinov teleskop, ET-COMPASS, Rijeka",
+        "• Bivši hotel Stadion postaje Centar za pružanje usluga u zajednici. Fra → Побут інших міст (Dubrovnik radovi hotel Stadion) | Сутності: Mato Franković, Dubrovnik, hotel Stadion, Centar za pružanje usluga",
+        "• Na Trsačkoj večeri odano priznanje Stjepanu Vadlji i Igoru Bezinoviću → Побут інших міст (Rijeka Trsačka večer) | Сутності: Trsat, Rijeka, Stjepan Vadlja, Igor Bezinović",
+        "• Centar za djecu, mlade i obitelj Dubrovnik nastavlja s adventskim akti → Побут інших міст (Dubrovnik adventske aktivnosti) | Сутності: Dubrovnik, Forum mladih, Smotra kolendara, dvorana Visia",
+        "• Udruženje obrtnika Rijeka dodijelilo 18 priznanja i 7 povelja → Побут інших міст (Rijeka dodjela priznanja obrtnicima) | Сутності: Udruženje obrtnika Rijeka, Dvorac Frankopan, Kraljevica, HOK",
+        "• Hrvatska pred UN-om: poplave zaustavljamo uz pomoć prirode → Не за тематикою (Hrvatska na UN konferenciji) | Сутності: Valentin Dujmović, Hrvatske vode, UN, Abu Dhabi",
+        "• KBC Rijeka zahvalio budućim umirovljenicima. U mirovinu odlazi njih 85 → Побут інших міст (Rijeka KBC ispraćaj umirovljenika) | Сутності: KBC Rijeka, Sanja Balen, Alemka Brnčić-Fischer, umirovljenici",
+        "• Promovirana nova generacija magistara i prvostupnika biotehnologije → Побут інших міст (Rijeka promocija diplomanata) | Сутності: Sveučilište u Rijeci, Fakultet biotehnologije, Sandra Janković, promocija",
+        "• U jednoj od najtežih noći u životu Zadranka je nazvala 112: ‘Posebno p → Вже публікувалось (Історія Лейди Парлов вже є в історії) | Сутності: Leida Parlov, Zadar, 112, moždani udar",
+        "• U Velikom Trgovišću obilježena 27. obljetnica smrti Franje Tuđmana → Не за тематикою (Obljetnica smrti Tuđmana u Velikom Trgovišću) | Сутності: Franjo Tuđman, Veliko Trgovišće, Tomo Medved, obljetnica smrti",
+        "• Zadarska policija prijavila je 21-godišnjaka zbog krađe parfema vrijed → Вже публікувалось (Krađa parfema u Zadru već objavljena) | Сутності: Policijska postaja Zadar, krađa parfema, 21-godišnjak, Nin",
+        "• Tradicionalni susret “Na granici bez granice”: Prostor povezivanja i z → Побут інших міст (Matulji susret na granici) | Сутності: Rupa, Općina Matulji, Ilirska Bistrica, Gregor Kovačič",
+        "• VIDEO Pogledajte kako su izgledali dočeci Novih godina na Stradunu 90- → Побут інших міст (Dubrovnik povijest dočeka Nove godine) | Сутності: Stradun, Dubrovnik, doček Nove godine, 1995",
+        "• Nadbiskup Mate Uzinić posjetio Dom za psihički bolesne odrasle osobe T → Побут інших міст (Rijeka nadbiskup u domu Turnić) | Сутності: Mate Uzinić, Dom Turnić, Martina Baiocco, Rijeka",
+        "• Tragedija kod Rtine: U sudaru kombija i teretnog vozila poginula jedna → Дубль (Дубликат новости 7) | Сутності: Rtina, Miletići, DC-106, prometna nesreća",
+        "• U subotu misno slavlje i dodjela stipendija Caritasa u katedrali sv. V → Побут інших міст (Rijeka Caritas stipendije) | Сутності: Mate Uzinić, katedrala sv. Vida, Caritas, Rijeka",
+        "• Kaznena prijava protiv 40-godišnjaka koji je oborio pješakinju u Rijec → Побут інших міст (Rijeka prometna nesreća) | Сутності: Rijeka, Ulica Kalvarija, prometna nesreća, pješakinja",
+        "• Predsjednik Mladeži HDZ-a: “Kovačić napada izabranu kandidatkinju, nje → Не за тематикою (Politička reakcija Mladeži HDZ) | Сутності: Tin Jurak, Mladež HDZ, Marko Kovačić, Ministarstvo znanosti",
+        "• Usvojen prijedlog proračuna Primorsko-goranske županije za iduću godin → Побут інших міст (Proračun Primorsko-goranske županije) | Сутності: Primorsko-goranska županija, proračun, Rijeka, SDP",
+        "• Potpredsjednik Vlade David Vlajčić bit će među vodećim imenima europsk → Не за тематикою (Politički skup desnice u Rimu) | Сутності: David Vlajčić, Atreju, Rim, Braća Italije, Domovinski pokret"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 20,
+        "Світовий шум": 1,
+        "Не за тематикою": 4,
+        "Вже публікувалось": 2,
+        "Дубль": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 1,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Smrznuto voće i povrće hranjivo je gotovo kao svježe, a ponekad i više",
+        "[тег RSS lifestyle] Kako ispeći odojka u pećnici: sol večer prije, 180 °C i hrskava kožica na kraju",
+        "[тег RSS lifestyle] Božićnu zvijezdu maknite s prozorske daske jer joj i kratka hladnoća može naškoditi",
+        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
+        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
+        "[URL /sport/] Golijada na Trstenici otvorila turnir, Jerković: \"Ovo je pravi nogometni festival! Ponosni smo zbog ",
+        "[turniru] Počele prijave za „Svetog Vlaha”: Evo kako osigurati mjesto na turniru koji nosi najbogatiji fond do",
+        "[тег RSS nogomet] Rennes preokrenuo protiv Dinama. Lepaul presudio Modrima s bijele točke",
+        "[oglas] NP Plitvička jezera objavio oglas za 243 radna mjesta u sezoni 2027."
+      ]
+    },
+    "backlog": {
+      "total_size": 16,
+      "sources": {
+        "Zadarski list": 16
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 12,
+    "filter_candidates_limit": 40,
+    "translation_deferred": 6
   }
 ]
