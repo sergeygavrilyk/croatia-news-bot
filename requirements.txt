@@ -9,3 +9,5 @@ beautifulsoup4==4.15.0
 # використовуються напряму в news_bot.py (раніше приходили лише транзитивно з google-genai)
 pydantic==2.14.2
 tenacity==9.1.4
+curl-cffi==0.17.1
+patchright==1.64.4

@@ -7,6 +7,8 @@ Optional:
   GEMINI_FILTER_MODELS, GEMINI_TRANSLATE_MODELS — model cascades, names separated by commas
     in priority order (GitHub -> Settings -> Secrets and variables -> Actions -> Variables);
     if not set, the defaults below are used.
+  ENABLE_BROWSER_FALLBACK=1 — use camoufox/patchright headless browser if cloudscraper and
+    curl_cffi hit Cloudflare challenge (set to 0 to disable without code changes).
   DRY_RUN=1 — test run: the full cycle runs (RSS, Gemini filter and translation are real),
     but posts go to ADMIN_CHAT_ID marked "ТЕСТ" and the state files are not changed.
     Requires ADMIN_CHAT_ID; TELEGRAM_CHANNEL_ID is not needed.
@@ -15,6 +17,7 @@ Keep feeds.json and the state files in the working directory. The script intenti
 fails closed on invalid editorial-filter responses and preserves unprocessed backlog items.
 """
 
+import atexit
 import calendar
 import html
 import json
@@ -44,6 +47,11 @@ from zoneinfo import ZoneInfo
 from pydantic import BaseModel, Field
 from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
 
+try:
+    from curl_cffi import requests as cffi_requests
+except ImportError:
+    cffi_requests = None
+
 # ---------------------------------------------------------------------------
 # Configuration
 # ---------------------------------------------------------------------------
@@ -69,6 +77,11 @@ ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID")
 DRY_RUN = os.getenv("DRY_RUN", "").strip().lower() in ("1", "true", "yes")
 DRY_RUN_HEADER = "🧪 <b>ТЕСТ — не опубліковано в каналі</b>\n\n"
 DRY_RUN_POST_DELAY_SECONDS = 10
+
+# Антибот-фолбек для HTML сторінок статей (curl_cffi + camoufox/patchright)
+ENABLE_BROWSER_FALLBACK = os.getenv("ENABLE_BROWSER_FALLBACK", "1").strip().lower() not in ("0", "false", "no")
+BROWSER_FETCH_TIMEOUT_MS = 30_000
+BROWSER_CHALLENGE_WAIT_SECONDS = 12
 
 HISTORY_FILE = "posted_news.txt"
 TITLES_FILE = "posted_titles.txt"
@@ -865,6 +878,262 @@ def get_source_name(url: str) -> str:
         return "Джерело"
 
 
+# ---------------------------------------------------------------------------
+# Anti-bot HTML fetching cascade: cloudscraper -> curl_cffi -> camoufox/patchright
+# ---------------------------------------------------------------------------
+_PAGE_HTML_CACHE: dict[str, str] = {}
+_CFFI_MISSING_LOGGED = False
+
+
+def _is_cloudflare_challenge(html_text: str, status_code: int = 200, headers=None) -> bool:
+    if headers:
+        mitigated = headers.get("cf-mitigated") or headers.get("Cf-Mitigated") or ""
+        if "challenge" in str(mitigated).lower():
+            return True
+    if status_code in (403, 429, 503):
+        return True
+    if not html_text:
+        return True
+    # Cloudflare challenge pages are small; skip marker check on full article documents.
+    if len(html_text) > 50_000:
+        return False
+    sample = html_text[:15_000].lower()
+    markers = (
+        "just a moment...",
+        "cf-browser-verification",
+        "cdn-cgi/challenge-platform",
+        "challenges.cloudflare.com",
+        "enable javascript and cookies to continue",
+        "attention required! | cloudflare",
+    )
+    return any(marker in sample for marker in markers)
+
+
+def _fetch_html_via_curl_cffi(url: str, timeout: int = 15) -> str | None:
+    """Fallback #1 (п. 4): TLS-відбиток Chrome через curl_cffi без запуску браузера."""
+    global _CFFI_MISSING_LOGGED
+    if cffi_requests is None:
+        if not _CFFI_MISSING_LOGGED:
+            logging.info("curl_cffi не встановлено — пропускаємо TLS-фолбек")
+            _CFFI_MISSING_LOGGED = True
+        return None
+    try:
+        resp = cffi_requests.get(
+            url,
+            impersonate="chrome",
+            headers={
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "hr-HR,hr;q=0.9,en-US;q=0.8,en;q=0.7",
+            },
+            timeout=timeout,
+        )
+        if resp.status_code != 200 or _is_cloudflare_challenge(resp.text, resp.status_code, resp.headers):
+            logging.warning("curl_cffi отримав HTTP %s / challenge для %s", resp.status_code, url)
+            return None
+        logging.info("Сторінку отримано через curl_cffi: %s", url)
+        return resp.text
+    except Exception as exc:
+        logging.warning("curl_cffi не вдався для %s: %s", url, exc)
+        return None
+
+
+class _AntidetectBrowser:
+    """Fallback #2 (п. 3): ледачий антидетект-браузер (camoufox або patchright).
+
+    Запускається лише коли cloudscraper і curl_cffi не пройшли Cloudflare; тримає один
+    контекст на запуск, щоб cf_clearance cookies працювали для всіх наступних статей.
+    """
+
+    def __init__(self) -> None:
+        self._engine: str | None = None
+        self._cm = None
+        self._pw = None
+        self._browser = None
+        self._context = None
+        self._unavailable = False
+
+    def _ensure_context(self):
+        if self._context is not None:
+            return self._context
+        if self._unavailable or not ENABLE_BROWSER_FALLBACK:
+            return None
+
+        # 1) Спроба запустити Camoufox (patched Firefox)
+        try:
+            from camoufox.sync_api import Camoufox
+
+            cm = Camoufox(headless=True)
+            browser = cm.__enter__()
+            context = (
+                browser.new_context(locale="hr-HR", viewport={"width": 1366, "height": 768})
+                if hasattr(browser, "new_context")
+                else browser
+            )
+            self._cm = cm
+            self._browser = browser
+            self._context = context
+            self._engine = "camoufox"
+            logging.info("Запущено антидетект-браузер Camoufox для обходу Cloudflare")
+            return self._context
+        except ImportError:
+            pass
+        except Exception as exc:
+            logging.warning("Не вдалося запустити Camoufox (%s); пробуємо Patchright", exc)
+            self.close()
+
+        # 2) Спроба запустити Patchright (patched Chromium)
+        try:
+            from patchright.sync_api import sync_playwright
+
+            pw = sync_playwright().start()
+            browser = pw.chromium.launch(
+                headless=True,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+            )
+            context = browser.new_context(
+                locale="hr-HR",
+                viewport={"width": 1366, "height": 768},
+            )
+            self._pw = pw
+            self._browser = browser
+            self._context = context
+            self._engine = "patchright"
+            logging.info("Запущено антидетект-браузер Patchright для обходу Cloudflare")
+            return self._context
+        except ImportError:
+            logging.warning("Ні camoufox, ні patchright не встановлені — браузерний фолбек недоступний")
+        except Exception as exc:
+            logging.warning("Не вдалося запустити Patchright: %s", exc)
+            self.close()
+
+        self._unavailable = True
+        return None
+
+    def fetch_html(self, url: str) -> str | None:
+        if not ENABLE_BROWSER_FALLBACK or self._unavailable:
+            return None
+        if not time_budget_left():
+            logging.warning("Пропускаємо браузерний фолбек для %s — вичерпано часовий бюджет запуску", url)
+            return None
+
+        context = self._ensure_context()
+        if context is None:
+            return None
+
+        page = None
+        try:
+            page = context.new_page()
+            response = page.goto(url, wait_until="domcontentloaded", timeout=BROWSER_FETCH_TIMEOUT_MS)
+            status = response.status if response is not None else 200
+            deadline = time.time() + BROWSER_CHALLENGE_WAIT_SECONDS
+            html_text = ""
+
+            while True:
+                try:
+                    html_text = page.content()
+                except Exception:
+                    # Під час редиректу після проходження JS-челенджу DOM тимчасово недоступний.
+                    html_text = ""
+
+                if html_text and len(html_text) > 1000 and not _is_cloudflare_challenge(html_text, status_code=200):
+                    break
+                if time.time() >= deadline:
+                    break
+                page.wait_for_timeout(1000)
+
+            if not html_text or _is_cloudflare_challenge(html_text, status_code=200):
+                logging.warning("Браузер (%s) не пройшов Cloudflare challenge для %s (HTTP %s)",
+                                self._engine, url, status)
+                return None
+
+            logging.info("Сторінку отримано через %s: %s", self._engine, url)
+            return html_text
+        except Exception as exc:
+            logging.warning("Помилка браузерного фолбеку (%s) для %s: %s", self._engine, url, exc)
+            return None
+        finally:
+            if page is not None:
+                try:
+                    page.close()
+                except Exception:
+                    pass
+
+    def close(self) -> None:
+        try:
+            if self._context is not None and self._context is not self._browser:
+                self._context.close()
+        except Exception:
+            pass
+        try:
+            if self._cm is not None:
+                self._cm.__exit__(None, None, None)
+            elif self._browser is not None:
+                self._browser.close()
+        except Exception:
+            pass
+        try:
+            if self._pw is not None:
+                self._pw.stop()
+        except Exception:
+            pass
+        self._context = None
+        self._browser = None
+        self._cm = None
+        self._pw = None
+        self._engine = None
+
+
+_BROWSER_SESSION = _AntidetectBrowser()
+
+
+def close_browser_session() -> None:
+    _BROWSER_SESSION.close()
+    _PAGE_HTML_CACHE.clear()
+
+
+atexit.register(close_browser_session)
+
+
+def fetch_page_html(url: str, scraper=None, timeout: int = 10) -> str | None:
+    """Fetch article HTML with fallback cascade: cloudscraper -> curl_cffi -> camoufox/patchright."""
+    cache_key = normalize_url(url)
+    if cache_key in _PAGE_HTML_CACHE:
+        return _PAGE_HTML_CACHE[cache_key]
+
+    blocked = False
+    if scraper is not None:
+        try:
+            resp = scraper.get(url, timeout=timeout)
+            if resp.status_code == 200 and not _is_cloudflare_challenge(resp.text, resp.status_code, resp.headers):
+                _PAGE_HTML_CACHE[cache_key] = resp.text
+                return resp.text
+            if _is_cloudflare_challenge(resp.text, resp.status_code, resp.headers):
+                blocked = True
+                logging.warning("HTTP %s (Cloudflare/challenge) під час завантаження %s — переходимо до фолбеку",
+                                resp.status_code, url)
+            else:
+                logging.warning("HTTP %s під час завантаження статті %s", resp.status_code, url)
+                return None
+        except Exception as exc:
+            blocked = True
+            logging.warning("cloudscraper не зміг завантажити %s (%s) — переходимо до фолбеку", url, exc)
+    else:
+        blocked = True
+
+    if blocked:
+        html_text = _fetch_html_via_curl_cffi(url, timeout=max(timeout, 15))
+        if html_text:
+            _PAGE_HTML_CACHE[cache_key] = html_text
+            return html_text
+
+        html_text = _BROWSER_SESSION.fetch_html(url)
+        if html_text:
+            _PAGE_HTML_CACHE[cache_key] = html_text
+            return html_text
+
+    return None
+
+
 # --- Фото зі сторінки статті (og:image), якщо в RSS картинки немає (як у молдовському боті) ---
 _OG_META_RE = re.compile(
     r"<meta\b[^>]*?\b(?:property|name)\s*=\s*[\"'](?:og:image|og:image:url|twitter:image)[\"'][^>]*>", re.I)
@@ -890,10 +1159,10 @@ def find_og_image(page_html: str, page_url: str) -> str | None:
 
 def fetch_og_image(scraper, page_url: str, timeout: int = 10) -> str | None:
     try:
-        response = scraper.get(page_url, timeout=timeout)
-        if response.status_code != 200:
+        page_html = fetch_page_html(page_url, scraper=scraper, timeout=timeout)
+        if not page_html:
             return None
-        return find_og_image(response.text, page_url)
+        return find_og_image(page_html, page_url)
     except Exception as exc:
         logging.warning("og:image не отримано для %s: %s", page_url, exc)
         return None
@@ -945,12 +1214,11 @@ def extract_image_urls(entry) -> list[str]:
 def fetch_full_article_text(url: str, scraper) -> str | None:
     """Extract article paragraphs without deleting every div in the article body."""
     try:
-        resp = scraper.get(url, timeout=10)
-        if resp.status_code != 200:
-            logging.warning("HTTP %s під час завантаження статті %s", resp.status_code, url)
+        page_html = fetch_page_html(url, scraper=scraper, timeout=10)
+        if not page_html:
             return None
 
-        soup = BeautifulSoup(resp.text, "html.parser")
+        soup = BeautifulSoup(page_html, "html.parser")
         article_body = None
         host = urlparse(url).netloc.lower()
 
@@ -1179,7 +1447,7 @@ def _url_number_aliases(batch: list[dict]) -> dict[int, int]:
 
 
 def _generate_structured_response(prompt: str, schema, stats: dict | None, operation: str,
-                                  expected_ids: set[int] | None = None, 
+                                  expected_ids: set[int] | None = None,
                                   temperature: float = 0.0,
                                   id_aliases: dict[int, int] | None = None,
                                   models: list[str] | None = None,
@@ -1295,12 +1563,14 @@ def call_gemini_json(prompt: str, stats: dict | None = None) -> NewsFilterRespon
     return _generate_structured_response(prompt, NewsFilterResponse, stats, "фільтрація новин", temperature=0.0,
                                          models=FILTER_MODELS, task="filter")
 
+
 HOMOGLYPHS = {
     "ά": "а", "α": "а", "ό": "о", "ο": "о",
     "έ": "е", "ε": "е", "ί": "і", "ι": "і",
     "ή": "и", "η": "и", "ν": "н", "Ν": "Н",
     "ב": "б", "ب": "б", "є́": "є", "і́": "і",
 }
+
 
 def clean_generated_field(value: str) -> str:
     """Restore the original Unicode/ellipsis cleanup, applied to fields, not raw JSON."""
@@ -1310,6 +1580,7 @@ def clean_generated_field(value: str) -> str:
     for bad_char, good_char in HOMOGLYPHS.items():
         cleaned = cleaned.replace(bad_char, good_char)
     return cleaned
+
 
 def generate_news_texts_json(prompt: str, expected_ids: set[int], stats: dict | None = None,
                              id_aliases: dict[int, int] | None = None) -> list[dict]:
@@ -1723,7 +1994,6 @@ def validate_translation_strict(translation: dict, original_article: dict) -> bo
     return True
 
 
-
 def _telegram_retry_predicate(exc: Exception) -> bool:
     if isinstance(exc, requests.exceptions.RequestException):
         return True
@@ -1794,6 +2064,7 @@ def execute_telegram_request(api_url: str, payload: dict):
             return handle_telegram_html_error(api_url, payload)
         raise
 
+
 def _extract_hashtag_suffix(text: str) -> tuple[str, str]:
     """Keep a final hashtag block separate so truncation never removes it."""
     parts = (text or "").strip().split("\n\n")
@@ -1854,6 +2125,7 @@ def _truncate_html_visible(fragment: str, max_visible_chars: int) -> str:
             output.append(f"</{stack.pop()}>")
     return "".join(output).rstrip()
 
+
 def _target_chat_id() -> str | None:
     """DRY_RUN: posts go to the admin chat instead of the channel."""
     return ADMIN_CHAT_ID if DRY_RUN else TELEGRAM_CHANNEL_ID
@@ -1877,7 +2149,7 @@ def send_to_telegram(text: str, url: str, source_name: str, image_urls=None) -> 
     source_line = f'\n\n🔗 Джерело: <a href="{safe_url}">{safe_source}</a>'
     crop_note = "\n\n👉 <i>Повні деталі читайте за посиланням нижче</i> 👇"
     api_url_text = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-    
+
     def compose(candidate_body: str) -> str:
         pieces = [candidate_body.strip()]
         if suffix:
@@ -2448,6 +2720,7 @@ def _defer_rest(stats: dict | None, key: str, count: int) -> None:
     if stats is not None:
         stats[key] = count
 
+
 # ---------------------------------------------------------------------------
 # Entry point
 # ---------------------------------------------------------------------------
@@ -2799,6 +3072,7 @@ def main() -> None:
         logging.exception("Критична помилка в основному циклі бота")
         send_alert_to_admin(f"Скрипт зупинився з помилкою. Беклог має бути збережений: {exc}")
     finally:
+        close_browser_session()
         trim_history(HISTORY_FILE, MAX_HISTORY_SIZE)
         trim_history(TITLES_FILE, MAX_HISTORY_SIZE)
         stats["execution_time"] = round(time.time() - start_time, 1)
