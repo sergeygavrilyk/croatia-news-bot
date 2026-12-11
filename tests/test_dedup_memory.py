@@ -121,8 +121,8 @@ def test_default_filter_cascade(bot):
 def test_filter_prompt_other_source_same_event(bot, monkeypatch):
     captured = {}
 
-    def fake_call(prompt, stats=None):
-        captured["prompt"] = prompt
+    def fake_call(prompt, stats=None, system_instruction=None):
+        captured["prompt"] = system_instruction
         return bot.NewsFilterResponse(keep=[0], rejected=[])
 
     monkeypatch.setattr(bot, "call_gemini_json", fake_call)
@@ -134,13 +134,13 @@ def test_filter_prompt_geoblock_not_for_ukraine(bot, monkeypatch):
     """R-20 (03.11): lite відхиляла новини про Україну як «Геоблок» — уточнення власника в КРОЦІ 4.4."""
     captured = {}
 
-    def fake_call(prompt, stats=None):
-        captured["prompt"] = prompt
+    def fake_call(prompt, stats=None, system_instruction=None):
+        captured["prompt"] = system_instruction
         return bot.NewsFilterResponse(keep=[0], rejected=[])
 
     monkeypatch.setattr(bot, "call_gemini_json", fake_call)
     bot.deduplicate_news([{"title": "T", "description": "D", "url": "https://a/1"}], [], bot._empty_stats())
-    assert ("ЯКЩО вони прямо не стосуються українських біженців або українців. УВАГА: події В УКРАЇНІ "
+    assert ("якщо вони прямо не стосуються українських біженців або українців. УВАГА: події В УКРАЇНІ "
             "(Київ, фронт, будь-яке українське місто) і події за кордоном, що прямо стосуються війни в Україні "
             "(мирні переговори, санкції, допомога Україні), — це НЕ геоблок: оцінюй їх за КРОКОМ 5.3.\n"
             "5. СВІТОВИЙ ШУМ") in captured["prompt"]
@@ -151,17 +151,18 @@ def test_filter_prompt_owner_edits_03_11_topics(bot, monkeypatch):
     великі концерти й фестивалі будь-якого міста."""
     captured = {}
 
-    def fake_call(prompt, stats=None):
-        captured["prompt"] = prompt
+    def fake_call(prompt, stats=None, system_instruction=None):
+        captured["prompt"] = system_instruction
         return bot.NewsFilterResponse(keep=[0], rejected=[])
 
     monkeypatch.setattr(bot, "call_gemini_json", fake_call)
     bot.deduplicate_news([{"title": "T", "description": "D", "url": "https://a/1"}], [], bot._empty_stats())
     prompt = captured["prompt"]
     assert ("погода, місцевий кримінал, рішення міста і жупанії, культурні події (концерти, виставки, "
-            "вистави, фестивалі). \n2. ХОРВАТІЯ") in prompt
+            "вистави, фестивалі).\n2. ХОРВАТІЯ") in prompt
     assert ("це КРОК 4.3, відхиляй. Також залишай практичне для всіх жителів Хорватії: нові закони й правила, "
-            "зарплати, пенсії й виплати, ціни й тарифи, медицина (HZZO), відкликання товарів, шахрайства — "
+            "зарплати, пенсії й виплати, ціни й тарифи, медицина (HZZO), відкликання товарів, шахрайства, "
+            "штормові попередження й метеоалярм для Далмації — "
             "навіть якщо в новині згадане інше місто. Великі концерти й фестивалі загальнонаціонального рівня "
             "в будь-якому місті (зірки, зали на кілька тисяч) — залишай; локальні виставки, вистави й "
             "презентації інших міст — відхиляй.\n3. УКРАЇНА") in prompt

@@ -26,16 +26,18 @@ def test_rule_breakdown(bot):
 
 
 class FilterResult:
-    def __init__(self, keep, rejected, updates=None):
+    def __init__(self, keep, rejected, updates=None, roots=None):
         self.keep, self.rejected, self.updates = keep, rejected, updates or []
+        self.roots = roots or []
 
 
 def run_filter(bot, monkeypatch, keep, rejected_ids, updates=None, articles=None):
     captured = {}
     rejected = [bot.RejectedItem(id=i, entities_found=["x"], reason="Спорт") for i in rejected_ids]
 
-    def fake_call(prompt, stats=None):
+    def fake_call(prompt, stats=None, system_instruction=None):
         captured["prompt"] = prompt
+        captured["rules"] = system_instruction
         return FilterResult(keep, rejected, updates)
 
     monkeypatch.setattr(bot, "call_gemini_json", fake_call)
@@ -48,7 +50,7 @@ def run_filter(bot, monkeypatch, keep, rejected_ids, updates=None, articles=None
 
 def test_filter_gets_short_description(bot, monkeypatch):
     _, _, captured, articles = run_filter(bot, monkeypatch, [0], [1, 2])
-    data = json.loads(captured["prompt"].split("CANDIDATES:\n", 1)[1].split("\n\nHISTORY:", 1)[0])
+    data = json.loads(captured["prompt"].split("<CANDIDATES>\n", 1)[1].split("\n</CANDIDATES>", 1)[0])
     assert all(len(item["description"]) <= 602 for item in data)
     assert len(articles[0]["description"]) == 6000
 
@@ -83,7 +85,7 @@ def test_filter_response_updates_default_empty(bot):
 
 def test_filter_prompt_lists_categories_and_updates(bot, monkeypatch):
     _, _, captured, _ = run_filter(bot, monkeypatch, [0], [1, 2])
-    prompt = captured["prompt"]
+    prompt = captured["rules"]
     assert '"updates"' in prompt and 'додавай також у масив "updates"' in prompt
     for category in bot.REJECTION_CATEGORIES:
         assert f'"{category}"' in prompt
@@ -100,7 +102,7 @@ def test_updates_mark_only_kept_articles(bot, monkeypatch):
 
 
 def test_rejection_stats_by_category_and_detail(bot, monkeypatch):
-    def fake_call(prompt, stats=None):
+    def fake_call(prompt, stats=None, system_instruction=None):
         return FilterResult([0], [
             bot.RejectedItem(id=1, entities_found=["Split"], reason="Побут інших міст", detail="Спліт"),
             bot.RejectedItem(id=2, entities_found=[], reason="Побут інших міст"),
@@ -127,6 +129,6 @@ def test_ukraine_priority_keywords(bot, text, expected):
 
 def test_filter_prompt_owner_edits_31_10(bot, monkeypatch):
     _, _, captured, _ = run_filter(bot, monkeypatch, [0], [1, 2])
-    prompt = captured["prompt"]
+    prompt = captured["rules"]
     assert "Кожен ID з CANDIDATES має бути рівно в одному з масивів" in prompt
     assert "Межа: великий кримінал, політичні рішення, ціни й закони для всієї країни" in prompt
