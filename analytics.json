@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 13:01:32",
-    "execution_time": 130.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "URL /sport/": 1,
-        "nogometaša": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Zbog radova Neriz u Jadranovu u četvrtak bez vode → Побут інших міст (Відключення води в Ядраново) | Сутності: Jadranovo, Neriz, VIO Žrnovnica",
-        "• Kekin: Zabrinjava što nema ministrice Hrstić, a ni državnih tajnika, t → Вже публікувалось (Коментар політика щодо охорони здоров'я) | Сутності: Ivana Kekin, Ministarstvo zdravstva, Odbor za zdravstvo",
-        "• Bijele kute za buduće medicinske sestre → Побут інших міст (Подія в Госпичі) | Сутності: Gospić, Veleučilište Nikola Tesla, Sestrinstvo",
-        "• Vučković: Jako brzo odluka Vlade o zbrinjavanju 4.500 tona rasutog otp → Побут інших міст (Сміття в Госпичі) | Сутності: Marija Vučković, Vlada, Gospić",
-        "• Zakoračite u svijet čarolije i drevnih mitova; Ovog petka u HNK Zadar  → Вже публікувалось (Прем'єра вистави в Задарі вже є) | Сутності: HNK Zadar, Otok čuvara oluja, Žana Bumber",
-        "• Riječki Možemo! predlaže amandmane na gradski proračun od 520.000 eura → Побут інших міст (Поправки до бюджету в Рієці) | Сутності: Rijeka, Možemo, Gradski proračun",
-        "• Na Zametu prikupljeno 106 doza krvi, uz velik odaziv žena → Побут інших міст (Акція крові на Заметі в Рієці) | Сутності: Rijeka, Zamet, Darivanje krvi"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
-        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
-        "[nogometaša] Nikoga previše ne zanima što je Igor Štimac ušao u politiku. “Ne može nam uzeti glasove”"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "Zadarski list": 5,
-        "023": 3,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-02 14:01:27",
     "execution_time": 350.5,
     "funnel": {
@@ -10144,6 +10049,109 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-11 14:01:27",
+    "execution_time": 302.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "nogometnog": 1,
+        "igrača": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Pogledajte jeste među onima koji neće imati struju → Побут інших міст (Відключення світла у Путніковичах) | Сутності: Elektrojug, Putnikovići, Tomislavovac",
+        "• Nije čudno da iz godine u godinu privlači sve više Dubrovčana, pogleda → Побут інших міст (Адвент у Загребі) | Сутності: Dubrovnik, Zagreb, Zagrebački advent",
+        "• Zadrani, stižu božićnice! Grad dijeli gotovo milijun eura, a investito → Вже публікувалось (Різдвяні виплати та фінансування Водоводу у Задарі) | Сутності: Zadar, Šime Erlić, Vodovod, božićnice",
+        "• Odbio primopredaju vlasti pa nasljedniku na stolu ostavio prijeteću po → Геоблок (Політичні події в Ізраїлі) | Сутності: Itamar Ben Gvir, Yair Golan, Izrael"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen",
+        "[igrača] “Di je to?” Riječki gimnazijalac okupio već 20.000 igrača: “Jako me iznenadio interes!”"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Zadarski list": 3,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
