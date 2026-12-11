@@ -117,18 +117,22 @@ def test_all_models_failed_raises(bot, fake_gemini):
 
 
 def test_translation_prompt_has_no_update_rule(bot):
-    """R-12: «оновлено» визначає фільтр, правило 10 з промпту перекладу прибрано, 11–12 → 10–11."""
+    """R-12: «оновлено» визначає фільтр, правило 10 з промпту перекладу прибрано, 11–12 → 10–11.
+    R-31 (11.12): колишнє правило 11 (ID) — у блоці «ГОЛОВНЕ» (ФОРМАТ), останнє правило — 10."""
     prompt = bot._build_translation_prompt([{"title": "T", "description": "D", "url": "https://a.hr/1"}])
     assert "ОНОВЛЕНО" not in prompt and "ОНОВЛЕННЯ ПОДІЙ" not in prompt
-    assert "\n10. ДОВЖИНА:" in prompt and "\n11. ID:" in prompt and "\n12." not in prompt
+    assert "\n10. ДОВЖИНА:" in prompt and "\n11." not in prompt
+    assert "У полі id поверни саме ціле числове ID з блока новини. Не повертай URL як ID." in prompt
 
 
 def test_translation_prompt_owner_edits_31_10(bot):
-    """Правки власника 31.10 (CODE_REVIEW §5): порядок значків, 800 символів з фото, без лапок у правилі 4."""
+    """Правки власника 31.10 (CODE_REVIEW §5): порядок значків, 800 символів з фото, без лапок у правилі 4.
+    Текст правила 4 змінено за R-31 (11.12)."""
     prompt = bot._build_translation_prompt([{"title": "T", "description": "D", "url": "https://a.hr/1"}])
     assert "спершу 🇺🇦, потім 📄" in prompt
     assert "не довшим за 800 символів" in prompt and "900" not in prompt
-    assert "мови. УВАЖНО ПЕРЕВІРЯЙ ОРФОГРАФІЮ" in prompt and "літери.»" not in prompt
+    # R-31 (11.12): правило 4 скорочено — «Уважно перевіряй орфографію» звичайними літерами
+    assert "Уважно перевіряй орфографію, зокрема апостроф" in prompt and "літери.»" not in prompt
 
 
 def test_translation_prompt_owner_edits_05_11(bot):
