@@ -1,124 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 14:01:27",
-    "execution_time": 350.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "КАПС у заголовку": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1,
-        "nogometnog": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• Karlobag nastavlja tradiciju darivanja djece povodom svetog Nikole → Не за тематикою (Локальна дитяча подія) | Сутності: Karlobag, sveti Nikola, crkva svetog Josipa",
-        "• Za prirodni hlad i ugodniji boravak uz more; TZO Bibinje ozelenila pla → Побут інших міст (Озеленення пляжу в Бібіньє) | Сутності: Bibinje, plaža Bralići, tamarisi",
-        "• Novi pomorsko-putnički terminal na gatu Vrulje pred punim otvaranjem:  → Побут інших міст (Термінал у Шибенику) | Сутності: Šibenik, gat Vrulje, pomorsko-putnički terminal",
-        "• Lažna kilometraža kupca može stajati 3.700€. Lažna uplata? Cijelog aut → Світовий шум (Поради про покупку авто) | Сутності: carVertical, rabljeni automobili, prijevara",
-        "• Dubrovački muzeji organiziraju otvorenje izložbe „Vilina špilja iznad  → Побут інших міст (Виставка в Дубровнику) | Сутності: Dubrovački muzeji, Knežev dvor, Vilina špilja",
-        "• Alen Vitasović udružuje snage s Ivanom Liculom na singlu “Mi smo ljudi → Не за тематикою (Музичний сингл) | Сутності: Alen Vitasović, Ivan Licul, Istra",
-        "• Mijenja se termin križnog puta povodom Dana dubrovačkih branitelja → Побут інших міст (Зміна терміну в Дубровнику) | Сутності: Dubrovnik, dubrovački branitelji, Križni put",
-        "• Gradonačelniku Knina i još trojici osumnjičenih određen istražni zatvo → Побут інших міст (Арешт мера Кніна) | Сутності: Mario Ćaćić, Knin, Šibenik",
-        "• Županijska Turistička zajednica objavila podatke za studeni. Evo kolik → Побут інших міст (Туристична статистика Дубровника) | Сутності: eVisitor, Dubrovačko-neretvanska županija, studeni",
-        "• Bačić: Konstrukcija Poljuda očuvana, odluku o budućnosti donose Grad i → Спорт (Стадіон у Спліті) | Сутності: Poljud, Split, Hajduk, Branko Bačić",
-        "• Župan Bilaver obećao izradu studije utjecaja na okoliš za Krinsko i No → Вже публікувалось (Дубль про проєкт каналу) | Сутності: Šime Bilaver, Zadarska županija, Velebitski kanal",
-        "• Plenković: Štimac? Širok put svakome, birači odabiru pouzdane političk → Вже публікувалось (Коментар прем'єра) | Сутності: Andrej Plenković, Igor Štimac, Osijek, HDZ",
-        "• U potrazi za izgubljenom pažnjom u Gradskoj knjižnici Rijeka: Razgovor → Побут інших міст (Подія в Рієці) | Сутності: Gradska knjižnica Rijeka, Neven Kepeski, Rijeka",
-        "• Šibenski doček Nove godine: domaći Neno Belan kod katedrale, bečki Kru → Побут інших міст (Новорічний доček у Шибенику) | Сутності: Šibenik, Neno Belan, Kruder & Dorfmeister",
-        "• Crna Gora uputila Hrvatskoj prijedlog za rješavanje pitanja državne gr → Дубль (Дубль новини 16) | Сутності: Crna Gora, Hrvatska, granični prijedlog"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 8,
-        "Світовий шум": 1,
-        "Спорт": 1,
-        "Вже публікувалось": 2,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
-        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
-        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
-        "[тег RSS nogomet] Hajduk bez većih problema izborio četvrtfinale Kupa. Melnjak zabio tri pogotka",
-        "[nogometnog] Počela rekonstrukcija svlačionica NK Halubjan"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 4,
-        "023": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-02 15:01:26",
     "execution_time": 118.3,
     "funnel": {
@@ -10154,5 +10035,124 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-11 15:01:30",
+    "execution_time": 383.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 2,
+        "nogometnog": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Ako Biloglavu i Erliću smeta petokraka, zašto im ne smetaju križ i šah → Вже публікувалось (Коментарі та дискусія до вже опублікованої події) | Сутності: Biloglav, Erlić, Vučetić, Zadar",
+        "• U Japanu uginuo maleni Punch, najpopularniji makaki na svijetu → Геоблок (Японія) | Сутності: Punch, Ichikawa, Japan",
+        "• Sedam novih vozila Zavoda za hitnu medicinu Šibensko-kninske županije, → Побут інших міст (Шибеник) | Сутності: Zavod za hitnu medicinu, Šibensko-kninska županija, Šibenik",
+        "• Na Šporovoj jami u ponedjeljak Zeleni Kastav → Побут інших міст (Кастав) | Сутності: Zeleni Kastav, Kastav, Šporova jama",
+        "• Usvojen proračun općine Pirovac za 2027. godinu od skoro 12 milijuna e → Побут інших міст (Піровац) | Сутності: Pirovac, Općinsko vijeće, 11.8 milijuna eura",
+        "• Općina Viškovo ima 153 stipendista, za stipendije se izdvaja 100.000 e → Побут інших міст (Вішково) | Сутності: Općina Viškovo, Sanja Udović, 100.000 eura",
+        "• Plenković o DP-u: Ne može manji partner ispasti veći Hrvat. Taj film n → Вже публікувалось (Політичний коментар щодо відносин з коаліційним партнером) | Сутності: Andrej Plenković, Domovinski pokret, Velika Gorica",
+        "• Objavljene upute za parkiranje za otvaranje Adventskog Štaciona u Matu → Побут інших міст (Матулі) | Сутності: Adventski Štacion, Matulji, Ulica Vladimira Nazora"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 2,
+        "Геоблок": 1,
+        "Побут інших міст": 5
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen",
+        "[тег RSS sport] Tomislavu Grahovcu pripao novi mandat predsjednika Hrvatskog rukometnog saveza"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 1,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 4,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 3
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
