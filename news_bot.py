@@ -1569,6 +1569,22 @@ def foreign_script_words(text: str, limit: int = 3) -> list[str]:
     return found
 
 
+# D-38 (11.12): lite повернула «переклад» хорватською (пост Penava, 17:08 UTC) — мову ніхто не
+# перевіряв. Імена й назви за правилом 5 лишаються латиницею, тому рахуємо частку кирилиці серед
+# усіх літер заголовка й тексту разом (без хештегів): менше UKRAINIAN_MIN_CYRILLIC_SHARE — переклад
+# відхиляється й повторюється в наступному запуску, як із чужим алфавітом (R-24).
+UKRAINIAN_MIN_CYRILLIC_SHARE = 0.5
+
+
+def cyrillic_share(text: str) -> float | None:
+    """Share of Cyrillic letters among all letters of the text; None if there are no letters."""
+    letters = [ch for ch in text or "" if ch.isalpha()]
+    if not letters:
+        return None
+    cyrillic = sum(1 for ch in letters if unicodedata.name(ch, "").startswith("CYRILLIC "))
+    return cyrillic / len(letters)
+
+
 def validate_translation_strict(translation: dict, original_article: dict) -> bool:
     title = str(translation.get("title", "")).strip()
     content = normalize_translation_html(translation.get("content", ""))
@@ -1603,6 +1619,12 @@ def validate_translation_strict(translation: dict, original_article: dict) -> bo
         translation["rejection_reason"] = f"чужий алфавіт: {' '.join(foreign)}"
         logging.warning("Переклад %s містить слова чужим алфавітом: %s — перекладемо повторно",
                         translation.get("id"), " ".join(foreign))
+        return False
+    share = cyrillic_share(f"{title} {content_plain}")
+    if share is not None and share < UKRAINIAN_MIN_CYRILLIC_SHARE:
+        translation["rejection_reason"] = f"не українською: кирилиці {round(share * 100)} %"
+        logging.warning("Переклад %s не українською (кирилиці %.0f %% літер) — перекладемо повторно",
+                        translation.get("id"), share * 100)
         return False
     # R-22: like the scraper's stop-words (R-21) — the source title + lead and the translated title +
     # first 300 characters, not the whole article («ministar turizma i sporta», «afera „Sport i glazba“»

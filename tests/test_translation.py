@@ -191,3 +191,72 @@ def test_foreign_script_reason_in_backlog_and_report(bot, monkeypatch, tmp_path)
     assert sent == [] and backlog[0]["translation_failures"] == 1
     assert "чужий алфавіт: چهارма" in backlog[0]["last_translation_error"]
     assert stats["translation_rejected"] == ["чужий алфавіт: چهارма — Odobrene prve novčane potpore za velike obitelji"]
+
+
+# --- D-38 (11.12): переклад не українською (lite переписала текст хорватською) ---
+
+PENAVA_TITLE = "Ivan Penava zatražio od vrha DP-a izjašnjavanje o koaliciji s HDZ-om"
+TOBACCO_TITLE = "EU znatno podiže trošarine na duhan i duhanske proizvode"
+TOBACCO_CONTENT = ("Ministri financija država članica EU dogovorili su značajno povećanje trošarina na "
+                   "duhanske proizvode. Nove stope stupit će na snagu <b>1. srpnja 2028.</b>")
+PENAVA_CONTENT = ("Predsjednik stranke Domovinski pokret <b>Ivan Penava</b> uputio je dopis članovima "
+                  "predsjedništva sa zahtjevom da se izjasne o izlasku iz koalicije s HDZ-om. Odluka se "
+                  "očekuje u naredna dva dana.")
+
+
+@pytest.mark.parametrize("title, content, hashtags", [
+    (PENAVA_TITLE, PENAVA_CONTENT, "#Hrvatska #Politika"),        # 11.12, 17:08 UTC
+    (TOBACCO_TITLE, TOBACCO_CONTENT, "#Hrvatska #Ekonomija"),      # 11.12, 17:08 UTC
+])
+def test_croatian_translation_rejected(bot, title, content, hashtags):
+    item = {"id": 0, "title": title, "content": content, "hashtags": hashtags}
+    assert not bot.validate_translation_strict(item, ORIGINAL)
+    assert item["rejection_reason"] == "не українською: кирилиці 0 %"
+
+
+def test_half_translated_rejected(bot):
+    item = {"id": 0, "title": "Penava zatražio izjašnjavanje o koaliciji",
+            "content": "Predsjednik stranke Domovinski pokret uputio je dopis članovima. Рішення за два дні.",
+            "hashtags": "#Hrvatska #Політика"}
+    assert not bot.validate_translation_strict(item, ORIGINAL)
+    assert item["rejection_reason"].startswith("не українською:")
+
+
+def test_title_with_many_names_passes_when_text_is_ukrainian(bot):
+    # Заголовок окремо має ~20 % кирилиці — рахуємо разом із текстом (рішення власника 11.12).
+    item = {"id": 0, "title": "Зустріч Andrej Plenković і Aleksandar Vučić у Zagreb",
+            "content": ("Прем'єр-міністр Хорватії зустрівся з президентом Сербії. Сторони обговорили "
+                        "питання кордону та економічної співпраці між двома країнами."),
+            "hashtags": "#Hrvatska #Політика"}
+    assert bot.validate_translation_strict(item, ORIGINAL)
+
+
+def test_cyrillic_share(bot):
+    assert bot.cyrillic_share("") is None
+    assert bot.cyrillic_share("123 🇺🇦 —") is None
+    assert bot.cyrillic_share("Zadar") == 0
+    assert bot.cyrillic_share("Задар") == 1
+    assert bot.cyrillic_share("Ivan Іван") == 0.5
+
+
+def test_not_ukrainian_reason_in_backlog_and_report(bot, monkeypatch, tmp_path):
+    import json
+    json.dump([{"name": "023", "url": "https://023.hr/feed/"}], open(tmp_path / "feeds.json", "w"))
+    now = 1_900_000_000
+    json.dump([{"title": "Penava zatražio od vrha DP-a da odluči o napuštanju koalicije s HDZ-om!",
+                "description": "Opis " * 20, "url": "https://www.novilist.hr/p-1/", "image_urls": [],
+                "source": "Zadarski list", "timestamp": now}], open(tmp_path / "news_backlog.json", "w"))
+    monkeypatch.setattr(bot.time, "time", lambda: now + 100)
+    monkeypatch.setattr(bot, "deduplicate_news", lambda a, h=None, stats=None: ([a[0]], []))
+    monkeypatch.setattr(bot, "add_og_images", lambda batch, stats=None: None)
+    monkeypatch.setattr(bot, "generate_news_texts_json", lambda p, ids, stats=None, id_aliases=None: [
+        {"id": 0, "title": PENAVA_TITLE, "content": PENAVA_CONTENT, "hashtags": "#Hrvatska #Politika"}])
+    sent = []
+    monkeypatch.setattr(bot, "send_to_telegram", lambda *a, **k: sent.append(a) or (True, "text"))
+    stats = bot._empty_stats()
+    bot.process_backlog(stats)
+    backlog = json.load(open(tmp_path / "news_backlog.json"))
+    assert sent == [] and backlog[0]["translation_failures"] == 1
+    assert "не українською: кирилиці 0 %" in backlog[0]["last_translation_error"]
+    assert stats["translation_rejected"] == [
+        "не українською: кирилиці 0 % — Penava zatražio od vrha DP-a da odluči o napuštanju koalicije s HDZ-om"]
