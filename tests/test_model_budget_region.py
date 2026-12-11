@@ -55,7 +55,7 @@ def test_translate_defers_shared_model_when_budget_spent(bot):
     stats = bot._empty_stats()
     stats["model_attempts"] = [{"task": "filter", "model": SHARED, "outcome": "ok"}]
     cascade = bot.translate_cascade_with_budget(stats, runs, NOON_UTC)
-    assert cascade == ["gemini-3.8-flash", "gemini-3.5-flash-lite", SHARED]
+    assert cascade == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.5-flash-lite", SHARED]
     assert stats["translate_budget_deferred"] == [SHARED]
     # фільтра бюджет не стосується
     assert bot.FILTER_MODELS[1] == SHARED
@@ -66,7 +66,7 @@ def test_lite_is_never_budgeted(bot):
     lite = "gemini-3.5-flash-lite"
     runs = [run_with(PT_MIDNIGHT + 60, SHARED, 20), run_with(PT_MIDNIGHT + 60, lite, 30)]
     stats = bot._empty_stats()
-    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == ["gemini-3.8-flash", lite, SHARED]
+    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == ["gemma-4-31b-it", "gemini-4-hydrogen", lite, SHARED]
     assert stats["translate_budget_deferred"] == [SHARED]
 
 

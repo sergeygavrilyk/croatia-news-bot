@@ -19,7 +19,7 @@ cron-job.org ──(HTTP POST, щогодини вдень)──▶ GitHub Acti
    Google Gemini (AI Studio) ◀──────────────────│    3. finally: analytics.json, звіт адміну в Telegram
    Telegram Bot API ◀───────────────────────────│
                                                 └─ git commit + push файлів стану
-                                                   (posted_news.txt, posted_titles.txt, news_backlog.json, analytics.json, rejected_news.json)
+                                                   (posted_news.txt, posted_titles.txt, news_backlog.json, analytics.json, rejected_news.json, model_stats.json)
 ```
 \* У дужках — під час надолуження: після запусків із «☁️ Gemini недоступний» партія +3 за кожен такий запуск поспіль, до 12 (R-27).
 
@@ -37,6 +37,7 @@ Python 3.11 · `feedparser` · `cloudscraper` + `beautifulsoup4` (повний �
 | `posted_news.txt`, `posted_titles.txt` | Історія опублікованого (URL і заголовки, до 1000 рядків) — **пише бот** |
 | `news_backlog.json` | Черга новин — **пише бот** |
 | `analytics.json` | Статистика 100 останніх запусків — **пише бот** |
+| `model_stats.json` | Денні підсумки по моделях Gemini за 90 днів (виклики, 503/504/квоти, опубліковані й відхилені переклади) — **пише бот** |
 | `requirements.txt` | Залежності |
 | `.github/workflows/news_bot_run.yml` | Запуск у хмарі + коміт стану |
 | `check_models.py`, `ping_gemini.py`, `test_rss.py` | Ручні утиліти |
