@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 10:01:17",
-    "execution_time": 155.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sporta": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Vilstroj i Radio Istra treću godinu zaredom darivali najmlađe pacijent → Побут інших міст (Рієка) | Сутності: Vilstroj, Radio Istra, KBC Rijeka, sveti Nikola",
-        "• Unatoč najavi rasta satnica i božićnica, dio osobnih asistenata ide u  → Вже публікувалось (Протести асистентів) | Сутності: Alen Ružić, SOIH, HRT, osobni asistenti",
-        "• Slobodna Dalmacija i Jadrolinija daruju zidni kalendar za 2027. - ne p → Реклама (Промо акція газети) | Сутності: Slobodna Dalmacija, Jadrolinija, sveti Nikola, kalendar",
-        "• Na besplatno i anonimno testiranje odazvalo se 26 osoba → Побут інших міст (Рієка) | Сутності: Rijeka, HIV, hepatitis, Zavod za javno zdravstvo",
-        "• Branko Medak stiže na Advent na Vojnoviću, kreću Vonki srijede! → Побут інших міст (Дубровник) | Сутності: Branko Medak, Advent na Vojnoviću, Dubrovnik",
-        "• Rapski roditelji na predavanju o zaštiti djece u digitalnom svijetu → Побут інших міст (Раб) | Сутності: Rab, Osnovna škola Ivana Rabljanina, internet, djeca",
-        "• Preko 80 posto primjedbi na Plan upravljanja destinacijom Dubrovnik ni → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Hana Matić, Plan upravljanja",
-        "• Čarolija Varoša donosi prosinac uz koncerte, DJ večeri i dječje progra → Побут інших міст (Раб) | Сутності: Rab, Čarolija Varoša, Advent",
-        "• Novoosnovani SRD Banjol za svetu Luciju predstavlja planove i okuplja  → Побут інших міст (Раб) | Сутності: Banjol, SRD Banjol, sveta Lucija",
-        "• Nasilnik (23) u Međimurju tukao muškarca jer je navodno gay. Sve je ob → Побут інших міст (Меджимур'є) | Сутності: Međimurje, Policija, kazneno djelo, iznuda"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Вже публікувалось": 1,
-        "Реклама": 1
-      },
-      "updates_marked": 2,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Goran Ivanišević u biranom društvu; Ponovno nominiran za ATP trenera godine, evo tko su mu konkurent",
-        "[тег RSS sport] Mirko Cro Cop Filipović potvrdio spektakularan povratak u ring; S 52 godine ulazi u kavez FNC-a prot",
-        "[sporta] Škabrnja dobiva moderno multifunkcionalno školsko igralište, završetak radova do proljeća 2027."
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-02 11:01:19",
     "execution_time": 210.7,
     "funnel": {
@@ -10134,6 +10037,109 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-11 11:01:36",
+    "execution_time": 129.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Kakva ludost u Krku: Autom pokušao iščupati stablo palme iz dvorišta,  → Побут інших міст (Крк) | Сутності: Крк, пальма, мотоцикліст, поліція",
+        "• Razvedrit će se i nebo i raspoloženje: Na Stradunu Torta party i Dalma → Побут інших міст (Дубровник) | Сутності: Дубровник, Страдун, Dalmatino, Адвент",
+        "• Na cesti D-404 iznenada krenuo u zabranjenom smjeru, 78-godišnji vozač → Побут інших міст (Рієка) | Сутності: Рієка, дорога D-404, ДТП, поліція",
+        "• Kvar na električnim instalacijama izazvao požar policijskog broda na R → Побут інших міст (Раб) | Сутності: Раб, поліцейський катер, пожежа, поліція",
+        "• Advent u Orebiću: Grše stiže 22. prosinca, vruće će biti sve do Nove g → Побут інших міст (Оребич) | Сутності: Оребич, Грше, Адвент, Лучиця",
+        "• Mišel Jakšić: “To što HDZ radi je zapravo komunizam. Prijevremeni izbo → Побут інших міст (Копривниця) | Сутності: Міšel Jakšić, Копривниця, HDZ, С Sabor",
+        "• Privremena regulacija parkiranja zbog dopremanja opreme na gradilište  → Побут інших міст (Дубровник) | Сутності: Дубровник, ОШ Мокошиця, кухонне обладнання",
+        "• Na Škurinjskoj cesti došlo do izlijevanja nafte na prometnicu, trag je → Побут інших міст (Рієка) | Сутності: Рієка, Шкуриньска cesta, розлив нафти, Дезінсекція",
+        "• Martina Relja Kmetović iz Slanog najbolja je djelatnica hrvatskog naut → Побут інших міст (Слано) | Сутності: Слано, Мартина Реля Кметович, наутичний туризм",
+        "• Centar Tić uz podršku Konzuma nastavlja stvarati pozitivne promjene → Реклама (Konzum) | Сутності: Кonzum, Центр Тіч, MultiPlus Card, благодійність",
+        "• Od ukrasa i poklon-paketa do delicija za blagdanski stol, sve što nam  → Реклама (Konzum) | Сутності: Konzum, різдвяна кампанія, подарунки, промо",
+        "• Novi roman Jurice Pavičića »Atentator«: Današnjica prenijeta kroz druš → Не за тематикою (Книга) | Сутності: Юриця Павичич, Атентатор, роман, критика суспільства"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 9,
+        "Реклама": 2,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[тег RSS košarka] Kostrena se sprema za veliki primorski derbi, Škrljevo poziva najmlađe da ispune tribine"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 5
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
