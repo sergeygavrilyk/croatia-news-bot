@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 15:01:26",
-    "execution_time": 118.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "КАПС у заголовку": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• O migracijama i političkim prosvjedima mladih; U Zadru se održavaju Ot → Не за тематикою (Університетські дні соціології) | Сутності: Odjel za sociologiju, Zadar, Americano bar",
-        "• Zaoštravaju se odnosi Irana i BiH. Stigla prijetnja Teherana → Геоблок (Дипломатичний конфлікт між БіГ та Іраном) | Сутності: Bosna i Hercegovina, Iran, Sarajevo",
-        "• Završeni radovi na novoj ribarnici u Čibači. Evo kada je otvaranje → Побут інших міст (Нова рибрнаця в Жупі Дубровницькій) | Сутності: Čibača, Župa dubrovačka, ribarnica",
-        "• U Opatiji predstavljanje knjige “Pisma iz zatočeništva u Krašiću” → Побут інших міст (Презентація книги в Опатії) | Сутності: Opatija, Alojzije Stepinac, Dom mučenika",
-        "• Iznajmljivači u nevjerici zbog važnog dokumenta za turizam u Dubrovnik → Побут інших міст (План управління туризмом у Дубровнику) | Сутності: Dubrovnik, Plan upravljanja, iznajmljivači",
-        "• SPH zabrinut zbog incidenta u kojem je vozač pokušao pregaziti policaj → Вже публікувалось (Реакція профспілки на наїзд у Полічніку) | Сутності: Sindikat policije Hrvatske, Poličnik, Zadar",
-        "• “Slopaganda” proglašena Oxfordovom riječi godine za 2026. → Світовий шум (Оксфордське слово року) | Сутності: Oxford University Press, slopaganda, umjetna inteligencija",
-        "• Mlinarić o filmovima: Neka proklet bude onaj tko se okoristi s ova 3.0 → Вже публікувалось (Коментар політика про фільми про війну) | Сутності: Stipo Mlinarić, Domovinski pokret, HRT",
-        "• Rimac Technology i ECOBLOX predstavili modularnu demonstracijsku jedin → Вже публікувалось (Презентация дата-центру в Римці) | Сутності: Rimac Technology, ECOBLOX, data centar",
-        "• Troje građana s područja Opatije i Krka ostali bez gotovo 50.000 eura  → Вже публікувалось (Інтернет-шахрайства в Опатії та на Крку) | Сутності: Opatija, Krk, internetske prijevare"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Геоблок": 1,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 4,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
-        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
-        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
-        "[тег RSS nogomet] VIDEO Jerko Leko najavio gostovanje na Rujevici: “Idemo odigrati pravu utakmicu, na tragu ovih dosad"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 5,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-02 16:01:21",
     "execution_time": 9.7,
     "funnel": {
@@ -10154,5 +10055,90 @@
     "gemini_retries": 4,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-11 16:01:25",
+    "execution_time": 188.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "nogometnog": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen"
+      ]
+    },
+    "backlog": {
+      "total_size": 12,
+      "sources": {
+        "Zadarski list": 11,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
