@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 17:01:23",
-    "execution_time": 99.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] U kućnoj kuhinji jedna daska za rezanje dovoljna je i za meso i za povrće ako je pravilno perete",
-        "[тег RSS sport] Zadarski “Poskok” na europskom tronu; Župan Bilaver primio zlatnog kickboksača Antu Verunicu",
-        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
-        "[URL /sport/] VIDEO Matjaž Kek uoči derbija s Dinamom: “Napravit ćemo sve da dođemo do pozitivnog rezultata”",
-        "[URL /sport/] Hrvatske rukometašice stigle na poprište EP-a: “Prva utakmica je uvijek najvažnija”"
-      ]
-    },
-    "backlog": {
-      "total_size": 25,
-      "sources": {
-        "Zadarski list": 19,
-        "Slobodna dalmacija": 4,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-02 20:01:23",
     "execution_time": 221.9,
     "funnel": {
@@ -10197,5 +10112,111 @@
     "gemini_retries": 6,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-11 20:04:38",
+    "execution_time": 261.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "košarkaškog": 1,
+        "тег RSS nogomet": 1,
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Ovo su zahtjevi Crne Gore prema Hrvatskoj: Traže ustupke na kopnu i mo → Вже публікувалось (Подія про суперечку щодо кордону) | Сутності: Crna Gora, Hrvatska, Prevlaka, Jadran",
+        "• Izvanredna sjednica Gradskog vijeća nije danas održana zbog nedostatka → Побут інших міст (Госпич) | Сутності: Gradsko vijeće, Gospić, Darko Milinović",
+        "• U Zagrebu se mladi liječnici bore za svaki bod, u Dubrovniku se vodi s → Побут інших міст (Дубровник та Стон) | Сутності: Zagreb, Dubrovnik, Ston",
+        "• Valamar brine za marende fine u Baški → Побут інших міст (Башка) | Сутності: Valamar, Baška, Krk",
+        "• Božićni ukrasi od keramike: ciklus radionica za mlade u Narodnoj knjiž → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Narodna knjižnica Grad, Gloria Loborec",
+        "• Ovca – glavni motiv malološinjskog adventa → Побут інших міст (Мали-Лошинь) | Сутності: Mali Lošinj, Advent na Lošinju, Društvo Naša djeca",
+        "• Novo lice željezničke stanice u Rogotinu: Uređen okoliš i posađeno med → Побут інших міст (Роготин) | Сутності: Rogotin, Ploče, HŽ",
+        "• Krčki srednjoškolci analizom pogađali koja je sol u vodi → Побут інших міст (Крк) | Сутності: Krk, HDKI, Tomislav Portada",
+        "• Caffe bar Tropicana proslavila trideset godina rada. Vlasnik Željko Ja → Побут інших міст (Плоче) | Сутності: Caffe bar Tropicana, Ploče, Željko Jakovljević",
+        "• Suncokret špilji Vrelo i Jeleni Milošević → Побут інших міст (Фужине) | Сутності: Fužine, špilja Vrelo, Jelena Milošević",
+        "• U restoranu Bruschetta osmislili su jela koja prate vina vinarije Bora → Реклама (Презентація вина в ресторані) | Сутності: Bruschetta, vinarija Bora, Zadar, Ivan Stiblik",
+        "• Crveni križ Delnice izuzetno uspješno proveo program “Čarolija roditel → Побут інших міст (Делниці) | Сутності: Crveni križ, Delnice, Čarolija roditelja III"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 10,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Troje liječnika hitne pomoći otkriva što za blagdane nikad ne rade: od ljestava do ostataka hrane",
+        "[тег RSS lifestyle] Za zdravlje nije potrebno 10.000 koraka dnevno, fizioterapeutkinja kao cilj navodi 7.000",
+        "[тег RSS lifestyle] Grijete samo jednu sobu kao nekad? Ostale je bolje grijati slabije nego nimalo",
+        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
+        "[košarkaškog] Unošenje u lice i kontakt čelom jesu fizički napad! Odbijena tužba bivšeg šefa KK Zadar; ‘Vikao mu j",
+        "[тег RSS nogomet] Dean Bolić je novi trener nogometaša Grobničana",
+        "[тег RSS sport] Primorjaši porazom otvorili nastup na Konferencijskom kupu u Istanbulu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
+    }
   }
 ]
