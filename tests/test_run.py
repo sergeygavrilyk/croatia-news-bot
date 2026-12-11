@@ -115,3 +115,20 @@ def test_rejected_news_are_remembered(bot, offline_cycle, tmp_path):
     bot.process_backlog(bot._empty_stats())
     memory = json.load(open(tmp_path / bot.REJECTED_FILE, encoding="utf-8"))
     assert [item["url"] for item in memory] == ["https://www.023.hr/v-2/"]  # відхилена «Спорт»
+
+
+def test_main_writes_model_stats(bot, offline_cycle, tmp_path):
+    """T-35: кожен робочий запуск додає денні підсумки моделей у model_stats.json."""
+    bot.main()
+    data = json.load(open(tmp_path / "model_stats.json", encoding="utf-8"))
+    day = next(iter(data.values()))
+    assert day["runs"] == 1 and day["tasks"]["translate"]["unknown"]["published"] == 2
+
+
+def test_model_stats_failure_keeps_run_green(bot, offline_cycle, monkeypatch):
+    def boom(stats):
+        raise OSError("disk full")
+
+    monkeypatch.setattr(bot, "save_model_stats", boom)
+    bot.main()  # статистика моделей — не критична: без SystemExit
+    assert len(offline_cycle) == 2

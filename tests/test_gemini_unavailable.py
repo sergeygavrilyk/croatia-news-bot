@@ -34,8 +34,8 @@ def test_sport_in_title_lead_or_hashtags_still_blocked(bot):
 
 
 @pytest.mark.parametrize("errors", [
-    {"gemini-3.8-flash": [unavailable_error()], "gemini-3.6-flash": [deadline_error()],
-     "gemini-3.5-flash-lite": [quota_error()]},
+    {"gemma-4-31b-it": [unavailable_error()], "gemini-3.6-flash": [deadline_error()],
+     "gemini-4-hydrogen": [unavailable_error()], "gemini-3.5-flash-lite": [quota_error()]},
 ])
 def test_all_models_unavailable_raises_gemini_unavailable(bot, fake_gemini, errors):
     fake_gemini(bot, errors)
@@ -44,8 +44,8 @@ def test_all_models_unavailable_raises_gemini_unavailable(bot, fake_gemini, erro
 
 
 def test_bad_answer_is_still_a_real_error(bot, fake_gemini):
-    fake_gemini(bot, {"gemini-3.8-flash": [unavailable_error()], "gemini-3.6-flash": ["not json"],
-                      "gemini-3.5-flash-lite": [unavailable_error()]})
+    fake_gemini(bot, {"gemma-4-31b-it": [unavailable_error()], "gemini-3.6-flash": ["not json"],
+                      "gemini-4-hydrogen": [unavailable_error()], "gemini-3.5-flash-lite": [unavailable_error()]})
     with pytest.raises(RuntimeError) as exc:
         bot.generate_news_texts_json("p", {0}, bot._empty_stats())
     assert not isinstance(exc.value, bot.GeminiUnavailable)

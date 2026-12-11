@@ -78,6 +78,9 @@ ANALYTICS_FILE = "analytics.json"
 # D-25 / T-21: news the filter rejected. Without this file a rejected article came back from RSS
 # every run (up to 12 h) and was judged again — sooner or later the model let it through (duplicates).
 REJECTED_FILE = "rejected_news.json"
+# T-35: денні підсумки по моделях для аналізу через місяць (analytics.json тримає лише 100 запусків ≈ 9 днів).
+MODEL_STATS_FILE = "model_stats.json"
+MODEL_STATS_KEEP_DAYS = 90
 REJECTED_MEMORY_SECONDS = 24 * 60 * 60
 
 MAX_HISTORY_SIZE = 1000
@@ -117,7 +120,9 @@ RETRY_COOLDOWN_SECONDS = 60 * 60
 # відповідала 503 у кожному запуску, і весь відбір робила lite, яка пропускала дублі. 3.6-flash
 # ділить денну квоту з перекладом — при 429 каскад перейде до lite (і «пам'ять» нижче).
 DEFAULT_FILTER_MODELS = "gemini-3-flash-preview,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
-DEFAULT_TRANSLATE_MODELS = "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite"
+# T-35 (11.12, рішення власника): Gemma 4 31B — перша (окрема квота, ~1500 запитів/добу), Gemini 4 Hydrogen —
+# третя, lite — остання (11.12 lite переписала два пости хорватською замість перекладу, D-38).
+DEFAULT_TRANSLATE_MODELS = "gemma-4-31b-it,gemini-3.6-flash,gemini-4-hydrogen,gemini-3.5-flash-lite"
 # Таймаут одного запиту: модель, що «зависла», не блокує запуск — каскад перейде до наступної.
 # 90 с: звичайна відповідь — 5–40 с; 30.10 увечері перевантажені моделі мовчали по 3 хв (504).
 GEMINI_TIMEOUT_MS = 90_000
@@ -392,6 +397,78 @@ def load_analytics() -> list:
     except (OSError, json.JSONDecodeError, TypeError):
         logging.exception("Не вдалося прочитати аналітику; буде створено новий файл")
         return []
+
+
+def load_model_stats() -> dict:
+    if not os.path.exists(MODEL_STATS_FILE) or os.path.getsize(MODEL_STATS_FILE) == 0:
+        return {}
+    try:
+        with open(MODEL_STATS_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except (OSError, json.JSONDecodeError, TypeError):
+        logging.exception("Не вдалося прочитати %s; статистика моделей починається заново", MODEL_STATS_FILE)
+        return {}
+
+
+def add_run_to_model_stats(data: dict, stats: dict) -> dict:
+    """T-35: adds one run to the daily per-model totals and keeps the last MODEL_STATS_KEEP_DAYS days.
+
+    Format: {"YYYY-MM-DD" (UTC): {"runs": N, "tasks": {"filter"|"translate": {model: {"calls": N,
+    "<outcome>": N, "published": N, "rejected": {"<reason>": N}}}}}}. Outcomes — as in model_attempts
+    (ok, unavailable, deadline, quota, timeout, location, bad_response, error)."""
+    day = str(stats.get("timestamp") or time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()))[:10]
+    totals = data.setdefault(day, {"runs": 0, "tasks": {}})
+    totals["runs"] = totals.get("runs", 0) + 1
+    tasks = totals.setdefault("tasks", {})
+
+    def entry(task: str, model: str) -> dict:
+        return tasks.setdefault(task, {}).setdefault(model, {"calls": 0})
+
+    for attempt in stats.get("model_attempts") or []:
+        model_entry = entry(attempt.get("task") or "unknown", attempt.get("model") or "unknown")
+        outcome = attempt.get("outcome") or "error"
+        model_entry["calls"] = model_entry.get("calls", 0) + 1
+        model_entry[outcome] = model_entry.get(outcome, 0) + 1
+    for model, count in (stats.get("published_by_model") or {}).items():
+        model_entry = entry("translate", model)
+        model_entry["published"] = model_entry.get("published", 0) + count
+    for model, reasons in (stats.get("translation_rejected_by_model") or {}).items():
+        rejected = entry("translate", model).setdefault("rejected", {})
+        for reason, count in reasons.items():
+            rejected[reason] = rejected.get(reason, 0) + count
+
+    for old_day in sorted(data)[:-MODEL_STATS_KEEP_DAYS]:
+        data.pop(old_day, None)
+    return data
+
+
+def save_model_stats(stats: dict) -> None:
+    data = add_run_to_model_stats(load_model_stats(), stats)
+    temp_file = f"{MODEL_STATS_FILE}.tmp"
+    try:
+        with open(temp_file, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1, sort_keys=True)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temp_file, MODEL_STATS_FILE)
+    except Exception:
+        if os.path.exists(temp_file):
+            os.remove(temp_file)
+        raise
+
+
+def _count_translation_result(stats: dict | None, model: str | None, rejected_reason: str | None = None) -> None:
+    """T-35: published or rejected translation by the model that made it (for model_stats.json)."""
+    if stats is None:
+        return
+    model = model or "unknown"
+    if rejected_reason is None:
+        by_model = stats.setdefault("published_by_model", {})
+        by_model[model] = by_model.get(model, 0) + 1
+        return
+    reasons = stats.setdefault("translation_rejected_by_model", {}).setdefault(model, {})
+    reasons[rejected_reason] = reasons.get(rejected_reason, 0) + 1
 
 
 def save_analytics(stats: dict) -> None:
@@ -2270,12 +2347,15 @@ def process_backlog(stats: dict | None = None) -> None:
             raise RuntimeError("Translation failed; approved news preserved for retry") from exc
 
         translations_by_id = {translation["id"]: translation for translation in translations}
+        # T-35: the model that answered this chunk — for the per-model statistics.
+        chunk_model = ((stats or {}).get("models_by_task") or {}).get("translate")
         out_of_time = False
 
         for idx, item in enumerate(chunk):
             translation = translations_by_id.get(idx)
             if translation is None:
                 record_translation_failure(item, f"Відсутній переклад із ID {idx}")
+                _count_translation_result(stats, chunk_model, "немає перекладу")
                 if stats is not None:
                     stats["errors_count"] += 1
                 continue
@@ -2286,6 +2366,8 @@ def process_backlog(stats: dict | None = None) -> None:
                     item, f"Не пройдено сувору перевірку перекладу ({reason})" if reason
                     else "Не пройдено сувору перевірку перекладу"
                 )
+                _count_translation_result(stats, chunk_model,
+                                          reason.split(":")[0] if reason else "сувора перевірка")
                 if stats is not None:
                     stats["errors_count"] += 1
                     if reason:
@@ -2334,6 +2416,7 @@ def process_backlog(stats: dict | None = None) -> None:
                 )
                 raise
 
+            _count_translation_result(stats, chunk_model)
             item.pop("translation_failures", None)
             item.pop("retry_after", None)
             item.pop("last_translation_error", None)
@@ -2425,7 +2508,7 @@ def _enter_dry_run_sandbox() -> str:
     """
     sandbox = tempfile.mkdtemp(prefix="croatia-news-dry-run-")
     for name in (FEEDS_FILE, HISTORY_FILE, TITLES_FILE, BACKLOG_FILE,
-                 f"{BACKLOG_FILE}.bak", ANALYTICS_FILE, REJECTED_FILE):
+                 f"{BACKLOG_FILE}.bak", ANALYTICS_FILE, REJECTED_FILE, MODEL_STATS_FILE):
         if os.path.exists(name):
             shutil.copy2(name, os.path.join(sandbox, name))
     os.chdir(sandbox)
@@ -2737,6 +2820,11 @@ def main() -> None:
         except Exception:
             critical_error = True
             logging.exception("Не вдалося зберегти аналітику")
+        try:
+            save_model_stats(stats)
+        except Exception:
+            # T-35: statistics only — the run is not marked failed because of it.
+            logging.exception("Не вдалося зберегти %s", MODEL_STATS_FILE)
         if (DRY_RUN or stats["published"]["total"] > 0 or stats["errors_count"] > 0
                 or stats.get("gemini_region_blocked") or stats.get("gemini_unavailable")):
             send_analytics_to_admin(stats)

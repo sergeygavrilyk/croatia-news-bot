@@ -10,7 +10,7 @@
 | GitHub Actions `.github/workflows/news_bot_run.yml` | Ставить Python 3.11, залежності, запускає `news_bot.py`, потім комітить файли стану в ту саму гілку |
 | `news_bot.py` (1984 рядків) | Увесь бот: збір RSS, фільтр Gemini, переклад, публікація, звіт |
 | `feeds.json` | Список RSS-джерел (`name`, `url`, `category`) |
-| Файли стану (у git) | `posted_news.txt` (URL опублікованого, ≤1000), `posted_titles.txt` (оригінальні заголовки, ≤1000), `news_backlog.json` (черга), `analytics.json` (100 останніх запусків), `rejected_news.json` (відхилені фільтром за 24 год: `url`, `title`, `timestamp`; з 31.10, T-21) |
+| Файли стану (у git) | `posted_news.txt` (URL опублікованого, ≤1000), `posted_titles.txt` (оригінальні заголовки, ≤1000), `news_backlog.json` (черга), `analytics.json` (100 останніх запусків), `rejected_news.json` (відхилені фільтром за 24 год: `url`, `title`, `timestamp`; з 31.10, T-21), `model_stats.json` (денні підсумки моделей за 90 днів; з 11.12, T-35) |
 | Google Gemini (AI Studio, free tier) | Редакторський фільтр і переклад; структуровані JSON-відповіді (pydantic-схеми) |
 | Telegram Bot API | Публікація в канал (`sendMessage` / `sendPhoto` / `sendMediaGroup`), звіт і алерти в адмін-чат |
 | `check_models.py`, `ping_gemini.py [модель]`, `test_rss.py` | Ручні локальні утиліти (список моделей, пінг моделі, доступність RSS з `feeds.json`) |
@@ -57,7 +57,9 @@
 ## 3. Моделі Gemini і повтори (T-04)
 Два окремі каскади (р. 106), як у молдовському боті. Змінюються без правки коду через GitHub Variables `GEMINI_FILTER_MODELS` / `GEMINI_TRANSLATE_MODELS` (назви через кому, у порядку пріоритету); якщо змінної немає — значення за замовчуванням:
 - **фільтр:** `gemini-3-flash-preview` → `gemini-3.6-flash` → `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` (з 31.10, T-21: 3.6-flash між preview і lite — preview тоді щоразу давала 503, і відбір робила lite; 3.6-flash ділить квоту з перекладом; lite — резерв з великою квотою);
-- **переклад:** `gemini-3.8-flash` → `gemini-3.6-flash` → `gemini-3.5-flash-lite` (lite перекладає гірше, тому лише останній резерв).
+- **переклад:** з 11.12 (T-35, R-29) `gemma-4-31b-it` → `gemini-3.6-flash` → `gemini-4-hydrogen` → `gemini-3.5-flash-lite` (Gemma 4 — окрема квота ~1500 запитів/добу; lite — лише останній резерв: 11.12 вона повернула два пости хорватською, D-38). До 11.12: `gemini-3.8-flash` → `gemini-3.6-flash` → `gemini-3.5-flash-lite`.
+
+**Статистика моделей** (`save_model_stats()` / `add_run_to_model_stats()` у `finally` `main()`, з 11.12, T-35): `model_stats.json` — денні підсумки (UTC) за останні `MODEL_STATS_KEEP_DAYS` = 90 днів: `{день: {runs, tasks: {filter|translate: {модель: {calls, ok, unavailable, deadline, quota, timeout, location, bad_response, error, published, rejected: {причина: N}}}}}}`. `published` і `rejected` — за моделлю, що переклала частину (`models_by_task["translate"]` після запиту; поля запуску `published_by_model`, `translation_rejected_by_model` в `analytics.json`). Помилка запису не робить запуск червоним. Потрібна, бо `analytics.json` тримає лише 100 запусків (≈ 9 днів).
 
 **«Пам'ять» про недоступні моделі** (`apply_model_memory()` / `demoted_models()` на старті `main()`, з 31.10, T-21; з 03.11 — R-19): модель, яка в 2 останніх запусках, де її пробували (за 24 год, `MODEL_MEMORY_LOOKBACK_SECONDS`), не відповіла жодного разу (503 / таймаут / квота — з `model_attempts` в `analytics.json`), іде в кінець каскаду й лишається там, доки з її останньої спроби не мине ~3 год (`MODEL_PROBE_INTERVAL_SECONDS`, 2 год 50 хв — запас на «плаваючий» старт). Тоді — одна пробна спроба на звичному місці: невдача → знову в кінець на 3 год, відповідь → знову на своєму місці. Запуски, де модель не пробували, серію не переривають. Каскад не скорочується. У звіті — «⏬ Відкладено в кінець каскаду». Відмова «location» (D-13) недоступністю моделі не вважається, а запуск лише з такою відмовою не рахується.
 

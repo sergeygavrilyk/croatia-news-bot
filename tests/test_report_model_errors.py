@@ -28,19 +28,19 @@ def test_deadline_counts_as_model_failure(bot):
 
 def test_all_models_503_or_504_is_still_gemini_unavailable(bot, fake_gemini):
     import pytest
-    fake_gemini(bot, {"gemini-3.8-flash": [deadline_error()], "gemini-3.6-flash": [unavailable_error()],
-                      "gemini-3.5-flash-lite": [deadline_error()]})
+    fake_gemini(bot, {"gemma-4-31b-it": [deadline_error()], "gemini-3.6-flash": [unavailable_error()],
+                      "gemini-4-hydrogen": [unavailable_error()], "gemini-3.5-flash-lite": [deadline_error()]})
     stats = bot._empty_stats()
     with pytest.raises(bot.GeminiUnavailable):
         bot.generate_news_texts_json("p", {0}, stats)
-    assert [a["outcome"] for a in stats["model_attempts"]] == ["deadline", "unavailable", "deadline"]
-    assert stats["gemini_retries"] == 3
+    assert [a["outcome"] for a in stats["model_attempts"]] == ["deadline", "unavailable", "unavailable", "deadline"]
+    assert stats["gemini_retries"] == 4
 
 
 def test_no_retry_on_same_model_after_504(bot, fake_gemini):
-    calls = fake_gemini(bot, {"gemini-3.8-flash": [deadline_error()], "gemini-3.6-flash": [translations(0)]})
+    calls = fake_gemini(bot, {"gemma-4-31b-it": [deadline_error()], "gemini-3.6-flash": [translations(0)]})
     bot.generate_news_texts_json("p", {0}, bot._empty_stats())
-    assert calls == ["gemini-3.8-flash", "gemini-3.6-flash"]
+    assert calls == ["gemma-4-31b-it", "gemini-3.6-flash"]
 
 
 def test_admin_report_shows_504_and_failed_calls(bot, monkeypatch):
