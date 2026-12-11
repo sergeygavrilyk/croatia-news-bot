@@ -20,8 +20,12 @@ def test_add_og_images_only_for_items_without_photo(bot, monkeypatch):
         def get(self, url, timeout=10):
             if url.endswith("err"):
                 raise RuntimeError("timeout")
-            return types.SimpleNamespace(status_code=200, text=PAGE if url.endswith("/1") else "")
+            # D-40: fetch_page_html() reads response headers (Cloudflare «cf-mitigated»)
+            return types.SimpleNamespace(status_code=200, text=PAGE if url.endswith("/1") else "", headers={})
 
+    fallbacks = []
+    monkeypatch.setattr(bot, "_fetch_html_via_curl_cffi", lambda url, timeout=15: fallbacks.append(url))
+    monkeypatch.setattr(bot._BROWSER_SESSION, "fetch_html", lambda url: fallbacks.append(url))
     monkeypatch.setattr(bot.cloudscraper, "create_scraper", lambda **kw: Scraper())
     batch = [{"url": "https://a/1", "image_urls": []}, {"url": "https://a/2", "image_urls": ["https://rss/p.jpg"]},
              {"url": "https://a/err", "image_urls": []}]
@@ -30,6 +34,8 @@ def test_add_og_images_only_for_items_without_photo(bot, monkeypatch):
     assert batch[0]["image_urls"] == ["https://a/media/korcula.jpg"]
     assert batch[1]["image_urls"] == ["https://rss/p.jpg"] and batch[2]["image_urls"] == []
     assert stats["published"]["og_images_found"] == 1
+    # cloudscraper failed only for «err» → curl_cffi, then the browser; for «/1» no fallback
+    assert fallbacks == ["https://a/err", "https://a/err"]
 
 
 def test_empty_feed_is_source_error(bot, monkeypatch, tmp_path):
