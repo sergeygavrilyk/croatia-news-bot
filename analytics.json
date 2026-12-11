@@ -1,120 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01 20:01:18",
-    "execution_time": 122.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "nogometaši": 1,
-        "nogometnog": 1
-      },
-      "unclassified_by_ai": 1,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Mlada inženjerka Laura Žutac ostavila svoj trag na najstarijem javnom  → Побут інших міст (Дубровник) | Сутності: Laura Žutac, Texo Molior, Dubrovnik, Split",
-        "• Župan Lukanović primio veleposlanicu Finske → Побут інших міст (Рієка) | Сутності: Ivica Lukanović, Sirpa Oksanen, Rijeka, Finska",
-        "• Kina testirala svemirsko oružje u Zemljinoj orbiti → Геоблок (Китай) | Сутності: Kina, Reuters, SAD, Zemljina orbita",
-        "• Razgraničenje na Prevlaci: zašto Crna Gora ne može koristiti otok Mamu → Геоблок (Превлака) | Сутності: Prevlaka, Crna Gora, Hrvatska, Dubrovnik",
-        "• Od srijede sanacija kolnika u Bribirskoj ulici → Побут інших міст (Рієка) | Сутності: Rijeka plus, Ceste Rijeka, Bribirska ulica, Rijeka",
-        "• Umro Sir Michael Caine → Світовий шум (Смерть актора) | Сутності: Sir Michael Caine, London, Oscar",
-        "• Započela obnova kolnika u Mihačevoj Dragi i dijelu Rastočina → Побут інших міст (Рієка) | Сутності: Rijeka plus, Mihačeva Draga, Rastočine, Rijeka",
-        "• Ogorčeni putnik o drami na letu za Dubrovnik: Nitko im nije fizički pr → Вже публікувалось (Іцидент з літаком) | Сутності: Croatia Airlines, Zagreb, Dubrovnik, Hrvoje Jerković",
-        "• Osnovan čitateljski klub Novljanski knjigotarci → Побут інших міст (Нові Вінодолські) | Сутності: Novljanski knjigotarci, Novi Vinodolski, Maja Verdonik",
-        "• Studenti predali kandidaturu Radomira Saičića za predsjednika Srbije → Геоблок (Сербія) | Сутності: Radomir Saičić, Srbija, Beograd, RIK",
-        "• Starijim osobama u Novom Vinodolskom božićnice od 50 do 200 eura → Побут інших міст (Нові Вінодолські) | Сутності: Tomislav Cvitković, Novi Vinodolski, Božićnica",
-        "• Inspektorat donio rješenje o rušenju kuće na Bijeniku 16 jer je prijet → Побут інших міст (Загреб) | Сутності: Državni inspektorat, Bijenik, Zagreb",
-        "• Zavirili smo u blagdansku ponudu riječkog Pavil1ona i kušali adventske → Побут інших міст (Рієка) | Сутності: Pavil1on, Rijeka, Advent, METRO",
-        "• Nova igrala na dječjem igralištu Pogled i nova didaktička oprema za DV → Побут інших міст (Вишково) | Сутності: Općina Viškovo, Ministarstvo demografije, Viškovo, Pogled"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 9,
-        "Геоблок": 3,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako ispeći stollen, njemački božićni kruh s grožđicama, orasima i kandiranom narančom",
-        "[тег RSS lifestyle] Čarape u krevetu mogu pomoći da brže zaspite i dulje spavate, objašnjava specijalistica za san",
-        "[nogometaši] Nogometaši sukošanske Zlatne luke pred Božić skupljaju slatkiše i igračke za djecu u zadarskoj bolni",
-        "[тег RSS lifestyle] Varivo od leće, mrkve i krumpira: jednostavan i zasitan ručak gotov za 40 minuta",
-        "[nogometnog] Stigla pravda za vodičkog nogometnog zanesenjaka, Marin Mikšić nije nasilnik! Kome su odgovarale laž"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 6
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5
-  },
-  {
     "timestamp": "2026-12-02 08:01:20",
     "execution_time": 287.1,
     "funnel": {
@@ -10165,5 +10050,110 @@
     "batch_size": 12,
     "filter_candidates_limit": 40,
     "translation_deferred": 6
+  },
+  {
+    "timestamp": "2026-12-11 08:01:34",
+    "execution_time": 254.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 6,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaški": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• Nova izraelska vlada najavila neovisnu istragu o sigurnosnim propustim → Геоблок (Політична ситуація та розслідування в Ізраїлі) | Сутності: Benjamin Netanyahu, Gadi Eisenkot, Hamas, Reuters, Izrael",
+        "• Eisenkot svrgnuo Netanyahua: ‘Vlada danas otvara novo poglavlje. Njezi → Геоблок (Зміна уряду та політичні події в Ізраїлі) | Сутності: Gadi Eisenkot, Benjamin Netanyahu, Izrael, Kneset",
+        "• Hrebak: “DP želi isprovocirati poziciju političkog mučenika. Nisu iskl → Вже публікувалось (Коментар щодо коаліції з DP вже є в історії) | Сутності: Dario Hrebak, HSLS, Domovinski pokret, N1, Vlada RH",
+        "• U Konavlima će jutros ovaj dio Čilipa biti bez vode → Побут інших міст (Відключення води в селищі Чіліпі) | Сутності: Konavle, Čilipi, Dom kulture, Moto klub Dvije rote",
+        "• Postavljeno 6 novih interpretacijskih ploča s prikazom staza Matulji B → Побут інших міст (Велосипедні стежки в громаді Матульї) | Сутності: Matulji, Turistička zajednica Matulji, Matulji Bike&Hike, PGŽ",
+        "• Kupovina ljetnikovca Bonda- Majstorović odgođena za slijedeću godinu:  → Побут інших міст (Kупівля нерухомості мерією Дубровника) | Сутності: ljetnikovac Bonda-Majstorović, Grad Dubrovnik, Gradsko vijeće Dubrovnik",
+        "• Ni leda ni poledice, a Grohovski put i dalje zatvoren. Ovaj besmisao i → Побут інших міст (Перекриття дороги через ожеледь у Рієці) | Сутності: Rijeka, Grohovski put, Drenova",
+        "• Pogledajte što sve možete pročitati u novom broju Dubrovačkog vjesnika → Побут інших міст (Анонс випуску місцевої газети Дубровника) | Сутності: Dubrovački vjesnik, Dubrovnik",
+        "• Općina Lovran dodijelila 35 stipendija. Učeničke iznose 120€, a studen → Побут інших міст (Виплата муніципальних стипендій у Ловрані) | Сутності: Općina Lovran, Galerija Laurus, Lovran",
+        "• Modna revija s humanitarnim karakterom: Prekrasne modne kombinacije za → Побут інших міст (Локальний показ мод у Дубровнику) | Сутності: Dubrovnik Fashion Ball, Valamar Lacroma, Dubrovnik, Udruga Dva skalina",
+        "• Načelnica Matulja odala priznanje zaslužnim gospodarstvenicima → Побут інших міст (Нагородження підприємців у громаді Матульї) | Сутності: Ingrid Debeuc, Općina Matulji, Matulji",
+        "• Kakva čarolija u Betini, ljepšu blagdansku dekoraciju nismo vidjeli! P → Побут інших міст (Новорічне прикрашання човнів у Бетіні) | Сутності: Betina, Riva Betina, Murter",
+        "• Sud potvrdio optužnicu protiv bivše rektorice Sveučilišta u Zadru Dija → Вже публікувалось (Підтвердження обвинувачення Віцан вже було в історії) | Сутності: Dijana Vican, Sveučilište u Zadru, Ante Stanišić, USKOK, Županijski sud u Zagrebu",
+        "• Kukali ovog vikenda putuju na krajnji jug Hrvatske → Побут інших міст (Поїздка клубу плавання з Опатії до Дубровника) | Сутності: Opatijski kukali, Opatija, Dubrovnik, Prevlaka",
+        "• Čelnici EU-a pozdravili novu izraelsku vladu i pozvali na mir na Blisk → Геоблок (Реакція ЄС на зміну владу в Ізраїлі) | Сутності: Europska unija, Ursula von der Leyen, Gadi Eisenkot, Izrael, Bruxelles",
+        "• Azilu u Viškovu hitno treba novi prostor, trenutno skrbe o 136 pasa → Побут інших міст (Потреби притулку для тварин у Вішково) | Сутності: Viškovo, Rijeka, Društvo za zaštitu životinja Rijeka",
+        "• Piše Kim Cuculić: Priče nas vode → Не за тематикою (Авторська колонка про національний челендж читання) | Сутності: Kim Cuculić, Ministarstvo kulture i medija, Rođeni za čitanje"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Вже публікувалось": 2,
+        "Побут інших міст": 11,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar je protiv Cibone vodio 25 razlike, a onda preživio dramu do posljednje sekunde i ostao jedini ",
+        "[košarkaški] Modrićev stroj ne posustaje: Zadrani prvo demonstrirali silu, a potom režirali košarkaški triler u Z"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
