@@ -38,6 +38,10 @@ def load_bot(monkeypatch, tmp_path):
         monkeypatch.setattr(bot.requests, "post", _no_network)
         monkeypatch.setattr(bot.requests, "get", _no_network)
         monkeypatch.setattr(bot.cloudscraper, "create_scraper", _no_network)
+        # D-40: the anti-bot fallbacks (curl_cffi, camoufox/patchright) go to the network — in tests
+        # they are «unavailable»; a test that needs them replaces them itself.
+        monkeypatch.setattr(bot, "_fetch_html_via_curl_cffi", lambda *args, **kwargs: None)
+        monkeypatch.setattr(bot._BROWSER_SESSION, "fetch_html", lambda *args, **kwargs: None)
         return bot
 
     return _load
