@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 12:01:29",
-    "execution_time": 83.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Poruka mira i prijateljstva odaslana s Božićne priredbe Zajednice Tali → Побут інших міст (Дитяча різдвяна вистава в Опатії) | Сутності: Opatija, Zajednica Talijana, Centar Gervais, Božićna priredba",
-        "• Gradonačelnik Knina ostaje iza rešetaka! Sutkinja se boji da bi on i j → Побут інших міст (Арешт мера Кніна та корупція) | Сутності: Knin, Mario Ćaćić, Damir Velić, Drago Mihaljević",
-        "• INTERVJU Zvjezdan Ružić uoči koncerta u HKD-u: Uzbuđenje je veće kad n → Побут інших міст (Концерт у Рієці) | Сутності: Zvjezdan Ružić, HKD na Sušaku, Rijeka, Piano Reflections",
-        "• Najbolji kandidati kuhaju izvan MasterChef kuhinje. Čeka ih sasvim dru → Світовий шум (Кулінарне шоу) | Сутності: MasterChef, INA Fresh Corner, Vukova Gorica, Ena",
-        "• Sutra bi svakako trebalo otići u Lovinac → Побут інших міст (Шкільний ярмарок у Ловинці) | Сутності: Lovinac, OŠ Milan Sekulić, Vila Velebita",
-        "• Jumanji: Otvoreni svijet – velika avantura za Božić stiže u Kina → Реклама (Анонс кінопрем'єри) | Сутності: Jumanji, Dwayne Johnson, Jack Black, Kevin Hart",
-        "• Music Pub 2026: Cvek, Kutlić i Duška laureati godišnjih nagrada kod Zl → Побут інших міст (Музична премія в Загребі) | Сутності: Music Pub, Matija Cvek, Marko Kutlić, Zlatko Turkalj",
-        "• Sveti Niko Crikvenicom luta i nosi vreću s 1.000 poklona → Побут інших міст (День святого Миколая у Цриквениці) | Сутності: Crikvenica, Sveti Nikola, Jadranovo, Dramalj",
-        "• Dvojac provalio u kuću u Liču. Crijepom razbili kameru i prozor, polic → Побут інших міст (Крадіжка в селі Лич) | Сутності: Lič, Delnice, Provala, Policija"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Світовий шум": 1,
-        "Реклама": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] KONAČNO JE RIJEŠEN VELIKI PROBLEM S POVRATOM BOCA! Trgovci ovo više neće moći raditi, a poznato je i",
-        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 1,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-02 13:01:32",
     "execution_time": 130.6,
     "funnel": {
@@ -10142,5 +10051,100 @@
     "translation_rejected": [
       "чужий алфавіт: вعїзду — Teško ozlijeđen motociklist u Zadru: Vozačica mu oduzela prednost na r"
     ]
+  },
+  {
+    "timestamp": "2026-12-11 13:01:23",
+    "execution_time": 120.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "nogometnog": 1,
+        "igrača": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Mato Franković pozvao građane na nedjeljne kotarske izbore i otkrio ‘s → Побут інших міст (Місцеві вибори в Дубровнику) | Сутності: Mato Franković, Dubrovnik, HDZ, izbori",
+        "• Crnu pregaču na MasterChefu oblači i Monika: “Očekivano je. Mislim da  → Світовий шум (Кулінарне шоу) | Сутності: MasterChef, Monika, Filip, Miro, Matija",
+        "• Neno Belan: U Abbey Roadu snimat ćemo nove pjesme za album “Sunčana ob → Побут інших міст (Концерт та новини артиста в Рієці) | Сутності: Neno Belan, Rijeka, Abbey Road, Sunčana obala",
+        "• Župan Blaž Pezo o protekloj godini, projektima koji su je obilježili t → Побут інших міст (Звіт жупана в Дубровнику) | Сутності: Blaž Pezo, Dubrovačko-neretvanska županija, proračun",
+        "• Koktelsi imaju rješenje za energetsku krizu! Njihov recept je jednosta → Побут інших міст (Нова пісня гурту з Рієки) | Сутності: Koktelsi, Rijeka, Baby boom, glazba",
+        "• Naši glazbenici objavili čitav niz novih božićnih pjesama. Inspiracija → Побут інших міст (Огляд різдвяних пісень у Рієці) | Сутності: Rijeka, Alex Jadro, Žanil Tataj Žak, Božić",
+        "• Naši glazbenici znaju jednu istinu o božićnim pjesmama. Na to nas pods → Побут інших міст (Різдвяна пісня музиканта з Рієки) | Сутності: Rijeka, Zvjezdan Ružić, zbor Izvor, Božić"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen",
+        "[igrača] “Di je to?” Riječki gimnazijalac okupio već 20.000 igrača: “Jako me iznenadio interes!”",
+        "[тег RSS nogomet] HNS donio odluku: Hrvatska protiv Gibraltara u Osijeku",
+        "[тег RSS nogomet] Klopp se veseli povratku u Dortmund: “Trebamo podršku naših navijača”"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
