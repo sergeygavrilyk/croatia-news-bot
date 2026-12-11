@@ -1,91 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 16:01:21",
-    "execution_time": 9.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 1,
-        "turnir": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski “Poskok” na europskom tronu; Župan Bilaver primio zlatnog kickboksača Antu Verunicu",
-        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
-        "[URL /sport/] Splitski gradonačelnik Tomislav Šuta ne vidi problem sa Torcidom: Trajna sanacija Poljuda nije rješe",
-        "[turnir] Zimska malonogometna liga ponovno u Senju"
-      ]
-    },
-    "backlog": {
-      "total_size": 18,
-      "sources": {
-        "Zadarski list": 14,
-        "Slobodna dalmacija": 3,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-02 17:01:23",
     "execution_time": 99.7,
     "funnel": {
@@ -10140,5 +10054,148 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-11 17:01:32",
+    "execution_time": 446.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "тег RSS sport": 2,
+        "nogometnog": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 18,
+      "rejection_reasons_list": [
+        "• IEA snizila prognozu viška na tržištu nafte u 2027. godini → Світовий шум (Прогноз ринку нафти) | Сутності: IEA, nafta, tržište, energetska infrastruktura",
+        "• Delegacija Možemo na 41. Kongresu Europske zelene stranke u Varšavi → Геоблок (Конгрес у Варшаві) | Сутності: Možemo, Tomislav Tomašević, Varšava, Europska zelena stranka",
+        "• Izglasan proračun Novog Vinodolskog. Grad prodaje zemljište za trgovač → Побут інших міст (Бюджет Нового Винодольського) | Сутності: Novi Vinodolski, proračun, HDZ, SDP",
+        "• Budući ugostitelji pripremali kobasice za Mirise Božića. Pogledajte ka → Побут інших міст (Локальна подія в Конавле) | Сутності: Konavle, Turistička škola Dubrovnik, Mirisi Božića",
+        "• Iskusni građevinar o senzorima za buku i prašinu: Nekom susjedu smeta  → Побут інших міст (Будівельні роботи в Дубровнику) | Сутності: Dubrovnik, Gradsko vijeće, građevinski radovi",
+        "• Zbog radova u ponedjeljak ulica u Selcu bez vode → Побут інших міст (Відключення води в Селці) | Сутності: Selac, VIO Žrnovnica Crikvenica Vinodol, vodoopskrba",
+        "• Radnicima Autotroleja od 1. siječnja veće plaće, postignut dogovor → Побут інших міст (Зарплати в Рієці) | Сутності: Rijeka, Autotrolej, plaće, sindikat",
+        "• Nakon našeg članka, Grohovski put otvoren za promet. Jedan riječki aps → Побут інших міст (Відкриття дороги в Рієці) | Сутності: Rijeka, Grohovski put, Rijeka plus",
+        "• Grobnički dondolaši izdali humanitarni kalendar za pomoć Udruzi Portić → Побут інших міст (Локальна акція в Рієці) | Сутності: Grobnički dondolaši, Udruga Portić, Rijeka, humanitarni kalendar",
+        "• “Za pod bor”: Otvorena izložba lutaka Ines Savatović → Побут інших міст (Виставка в Сені) | Сутності: Senj, Ines Savatović, Gradska knjižnica Senj",
+        "• Promovirana nova generacija učitelja i odgajatelja → Побут інших міст (Випускний в Рієці) | Сутності: Sveučilište u Rijeci, Učiteljski fakultet, promocija studenata",
+        "• Akcija Srednje škole Andrije Ljudevita Adamića: Kalendar za pomoć SOS  → Побут інших міст (Шкільна акція в Рієці) | Сутності: Srednja škola Andrije Ljudevita Adamića, Rijeka, SOS Dječje selo Lekenik",
+        "• U Rijeci predstavljanje dugo očekivane knjige kapetana Vinka Horvata:  → Побут інших міст (Презентація книги в Рієці) | Сутності: Vinko Horvat, Jugolinija, Gradska knjižnica Rijeka",
+        "• Sigurnost djece i zaposlenika u odgojno-obrazovnim ustanovama u fokusu → Побут інших міст (Освітній захід у Сені) | Сутності: Senj, Osnovna škola Silvija Strahimir Kranjčević, policija",
+        "• Promovirani prvostupnici i magistri informatike → Побут інших міст (Випускний в Рієці) | Сутності: Sveučilište u Rijeci, Fakultet informatike, promocija",
+        "• Na koncertu za pomoć Omišu prikupljeno 314.000 eura, akcija traje i da → Вже публікувалось (Збір коштів для Оміша) | Сутності: Omiš, Split, humanitarni koncert",
+        "• Advent na Pehlinu: Kvartovska božićna čarolija i bogat program za sve  → Побут інших міст (Адвент у Рієці) | Сутності: Pehlin, Rijeka, Advent",
+        "• Kuglica dobrih želja: Ove nedjelje u Opatiji humanitarna akcija kićenj → Побут інших міст (Акція в Опатії) | Сутності: Opatija, Rotary Club, humanitarna akcija"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Геоблок": 1,
+        "Побут інших міст": 15,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 2,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Grijete samo jednu sobu kao nekad? Ostale je bolje grijati slabije nego nimalo",
+        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen",
+        "[тег RSS sport] Hrvatske rukometašice izgubile od Švedske na startu druge faze Europskog prvenstva"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 5,
+      "ukraine_priority": 1,
+      "with_images": 5,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 4,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.1-flash-lite",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
