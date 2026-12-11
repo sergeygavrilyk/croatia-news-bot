@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 11:01:19",
-    "execution_time": 210.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sporta": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Metkovska policija educirala učenike o sigurnosti u digitalnom svijetu → Побут інших міст (Меткович) | Сутності: Metković, OŠ Stjepana Radića, policija",
-        "• Pokušao prošvercati 1.260 litara piva iz BiH; Carinici ga otkrili, ost → Не за тематикою (Контрабанда пива) | Сутності: Gornji Varoš, carina, BiH",
-        "• Park prirode Učka predstavio projekt restauracije i očuvanja ekosustav → Побут інших міст (Учка) | Сутності: Park prirode Učka, ECOS4Učka, Rijeka",
-        "• Slučaj prevare u Konavlima: ‘Opelješili‘ muškarca (56) za nemali iznos → Побут інших міст (Конавле) | Сутності: Konavle, Gruda, kriptovalute",
-        "• Riječani ove godine kližu na gotovo 600 četvornih metara ledene površi → Побут інших міст (Рієка) | Сутності: Rijeka, Exportdrvo, Export Ice Box",
-        "• Valter Kožul, Ivan Biško, Marijan Fragić i Robert Kralj nagrađeni i po → Побут інших міст (Ђурђевац) | Сутності: Đurđevac, Hrvatski sabor kulture",
-        "• U Parku skulptura Kuće halubajskega zvončara otkrivena skulptura “Marj → Побут інших міст (Вишково) | Сутності: Viškovo, Kuća halubajskega zvončara, Nina Lekić Lesk",
-        "• Projekcija kratkog dokumentarno-animiranog filma ‘MUPOVCI DALJ‘ na sve → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Udruga Mirotvorci, MUPOVCI Dalj",
-        "• Otvorene prijave za školu klizanja u Viškovu → Побут інших міст (Вишково) | Сутності: Viškovo, klizalište, škola klizanja",
-        "• Turudić: ‘Nismo primili zapisnik o obdukciji Periša. Ispitivanje Tomaš → Вже публікувалось (Справа Периша) | Сутності: Ivan Turudić, DORH, Kristian Josip Periš, Tomislav Tomašević",
-        "• Predsjednik DDS-a i gradski vijećnik: ‘Gradskom vijeću treba veliki re → Побут інших міст (Дубровник) | Сутності: Pero Vićan, Dubrovnik, Radio Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 9,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Goran Ivanišević u biranom društvu; Ponovno nominiran za ATP trenera godine, evo tko su mu konkurent",
-        "[тег RSS sport] Mirko Cro Cop Filipović potvrdio spektakularan povratak u ring; S 52 godine ulazi u kavez FNC-a prot",
-        "[sporta] Škabrnja dobiva moderno multifunkcionalno školsko igralište, završetak radova do proljeća 2027."
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-02 12:01:29",
     "execution_time": 83.2,
     "funnel": {
@@ -10142,5 +10039,108 @@
     "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-11 12:01:29",
+    "execution_time": 74.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Izvarao staricu da joj je kćer završila hitno u bolnici, predala mu u  → Вже публікувалось (Телефонні шахрайства в Шибенику) | Сутності: Шибеник, Поліція, Шахрайство, Лікар",
+        "• Priuštivi stanovi bez komunalnog doprinosa, ulagačima u zoni Crno popu → Побут інших міст (Шибеник) | Сутності: Шибеник, Шіме Ерліч, Комунальний внесок, Црно",
+        "• Advent u Mušaluku nije samo blagdansko okupljanje, on ima srce, dušu i → Побут інших міст (Лика та Госпич) | Сутності: Лика, Госпич, Мушалук, Адвент",
+        "• Prvi put su se bojali i prići konju, a na kraju su sami jahali: šest m → Вже публікувалось (Проєкт терапії для дітей у Задарі) | Сутності: Задар, Удруга Зариничі, Терапія з конями, Діти",
+        "• Evo što kozalska “Kuća dobrih osjećaja” nudi do kraja godine → Побут інших міст (Рієка) | Сутності: Рієка, Козала, Кућа добрих осјећаја, Радіониці",
+        "• Može li se brza cesta od Dubrovnika do Čilipa izgraditi EU sredstvima? → Побут інших міст (Дубровник і Каštели) | Сутності: Дубровник, Чиліпи, Вучевиця, Жупан Пезо",
+        "• Riječki Tajni agenti iz kućnih kina stigli u Edison, a u Karlovcu već  → Побут інших міст (Рієка та Карловац) | Сутності: Рієка, Карловац, Таємні агенти, Духовні фільми",
+        "• Nova knjiga proze Edija Matića »Tri pisma«: Roman originalnog kriminal → Не за тематикою (Книга у Спліті) | Сутності: Спліт, Еді Матич, Три писма, Наклада Фрагмент",
+        "• Marin Miletić o registru kućnih ložišta: “Europa se sve više pretvara  → Вже публікувалось (Реакція Моста на реєстр вогнищ) | Сутності: Рієка, Марін Милетич, Мост, Реєстр вогнищ"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 3,
+        "Побут інших міст": 5,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
+        "[тег RSS nogomet] HNS donio odluku: Hrvatska protiv Gibraltara u Osijeku",
+        "[тег RSS nogomet] Klopp se veseli povratku u Dortmund: “Trebamo podršku naših navijača”",
+        "[тег RSS košarka] Kostrena se sprema za veliki primorski derbi, Škrljevo poziva najmlađe da ispune tribine"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "translation_rejected": [
+      "чужий алфавіт: вعїзду — Teško ozlijeđen motociklist u Zadru: Vozačica mu oduzela prednost na r"
+    ]
   }
 ]
