@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 10:01:19",
-    "execution_time": 205.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "igračke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Teško ozlijeđen 49-godišnjak u sudaru u Vrsima; Vozač zagrebačkih tabl → Вже публікувалось (ДТП у Врсах) | Сутності: Vrsi, PU zadarska, prometna nesreća, križanje",
-        "• Planulo u stanu u Šibeniku, ozlijeđene dvije žene. Požar gasilo 17 vat → Побут інших міст (Шибеник) | Сутності: Šibenik, JVP Šibenik, požar, Stjepana Radića",
-        "• Jennifer Lopez stiže u Zagreb → Геоблок (Концерт у Загребі) | Сутності: Jennifer Lopez, Zagreb, Space angel, koncert",
-        "• U subotu se otvara se novo dječje igralište u parku Striježice! Pogled → Побут інших міст (Жупа Дубровницька) | Сутності: Župa dubrovačka, dječje igralište, park Striježice",
-        "• Kočani orkestar ponovo stiže u riječki Pogon → Побут інших міст (Рієка) | Сутності: Kočani orkestar, Rijeka, Pogon, etno gypsy-brass",
-        "• Godišnji koncert HKUD-a „Široka Kula“ → Побут інших міст (Госпич) | Сутності: HKUD Široka Kula, Gospić, koncert, Dr. Ante Starčević",
-        "• Kuhinja je čista, ali jeste li očistili i ova mjesta koja često zabora → Світовий шум (Поради з прибирання) | Сутності: kuhinja, čišćenje, kućanski aparati",
-        "• Koja gotova jela možete zamrznuti, a koja gube okus i teksturu? → Світовий шум (Кулінарні поради) | Сутності: zamrzavanje hrane, gotova jela, kristali leda",
-        "• Kako produljiti životni vijek zimske obuće i izbjeći nepotrebnu kupnju → Світовий шум (Догляд за взуттям) | Сутності: zimska obuća, održavanje, čizme",
-        "• Zašto se koža oko nosa i obrva peruta čak i kada nije suha? → Світовий шум (Поради про догляд за шкірою) | Сутності: perutanje kože, seborejični dermatitis, lice",
-        "• Pet stvari koje treba napraviti kako bi pripremili ruže za zimu → Світовий шум (Садівництво) | Сутності: ruže, zima, vrt, malčiranje",
-        "• Željko Samardžić uoči koncerta u Rijeci: “Jedva čekam susret s riječko → Побут інших міст (Рієка) | Сутності: Željko Samardžić, Rijeka, Centar Zamet, Jakov Jozinović",
-        "• Željko Bebek najavio veliki koncert u Rijeci povodom Valentinova → Побут інших міст (Рієка) | Сутності: Željko Bebek, Rijeka, Valentinovo, Exportdrvo"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 1,
-        "Побут інших міст": 6,
-        "Геоблок": 1,
-        "Світовий шум": 5
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Crno – Tratinčice” razveselili korisnike"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-03 11:01:24",
     "execution_time": 142.5,
     "funnel": {
@@ -10191,6 +10095,101 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-12 11:02:18",
+    "execution_time": 134.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 28,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "igrača": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Hajdaš Dončić: “Radikali sjede u HDZ-u. Radikalno su uništili instituc → Не за тематикою (Політична риторика, що не стосується практичних рішень для громадян) | Сутності: Sinisa Hajdas Doncic, SDP, HDZ, Zagreb",
+        "• Keleminec stigao na Korzo: “U Rijeci ima puno onih koji ne vole Hrvats → Побут інших міст (Локальний політичний протест у місті Рієка) | Сутності: Drazen Keleminec, A-HSP, Rijeka, Korzo",
+        "• Udruženje obrtnika Rijeka nagradilo najzaslužnije članove, evo tko su  → Побут інших міст (Локальна подія професійної спілки в Рієці та околицях) | Сутності: Udruzenje obrtnika Rijeka, Ivica Zbasnik, Kraljevica"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 21,
+      "rejected_by_code_examples": [
+        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
+        "[URL /sport/] Pinheiro Braathen vodeći nakon prve vožnje u Val d’Isereu. Zubčić 20., Hirscher 37.",
+        "[URL /sport/] Odbačena žalba McLarena. Red Bull ostao treći u poretku konstruktora"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash",
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
     }
   }
 ]
