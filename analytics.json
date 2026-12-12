@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 12:01:23",
-    "execution_time": 118.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "igračke": 1,
-        "тег RSS nogomet": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Koncert Branka Medaka zagrijao adventsku atmosferu na Vojnoviću → Побут інших міст (Концерт у Дубровнику) | Сутності: Branko Medak, Advent, Vojnović, Dubrovnik",
-        "• Šef policije službenim kombijem vozio namještaj u vikendicu na Pelješc → Геоблок (Поліція Боснії і Герцеговини) | Сутності: Bojan Petrović, Granična policija BiH, Pelješac",
-        "• Zdravko Mamić objavio da boluje od melanoma koji je metastazirao → Не за тематикою (Особисті нотатки Здравко Маміча) | Сутності: Zdravko Mamić, Dinamo Zagreb, melanom",
-        "• Dok gradski vijećnici raspravljaju o budućnosti dubrovačkog turizma, u → Побут інших міст (Сесія міської ради в Дубровнику) | Сутності: Dubrovnik, Gradsko vijeće, turizam",
-        "• Zimska liga Kvarnera ove nedjelje stiže u Kraljevicu – očekuje se više → Спорт (Бігова ліга в Кральєвиці) | Сутності: Zimska liga Kvarnera, Kraljevica, trkači",
-        "• Pločanski policajci obnovili znanja i praktične vještine iz prve pomoć → Побут інших міст (Навчання поліції в Плоче) | Сутності: Ploče, policija, prva pomoć",
-        "• Velik interes za upoznavanje uživo: Rijeka će 9. prosinca ugostiti zad → Побут інших міст (Подія для знайомств у Рієці) | Сутності: Rijeka, Azura Lounge Club, speed dating",
-        "• U Metkoviću i Župi dubrovačkoj trojica ‘pala‘ sa više od 9 kilograma m → Побут інших міст (Конфіскація наркотиків у Метковічі) | Сутності: Metković, Župa dubrovačka, marihuana, heroin",
-        "• Plenković danas opet u Šibeniku, sudjelovat će u tri važna događaja, e → Побут інших міст (Візит прем'єра в Шибеник) | Сутності: Andrej Plenković, Šibenik, Shadow Black Arrow",
-        "• Bonačić Obradović: ‘Ovo je bacanje pijeska u oči!‘ Franković povukao t → Побут інших міст (Дебати в міській раді Дубровника) | Сутності: Dubrovnik, Anita Bonačić Obradović, Mato Franković"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Геоблок": 1,
-        "Не за тематикою": 1,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
-        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra",
-        "[тег RSS nogomet] Jakirović ne prestaje iznenađivati u Engleskoj: “Moji igrači su bili jako dobri”",
-        "[тег RSS košarka] Ove godine je zaključio NBA karijeru, a sada je priznao: “Morao sam piti alkohol sve dok ne zaspem”",
-        "[тег RSS sport] Talijanka Sara Curtis postavila novi svjetski rekord",
-        "[тег RSS nogomet] Treća titula za Bocu Juniors u mjesec dana. Osvojili su Argentinski kup"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-03 13:01:28",
     "execution_time": 135.6,
     "funnel": {
@@ -10179,6 +10080,105 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-12 13:01:53",
+    "execution_time": 182.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "igrača": 1,
+        "URL /sport/": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• VIDEO Održani prosvjedi mladih u Hrvatskoj, odaziv slab: “Domoljub je  → Вже публікувалось (Про анонс цього простесту вже повідомлялося) | Сутності: Vrijeme za promjene, Zadar, Zagreb, Osijek, Split",
+        "• Više od 200 virskih obitelji uključilo se u humanitarnu akciju za Pučk → Вже публікувалось (Новина про донації з Віра вже є в історії) | Сутності: Pučka kuhinja „Sveti Vinko Paulski”, Vir, Zadar, Goran Vicković",
+        "• Obilježena 30. godišnjica intervencijske kardiologije: među predvodnic → Побут інших міст (Локальний ювілейний симпозіум у Рієці) | Сутності: KBC Rijeka, Rijeka, Klinika za bolesti srca i krvnih žila",
+        "• Napad na tvornicu oružja u Srbiji? Javio se i Vučić: “Mnogo je toga su → Геоблок (Подія в Сербії) | Сутності: Prva iskra – Namjenska, Barič, Aleksandar Vučić, Bratislav Gašić, Beograd",
+        "• Pupić Bakrač traži preispitivanje počasnog zvanja Dijane Vican: „Sveuč → Вже публікувалось (Заява політика щодо фігурантки справи без нового рішення) | Сутності: Marko Pupić Bakrač, Dijana Vican, Josip Faričić, Sveučilište u Zadru",
+        "• Kakve predveze koristite u obalnom ribolovu na teškim terenima? Evo ne → Світовий шум (Поради з риболовлі) | Сутності: rock fishing, fluorokarbon, ferma"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 3,
+        "Побут інших міст": 1,
+        "Геоблок": 1,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
+        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
+        "[URL /sport/] Pinheiro Braathen vodeći nakon prve vožnje u Val d’Isereu. Zubčić 20., Hirscher 37.",
+        "[URL /sport/] Odbačena žalba McLarena. Red Bull ostao treći u poretku konstruktora"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]

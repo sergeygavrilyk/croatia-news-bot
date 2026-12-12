@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/mato-frankovic-pozvao-gradane-na-nedjeljne-kotarske-izbore-i-otkrio-senzacionalnu-vijest-nek-sam-i-ovo-dozivio-1595160",
-    "title": "Mato Franković pozvao građane na nedjeljne kotarske izbore i otkrio ‘senzacionalnu‘ vijest: ‘Nek sam i ovo doživio‘",
-    "timestamp": 1796994088.399113
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/tv/crnu-pregacu-na-masterchefu-oblaci-i-monika-ocekivano-je-mislim-da-je-to-jedino-fer/",
-    "title": "Crnu pregaču na MasterChefu oblači i Monika: “Očekivano je. Mislim da je to jedino fer”",
-    "timestamp": 1796994088.399113
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/glazba/neno-belan-u-abbey-roadu-snimat-cemo-nove-pjesme-za-album-suncana-obala/",
-    "title": "Neno Belan: U Abbey Roadu snimat ćemo nove pjesme za album “Sunčana obala”",
-    "timestamp": 1796994088.399113
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zupan-blaz-pezo-o-protekloj-godini-projektima-koji-su-je-obiljezili-te-o-onima-koji-ce-obiljeziti-2027-1595150",
-    "title": "Župan Blaž Pezo o protekloj godini, projektima koji su je obilježili te o onima koji će obilježiti 2027.",
-    "timestamp": 1796994088.399113
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/glazba/koktelsi-imaju-rjesenje-za-energetsku-krizu-njihov-recept-je-jednostavan/",
-    "title": "Koktelsi imaju rješenje za energetsku krizu! Njihov recept je jednostavan",
-    "timestamp": 1796994088.399113
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/glazba/nasi-glazbenici-objavili-citav-niz-novih-bozicnih-pjesama-inspiracija-je-ovoga-puta-bila-zaista-jaka/",
-    "title": "Naši glazbenici objavili čitav niz novih božićnih pjesama. Inspiracija je ovoga puta bila zaista jaka",
-    "timestamp": 1796994088.399113
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/glazba/nasi-glazbenici-znaju-jednu-istinu-o-bozicnim-pjesmama-na-to-nas-podsjecaju-i-ove-godine/",
-    "title": "Naši glazbenici znaju jednu istinu o božićnim pjesmama. Na to nas podsjećaju i ove godine",
-    "timestamp": 1796994088.399113
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/pogledajte-jeste-medu-onima-koji-nece-imati-struju-1595174",
     "title": "Pogledajte jeste među onima koji neće imati struju",
     "timestamp": 1796997794.7524612
@@ -417,5 +382,41 @@
     "title": "Peki otvorio Adventuru u Đardinu i svojim hitovima rasplesao Krešimirov grad",
     "timestamp": 1797076900.6558285,
     "root_event": "Josip Pekas Peki — Otvorenje Adventure — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/video-odrzani-prosvjedi-mladih-u-hrvatskoj-odaziv-slab-domoljub-je-svatko-od-nas-dosta-je-nasilja-mita-ratova-i-mrznje/",
+    "title": "VIDEO Održani prosvjedi mladih u Hrvatskoj, odaziv slab: “Domoljub je svatko od nas. Dosta je nasilja, mita, ratova i mržnje”",
+    "timestamp": 1797080546.3749683,
+    "root_event": "Građanska inicijativa “Vrijeme za promjene” — održala prosvjede mladih — Više gradova u Hrvatskoj"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/vise-od-200-virskih-obitelji-ukljucilo-se-u-humanitarnu-akciju-za-pucku-kuhinju-u-zadru-1595304",
+    "title": "Više od 200 virskih obitelji uključilo se u humanitarnu akciju za Pučku kuhinju u Zadru",
+    "timestamp": 1797080546.3749683,
+    "root_event": "Mještani otoka Vira — prikupili donacije za Pučku kuhinju — Vir / Zadar"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/obiljezena-30-godisnjica-intervencijske-kardiologije-medu-predvodnicima-lijecenja-bolesti-srca-u-hrvatskoj/",
+    "title": "Obilježena 30. godišnjica intervencijske kardiologije: među predvodnicima liječenja bolesti srca u Hrvatskoj",
+    "timestamp": 1797080546.3749683,
+    "root_event": "KBC Rijeka — obilježava 30 godina intervencijske kardiologije — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/napad-na-tvornicu-oruzja-u-srbiji-javio-se-i-vucic-mnogo-je-toga-sumnjivog-sto-se-tamo-dogodilo/",
+    "title": "Napad na tvornicu oružja u Srbiji? Javio se i Vučić: “Mnogo je toga sumnjivog što se tamo dogodilo”",
+    "timestamp": 1797080546.3749683,
+    "root_event": "Vlasti Srbije — istražuju eksploziju u tvornici oružja u Bariču — Srbija"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/pupic-bakrac-trazi-preispitivanje-pocasnog-zvanja-dijane-vican-sveuciliste-u-zadru-mora-preuzeti-odgovornost-1595295",
+    "title": "Pupić Bakrač traži preispitivanje počasnog zvanja Dijane Vican: „Sveučilište u Zadru mora preuzeti odgovornost”",
+    "timestamp": 1797080546.3749683,
+    "root_event": "Marko Pupić Bakrač — zatražio preispitivanje počasnog zvanja Dijane Vican — Zadar"
+  },
+  {
+    "url": "https://www.novilist.hr/more/kakve-predveze-koristite-u-obalnom-ribolovu-na-teskim-terenima-evo-nekoliko-osnovnih-montaza/",
+    "title": "Kakve predveze koristite u obalnom ribolovu na teškim terenima? Evo nekoliko osnovnih montaža",
+    "timestamp": 1797080546.3749683,
+    "root_event": "Ribolovni portal — objavio savjete za obalni ribolov — Hrvatska"
   }
 ]
