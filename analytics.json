@@ -1,116 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 08:01:28",
-    "execution_time": 245.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 7,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "igrač": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 18,
-      "rejection_reasons_list": [
-        "• DHMZ za riječko područje danas izdao upozorenje na veliku opasnost od  → Побут інших міст (Погодні попередження для Рієки та інших міст) | Сутності: DHMZ, Rijeka, Zagreb, Delnice",
-        "• Odlazak u inozemstvo može se isplatiti i nakon povratka kući. Istraživ → Не за тематикою (Дослідження про роботу австрійців у Німеччині) | Сутності: Austrija, Njemačka, Hrvatska",
-        "• Pratite 14. sjednicu Gradskog vijeća Grada Dubrovnika → Побут інших міст (Скликання міської ради Дубровника) | Сутності: Gradsko vijeće, Dubrovnik, Plan upravljanja",
-        "• Plenković je poručio da će IDS bez Pausa lakše surađivati. On u veliko → Побут інших міст (Політичні суперечки партії IDS в Істрії) | Сутності: Dalibor Paus, IDS, Plenković, Istra",
-        "• Pločanski hadezeovci pitaju: Gdje je nestalo 717 tisuća eura za obnovu → Побут інших міст (Ремонт вулиці в Плоче) | Сутності: HDZ Ploče, Ulica Vladimira Nazora, Ploče",
-        "• Posavec tvrdi da nisu dio većine: ‘Mi smo osuđeni na suradnju s Vladom → Не за тематикою (Політичні коментарі щодо підтримки бюджету) | Сутності: HDZ, Matija Posavec, Sabor, Proračun",
-        "• (Ne)očekivan ishod natječaja za ravnatelje u dubrovačkim domovima za s → Побут інших міст (Конкурс директорів у Дубровнику) | Сутності: Domus Christi, Dubrovnik, Domovi za starije",
-        "• Pravobranitelj upozorava: ‘Osobe s invaliditetom ne mogu čekati da sus → Вже публікувалось (Коментар омбудсмена до справи клініки Светі Іван) | Сутності: Darijo Jurišić, Klinika Sveti Ivan, Jankomir",
-        "• Pizza i šišanje otišli su u Zadar, a treći prozor adventskog kalendara → Реклама (Розіграш подарунків порталу 023.hr) | Сутності: 023.hr, Zadar, Adventski kalendar",
-        "• Provjerite antifriz! Led okovao Zagoru, minusi i na otocima, hoće li u → Побут інших міст (Погода у Загорі та біля Спліта) | Сутності: Zagora, Klis, Šolić",
-        "• Oprez u prometu ovog jutra. Na obilaznici zastoji, kolnici su skliski, → Побут інших міст (Затори на об'їзній дорозі Загреба) | Сутності: HAK, A3, Zagreb, Bregana",
-        "• Kako je nastala Žuljana i zašto se ondje ‘tuku‘ čakavica i štokavica?  → Побут інших міст (Презентація книги про селище на Пелєшаці) | Сутності: Žuljana, Pelješac, Matica hrvatska",
-        "• Učka gubi vrijedne travnjake: Projektom od 1,3 milijuna eura obnavlja  → Побут інших міст (Проєкт відновлення луків на Учці) | Сутності: Park prirode Učka, Istra, Restauracija ekosustava",
-        "• Od dubrovačkog turizma do vrha L’Oréala: kako je susret na aerodromu o → Побут інших міст (Історія кар'єри уродженця Дубровника) | Сутності: Niko Katušić, L'Oréal, Dubrovnik",
-        "• EXPO u Beogradu zapinje, a troškovi divljaju: Za nacionalni stadion pl → Геоблок (Будівництво об'єктів EXPO у Белграді) | Сутності: EXPO 2027, Beograd, Srbija",
-        "• Provjerite koje su ulice i naselja u četvrtak bez vode → Побут інших міст (Відключення води у Дубровнику та околицях) | Сутності: Vodovod Dubrovnik, Zaton, Župa dubrovačka",
-        "• Mrtvi medvjed u dvorištu gradonačelnika. Tako počinje nova hrvatska bo → Побут інших міст (Прем'єра фільму в Рієці) | Сутності: Nevio Marasović, Art-kino, Rijeka",
-        "• Pezo sudjelovao na konferenciji o regionalnoj dimenziji Inicijative tr → Побут інших міст (Участь жупана Дубровника у конференції) | Сутності: Blaž Pezo, Bruxelles, Dubrovačko-neretvanska županija"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 13,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 1,
-        "Реклама": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[igrač] Pao je milijun eura na Lotu 7, a dobitnik je za listić platio 32 eura"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-03 09:01:26",
     "execution_time": 120.9,
     "funnel": {
@@ -10204,6 +10093,108 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-12 09:01:45",
+    "execution_time": 183.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "igrača": 1,
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Sam svoj majstor. Spinner koji lovi na varalice iz kućne radinosti → Не за тематикою (хобі рибалки) | Сутності: Alfred Predrijevac, Brodarica, Okuma",
+        "• Više od 700 ozljeđenjih: ovako izgleda mjesto Barič kod Beograda nakon → Геоблок (Сербія) | Сутності: Barič, Obrenovac, Prva iskra, MUP",
+        "• Fomiran drugi saziv Vijeća građana Rijeke: Osmišljavanje projekata za  → Побут інших міст (Рієка) | Сутності: Rijeka, Aleksandar-Saša Milaković, Zaklada Friedrich Ebert",
+        "• Župljani dobili proračun za iduću godinu: evo koliki je i koji su prio → Побут інших міст (Жупа Дубровачка) | Сутності: Župa dubrovačka, Čibača",
+        "• Sveta Luce uranila na Vir: djeca u vrtiću i školi dobila mandarine i s → Не за тематикою (дитячі свята на Вірі) | Сутності: Vir, Sveta Luce, Smješko",
+        "• Udruga „Vila za Liku“ već 15 godina okuplja žene oboljelih od karcinom → Побут інших міст (Госпирич) | Сутності: Vila za Liku, Gospić, Dino Jelić"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Геоблок": 1,
+        "Побут інших міст": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
+        "[тег RSS sport] Državna prvakinja Ana Rumiha prelazi u Biciklistički klub Posedarje",
+        "[тег RSS košarka] Vodstvo NBA lige razmatra ponude za proširenje lige. Seattle se vjerojatno vraća na košarkašku kartu",
+        "[URL /sport/] Boćarima Rijeke pripao susjedski derbi. Jakovari ostali posljednji sa svega tri boda",
+        "[URL /sport/] Primač-pucač Rijeke najavljuje sudar s Mursom: “Nadam se da će publika doći na svoje”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
