@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 17:01:23",
-    "execution_time": 22.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "oglas": 1,
-        "igračka": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• Sabor: zastupnici pozdravili zakone kojima se povećavaju mirovinska pr → Вже публікувалось (Збільшення пенсій вже було в історії) | Сутності: Sabor, hrvatski branitelji, mirovine",
-        "• Znojenje, drhtavica i stalni umor ne moraju biti tjelesna bolest; Evo  → Світовий шум (Психологічна трибуна не є важливою новиною) | Сутності: Sveučilište u Zadru, Anksioznost, Marina Vidaković",
-        "• Franković nakon usvajanja proračuna za 2027. godinu: Kada odlučujemo o → Побут інших міст (Бюджет Дубровника) | Сутності: Franković, Dubrovnik, Proračun",
-        "• Gradsko vijeće Rijeke ukinulo porez na potrošnju, ugostitelji rastereć → Побут інших міст (Податки у Рієці) | Сутності: Gradsko vijeće Rijeke, Iva Rinčić, Rijeka",
-        "• Cijeli Zadar priča o ovim fritulama i germknedlama; Obišli smo advents → Реклама (Огляд новорічних кіосків та їжі) | Сутності: Zadar, Trg Petra Zoranića, adventske kućice",
-        "• Rasprava o daru za novorođeno dijete i subvencijama za najam stana mla → Побут інших міст (Виплати у Дубровнику) | Сутності: Franković, Dubrovnik, dar za novorođenče",
-        "• Studentice Sara Petrović i Dora Biloš nagrađene za pružanje podrške ko → Побут інших міст (Студентські нагороди у Рієці) | Сутності: Rijeka, Sara Petrović, UNIRI",
-        "• Pukla cijev u šibenskoj bolnici: premještaju se ambulante kirurgije i  → Побут інших міст (Аварія в лікарні Шибеника) | Сутності: Šibenik, Opća bolnica, pukla cijev",
-        "• Čak petstotinjak sudionika na “i-Festu”, smotri inkluzivnosti i kreati → Побут інших міст (Дитячий фестиваль у Рієці) | Сутності: Rijeka, i-Fest, Centar za odgoj i obrazovanje",
-        "• Tehnološki divovi upozoravaju na ranjivost enkripcije zbog umjetne int → Геоблок (Світові технологічні новини) | Сутності: OpenAI, Google, Anthropic, enkripcija",
-        "• Udruga osoba s mišićnom distrofijom predstavila rad na informativnom š → Побут інших міст (Акція у Рієці) | Сутності: Rijeka, ZTC, Udruga osoba s mišićnom distrofijom",
-        "• Manufaktura mogućnosti i dobrote pokazala veliki kreativni potencijal  → Побут інших міст (Локальна виставка у Рієці) | Сутності: Rijeka, VBZ, izložba",
-        "• Predzadnji dan IPO-a Tommy grupe iskazan interes za sve ponuđene dioni → Не за тематикою (Розміщення акцій компанії) | Сутності: Tommy Grupa, IPO, dionice",
-        "• Hanfa: Građani prepoznaju lažna investicijska obećanja → Вже публікувалось (Кампанія проти шахрайства) | Сутності: Hanfa, Jedan klik je dovoljan, Hrvatska",
-        "• Plenković: U proteklih deset godina unaprijeđen položaj osoba s invali → Вже публікувалось (Засідання у Загребі) | Сутності: Andrej Plenković, Vlada, osobe s invaliditetom"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Світовий шум": 1,
-        "Побут інших міст": 8,
-        "Реклама": 1,
-        "Геоблок": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
-        "[oglas] Novi detalji o šokantnom otkriću kod Dubrovnika; 20-godišnjak planirao prodavati - bombe! Razotkrio ",
-        "[igračka] Utrostručene teške ozljede djece zbog pirotehnike. Mogu ostaviti trajne posljedice",
-        "[тег RSS nogomet] Hrvatska U-17 ostala bez četvrtfinala SP-a. Salinas zabio tri gola u drugom poluvremenu za pobjedu A"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-03 20:01:20",
     "execution_time": 138.5,
     "funnel": {
@@ -10183,5 +10086,100 @@
     "published_by_model": {
       "gemini-3.6-flash": 1
     }
+  },
+  {
+    "timestamp": "2026-12-12 20:01:42",
+    "execution_time": 107.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 13,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "тег RSS sport": 3,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Grijanje odmah nakon paljenja može usporiti zagrijavanje motora, a ni  → Світовий шум (поради для водіїв) | Сутності: automobil, motor, grijanje, kabina",
+        "• Pravi zimski ugođaj, kaputi i bunde vladaju Stradunom → Побут інших міст (Дубровник) | Сутності: Stradun, Dubrovnik, Torta party, Mihael Barisic",
+        "• Prosvjedi u Njemačkoj protiv AfD-a: “Fašizam ne dolazi u tenkovima neg → Геоблок (Німеччина) | Сутності: AfD, Njemačka, Berlin, Lisa Neubauer, Ulrich Siegmund",
+        "• Mare Mileta brončana na Svjetskoj ligi u Veneciji, u konkurenciji 96 k → Спорт (карате) | Сутності: Mare Mileta, Karate klub Šibenik 1066, Svjetska liga, Venecija",
+        "• Šestorici rapskih obrtnika povelje za dugogodišnji rad i očuvanje otoč → Побут інших міст (острів Раб) | Сутності: Rab, Udruženje obrtnika Rab, Miljenko Precca, Zoran Dumić, Obrtnička komora PGŽ",
+        "• Predsjednik Hrvatskog sabora uputio sućut u povodu eksplozije u Bariču → Геоблок (Сербія) | Сутності: Gordan Jandroković, Hrvatski sabor, Aleksandar Čupić, Barič, Prva iskra",
+        "• Kazneno prijavljen zbog serije provala u vozila na Škurinjama → Побут інших міст (Рієка) | Сутності: Rijeka, Škurinje, PU primorsko-goranska, I. policijska postaja Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Побут інших міст": 3,
+        "Геоблок": 2,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Domaća pogača s hrskavom korom: tijesto se umjesto rukama obrađuje drvenom kuhačom",
+        "[тег RSS lifestyle] Torta šubara: okus ruskih kapa bez punjenja i valjanja svakog kolačića u kokosu",
+        "[тег RSS lifestyle] Kada kupiti avionsku kartu: važnije je koliko unaprijed nego kojeg dana u tjednu",
+        "[тег RSS lifestyle] Čaša vode prije jela tek skromno pomaže u mršavljenju, zaključio je liječnik s Harvarda",
+        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
+        "[URL /sport/] Jugaši srušili Jadran nakon osme serije peteraca: Špilar obranio, a Bušlje pogodio za prvu veliku do",
+        "[URL /sport/] Splitski Hajduk najbolji u Gospinom polju, bronca ostala u Dubrovačko-neretvanskoj županiji",
+        "[тег RSS sport] Zamećanima pripao derbi i vrh ljestvice. Kozala doživjela debakl u Rovinju",
+        "[тег RSS nogomet] Manchester City i Chelsea remizirali u ludoj golijadi",
+        "[тег RSS nogomet] Barcelona “šesticom” u Malagi došla do 11 bodova prednosti pred Realom",
+        "[URL /sport/] Odbojkašice Rijeke porazom u Gradskom vrtu zaključile natjecateljsku godinu",
+        "[тег RSS košarka] Košarkašice FSV-a upisale važnu pobjedu u derbiju začelja",
+        "[тег RSS sport] Drugi poraz Riječana u Konferencijskom kupu vaterpolista: Primorjaši se oprostili od Europe"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]

@@ -22,12 +22,12 @@
   }
  },
  "2026-12-12": {
-  "runs": 10,
+  "runs": 11,
   "tasks": {
    "filter": {
     "gemini-3-flash-preview": {
-     "calls": 4,
-     "deadline": 4
+     "calls": 5,
+     "deadline": 5
     },
     "gemini-3.1-flash-lite": {
      "calls": 2,
@@ -39,9 +39,9 @@
      "unavailable": 2
     },
     "gemini-3.6-flash": {
-     "calls": 8,
+     "calls": 9,
      "deadline": 1,
-     "ok": 6,
+     "ok": 7,
      "unavailable": 1
     }
    },
