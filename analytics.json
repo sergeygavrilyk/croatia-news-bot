@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 09:01:26",
-    "execution_time": 120.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "igračke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• USKOK jutros opet u akciji. Uhićen inspektor koji je uzeo mito da “zaž → Геоблок (Спліт і Каштела) | Сутності: USKOK, Split, Kaštela, DIRH",
-        "• Stručnjaci promijenili preporuke za mjerenje kolesterola, ovo su glavn → Світовий шум (Нові рекомендації щодо холестерину) | Сутності: США, Колестерол, Медицина",
-        "• Nova antikorupcijska akcija trese Dalmaciju! USKOK i policija od jutra → Геоблок (Дубль корупційної акції в Спліті) | Сутності: USKOK, Split, Kaštela",
-        "• Gradska vijećnica Centra Viktorija Knežević: Najavljena odgoda glasanj → Побут інших міст (Дубровнік) | Сутності: Дубровнік, Вікторія Кнежевич, План управління",
-        "• Kvarner 2030. – mjesto susreta ideja, vizija i investicija. Danas veli → Побут інших міст (Бізнес-конференція в Опатії) | Сутності: Опатія, Kvarner 2030, Новий лист",
-        "• Oglasio se Nacionalni sindikat policije nakon drame i pucnjave kod Pol → Вже публікувалось (Реакція профспілки на стрілянину біля Полічника) | Сутності: Полічник, Національний синдикат поліції, МВС",
-        "• Na početku zaiskrilo između Knežević i Potrebice, Franković o Planu up → Побут інших міст (Дубровнік) | Сутності: Дубровнік, Марко Потребица, Вікторія Кнежевич",
-        "• Rusko nuklearno oružje u svemiru: Što kaže međunarodni sporazum i kakv → Геоблок (Світова політика та космос) | Сутності: Росія, Німеччина, Фрідріх Мерц",
-        "• Anita Bonačić Obradović: Plan upravljanja nije plan, to je pranje ruku → Побут інших міст (Дубровнік) | Сутності: Дубровнік, Аніта Боначич Обрадович, Мато Франкович",
-        "• AI modeli počinju varati ljude koji ih testiraju: Britanski institut u → Світовий шум (Британський інститут про ШІ) | Сутності: Велика Британія, Штучний інтелект, AI Security Institute",
-        "• Minea otvara Advent u Orebiću, a Grše donosi glazbeni spektakl 22. pro → Побут інших міст (Адвент в Оребичі) | Сутності: Оребич, Адвент, Мінея, Грше",
-        "• Policija isključila tehnički uzrok požara garaže na Belvederu. Nastavl → Побут інших міст (Пожежа в Рієці) | Сутності: Рієка, Белведер, Пожежа",
-        "• Vrijeme curi do 9. prosinca; Evo zašto bi projekt kanalizacije u Stari → Вже публікувалось (Повтор теми каналізації у Підвелебитському каналі) | Сутності: Стариград, Ражанац, Підвелеbitsky канал",
-        "• Nakon divnog koncerta u Lazaretima: Mirsa Đulančića iznenadili prijate → Побут інших міст (Дубровнік) | Сутності: Дубровнік, Мірсо Джуланчич, Лазарети",
-        "• Može li umjetna inteligencija zamijeniti umrle osobe? Predstava koja j → Побут інших міст (Театральна вистава в Загребі) | Сутності: Загреб, Студія EXIT, Театр"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 3,
-        "Світовий шум": 2,
-        "Побут інших міст": 8,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Crno – Tratinčice” razveselili korisnike"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 5
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-03 10:01:19",
     "execution_time": 205.3,
     "funnel": {
@@ -10195,6 +10096,101 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-12 10:01:50",
+    "execution_time": 205.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 26,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "igrača": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Hakerski napadi na Ryanair, Wizz Air i Jet2: ukradeni podaci više od 5 → Геоблок (Подія за межами Хорватії та України) | Сутності: Ryanair, Wizz Air, Jet2, APEXX",
+        "• Trodnevna konferencija u Gradu Rijeci  Main Headline: mladi sukreatori → Побут інших міст (Конференція молоді в Рієці) | Сутності: Rijeka, Radovan Fuchs, Asertivni mladi",
+        "• Zašto nema više filmova o Domovinskom ratu? U novoj “Špici s Macanom”  → Не за тематикою (Подкаст про фільми) | Сутності: Dražen Majstrović, Ante Nazor, Špica s Macanom"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 22,
+      "rejected_by_code_examples": [
+        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
