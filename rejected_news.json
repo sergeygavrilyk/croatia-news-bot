@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/ako-biloglavu-i-erlicu-smeta-petokraka-zasto-im-ne-smetaju-kriz-i-sahovnica-pod-kojima-su-ubijani-i-zadar-i-hrvati-1595186",
-    "title": "Ako Biloglavu i Erliću smeta petokraka, zašto im ne smetaju križ i šahovnica pod kojima su ubijani i Zadar i Hrvati?",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/u-japanu-uginuo-maleni-punch-najpopularniji-makaki-na-svijetu/",
-    "title": "U Japanu uginuo maleni Punch, najpopularniji makaki na svijetu",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/sedam-novih-vozila-zavoda-za-hitnu-medicinu-sibensko-kninske-zupanije-plan-za-dogodine-je-jos-osam-1595181",
-    "title": "Sedam novih vozila Zavoda za hitnu medicinu Šibensko-kninske županije, plan za dogodine je još osam",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/na-sporovoj-jami-u-ponedjeljak-zeleni-kastav/",
-    "title": "Na Šporovoj jami u ponedjeljak Zeleni Kastav",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/usvojen-proracun-opcine-pirovac-za-2027-godinu-od-skoro-12-milijuna-eura-za-prvo-novorodeno-dijete-800-eura-1595177",
-    "title": "Usvojen proračun općine Pirovac za 2027. godinu od skoro 12 milijuna eura - Za prvo novorođeno dijete 800 eura",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/opcina-viskovo-ima-153-stipendista-za-stipendije-se-izdvaja-100-000-eura/",
-    "title": "Općina Viškovo ima 153 stipendista, za stipendije se izdvaja 100.000 eura",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/plenkovic-o-dp-u-ne-moze-manji-partner-ispasti-veci-hrvat-taj-film-necete-gledati/",
-    "title": "Plenković o DP-u: Ne može manji partner ispasti veći Hrvat. Taj film nećete gledati",
-    "timestamp": 1797001320.9282818
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/opatija/objavljene-upute-za-parkiranje-za-otvaranje-adventskog-staciona-u-matuljima/",
-    "title": "Objavljene upute za parkiranje za otvaranje Adventskog Štaciona u Matuljima",
-    "timestamp": 1797001320.9282818
-  },
-  {
     "url": "https://www.novilist.hr/novosti/gospodarstvo/iea-snizila-prognozu-viska-na-trzistu-nafte-u-2027-godini/",
     "title": "IEA snizila prognozu viška na tržištu nafte u 2027. godini",
     "timestamp": 1797008590.781355
@@ -440,5 +400,53 @@
     "title": "U dobi od 118 godina umrla najstarija stanovnica svijeta – Britanka Ethel Caterham",
     "timestamp": 1797087717.1538417,
     "root_event": "Етел Катерхем — Смерть найстарішої жительки світу — Велика Британія"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/pala-belgijska-vlada-premijer-de-wever-podnio-ostavku-zbog-spora-o-proracunu/",
+    "title": "Pala belgijska vlada: Premijer De Wever podnio ostavku zbog spora o proračunu",
+    "timestamp": 1797091338.453094,
+    "root_event": "Bart De Wever — podnio ostavku — Belgija"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dubrovcani-po-20-put-dijele-radost-bozica-s-onima-u-potrebi-1595326",
+    "title": "Dubrovčani po 20. put dijele radost Božića s onima u potrebi",
+    "timestamp": 1797091338.453094,
+    "root_event": "Stanovnici Dubrovnika — prikupljaju božićnu pomoć — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/spajic-domovinski-pokret-je-jedinstven-stojimo-uz-ministra-vlajcica/",
+    "title": "Spajić: Domovinski pokret je jedinstven, stojimo uz ministra Vlajčića",
+    "timestamp": 1797091338.453094,
+    "root_event": "Daniel Spajić (DP) — izjavio da DP stoji uz ministra Vlajčića — Hrvatska"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/karte-za-koncert-nicka-cavea-na-tvrdavi-svetog-mihovila-rasprodane-u-minut-sada-se-u-preprodaji-nude-i-za-600-eura-1595325",
+    "title": "Karte za koncert Nicka Cavea na tvrđavi Svetog Mihovila rasprodane u minut, u preprodaji se nude i za 600 eura!",
+    "timestamp": 1797091338.453094,
+    "root_event": "Karte za koncert Nicka Cavea — rasprodane i nude se u preprodaji — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/sajam-ucenickih-rukotvorina-odrzan-u-senju/",
+    "title": "Sajam učeničkih rukotvorina održan u Senju",
+    "timestamp": 1797091338.453094,
+    "root_event": "Učenici OŠ S.S. Kranjčevića — održali sajam rukotvorina — Senj"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/karte-za-koncert-nicka-cavea-na-tvrdavi-svetog-mihovila-rasprodane-u-minut-u-preprodaji-se-nude-i-za-600-eura-1595328",
+    "title": "Karte za koncert Nicka Cavea na tvrđavi Svetog Mihovila rasprodane u minuti, cijena u preprodaji ogromna!",
+    "timestamp": 1797091338.453094,
+    "root_event": "Karte za koncert Nicka Cavea — rasprodane i nude se u preprodaji — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/grupa-pan-svira-50-godina-kad-bi-se-nas-pitalo-mi-bismo-stalno-i-jos-dugo-nastupali/",
+    "title": "Grupa Pan svira 50 godina: Kad bi se nas pitalo, mi bismo stalno i još dugo nastupali",
+    "timestamp": 1797091338.453094,
+    "root_event": "Grupa Pan — obilježava 50 godina djelovanja — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/nema-hrvatskih-drzavljana-medu-stradalima-u-eksploziji-u-srbiji/",
+    "title": "Nema hrvatskih državljana među stradalima u eksploziji u Srbiji",
+    "timestamp": 1797091338.453094,
+    "root_event": "Eksplozija u vojnoj tvornici — MVEP objavio da nema stradalih Hrvata — Srbija"
   }
 ]
