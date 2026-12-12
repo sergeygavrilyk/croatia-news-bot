@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 14:01:42",
-    "execution_time": 132.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "igračke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Sat i pol noćne more na Smiljevcu: tinejdžeri lupali ljudima po prozor → Вже публікувалось (Інцидент з хуліганами вже був у попередніх зведеннях) | Сутності: Smiljevac, Zadar, tinejdžeri, policija",
-        "• Potrebica: ‘Kartomati su ludo bačeni novac, to je pregazilo vrijeme!‘  → Побут інших міст (Бюджет та сесія міської ради Дубровника) | Сутності: Dubrovnik, Marko Potrebica, Petra Marčinko, Dom Ragusa",
-        "• Erlić najavio kamere i propusnice za ulazak na Poluotok: automobili bi → Вже публікувалось (Оновлення правил руху на півострові вже публікувалося) | Сутності: Šime Erlić, Zadar, Poluotok, Radio Zadar",
-        "• Evo koji dio Slanog sutra neće imati vodu i kada → Побут інших міст (Відключення води в населеному пункті Слано) | Сутності: Slano, Vodovod, Rukavske vile, Mrčevo",
-        "• Križobolja i debljina u fokusu javnozdravstvene akcije KBC-a Rijeka → Побут інших міст (Медична акція у Рієці) | Сутності: KBC Rijeka, Sušak, Rijeka, fizikalna medicina",
-        "• Stariji ljudi s višom razinom vitamina D spavaju gotovo 20 minuta dulj → Світовий шум (Міжнародне наукове дослідження про сон) | Сутності: Johns Hopkins, Adam Spira, vitamin D, The Journal of Gerontology",
-        "• Iva Rinčić nadopunila Deklaraciju Petre Mandić → Побут інших міст (Політичні дебати в місті Рієка) | Сутності: Iva Rinčić, Petra Mandić, Rijeka, Gradsko vijeće",
-        "• Grlić Radman: Prijedlog Crne Gore nije prihvatljiv, a izjava njihovog  → Вже публікувалось (Реакція на пропозицію Чорногорії щодо кордону) | Сутності: Gordan Grlić Radman, Crna Gora, Dubrovnik, Hrvatska",
-        "• Župan Pezo sa suradnicima u Bruxellesu: prometna povezanost, razvoj lu → Побут інших міст (Візит жупана до Брюсселя) | Сутності: Blaž Pezo, Bruxelles, Davor Ivo Stier, Dubrovačko-neretvanska županija",
-        "• Baby Lasagna niže uspjehe na europskoj turneji, a uskoro stiže u Rijek → Побут інших міст (Турне співака без прямого зв'язку із Задаром) | Сутності: Baby Lasagna, Zagreb, Rijeka, Milan",
-        "• Zdravko Mamić objavio da mu je rak metastazirao: ‘Preda mnom je najvaž → Вже публікувалось (Стан здоров'я колишнього футбольного діяча) | Сутності: Zdravko Mamić, Dinamo Zagreb, Bosna i Hercegovina, Facebook",
-        "• Valamar kreće u velike investicije, razvijaju nove sadržaje, a ulažu i → Реклама (Інвестиції та бізнес-плани туристичної компанії) | Сутності: Valamar, Imperial Riviera, Valamar Diamant"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 4,
-        "Побут інших міст": 6,
-        "Світовий шум": 1,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
-        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-03 15:01:45",
     "execution_time": 132.1,
     "funnel": {
@@ -10179,6 +10073,98 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-12 15:01:44",
+    "execution_time": 54.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Točno u podne, u Đardinu su zasvirali Mrle, Prlja i ekipa iz Let 3, či → Побут інших міст (Локальний концерт у Шибенику) | Сутності: Let 3, Mrle, Prlja, Šibenik, Đardin",
+        "• U dobi od 118 godina umrla najstarija stanovnica svijeta – Britanka Et → Геоблок (Подія у Великій Британії) | Сутності: Ethel Caterham, LongeviQuest, Surrey, Engleska"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Čaša vode prije jela tek skromno pomaže u mršavljenju, zaključio je liječnik s Harvarda",
+        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
+        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
+        "[тег RSS nogomet] Garcia uoči Rijeke odgovarao na teška pitanja: “Navijači žele da odem, dobro”",
+        "[URL /sport/] VIDEO Matjaž Kek najavio Jadranski derbi: “Prilagodit ćemo igrače koji će igrati u želji da dođemo d",
+        "[тег RSS nogomet] Posuđeni napadač Rijeke s dva pogotka odveo Rudeš do pobjede u Koprivnici",
+        "[URL /sport/] Lucasu Pinheiru Braathenu veleslalom i vodeće mjesto u ukupnom poretku. Povratak Hirschera"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "published_by_model": {

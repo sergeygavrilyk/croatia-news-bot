@@ -22,7 +22,7 @@
   }
  },
  "2026-12-12": {
-  "runs": 7,
+  "runs": 8,
   "tasks": {
    "filter": {
     "gemini-3-flash-preview": {
@@ -39,9 +39,9 @@
      "unavailable": 2
     },
     "gemini-3.6-flash": {
-     "calls": 5,
+     "calls": 6,
      "deadline": 1,
-     "ok": 3,
+     "ok": 4,
      "unavailable": 1
     }
    },
@@ -53,9 +53,9 @@
      "unavailable": 1
     },
     "gemini-4-hydrogen": {
-     "calls": 3,
-     "ok": 3,
-     "published": 7
+     "calls": 4,
+     "ok": 4,
+     "published": 8
     },
     "gemma-4-31b-it": {
      "calls": 5,
