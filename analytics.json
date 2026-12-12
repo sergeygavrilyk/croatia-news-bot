@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 13:01:28",
-    "execution_time": 135.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "igračke": 1,
-        "turnir": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Rinčić obranila proračun, najavila velike planove: “Ovo nije lista pol → Побут інших міст (Рієка) | Сутності: Iva Rinčić, Rijeka, Gradsko vijeće, proračun",
-        "• Vidimo se u gradu: Matija Cvek ovog petka otvara Advent Makarska → Побут інших міст (Макарська) | Сутності: Matija Cvek, Advent Makarska, Kačićev trg",
-        "• Severina objavila pjesmu “Gdje ste, heroji?”. “Nakon što sam ju posluš → Не за тематикою (Нова пісня) | Сутності: Severina, YouTube, Gdje ste heroji, Miroslav Rus",
-        "• Pucnjava u zaleđu Zadra podsjetila na potjeru iz 2020.: Vozač pokušao  → Вже публікувалось (Інцидент у Задарі) | Сутності: Zadar, policajac, vozač, pucnjava",
-        "• Bitcoin pao na najnižu vrijednost u dvije godine, uzrok je novi dežurn → Світовий шум (Криптовалюта) | Сутності: Bitcoin, kriptovalute, umjetna inteligencija",
-        "• Marijana Biondić: Iza mene ostaju rezultati, projekti i čvrsti temelji → Побут інших міст (Цриквеница) | Сутності: Marijana Biondić, Crikvenica, Turistička zajednica",
-        "• Riječki “majstor” uzeo predujam, počeo radove u tri stana, pa nestao s → Побут інших міст (Рієка) | Сутності: Rijeka, policija, prijevara, građevinski radovi",
-        "• Prihvaćen Kolektivni ugovor za državne službenike i namještenike te do → Вже публікувалось (Колективний договір) | Сутності: Vlada, Kolektivni ugovor, Alen Ružić, sindikati",
-        "• Dječji odjel OB Gospić u blagdanskom ruhu → Побут інших міст (Госпич) | Сутності: Gospić, Opća bolnica, Dječji odjel, osnovna škola",
-        "• Bez prometne i vozačke dozvole, ali pod utjecajem alkohola i droge u r → Побут інших міст (Рієка) | Сутності: Rijeka, Nova cesta, Krnjevo, Općinski sud",
-        "• Franković: U prvoj polovici iduće godine usvajamo GUP! Možemo! dijeli  → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Mato Franković, GUP, Možemo",
-        "• Socijalistička radnička partija Hrvatske podržala radnike Rijeka Gatew → Побут інших міст (Рієка) | Сутності: SRP, Rijeka Gateway, SIKD, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 8,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Bravo, cure! Zadarske srednjoškolke postale županijske prvakinje u futsalu i poslale moćnu poruku: “",
-        "[igračke] VAL DOBROTE Mladi zadarski medicinari i mališani iz vrtića “Tratinčice” razveselili korisnike Centra",
-        "[turnir] Trivia Troops prvi put uživo: Riječki Palach ugostio turnir nove domaće kviz-igre"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-03 14:01:42",
     "execution_time": 132.0,
     "funnel": {
@@ -10179,6 +10080,109 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-12 14:01:44",
+    "execution_time": 220.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• U eksploziji tvornice u Bariču najmanje 11 poginulih, više od 1600 ozl → Геоблок (Вибух на заводі в Сербії) | Сутності: Prva Iskra, Barič, Obrenovac, Ivan Cvijović",
+        "• Amerikanci tuže Vuka Vukovića zbog navodnog lažiranja prinosa i isplat → Геоблок (Судовий позов регулятора у США) | Сутності: Vuk Vuković, SEC, Orca Bason Fund, New York",
+        "• Vodi crkveni zbor i svira klasiku, a bio je zadnji klavijaturist Dina  → Світовий шум (Спогади та естрадні інтерв'ю про музиканта) | Сутності: Saša Miočić, Dino Dvornik, Koncertni ured Zadar, SAE Institut",
+        "• U Loparu u ponedjeljak vježba civilne zaštite, moguća uporaba sirena i → Побут інших міст (Навчання цивільного захисту на острові Раб) | Сутності: Lopar, Sahara, San Marino, Rab",
+        "• Iva Rinčić o Kelemincu: “Umorni smo od rovova, Rijeka ima preča posla. → Побут інших міст (Локальний політичний коментар у Рієці) | Сутності: Iva Rinčić, Keleminec, Rijeka, Korzo 16"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Світовий шум": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
+        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
+        "[тег RSS nogomet] Garcia uoči Rijeke odgovarao na teška pitanja: “Navijači žele da odem, dobro”",
+        "[URL /sport/] VIDEO Matjaž Kek najavio Jadranski derbi: “Prilagodit ćemo igrače koji će igrati u želji da dođemo d",
+        "[тег RSS nogomet] Posuđeni napadač Rijeke s dva pogotka odveo Rudeš do pobjede u Koprivnici",
+        "[URL /sport/] Lucasu Pinheiru Braathenu veleslalom i vodeće mjesto u ukupnom poretku. Povratak Hirschera"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 1
     }
   }
 ]

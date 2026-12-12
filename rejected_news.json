@@ -1,25 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/pogledajte-jeste-medu-onima-koji-nece-imati-struju-1595174",
-    "title": "Pogledajte jeste među onima koji neće imati struju",
-    "timestamp": 1796997794.7524612
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/nije-cudno-iz-godine-u-godinu-privlaci-sve-vise-dubrovcana-pogledajte-atmosferu-zagrebackog-adventa-1595172",
-    "title": "Nije čudno da iz godine u godinu privlači sve više Dubrovčana, pogledajte atmosferu zagrebačkog adventa",
-    "timestamp": 1796997794.7524612
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/zadrani-stizu-bozicnice-grad-dijeli-gotovo-milijun-eura-a-investitorima-sprema-velike-popuste-1595168",
-    "title": "Zadrani, stižu božićnice! Grad dijeli gotovo milijun eura, a investitorima sprema velike popuste",
-    "timestamp": 1796997794.7524612
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/odbio-primopredaju-vlasti-pa-nasljedniku-na-stolu-ostavio-prijetecu-poruku-narod-ti-nece-oprostiti-1595165",
-    "title": "Odbio primopredaju vlasti pa nasljedniku na stolu ostavio prijeteću poruku: ‘Narod ti neće oprostiti‘",
-    "timestamp": 1796997794.7524612
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/zadar/ako-biloglavu-i-erlicu-smeta-petokraka-zasto-im-ne-smetaju-kriz-i-sahovnica-pod-kojima-su-ubijani-i-zadar-i-hrvati-1595186",
     "title": "Ako Biloglavu i Erliću smeta petokraka, zašto im ne smetaju križ i šahovnica pod kojima su ubijani i Zadar i Hrvati?",
     "timestamp": 1797001320.9282818
@@ -418,5 +398,35 @@
     "title": "Kakve predveze koristite u obalnom ribolovu na teškim terenima? Evo nekoliko osnovnih montaža",
     "timestamp": 1797080546.3749683,
     "root_event": "Ribolovni portal — objavio savjete za obalni ribolov — Hrvatska"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/u-eksploziji-tvornice-u-baricu-najmanje-11-poginulih-vise-od-1600-ozlijedeno-ima-dosta-i-djece-sumnja-se-da-je-rijec-o-diverziji-1595314",
+    "title": "U eksploziji tvornice u Bariču najmanje 11 poginulih, više od 1600 ozlijeđeno, ima dosta i djece! Sumnja se da je riječ o diverziji",
+    "timestamp": 1797084287.221144,
+    "root_event": "Влада Сербії — Вибух на заводі боєприпасів «Prva Iskra» — Барич, Сербія"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/amerikanci-tuze-vuka-vukovica-zbog-navodnog-laziranja-prinosa-i-isplate-185-milijuna-dolara/",
+    "title": "Amerikanci tuže Vuka Vukovića zbog navodnog lažiranja prinosa i isplate 1,85 milijuna dolara",
+    "timestamp": 1797084287.221144,
+    "root_event": "SEC США — Цивільний позов проти фінансиста Вука Вуковича — Нью-Йорк, США"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/vodi-crkveni-zbor-i-svira-klasiku-a-bio-je-zadnji-klavijaturist-dina-dvornika-takav-genijalac-tesko-ce-se-ponoviti-1595313",
+    "title": "Vodi crkveni zbor i svira klasiku, a bio je zadnji klavijaturist Dina Dvornika: ‘Takav genijalac teško će se ponoviti‘",
+    "timestamp": 1797084287.221144,
+    "root_event": "Музикант Саша Міочич — Інтерв'ю про кар'єру та роботу з Діно Дворником — Задар"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/u-loparu-u-ponedjeljak-vjezba-civilne-zastite-moguca-uporaba-sirena-i-signalnih-svjetala/",
+    "title": "U Loparu u ponedjeljak vježba civilne zaštite, moguća uporaba sirena i signalnih svjetala",
+    "timestamp": 1797084287.221144,
+    "root_event": "Служби цивільного захисту — Навчання у готелі Sahara — Лопар, острів Раб"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/iva-rincic-o-kelemincu-umorni-smo-od-rovova-rijeka-ima-preca-posla-gostima-zelim-sretan-put-kuci/",
+    "title": "Iva Rinčić o Kelemincu: “Umorni smo od rovova, Rijeka ima preča posla. Gostima želim sretan put kući”",
+    "timestamp": 1797084287.221144,
+    "root_event": "Мер Іва Рінчич — Коментар щодо протесту Келемінця біля мерії — Рієка"
   }
 ]
