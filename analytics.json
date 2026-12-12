@@ -1,131 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02 20:01:23",
-    "execution_time": 221.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 14,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "тег RSS sport": 1,
-        "тег RSS nogomet": 1,
-        "тег RSS košarka": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 22,
-      "rejection_reasons_list": [
-        "• Franković o Planu upravljanja: Na sjednici Gradskog vijeća samo ćemo r → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, Gradsko vijeće",
-        "• Inicijativa „Gospić je naš dom” Darka Milinovića nazvala glasnogovorni → Побут інших міст (Госпіч) | Сутності: Darko Milinović, Gospić, Gospić je naš dom",
-        "• Ante I. Curać o kolinju nekad na Korčuli: ‘Jedan šega, drugi planja ba → Побут інших міст (Корчула) | Сутності: Ante I. Curać, Korčula, Žrnovo",
-        "• Dječji vrtić Girice svečano obilježio 30. obljetnicu samostalnog djelo → Побут інших міст (Црес) | Сутності: Dječji vrtić Girice, Cres, Mirjana Koljevina",
-        "• Sukraloza i DNK: što su pokazali laboratorijski pokusi, a što je zaklj → Світовий шум (Наукове дослідження) | Сутності: Sukraloza, EFSA, Journal of Toxicology",
-        "• Policija potvrdila: vozač koji je naletio na policajca prevozio je dro → Вже публікувалось (Інцидент з погонею) | Сутності: Poličnik, Zadar, Policija",
-        "• Tea Vučak Miljenović nova predsjednica Udruge ljubitelja Kamelija → Побут інших міст (Опатія) | Сутності: Tea Vučak Miljenović, Opatija, Kamelija",
-        "• Dvije šnite kruha i trokut sira; Fotografija bolničkog doručka pokrenu → Побут інших міст (Загреб) | Сутності: Zagreb, Reddit, Bolnička prehrana",
-        "• Franković Bupiću: Ti s zadnji koji treba govoriti o priuštivom stanova → Побут інших міст (Дубровник) | Сутності: Mato Franković, Matko Bupić, Dubrovnik",
-        "• Udruga sv. Lucija iz Banjola na prvoj godišnjoj skupštini zaokružila g → Побут інших міст (Баньол) | Сутності: Udruga sv. Lucija, Banjol, Rab",
-        "• Nino Dubretić o Planu upravljanja destinacijom: Moramo naći mjeru, nik → Побут інших міст (Дубровник) | Сутності: Nino Dubretić, Dubrovnik, Gradsko vijeće",
-        "• Muškarac kojeg je policija upucala pri pokušaju bijega prevozio je dro → Вже публікувалось (Інцидент з погонею) | Сутності: Zadar, Poličnik, Policija",
-        "• Dio Solina bez vode → Побут інших міст (Солін) | Сутності: Solin, Župa dubrovačka, Vodovod",
-        "• Započela sanacija nogostupa u Ulici Prvog maja → Побут інших міст (Рієка) | Сутності: Rijeka, Ulica Prvog maja, Rijeka plus",
-        "• Pred dubrovačkim vijećnicima dolazi proračun za 2027.: evo koji će odj → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Gradsko vijeće, Proračun",
-        "• Raspisana javna nabava za uređenje kućanske zajednice u Jelenju → Побут інших міст (Єленє) | Сутності: Jelenje, Općina Jelenje, Rijeka",
-        "• Dobitnici Nagrade hrvatskog glumišta na prijemu kod gradonačelnika → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, Nagrada hrvatskog glumišta",
-        "• HDZ-ovci se nastavljaju sprdati sa šansama šefa SDP-a za premijersku k → Не за тематикою (Політичні суперечки) | Сутності: HDZ, SDP, Siniša Hajdaš Dončić, Mirela Ahmetović",
-        "• Privremena regulacija prometa u Dražicama → Побут інших міст (Дражице) | Сутності: Dražice, Autotrolej, Jelenje",
-        "• Zaleđene brtve ili bravice na autu: Kako si možete pomoći ako se ne mo → Світовий шум (Поради водіям) | Сутності: HAK, Automobil, Zima",
-        "• Rapski Kristofor među tri najuspješnija školska sportska društva u žup → Спорт (Шкільне спорттовариство) | Сутності: Kristofor Rab, Rijeka, Primorsko-goranska županija",
-        "• Croatia Palace radi “k’o urica”. Riješeni problemi s liftom na ravnogo → Побут інших міст (Равна Гора) | Сутності: Ravna Gora, Croatia Palace, Turmin"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 16,
-        "Світовий шум": 2,
-        "Вже публікувалось": 2,
-        "Не за тематикою": 1,
-        "Спорт": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet navika zbog kojih akumulator zimi slabi i auto ujutro neće upaliti",
-        "[тег RSS lifestyle] U kućnoj kuhinji jedna daska za rezanje dovoljna je i za meso i za povrće ako je pravilno perete",
-        "[тег RSS sport] Zadarski “Poskok” na europskom tronu; Župan Bilaver primio zlatnog kickboksača Antu Verunicu",
-        "[тег RSS lifestyle] Kako svinjski kotleti ostaju sočni: najviše sat vremena u salamuri prije tave i pećnice",
-        "[тег RSS nogomet] Napadač Vatrenih ušao s klupe pa pogotkom odveo Freiburg u četvrtfinale Kupa",
-        "[тег RSS košarka] Košarkašice FSV-a se porazom na Gripama oprostile od polufinala Kupa",
-        "[URL /sport/] Futsalska momčad Rijeke ispala iz Kupa Hrvatske od “drugoligaša”. Bijeli pali nakon izvođenja šester",
-        "[URL /sport/] Hrvatski odbojkaši savez napravio značajan korak za odbojku na pijesku. Konačan cilj je plasman na O"
-      ]
-    },
-    "backlog": {
-      "total_size": 13,
-      "sources": {
-        "Zadarski list": 13
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-03 08:01:28",
     "execution_time": 245.1,
     "funnel": {
@@ -10217,6 +10091,119 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-12 08:01:47",
+    "execution_time": 264.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 9,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "igrača": 1,
+        "тег RSS sport": 1,
+        "тег RSS košarka": 2,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Tvornica oružja Barič važan je segment srpske vojne industrije: strelj → Геоблок (Подія на території Сербії) | Сутності: Barič, Obrenovac, Prva Iskra, Srbija, Ukrajina",
+        "• Mato Franković: Roditelji nisu na čekanju, siguran sam da ćemo do prve → Побут інших міст (Міська нерухомість у Дубровнику) | Сутності: Mato Franković, Dubrovnik, Bonda Majstorović",
+        "• Puna igrališta i ljudi koji su ljudi jedni prema drugima: ovo su želje → Реклама (Розіграш піци від закладу) | Сутності: 023.hr, Pizzerija Gušti, Zadar, Josip Š.",
+        "• Nada Burum iz HGK Županijske komore Dubrovnik otkriva tko kupuje luksu → Побут інших міст (Ринок нерухомості Дубровника) | Сутності: Nada Burum, HGK, Dubrovnik",
+        "• Umrla je Ethel Caterham, najstarija osoba na svijetu, u snu je preminu → Геоблок (Подія у Великій Британії) | Сутності: Ethel Caterham, LongeviQuest, Surrey, Ujedinjeno Kraljevstvo",
+        "• Povratak Eurowingsa na Krk: od idućeg ljeta Rijeka će ponovo dobiti av → Побут інших міст (Авіасполучення для аеропорту Рієки) | Сутності: Eurowings, Zračna luka Rijeka, Berlin, Krk",
+        "• Mario Obuljen: Kad na Pilama položimo vijenac za našega Ivicu, u mojoj → Побут інших міст (Місцевий захід у Дубровнику) | Сутності: Mario Obuljen, Dubrovnik, Pile, Domovinski rat",
+        "• Korado Korlević zgrožen onim što se događa na nebu: “Elon Musk nije pr → Світовий шум (Застереження астронома про супутники) | Сутності: Korado Korlević, Elon Musk, SpaceX, FCC",
+        "• Užas kod Beograda: eksplodirala tvornica, velik broj ozlijeđenih, stra → Геоблок (Надзвичайна подія в Сербії) | Сутності: Barič, Obrenovac, RTS, Luka Čaušić, Srbija",
+        "• Danas pretežno sunčano, kiša se očekuje u drugoj polovici idućeg tjedn → Побут інших міст (Загальний прогноз із фокусом на Рієку) | Сутності: DHMZ, Hrvatska, Rijeka, Jadran",
+        "• Čarobni Advent priredio plesni spektakl u Kazalištu Marina Držića → Побут інших міст (Дитячий концерт у Дубровнику) | Сутності: Kazalište Marina Držića, Dubrovnik, Čarobni Advent",
+        "• Matija Cvek večeras na Trgu Petra Zoranića, Paški most otvoren samo za → Вже публікувалось (Анонс суботніх подій вже був у історії) | Сутності: Matija Cvek, Trg Petra Zoranića, Zadar, Paški most"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 6,
+        "Реклама": 1,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
+        "[тег RSS sport] Državna prvakinja Ana Rumiha prelazi u Biciklistički klub Posedarje",
+        "[тег RSS košarka] Vodstvo NBA lige razmatra ponude za proširenje lige. Seattle se vjerojatno vraća na košarkašku kartu",
+        "[URL /sport/] Boćarima Rijeke pripao susjedski derbi. Jakovari ostali posljednji sa svega tri boda",
+        "[URL /sport/] Primač-pucač Rijeke najavljuje sudar s Mursom: “Nadam se da će publika doći na svoje”",
+        "[тег RSS košarka] Košarkašice FSV-a dočekuju Zadar u derbiju začelja. Riječanke su pod imperativom pobjede",
+        "[тег RSS nogomet] Trener Hajduka upozorava: “Rijeka je protiv nas uvijek na visokoj razini”"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
