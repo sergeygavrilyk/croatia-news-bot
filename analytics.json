@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 12:01:21",
-    "execution_time": 136.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "promo": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Tradicionalni humanitarni koncert Linđa → Побут інших міст (концерт у Дубровнику) | Сутності: Linđo, Dubrovnik, Kazalište Marina Držića",
-        "• “Plodovi plodova” – HRT prikazuje dokumentarac o svojoj dugovječnoj ne → Не за тематикою (документальний фільм про телепередачу) | Сутності: HRT, Plodovi plodova, Plodovi zemlje",
-        "• Franković se ražestio: ‘Ta žena doji psa, to nije kultura, to je nastr → Побут інших міст (скандал на міськраді Дубровника) | Сутності: Mato Franković, Dubrovnik, udruga Domino",
-        "• Sveti Nikola stiže u Fužine: Vikend za obiteljski izlet, a špilja Vrel → Побут інших міст (ярмарок у Фужине) | Сутності: Fužine, špilja Vrelo, jezero Bajer",
-        "• Šimi Buterinu i Nerminu Spahiću plakete Plave vrpce Vjesnika za hrabro → Не за тематикою (вручення морської премії) | Сутності: Plava vrpca Vjesnika, Šime Buterin, Nermin Spahić",
-        "• Plenković: “Kopnena granica s Crnom Gorom je neosporna, neka međunarod → Вже публікувалось (коментар Пленковича щодо кордону) | Сутності: Andrej Plenković, Crna Gora, Hrvatska",
-        "• Električni romobili jači od zakonski dopuštenih: Policija ih oduzela m → Дубль (дублікат ID 4) | Сутності: Zadar, Postaja pomorske i aerodromske policije, Zrinsko-Frankopanska ulica"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
-        "[URL /sport/] Učenici OŠ Mokošica prvaci Hrvatske u judu: dvije ekipe osvojile zlato, mješovitoj ekipi treće mjest",
-        "[promo] Advent u Toweru – blagdanska atmosfera, druženja i program za najmlađe",
-        "[promo] Finalisti otkrivaju turističko bogatstvo kontinentalne Hrvatske",
-        "[тег RSS nogomet] Odličan ždrijeb za Rijeku. Bijeli u četvrtfinalu Kupa igraju protiv osme momčadi Prve NL koju vodi –"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-04 13:01:29",
     "execution_time": 143.0,
     "funnel": {
@@ -10166,6 +10071,109 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-13 13:01:54",
+    "execution_time": 84.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "nogometaša": 1,
+        "URL /sport/": 4
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Adventura i lijepo vrijeme ispunili su Poljanu i Đardin, Šibenčani su  → Побут інших міст (Подія у Шибенику) | Сутності: Šibenik, Poljana, Đardin",
+        "• Teška nesreća kod Budaka: 18-godišnjak nepropisno pretjecao, alkotest  → Вже публікувалось (Подія вже є в історії) | Сутності: Budak, Opća bolnica Zadar, 18-godišnjak",
+        "• U krugu tvornice u Bariču još odjekuju eksplozije. Spasitelji pod ruše → Геоблок (Подія в Сербії) | Сутності: Barič, Srbija, eksplozija",
+        "• U Dolini neretve u lov na liske odvijek se išlo s \"Ćukalicom\". Sada je → Не за тематикою (Локальна мисливська тематика) | Сутності: Dolina Neretve, lovci, trska",
+        "• I ove godine Grad Dubrovnik u humanitarnoj akciji Caritasa \"Podijelimo → Побут інших міст (Гуманітарна акція в Дубровнику) | Сутності: Dubrovnik, Caritas, Mato Franković"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1,
+        "Геоблок": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
+        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
+        "[URL /sport/] Veliki udarac uoči Hajduka. Fruk propušta Jadranski derbi, a njegova budućnost na Rujevici visi o ko",
+        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
+        "[URL /sport/] HAJDUK – RIJEKA 15 SATI Stigli su sastavi za Jadranski derbi. Fruk je ipak u zapisniku utakmice!"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "bad_response"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 1
     }
   }
 ]
