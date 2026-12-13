@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03 20:01:20",
-    "execution_time": 138.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 10,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "oglas": 1,
-        "тег RSS sport": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 17,
-      "rejection_reasons_list": [
-        "• Plenković: Vlada će analizirati model dodjele državnog poljoprivrednog → Не за тематикою (Національна політика щодо сільськогосподарської землі) | Сутності: Andrej Plenković, Vlada, Šibenik, poljoprivredno zemljište",
-        "• Sušilice rublja s toplinskom pumpom suše sporije, ali štede struju: št → Світовий шум (Тестування побутової техніки) | Сутності: Which?, sušilice rublja, toplinska pumpa",
-        "• Općina Matulji dodijelila 128 stipendija → Побут інших міст (Стипендії в Матулях) | Сутності: Općina Matulji, stipendije, Ingrid Debeuc",
-        "• Spašavale su židovsku djecu od nacista, a bježeći od Hitlera, utočište → Не за тематикою (Історична нагорода) | Сутності: Annemarie Wolff-Richter, Berlin, Zaton Mali",
-        "• Prihvaćena Deklaracija o osudi totalitarnih i autoritarnih režima koju → Побут інших міст (Політична декларація в Рієці) | Сутності: Gradsko vijeće, Petra Mandić, Iva Rinčić",
-        "• Dubrovačka znanstvenica otkriva nam hoćemo li zbog klimatskih promjena → Побут інших міст (Озеленення на Локрумі) | Сутності: Lokrum, Botanički vrt, INA",
-        "• Najavljeno obilježavanje blagdana sv. Nikole u Lovranu → Побут інших міст (Релігійне свято в Ловрані) | Сутності: Lovran, sv. Nikola, Matija Rašpica",
-        "• Zbog puknuća cijevi u šibenskoj Općoj bolnici dio osoblja završio na b → Побут інших міст (Інцидент у шибенській лікарні) | Сутності: Šibenska bolnica, puknuće cijevi, Poliklinika",
-        "• Plenković kaže da je crnogorski prijedlog o razgraničenju “preširok” → Вже публікувалось (Дублює тему розмежування з Чорногорією) | Сутності: Andrej Plenković, Crna Gora, Gordan Grlić Radman",
-        "• Premijer i ministri u Šibeniku: od europskih milijardi do neiskorišten → Вже публікувалось (Повторення новини про виступи в Шибенику) | Сутності: Andrej Plenković, Šibenik, Europska unija, poljoprivreda",
-        "• Gradonačelnik Delnica oprostio se od dugogodišnjeg načelnika policije, → Побут інших міст (Відставка поліцейського в Делніцах) | Сутності: Delnice, Igor Pleše, Branko Glad",
-        "• Jedni guštaju, drugi žugaju, čak je posvađao Zadrane. Morali smo proba → Вже публікувалось (Вже є згадки про нововведення на новорічній риві) | Сутності: Zadar, Panoramski kotač, Advent",
-        "• Proračun Vinodolske općine veći za četvrtinu → Побут інших міст (Бюджет Вінодольської громади) | Сутності: Vinodolska općina, proračun, Općinsko vijeće",
-        "• Vlada predložila Nikolinu Klaić za predsjednicu Uprave Hrvatske lutrij → Не за тематикою (Кадрове призначення у Хорватській лотереї) | Сутності: Vlada, Hrvatska Lutrija, Nikolina Klaić",
-        "• Plenković obišao pomorske dronove, ubojiti šibenski proizvod: ‘Ovo je  → Вже публікувалось (Ще один матеріал про візит в Шибеник) | Сутності: Andrej Plenković, Šibenik, Shadow Nautics",
-        "• Najtužniji kraj mučne priče, napaćeni Momo nije izdržao: ‘Dušu smo isp → Побут інших міст (Загибель врятованого собаки у Шибенику) | Сутності: Šibenik, Momo, pas",
-        "• Ova mreža kabela nije samo ruglo, nego ugrožava živote i uništava imov → Побут інших міст (Комунальна проблема в Дубровнику) | Сутності: Ploče, Dubrovnik, kabeli"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 3,
-        "Світовий шум": 1,
-        "Побут інших міст": 9,
-        "Вже публікувалось": 4
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kamenac u WC školjki: limunska kiselina preko noći omekša naslage bez posebnih sredstava",
-        "[oglas] Novi detalji o šokantnom otkriću kod Dubrovnika; 20-godišnjak planirao prodavati - bombe! Razotkrio ",
-        "[тег RSS sport] Kek nakon Dinama: “Širina kadra je pitanje za nekog drugog. Što više mijenjamo, to više padamo u igr",
-        "[тег RSS košarka] Matković će dobiti novog suigrača, Murray ide u Phoenix",
-        "[тег RSS sport] Vignato probudio lažnu nadu. Širina na klupi Dinama odradila svoje"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-04 08:01:21",
     "execution_time": 265.7,
     "funnel": {
@@ -10181,5 +10067,115 @@
     "gemini_retries": 1,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-13 08:01:58",
+    "execution_time": 251.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 5,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "horoskopski": 1,
+        "тег RSS košarka": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 16,
+      "rejection_reasons_list": [
+        "• Mišić otkrio kada počinje rušenje Maksimira. Stari stadion odlazi bez  → Побут інших міст (Місцеві питання та stadion у Загребі) | Сутності: Matej Mišić, Maksimir, Zagreb, SDP",
+        "• Tata se iz bolnice vratio na Badnjak, a baba donijela šaku suhih smoka → Реклама (Промо-акція та розіграш подарунків) | Сутності: 023.hr, CAPO'S, Nolte studio Zadar, Nora P.",
+        "• Počeo je advent u Gospiću → Побут інших міст (Адвент у Госпічі) | Сутності: Gospić, Trg Stjepana Radića, Zlatko Pejaković",
+        "• Novi vrtići, Park & Ride na Pobrežju i odvodnja u Gružu među najvećim  → Побут інших міст (Бюджет міста Дубровник) | Сутності: Dubrovnik, Pobrežje, Gruž",
+        "• FOTO U ovoj zgradi vrijednost nije profit, nego kreativnost: Zašto rij → Побут інших міст (Культурний центр у Рієці) | Сутності: Ivex, Rijeka, Kristijan Mamić, Ana Križanec",
+        "• U Srbiji počinje trodnevna žalost, poginulo 11 ljudi, a 1770 je ranjen → Геоблок (Трагедія у Сербії) | Сутності: Srbija, Barič, Obrenovac, Prva iskra",
+        "• FOTO Muzej na Borneu nije samo mjesto čuvanja baštine. On zapravo reži → Геоблок (Музей у Maleziji) | Сутності: Borneo Cultures Museum, Kuching, Sarawak, ICOMOS",
+        "• Jeste li pripremili kolače za blagdane? Neke dubrovačke slastičarnice  → Побут інших міст (Кондитерські у Дубровнику) | Сутності: Dubrovnik, Gruž, Ana Ilić, Piece of cake by Angie",
+        "• FOTO Smeđa je nova crna: Ovo su nijanse koje obilježavaju riječku špic → Побут інших міст (Вулична мода в Рієці) | Сутності: Korzo, Rijeka, Dean Miculinić",
+        "• Birališta su otvorena od 7 do 19 sati: Dubrovčani biraju 207 vijećnika → Побут інших міст (Місцеві вибори в Дубровнику) | Сутності: Dubrovnik, Ploče iza Grada, Lapad, Mokošica",
+        "• Bitka za Zagreb bit će uvod u borbu za vlast 2028., evo što bi moglo b → Побут інших міст (Політика та сміття у Загребі) | Сутності: Zagreb, DORH, Zagrebački holding, Davor Vić",
+        "• Treću adventsku svijeću upalio Velibor Puzović → Побут інших міст (Адвент у Дубровнику) | Сутності: Velibor Puzović, Knežev dvor, Dubrovnik, Frano Kuraja",
+        "• Lukanović o stvaranju nove aviogrupacije: Nema smisla spašavati Croati → Побут інших міст (Аеропорт Рієки та коментар župana) | Сутності: Croatia Airlines, Ivica Lukanović, Primorsko-goranska županija, Osijek",
+        "• Božićna priredba Udruge Dva skalina: „U zajedništvu stvaramo čaroliju! → Побут інших міст (Дитяче свято в Дубровнику) | Сутності: Udruga Dva skalina, Dubrovnik, Maris Sjekavica, STORM",
+        "• Dubrovačka specijalistica oftalmologije upozorava: ‘Događa nam se epid → Побут інших міст (Інтерв’ю лікаря з Дубровника) | Сутності: Jadranka Katušić Bašić, Dubrovnik, sv. Luce",
+        "• Poznati glazbeni dvojac rasplesao publiku na Stradunu: \"Nek te ovaj Bo → Побут інших міст (Концерт у Дубровнику) | Сутності: Dalmatino, Stradun, Dubrovnik, Kino Sloboda"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 13,
+        "Реклама": 1,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
+        "[horoskopski] Putovanje, druženje ili Netflix? Zvijezde otkrivaju idealan vikend svakog znaka",
+        "[тег RSS košarka] Stephen Curry pokrenuo Warriorse i izazvao zvižduke za posrnule Cavse. Novi poraz aktualnih prvaka",
+        "[тег RSS košarka] VIDEO Luka Dončić je ponovo darivao suigrače i sve u klubu. Na 140 vrhunskih aparata za espresso pot"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
