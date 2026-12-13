@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/pala-belgijska-vlada-premijer-de-wever-podnio-ostavku-zbog-spora-o-proracunu/",
-    "title": "Pala belgijska vlada: Premijer De Wever podnio ostavku zbog spora o proračunu",
-    "timestamp": 1797091338.453094,
-    "root_event": "Bart De Wever — podnio ostavku — Belgija"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dubrovcani-po-20-put-dijele-radost-bozica-s-onima-u-potrebi-1595326",
-    "title": "Dubrovčani po 20. put dijele radost Božića s onima u potrebi",
-    "timestamp": 1797091338.453094,
-    "root_event": "Stanovnici Dubrovnika — prikupljaju božićnu pomoć — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/spajic-domovinski-pokret-je-jedinstven-stojimo-uz-ministra-vlajcica/",
-    "title": "Spajić: Domovinski pokret je jedinstven, stojimo uz ministra Vlajčića",
-    "timestamp": 1797091338.453094,
-    "root_event": "Daniel Spajić (DP) — izjavio da DP stoji uz ministra Vlajčića — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/karte-za-koncert-nicka-cavea-na-tvrdavi-svetog-mihovila-rasprodane-u-minut-sada-se-u-preprodaji-nude-i-za-600-eura-1595325",
-    "title": "Karte za koncert Nicka Cavea na tvrđavi Svetog Mihovila rasprodane u minut, u preprodaji se nude i za 600 eura!",
-    "timestamp": 1797091338.453094,
-    "root_event": "Karte za koncert Nicka Cavea — rasprodane i nude se u preprodaji — Šibenik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/sajam-ucenickih-rukotvorina-odrzan-u-senju/",
-    "title": "Sajam učeničkih rukotvorina održan u Senju",
-    "timestamp": 1797091338.453094,
-    "root_event": "Učenici OŠ S.S. Kranjčevića — održali sajam rukotvorina — Senj"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/karte-za-koncert-nicka-cavea-na-tvrdavi-svetog-mihovila-rasprodane-u-minut-u-preprodaji-se-nude-i-za-600-eura-1595328",
-    "title": "Karte za koncert Nicka Cavea na tvrđavi Svetog Mihovila rasprodane u minuti, cijena u preprodaji ogromna!",
-    "timestamp": 1797091338.453094,
-    "root_event": "Karte za koncert Nicka Cavea — rasprodane i nude se u preprodaji — Šibenik"
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/grupa-pan-svira-50-godina-kad-bi-se-nas-pitalo-mi-bismo-stalno-i-jos-dugo-nastupali/",
-    "title": "Grupa Pan svira 50 godina: Kad bi se nas pitalo, mi bismo stalno i još dugo nastupali",
-    "timestamp": 1797091338.453094,
-    "root_event": "Grupa Pan — obilježava 50 godina djelovanja — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/nema-hrvatskih-drzavljana-medu-stradalima-u-eksploziji-u-srbiji/",
-    "title": "Nema hrvatskih državljana među stradalima u eksploziji u Srbiji",
-    "timestamp": 1797091338.453094,
-    "root_event": "Eksplozija u vojnoj tvornici — MVEP objavio da nema stradalih Hrvata — Srbija"
-  },
-  {
     "url": "https://www.novilist.hr/rijeka-regija/rijeka/moto-mrazovi-darivali-najmlade-umjesto-saonica-motocikli-umjesto-sobova-snazni-motori/",
     "title": "Moto Mrazovi darivali najmlađe: Umjesto saonica motocikli, umjesto sobova snažni motori",
     "timestamp": 1797095012.7043123,
@@ -412,5 +364,35 @@
     "title": "Prezentirane priče i izloženi ostaci aviona srušenih u Drugom svjetskom ratu",
     "timestamp": 1797174127.0815778,
     "root_event": "Учасники HDVP — відкрили виставку уламків літаків — Bribirska šuma"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/rk-zamet-podrzao-akciju-udruge-jako-srce-prikupljaju-darove-za-djecu-na-lijecenju/",
+    "title": "RK Zamet podržao akciju Udruge Jako srce. Prikupljaju darove za djecu na liječenju",
+    "timestamp": 1797177810.1467097,
+    "root_event": "Rukometni klub Zamet — podržao humanitarnu akciju — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/primorje/kud-lijerica-proslavila-tri-desetljeca-cuvanja-tradicije-u-slanom-se-okupili-sadasnji-i-bivsi-clanovi-uzvanici-i-prijatelji-1595472",
+    "title": "KUD Lijerica proslavila tri desetljeća čuvanja tradicije: u Slanom se okupili sadašnji i bivši članovi, uzvanici i prijatelji",
+    "timestamp": 1797177810.1467097,
+    "root_event": "KUD Lijerica — proslavio 30 godina rada — Slano"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/grmoja-se-pohvalio-fotografijom-s-meloni-pa-zakljucio-da-europa-umire/",
+    "title": "Grmoja se pohvalio fotografijom s Meloni, pa zaključio da Europa umire",
+    "timestamp": 1797177810.1467097,
+    "root_event": "Nikola Grmoja — sastao se s Giorgiom Meloni — Rim"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/ozlijedeni-iz-barica-prvih-sati-poslije-nesrece-pristizali-svakih-26-sekundi/",
+    "title": "Ozlijeđeni iz Bariča prvih sati poslije nesreće pristizali svakih 26 sekundi",
+    "timestamp": 1797177810.1467097,
+    "root_event": "Zlatibor Lončar — iznio podatke o ozlijeđenima nakon eksplozija — Barič"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/mali-adventski-sajam-knjiga-odrzan-u-senju/",
+    "title": "Mali adventski sajam knjiga održan u Senju",
+    "timestamp": 1797177810.1467097,
+    "root_event": "Pučko otvoreno učilište M. C. Nehajeva — održalo sajam knjiga — Senj"
   }
 ]

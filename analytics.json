@@ -1,112 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 15:01:24",
-    "execution_time": 115.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "igračke": 1,
-        "тег RSS nogomet": 1,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Deutsche Welle predstavio Dubrovnik kao primjer dobre prakse u razvoju → Побут інших міст (Туризм у Дубровнику) | Сутності: Deutsche Welle, Dubrovnik, Tampere, HTZ",
-        "• HDZ: Tako je Benčić tvrdila da se u Aferi Hipodrom radi o “političkom  → Не за тематикою (Політична суперечка в Загребі) | Сутності: HDZ, Sandra Benčić, Goran Đulić, Afera Hipodrom",
-        "• Poznato je što je točno pronađeno u automobilu 25-godišnjaka koji je t → Вже публікувалось (Полічник ДТП і наркотики) | Сутності: Poličnik, Policijska uprava zadarska, kokain, marihuana",
-        "• Potvrđena optužnica protiv Đulića, jedinog preostalog optuženika u afe → Побут інших міст (Судова справа в Загребі) | Сутності: Goran Đulić, USKOK, Afera Hipodrom, Županijski sud u Zagrebu",
-        "• U Rijeku je stigao BYD, globalni automobilski lider koji mijenja pravi → Реклама (Автосалон у Рієці) | Сутності: BYD, Rijeka, Osječka 37",
-        "• Od danas je u akciji šibenski Lamborghini! Evo koliko košta i koliko t → Побут інших міст (Атракціон у Шибенику) | Сутності: Šibenik, Poljana, Adventure",
-        "• Ana Katarina i Petar Zrinski opet u Kraljevici: Slika “Povijesno vjenč → Побут інших міст (Захід у Кралєвиці) | Сутності: Kraljevica, Ana Katarina, Petar Zrinski, Krešimir Nikšić",
-        "• Šest konavoskih OPG-ova na Danima konavoske zelene menestre → Побут інших міст (Гастрономія Конавле) | Сутності: Konavle, Dubrovnik, OPG, Zelena menestra",
-        "• The Times uvrstio Rovinj i Zagreb na popis “29 of the best Christmas m → Побут інших міст (Рейтинг ярмарків Ровіня та Загреба) | Сутності: The Times, Rovinj, Zagreb, HTZ",
-        "• CARNET: U sigurnosnom incidentu kompromitirani podaci 24.545 korisnika → Вже публікувалось (Витік даних CARNET) | Сутності: CARNET, 24.545 korisnika, OIB"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
-        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
-        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
-        "[тег RSS nogomet] Fabregas i Campbell primljeni u Kuću slavnih Premier lige",
-        "[тег RSS sport] Miljenić deveti na 100 metara mješovito na SP-u. Pali i novi rekordi"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-04 16:01:17",
     "execution_time": 50.9,
     "funnel": {
@@ -10158,6 +10051,112 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-13 16:01:46",
+    "execution_time": 208.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "nogometaša": 1,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• RK Zamet podržao akciju Udruge Jako srce. Prikupljaju darove za djecu  → Побут інших міст (Рієка) | Сутності: RK Zamet, Udruga Jako srce, KBC Rijeka, Rijeka",
+        "• KUD Lijerica proslavila tri desetljeća čuvanja tradicije: u Slanom se  → Побут інших міст (Слано) | Сутності: KUD Lijerica, Slano, Nikola Dobroslavić, Blaž Pezo",
+        "• Grmoja se pohvalio fotografijom s Meloni, pa zaključio da Europa umire → Геоблок (Рим) | Сутності: Nikola Grmoja, Giorgia Meloni, Rim",
+        "• Ozlijeđeni iz Bariča prvih sati poslije nesreće pristizali svakih 26 s → Геоблок (Сербія) | Сутності: Zlatibor Lončar, Barič, Srbija",
+        "• Mali adventski sajam knjiga održan u Senju → Побут інших міст (Сень) | Сутності: Senj, Pučko otvoreno učilište M. C. Nehajeva, Dom kulture Senj"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
+        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
+        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
+        "[тег RSS nogomet] Valencia osvojila bod u Madridu. Atletico ostao na trećem mjestu",
+        "[URL /sport/] Vaterpolisti Primorja EB doživjeli poraz i u posljednjem nastupu u Istanbulu",
+        "[тег RSS nogomet] Lazio u velikom derbiju pobijedio Romu te zadržao vrh ljestvice"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 2
     }
   }
 ]
