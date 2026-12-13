@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 10:01:24",
-    "execution_time": 95.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "košarka": 1,
-        "тег RSS košarka": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Riječki DP: Ustaške simbole osudili su jednoglasno, a komunističke zlo → Побут інших міст (Місто Рієка) | Сутності: Riječki DP, Gradsko vijeće Rijeke, Rudi Čorak, Rijeka",
-        "• Odabran izvođač radova na izgradnji sustava navodnjavanja Čarskog polj → Побут інших міст (Острів Корчула) | Сутності: Čarsko polje, Korčula, Roco Ing, Dubrovačko-neretvanska županija",
-        "• EPPO provodi hitne dokazne radnje zbog sumnje na korupciju u nabavi me → Дубль (Дубликат ID 4) | Сутності: EPPO, Zagreb, korupcija, medicinska oprema",
-        "• “Fortuna” u Galeriji Rab: članovi ULIKS-a predstavljaju svoje stvarala → Побут інших міст (Острів Раб) | Сутності: Galerija Rab, ULIKS-Rab, Grad Rab, Rab",
-        "• Gdje su novi parkinzi, je li 4 tisuće eura po kvadratu previše za obno → Побут інших міст (Місто Дубровник) | Сутності: Viktorija Knežević, Sanitat, Tabor, Dubrovnik",
-        "• VIDEO Objavljen »Još koji tren«, novi singl riječke grupe Ritam promje → Побут інших міст (Місто Рієка) | Сутності: Ritam promjena, Alen Brentini, Rijeka, Još koji tren",
-        "• Drugi tjedan Adventa u Gradu: Pogledajte koji su zabavni sadržaji u po → Побут інших міст (Місто Дубровник) | Сутності: Advent u Gradu, TZ Grada Dubrovnika, Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
-        "[košarka] Zadrani se vraćaju na parket, a Modrić protiv svog bivšeg kluba traži nastavak pobjedničkog niza",
-        "[тег RSS sport] “Zločesti dečko” tenisa se vraća na teren nakon suspenzije zbog kokaina",
-        "[тег RSS košarka] Miami Heat nadoknadio zaostatak od 16 poena, Cavaliersi bez Hezonje pobijedili Bullse",
-        "[promo] Hrvatske turističke tvrtke s vrhunskom ponudom nastupile na sajmu luksuznog turizma u Cannesu"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 2,
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-04 11:01:32",
     "execution_time": 235.3,
     "funnel": {
@@ -10172,5 +10080,118 @@
     "gemini_retries": 5,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-13 11:01:44",
+    "execution_time": 479.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaši": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Nova ruska nuklearna raketa ulazi u operativnu službu: Putin objavio d → Геоблок (Ruska nuklearna raketa) | Сутності: Vladimir Putin, Sarmat, TASS, Rusija",
+        "• Dok o dubrovačkom turizmu odlučuju Majka priroda i menadžer Excel, sez → Побут інших міст (Dubrovački turizam) | Сутності: Dubrovnik, Stradun, Poreč, Excel",
+        "• Bronca, rat na crpkama i milijuni za vrtiće: kako je Zadar proživio pr → Вже публікувалось (Pregled vijesti iz prošlosti) | Сутності: Zadar, Osijek, Zagreb, Knin",
+        "• Još nekoliko sati do odluke DP-a o ostanku ili napuštanju koalicije. O → Вже публікувалось (Odluka DP-a o koaliciji) | Сутності: Ivan Penava, Gordan Jandroković, Domovinski pokret, HDZ",
+        "• Amorose u subotu navečer na Forumu izvele program duhovne glazbe, pogl → Вже публікувалось (Nastup grupe Amorose u Zadru) | Сутності: Amorose, Forum, Zagreb, Zadar",
+        "• U Rijeci ukradena Mazda 3, vlasnica uputila apel: Jeste li vidjeli ova → Побут інших міст (Krađa automobila u Rijeci) | Сутності: Rijeka, Cambierijeva ulica, Mazda 3",
+        "• U 80-metara dubokoj jami na Kamešnici nastavljena predbožićna tradicij → Побут інших міст (Speleološka akcija na Kamešnici) | Сутності: Kamešnica, Vranjača, Bitelić, Mosor"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 3,
+        "Вже публікувалось": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
+        "[košarkaši] Zadrani su pronašli formulu pobjede, a sada imaju priliku za osvetu i skok prema vrhu ABA lige",
+        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
+        "[URL /sport/] HAJDUK – RIJEKA 15 SATI Bijeli traže izlaz iz “crne rupe” i 60. pobjedu u Jadranskim derbijima"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 5,
+      "ukraine_priority": 0,
+      "with_images": 5,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemma-4-31b-it",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 3,
+      "gemma-4-31b-it": 2
+    }
   }
 ]
