@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 09:01:26",
-    "execution_time": 186.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "promo": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Piše Kim Cuculić: »Otello« bez crnog lica → Геоблок (Подія в опера-хаусі Мілана) | Сутності: La Scala, Otello, Giuseppe Verdi, Milano",
-        "• Umjesto 90 spalo na 60 dana: Knežević predložila, a Franković prihvati → Побут інших міст (Рішення міськради Дубровника про шум) | Сутності: Mato Franković, Viktorija Knežević, Dubrovnik",
-        "• Koncert Riječkoga klavirskog trija u foajeu »Zajca«: S Franzom Schuber → Побут інших міст (Локальний концерт у Рієці) | Сутності: Riječki klavirski trio, HNK Zajc, Rijeka",
-        "• Zastava na Srđu na pola koplja u čast Željku Gustinu Žiki → Побут інших міст (Вшанування ветерана в Дубровнику) | Сутності: Željko Gustin Žika, Srđ, Dubrovnik",
-        "• Rusija potvrdila ozbiljan incident u nuklearnom istraživačkom centru u → Геоблок (Інцидент у ядерному центрі Росії) | Сутності: Sarov, RFNC-VNIIEF, Rusija",
-        "• Danas je blagdan svete Barbare, u Konavlima se uz taj dan vezuje lijep → Побут інших міст (Традиції свята в регіоні Конавле) | Сутності: sveta Barbara, Konavle, Hrvatska",
-        "• Riječka udruga Filmaktiv pokreće kampanju – Kultura svima: Potpiši za  → Побут інших міст (Громадська акція в Рієці) | Сутності: Filmaktiv, Rijeka, Kultura svima",
-        "• Za pet godina nestati će 128 milijuna radnih mjesta, no zato će potraž → Світовий шум (Світова аналітика ринку праці) | Сутності: World Economic Forum, 128 milijuna radnih mjesta, tržište rada",
-        "• Gradonačelnik Mato Franković čestitao Hanuku → Побут інших міст (Привітання мера Дубровника) | Сутності: Mato Franković, Sonja Horović, Dubrovnik",
-        "• Vanilin kiflice vam se raspadaju? Ovo bi mogao biti problem → Світовий шум (Поради з приготування печива) | Сутності: vanilin kiflice, recepti, blagdanski stol",
-        "• Knežević: ‘Čistoća i Sanitat vijećnicima prešutjeli nalaze državne rev → Побут інших міст (Скандал із комунальниками Дубровника) | Сутності: Viktorija Knežević, Čistoća Dubrovnik, Sanitat Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 7,
-        "Світовий шум": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[promo] Hrvatske turističke tvrtke s vrhunskom ponudom nastupile na sajmu luksuznog turizma u Cannesu",
-        "[promo] Zagrebačka banka treći put zaredom proglašena najboljom bankom u Hrvatskoj u izboru The Bankera",
-        "[тег RSS košarka] Škrljevo danas u Dubrovniku. Domaći se bore za bijeg iz zone ispadanja, Zeleni za ostanak u zoni doi"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-04 10:01:24",
     "execution_time": 95.9,
     "funnel": {
@@ -10157,5 +10065,112 @@
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
+  },
+  {
+    "timestamp": "2026-12-13 10:01:35",
+    "execution_time": 161.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaši": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Kanada zadala težak udarac Trumpu: sklopljeno savezništvo koje je prij → Геоблок (Події в Канаді та Індії) | Сутності: Kanada, Indija, Mark Carney, Narendra Modi, SAD",
+        "• Ima 13 godina, slijep je i cijeli svoj život čeka pravu ljubav. Medo j → Побут інших міст (Рієцький притулок для тварин) | Сутності: Medo, Udruga Srce za nju, Rijeka",
+        "• Regionalne stranke su u sve većoj krizi. Suradnja s vladom je kao dodi → Не за тематикою (Аналітика хорватських регіональних партій) | Сутності: IDS, Hrvatska, Zagreb",
+        "• Policija ga zaustavila u Bilicama, napuhao dva promila i ostao bez dvi → Побут інших міст (Інцидент у Шибенику та Біліцах) | Сутності: Bilice, Šibenik, Policija",
+        "• Njezina priča duboko je potresla Srbiju. Pripadnica žandarmerije pogin → Геоблок (Події в Сербії) | Сутності: Barič, Ivica Dačić, Kurir, Žandarmerija",
+        "• Splitski Advent ‘probio‘ sve granice, imaju i državnog rekordera → Побут інших міст (Сплітський адвент) | Сутності: Split, Slobodna Dalmacija"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 3,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
+        "[košarkaši] Zadrani su pronašli formulu pobjede, a sada imaju priliku za osvetu i skok prema vrhu ABA lige",
+        "[promo] Središnji registar stanovništva: što se za građane mijenja od 1. siječnja"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
