@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 13:01:29",
-    "execution_time": 143.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• INTERVJU Ivana Ivanda Rožić: Društvu bih poželjela malo više empatije, → Не за тематикою (Інтерв'ю з журналісткою RTL) | Сутності: Ivana Ivanda Rožić, RTL, Bez protokola",
-        "• Pronađena žena koja je opljačkala poštanski ured u Čavlima 2017.; bila → Побут інших міст (Розкриття давнього пограбування у Чавле під Рієкою) | Сутності: Čavle, Rijeka, 2017, poštanski ured",
-        "• Lista za Rijeku: Kemijski WC-i uz Rimski luk primjer su primitivizma u → Побут інших міст (Локальна скарга щодо туалетів у Рієці) | Сутності: Lista za Rijeku, Rimski luk, Rijeka, Principij",
-        "• Muškarac osumnjičen za teško ubojstvo bliskog člana obitelji u Blatu → Дубль (Дублікат новини про вбивство на Корчулі) | Сутності: Blato, Korčula, PU dubrovačko-neretvanska",
-        "• Autorica Harryja Pottera J.K. Rowling producentica je nove sezone HBO- → Не за тематикою (Анонс британського телесеріалу) | Сутності: J.K. Rowling, HBO, Strike, BBC",
-        "• Velika tuga u Metkoviću zbog smrti dvogodišnje djevojčice, odgođen pro → Побут інших міст (Скасування адвент-програми у Метковічі) | Сутності: Metković, Advent Metković, Mostar",
-        "• Vježba evakuacije i spašavanja održana u poslovnoj zgradi Novog lista → Побут інших міст (Навчання з евакуації у будівлі в Рієці) | Сутності: Novi list, Rijeka, Storm Security",
-        "• Potrčite ‘Stazom deva‘ za ‘Posebnog prijatelja‘ → Спорт (Благодійний забіг у Дубровнику) | Сутності: Staza deva, Dubrovnik Triatlon, Poseban prijatelj",
-        "• Pet godina Čitateljskog kluba u Gospiću → Побут інших міст (Ювілей книжкового клубу в Госпичі) | Сутності: Čitateljski klub, Gospić, Nikolina Rukavina",
-        "• Šibenčanin nakon posebne nagrade: ‘Pomalo mi ‘istječe garancija‘, ali  → Спорт (Новина про футбольний клуб Шибеник) | Сутності: NK Šibenik, Marko Slavica, Vladimir Beara",
-        "• Sustav Civilne zaštite podijelo dubrovačke gradske vijećnike. Doršner  → Побут інших міст (Дискусія міської ради Дубровника) | Сутності: Civilna zaštita, Dubrovnik, Doršner, Knežević"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 6,
-        "Дубль": 1,
-        "Спорт": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
-        "[košarke] Kabić oštro udario po glavnom tajniku HKS-a: „Vrankoviću, za ozdravljenje hrvatske košarke neophodna"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-04 14:01:24",
     "execution_time": 87.9,
     "funnel": {
@@ -10174,6 +10079,101 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-13 14:01:42",
+    "execution_time": 134.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "nogometaša": 1,
+        "URL /sport/": 4,
+        "igrača": 1,
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Vojni analitičar prognozira kako će završiti rat u Ukrajini: ‘Mir će b → Вже публікувалось (Прогноз аналітика без нових фактів чи рішень) | Сутності: Marinko Ogorec, Zelenski, Ukrajina, Veleučilište Velika Gorica",
+        "• FOTO Djevojčica je imala posebnu želju za Belana. Ono što je uslijedil → Побут інших міст (Концерт у Рієці) | Сутності: Neno Belan, HKD na Sušaku, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
+        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
+        "[URL /sport/] Brazilac Lucas Pinheiro Braathen i drugi put u dva dana slavio u Val d’Isereu",
+        "[igrača] Pikleball Christmas tournament pripao Gospićanima",
+        "[URL /sport/] Veliki udarac uoči Hajduka. Fruk propušta Jadranski derbi, a njegova budućnost na Rujevici visi o ko",
+        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
+        "[тег RSS sport] HAJDUK – RIJEKA 0:0 Krenuo je Jadranski derbi. Fruk na klupi i uskoro se oprašta od Rijeke?"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3-flash-preview": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3-flash-preview",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 2
     }
   }
 ]

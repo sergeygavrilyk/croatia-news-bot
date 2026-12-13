@@ -72,12 +72,13 @@
   }
  },
  "2026-12-13": {
-  "runs": 6,
+  "runs": 7,
   "tasks": {
    "filter": {
     "gemini-3-flash-preview": {
-     "calls": 2,
-     "deadline": 2
+     "calls": 3,
+     "deadline": 2,
+     "ok": 1
     },
     "gemini-3.1-flash-lite": {
      "calls": 1,
@@ -106,17 +107,17 @@
      "unavailable": 1
     },
     "gemini-4-hydrogen": {
-     "calls": 2,
-     "ok": 1,
-     "published": 1,
+     "calls": 3,
+     "ok": 2,
+     "published": 3,
      "unavailable": 1
     },
     "gemma-4-31b-it": {
      "bad_response": 1,
-     "calls": 5,
+     "calls": 6,
      "ok": 2,
      "published": 3,
-     "unavailable": 2
+     "unavailable": 3
     }
    }
   }
