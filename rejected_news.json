@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/moto-mrazovi-darivali-najmlade-umjesto-saonica-motocikli-umjesto-sobova-snazni-motori/",
-    "title": "Moto Mrazovi darivali najmlađe: Umjesto saonica motocikli, umjesto sobova snažni motori",
-    "timestamp": 1797095012.7043123,
-    "root_event": "Riječki motociklisti — organizirali humanitarnu akciju darivanja djece — Rijeka"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/nesudeni-vratar-sibenika-odusevio-bruxelles-plovilima-ponude-stizu-sa-svih-strana-zanimljiva-je-i-prica-o-roditeljima-1595342",
-    "title": "Nesuđeni vratar Šibenika oduševio Bruxelles plovilima, ponude stižu sa svih strana. Zanimljiva je i priča o roditeljima",
-    "timestamp": 1797095012.7043123,
-    "root_event": "Marko Košuljandić — ostvario poslovni uspjeh s plovilima — Šibenik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/bozicna-subota-u-parku-kuce-halubajskega-zvoncara-okupila-ljubitelje-tradicije-glazbe-i-blagdanskog-druzenja/",
-    "title": "Božićna subota u parku Kuće halubajskega zvončara okupila ljubitelje tradicije, glazbe i blagdanskog druženja",
-    "timestamp": 1797095012.7043123,
-    "root_event": "Stanovnici Viškova — održali blagdanski program i Kuglofijadu — Viškovo"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zupanija-trazi-procelnika-novog-odjela-placa-uopce-nije-sitnica-1595341",
-    "title": "Županija traži pročelnika novog odjela, plaća uopće nije sitnica",
-    "timestamp": 1797095012.7043123,
-    "root_event": "Dubrovačko-neretvanska županija — raspisala natječaj za pročelnika novog odjela — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/most-ce-inzistirati-na-ustavnoj-zastiti-prava-placanja-gotovinom/",
-    "title": "Most će inzistirati na ustavnoj zaštiti prava plaćanja gotovinom",
-    "timestamp": 1797095012.7043123,
-    "root_event": "Zvonimir Troskot (Most) — zatražio ustavnu zaštitu gotovinskog plaćanja — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/subota-je-bila-kao-stvorena-za-diravanje-adventura-je-bila-samo-dodatan-zacin-pocetku-vikenda-1595337",
-    "title": "Subota je bila kao stvorena za điravanje, Adventura je bila samo dodatan začin početku vikenda",
-    "timestamp": 1797095012.7043123,
-    "root_event": "Stanovnici Šibenika — uživali u adventskom programu — Šibenik"
-  },
-  {
     "url": "https://023.hr/2026/12/grijanje-odmah-nakon-paljenja-moze-usporiti-zagrijavanje-motora-a-ni-rad-u-mjestu-ne-pomaze/",
     "title": "Grijanje odmah nakon paljenja može usporiti zagrijavanje motora, a ni rad u mjestu ne pomaže",
     "timestamp": 1797105809.3518314,
@@ -418,5 +382,95 @@
     "title": "DP za izlaz iz koalicije. Šušnjar u dopisu Penavi: “U vlastitoj kući ne smijemo provoditi incognito operacije”",
     "timestamp": 1797181407.6558223,
     "root_event": "Домовинський рух — ухвалив рішення про вихід з коаліції — Загреб"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/speleolozi-okitili-bor-u-80-metara-dubokoj-jami-na-kamesnici/",
+    "title": "Speleolozi okitili bor u 80-metara dubokoj jami na Kamešnici",
+    "timestamp": 1797192118.815829,
+    "root_event": "Speleolozi — прикрасили ялинку в печері — Kamešnica"
+  },
+  {
+    "url": "https://023.hr/2026/12/studeni-2026-prvi-je-mjesec-u-kojem-je-globalna-temperatura-bila-vise-od-2-c-iznad-predindustrijske-razine/",
+    "title": "Studeni 2026. prvi je mjesec u kojem je globalna temperatura bila više od 2 °C iznad predindustrijske razine",
+    "timestamp": 1797192118.815829,
+    "root_event": "Copernicus — глобальна температура перевищила 2°C — Світ"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/iz-rusevina-u-baricu-izvuceno-jos-jedno-tijelo-crna-bilanca-14-poginulih/",
+    "title": "Iz ruševina u Bariču izvučeno još jedno tijelo, crna bilanca 14 poginulih",
+    "timestamp": 1797192118.815829,
+    "root_event": "Рятувальники — знайшли 14-те тіло після вибуху — Barič (Сербія)"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/frankovic-objavio-da-je-hdz-pobijedio-u-lapadu-i-jos-u-pet-gradskih-kotara-1595528",
+    "title": "Franković objavio da je HDZ pobijedio u Lapadu i još u pet gradskih kotara, izgubili u dva",
+    "timestamp": 1797192118.815829,
+    "root_event": "Mato Franković — перемога HDZ на виборах у райони — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/penava-plenkovic-je-premijer-zahvaljujuci-meni/",
+    "title": "Penava: Plenković je premijer zahvaljujući meni",
+    "timestamp": 1797192118.815829,
+    "root_event": "Ivan Penava — заява про коаліцію та Пленковича — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/spica/tko-je-veceras-prosetao-stradunom-a-tko-klizao-u-uvali-1595524",
+    "title": "Tko je večeras prošetao Stradunom, a tko klizao u Uvali",
+    "timestamp": 1797192118.815829,
+    "root_event": "Люди — прогулянки та ковзанка — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/ostalo-kultura/u-barbatu-otkriveni-ostaci-kasnoantickog-sklopa-iz-4-i-5-stoljeca/",
+    "title": "U Barbatu otkriveni ostaci kasnoantičkog sklopa iz 4. i 5. stoljeća",
+    "timestamp": 1797192118.815829,
+    "root_event": "Археологи — знайшли античні руїни — Barbat (Rab)"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/u-jednom-mjesnom-odboru-glasali-bas-svi-biraci-medu-gradskim-kotarima-zasad-najveca-izlaznost-u-zidinama-1595517",
+    "title": "U jednom mjesnom odboru glasali baš svi birači, među gradskim kotarima zasad najveća izlaznost u zidinama",
+    "timestamp": 1797192118.815829,
+    "root_event": "Виборці — явка на місцевих виборах — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/otoci/blagdanska-carolija-na-cresu-festival-jaslica-koncerti-druzenja-i-bogat-program-za-sve-generacije/",
+    "title": "Blagdanska čarolija na Cresu: Festival jaslica, koncerti, druženja i bogat program za sve generacije",
+    "timestamp": 1797192118.815829,
+    "root_event": "Організатори — різдвяна програма — Cres"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/kada-posljednja-lopta-odlucuje-o-zadarskoj-sudbini-onda-znamo-ishod-vienna-prekinula-pobjednicki-niz-zadra-1595509",
+    "title": "Kada posljednja lopta odlučuje o zadarskoj sudbini, onda znamo ishod: Vienna prekinula pobjednički niz Zadra",
+    "timestamp": 1797192118.815829,
+    "root_event": "БК Zadar — програв Vienna — Zadar"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/novi-vinodolski-crikvenica/zavrsena-energetska-obnova-doma-prosvjete-selce/",
+    "title": "Završena energetska obnova Doma prosvjete Selce",
+    "timestamp": 1797192118.815829,
+    "root_event": "Влада Crikvenica — завершила ремонт будівлі — Selce"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/trpanj-stina-puntizel-plaza-luka-ducan-razvitka-biser-peljesca-na-nasim-fotografijama-mozda-se-prepoznate-1595494",
+    "title": "Trpanj, stina Puntižel, plaža Luka, dućan Razvitka - biser Pelješca na našim fotografijama. Možda se prepoznate",
+    "timestamp": 1797192118.815829,
+    "root_event": "ЗМІ — фотогалерея селища — Trpanj (Pelješac)"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/novi-vinodolski-crikvenica/crikvenicka-skola-u-blagdanskom-ozracju-postala-pravi-mali-bozicni-grad/",
+    "title": "Crikvenička škola u blagdanskom ozračju postala pravi mali božićni grad",
+    "timestamp": 1797192118.815829,
+    "root_event": "Школа — різдвяний ярмарок — Crikvenica"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/peljesac/trpanj-stina-puntizel-plaza-luka-ducan-razvitka-biser-peljesca-na-nasim-fotografijama-mozda-se-prepoznate-1595501",
+    "title": "Trpanj, stina Puntižel, plaža Luka, dućan Razvitka - biser Pelješca na našim fotografijama. Možda se prepoznate",
+    "timestamp": 1797192118.815829,
+    "root_event": "ЗМІ — фотогалерея селища — Trpanj (Pelješac)"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/otoci/advent-va-vrbniku-u-znaku-pomoci-lijecenju-dvojice-otocana/",
+    "title": "Advent va Vrbniku u znaku pomoći liječenju dvojice otočana",
+    "timestamp": 1797192118.815829,
+    "root_event": "Організатори — благодійний адвент — Vrbnik (Krk)"
   }
 ]

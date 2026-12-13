@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 17:01:29",
-    "execution_time": 91.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "igračke": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Branitelj Željko Gustin - Žika ispraćen na posljednji počinak → Побут інших міст (Похороны ветерана у Дубровнику) | Сутності: Željko Gustin, Dubrovnik, Dan dubrovačkih branitelja",
-        "• Čelnik WhatsAppa poziva vlasnike iPhonea da ažuriraju iOS zbog propust → Світовий шум (Попередження про оновлення iOS) | Сутності: WhatsApp, iPhone, iOS, Kunal Shah",
-        "• Rasprava oko izvješća Čistoće i odvoza otpada. Franković: Problem odla → Побут інших міст (Комунальні дискусії у Дубровнику) | Сутності: Čistoća, Franković, Dubrovnik, UTD Ragusa",
-        "• Počinje prikupljanje ponuda za prigodnu prodaju jelki na mostu na Rječ → Побут інших міст (Тендер на продаж ялинок у Рієці) | Сутності: Rijeka plus, Rijeka, most na Rječini, božićne jelke"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
-        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
-        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
-        "[тег RSS košarka] Raspad sistema u NBA klubu: Igrač odbio poslušati trenera, uprava povukla radikalan potez"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-04 20:01:20",
     "execution_time": 300.4,
     "funnel": {
@@ -10156,6 +10058,128 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-13 20:01:36",
+    "execution_time": 52.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 8,
+      "rejected_by_keywords": 11,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 4,
+        "тег RSS sport": 2,
+        "nogometaša": 1,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Speleolozi okitili bor u 80-metara dubokoj jami na Kamešnici → Побут інших міст (Подія біля Сіня/Спліта) | Сутності: Kamešnica, Sv. Jakov, Bitelić",
+        "• Studeni 2026. prvi je mjesec u kojem je globalna temperatura bila više → Світовий шум (Глобальна кліматична статистика) | Сутності: Copernicus, C3S, ECMWF",
+        "• Iz ruševina u Bariču izvučeno još jedno tijelo, crna bilanca 14 poginu → Геоблок (Подія в Сербії) | Сутності: Barič, Beograd, Prva iskra-Namjenska",
+        "• Franković objavio da je HDZ pobijedio u Lapadu i još u pet gradskih ko → Побут інших міст (Місцеві вибори в Дубровнику) | Сутності: Mato Franković, Dubrovnik, Lapad",
+        "• Penava: Plenković je premijer zahvaljujući meni → Вже публікувалось (Коментарі щодо коаліції без нових рішень) | Сутності: Ivan Penava, Andrej Plenković, Milorad Pupovac",
+        "• Tko je večeras prošetao Stradunom, a tko klizao u Uvali → Побут інших міст (Дозвілля в Дубровнику) | Сутності: Stradun, Uvala, Dubrovnik",
+        "• U Barbatu otkriveni ostaci kasnoantičkog sklopa iz 4. i 5. stoljeća → Побут інших міст (Археологія на острові Раб) | Сутності: Barbat, Rab, Arheo Kvarner",
+        "• U jednom mjesnom odboru glasali baš svi birači, među gradskim kotarima → Побут інших міст (Явка на виборах у Дубровнику) | Сутності: Dubrovnik, GK Grad, GK Gruž",
+        "• Blagdanska čarolija na Cresu: Festival jaslica, koncerti, druženja i b → Побут інших міст (Різдвяна програма на острові Црес) | Сутності: Cres, Festival jaslica",
+        "• Kada posljednja lopta odlučuje o zadarskoj sudbini, onda znamo ishod:  → Спорт (Баскетбольний матч) | Сутності: Zadar, Vienna, ABA liga",
+        "• Završena energetska obnova Doma prosvjete Selce → Побут інших міст (Ремонт будівлі в Сельце) | Сутності: Selce, Crikvenica, Dom prosvjete",
+        "• Trpanj, stina Puntižel, plaža Luka, dućan Razvitka - biser Pelješca na → Побут інших міст (Фотогалерея селища Трпань) | Сутності: Trpanj, Pelješac, Luka",
+        "• Crikvenička škola u blagdanskom ozračju postala pravi mali božićni gra → Побут інших міст (Шкільний ярмарок у Цриквениці) | Сутності: Crikvenica, Zvonka Cara, Dječji božićni sajam",
+        "• Trpanj, stina Puntižel, plaža Luka, dućan Razvitka - biser Pelješca na → Дубль (Дублікат новини ID 12) | Сутності: Trpanj, Pelješac, Puntižel",
+        "• Advent va Vrbniku u znaku pomoći liječenju dvojice otočana → Побут інших міст (Благодійний захід на острові Крк) | Сутності: Vrbnik, Krk, Trg Škujica"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 10,
+        "Світовий шум": 1,
+        "Геоблок": 1,
+        "Вже публікувалось": 1,
+        "Спорт": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako ispeći svinjetinu s hrskavom koricom: suha kožica, ocat i sporo pečenje na 160 stupnjeva",
+        "[тег RSS sport] Šest trica iz 33 pokušaja i promašaj za pobjedu: Zadar izgubio od Vienne za jedan poen",
+        "[тег RSS lifestyle] Domaći nadjev od maka za kolače gotov je za 10 minuta, a trebaju vam samo četiri sastojka",
+        "[тег RSS sport] Posedarski biciklisti okrunili najuspješniju sezonu: klub proglašen najboljim u Hrvatskoj u MTB-u i ",
+        "[тег RSS lifestyle] Prijenosni punjač u avionu: samo u ručnoj prtljazi, najviše dva i bez punjenja tijekom leta",
+        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
+        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
+        "[URL /sport/] Novi mirakul Raguse: Miloglav i ekipa srušila aktualne prvakinje usred Slavonskog Broda!",
+        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
+        "[тег RSS nogomet] Preokret Osijeka za pobjedu protiv Varaždina i treće mjesto ispred Rijeke",
+        "[тег RSS košarka] FOTO Škrljevo slavilo u dramatičnom susjedskom derbiju. Krajnović promašio šut za produžetak"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3-flash-preview": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3-flash-preview",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 1
     }
   }
 ]
