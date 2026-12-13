@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/u-eksploziji-tvornice-u-baricu-najmanje-11-poginulih-vise-od-1600-ozlijedeno-ima-dosta-i-djece-sumnja-se-da-je-rijec-o-diverziji-1595314",
-    "title": "U eksploziji tvornice u Bariču najmanje 11 poginulih, više od 1600 ozlijeđeno, ima dosta i djece! Sumnja se da je riječ o diverziji",
-    "timestamp": 1797084287.221144,
-    "root_event": "Влада Сербії — Вибух на заводі боєприпасів «Prva Iskra» — Барич, Сербія"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/amerikanci-tuze-vuka-vukovica-zbog-navodnog-laziranja-prinosa-i-isplate-185-milijuna-dolara/",
-    "title": "Amerikanci tuže Vuka Vukovića zbog navodnog lažiranja prinosa i isplate 1,85 milijuna dolara",
-    "timestamp": 1797084287.221144,
-    "root_event": "SEC США — Цивільний позов проти фінансиста Вука Вуковича — Нью-Йорк, США"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/vodi-crkveni-zbor-i-svira-klasiku-a-bio-je-zadnji-klavijaturist-dina-dvornika-takav-genijalac-tesko-ce-se-ponoviti-1595313",
-    "title": "Vodi crkveni zbor i svira klasiku, a bio je zadnji klavijaturist Dina Dvornika: ‘Takav genijalac teško će se ponoviti‘",
-    "timestamp": 1797084287.221144,
-    "root_event": "Музикант Саша Міочич — Інтерв'ю про кар'єру та роботу з Діно Дворником — Задар"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/u-loparu-u-ponedjeljak-vjezba-civilne-zastite-moguca-uporaba-sirena-i-signalnih-svjetala/",
-    "title": "U Loparu u ponedjeljak vježba civilne zaštite, moguća uporaba sirena i signalnih svjetala",
-    "timestamp": 1797084287.221144,
-    "root_event": "Служби цивільного захисту — Навчання у готелі Sahara — Лопар, острів Раб"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/iva-rincic-o-kelemincu-umorni-smo-od-rovova-rijeka-ima-preca-posla-gostima-zelim-sretan-put-kuci/",
-    "title": "Iva Rinčić o Kelemincu: “Umorni smo od rovova, Rijeka ima preča posla. Gostima želim sretan put kući”",
-    "timestamp": 1797084287.221144,
-    "root_event": "Мер Іва Рінчич — Коментар щодо протесту Келемінця біля мерії — Рієка"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/tocno-u-podne-u-dardinu-su-zasvirali-mrle-prlja-i-ekipa-iz-let-3-cije-su-svirke-puno-vise-od-obicnih-koncerata-1595319",
-    "title": "Točno u podne, u Đardinu su zasvirali Mrle, Prlja i ekipa iz Let 3, čije su svirke puno više od običnih koncerata",
-    "timestamp": 1797087717.1538417,
-    "root_event": "Let 3 — Концерт у рамках Adventura — Шибеник"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/u-dobi-od-118-godina-umrla-najstarija-stanovnica-svijeta-britanka-ethel-caterham/",
-    "title": "U dobi od 118 godina umrla najstarija stanovnica svijeta – Britanka Ethel Caterham",
-    "timestamp": 1797087717.1538417,
-    "root_event": "Етел Катерхем — Смерть найстарішої жительки світу — Велика Британія"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/pala-belgijska-vlada-premijer-de-wever-podnio-ostavku-zbog-spora-o-proracunu/",
     "title": "Pala belgijska vlada: Premijer De Wever podnio ostavku zbog spora o proračunu",
     "timestamp": 1797091338.453094,
@@ -436,5 +394,23 @@
     "title": "FOTO Djevojčica je imala posebnu želju za Belana. Ono što je uslijedilo oduševilo je publiku u HKD-u",
     "timestamp": 1797170528.8992333,
     "root_event": "Neno Belan — održao koncert — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/glazba/novi-val-ri-rocka-prijave-mladih-bendova-naglo-porasle-organizatori-ih-jedva-ugurali-u-dva-dana/",
+    "title": "Novi val Ri Rocka. Prijave mladih bendova naglo porasle, organizatori ih jedva ugurali u dva dana",
+    "timestamp": 1797174127.0815778,
+    "root_event": "Молоді гурти — виступили на фестивалі Ri Rock — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/glazba/ima-nas-malo-a-sve-nas-je-vise-uz-izvedbu-izgubljeni-let-3-i-kandidati-korak-blize-postavi-novog-benda/",
+    "title": "“Ima nas malo, a sve nas je više”: Uz izvedbu “Izgubljeni” Let 3 i kandidati korak bliže postavi novog benda",
+    "timestamp": 1797174127.0815778,
+    "root_event": "Гурт Let 3 — провів прослуховування в клубі Palach — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/novi-vinodolski-crikvenica/prezentirane-price-i-izlozeni-ostaci-aviona-srusenih-u-drugom-svjetskom-ratu/",
+    "title": "Prezentirane priče i izloženi ostaci aviona srušenih u Drugom svjetskom ratu",
+    "timestamp": 1797174127.0815778,
+    "root_event": "Учасники HDVP — відкрили виставку уламків літаків — Bribirska šuma"
   }
 ]

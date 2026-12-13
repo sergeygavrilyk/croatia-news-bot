@@ -1,112 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 14:01:24",
-    "execution_time": 87.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "igračke": 1,
-        "košarke": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Novi detalji teškog ubojstva na Korčuli: svađa dvojice braće završila  → Вже публікувалось (Вбивство на Корчулі вже є в історії) | Сутності: Korčula, Blato, ubojstvo, policija",
-        "• MVEP poslao prosvjednu notu Crnoj Gori zbog svojatanja hrvatskog katol → Вже публікувалось (Дипломатична нота Чорногорії вже згадувалась) | Сутності: MVEP, Crna Gora, Gospa od Škrpjela, diplomatska nota",
-        "• Izvješće o radu JU Rezervat Lokrum za ‘25. Savjet aktualnoj ravnatelji → Побут інших міст (Звіт про роботу заповідника в Дубровнику) | Сутності: Dubrovnik, Lokrum, gradsko vijeće",
-        "• Benčić o slučaju Đulić: Riječ je o montiranom procesu, ostaje u stranc → Побут інших міст (Політичні справи в Загребі) | Сутності: Sandra Benčić, Možemo, Goran Đulić, Zagreb",
-        "• Druga ledena berba u godini: Vinarija Kutjevo ponovno bere zaleđenu gr → Не за тематикою (Сільськогосподарська новина з Кутєво) | Сутності: Kutjevo, vinarija, ledena berba"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 2,
-        "Побут інших міст": 2,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 2,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
-        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
-        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
-        "[košarke] Kabić oštro udario po glavnom tajniku HKS-a: „Vrankoviću, za ozdravljenje hrvatske košarke neophodna"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-04 15:01:24",
     "execution_time": 115.8,
     "funnel": {
@@ -10174,6 +10067,97 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-13 15:01:44",
+    "execution_time": 73.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "nogometaša": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 2,
+        "igrača": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Novi val Ri Rocka. Prijave mladih bendova naglo porasle, organizatori  → Побут інших міст (Фестиваль у Рієці) | Сутності: Ri Rock, Palach, Rijeka, Fakofbolan",
+        "• “Ima nas malo, a sve nas je više”: Uz izvedbu “Izgubljeni” Let 3 i kan → Побут інших міст (Прослуховування гурту в Рієці) | Сутності: Let 3, Palach, Rijeka, Let 333",
+        "• Prezentirane priče i izloženi ostaci aviona srušenih u Drugom svjetsko → Побут інших міст (Виставка в Приморсько-Горанській жупанії) | Сутності: Bribirska šuma, PGŽ, Radovan Živanović, HDVP"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3
+      },
+      "updates_marked": 1,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
+        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
+        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
+        "[тег RSS nogomet] Valencia osvojila bod u Madridu. Atletico ostao na trećem mjestu",
+        "[URL /sport/] Vaterpolisti Primorja EB doživjeli poraz i u posljednjem nastupu u Istanbulu",
+        "[тег RSS nogomet] Lazio u velikom derbiju pobijedio Romu te zadržao vrh ljestvice",
+        "[URL /sport/] Brazilac Lucas Pinheiro Braathen i drugi put u dva dana slavio u Val d’Isereu",
+        "[igrača] Pikleball Christmas tournament pripao Gospićanima"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3-flash-preview": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3-flash-preview",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 1
     }
   }
 ]

@@ -72,13 +72,13 @@
   }
  },
  "2026-12-13": {
-  "runs": 7,
+  "runs": 8,
   "tasks": {
    "filter": {
     "gemini-3-flash-preview": {
-     "calls": 3,
+     "calls": 4,
      "deadline": 2,
-     "ok": 1
+     "ok": 2
     },
     "gemini-3.1-flash-lite": {
      "calls": 1,
@@ -114,9 +114,9 @@
     },
     "gemma-4-31b-it": {
      "bad_response": 1,
-     "calls": 6,
-     "ok": 2,
-     "published": 3,
+     "calls": 7,
+     "ok": 3,
+     "published": 4,
      "unavailable": 3
     }
    }
