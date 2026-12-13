@@ -1,124 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 11:01:32",
-    "execution_time": 235.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 13,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "košarka": 1,
-        "promo": 3,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Gradonačelnik Dalibor Milan: ‘Odgađamo adventska događanja, u ovom tre → Побут інших міст (Метковіч) | Сутності: Metković, Dalibor Milan, Advent",
-        "• Most: Osuda komunističkog režima nakon 80 godina je povijesna odluka → Побут інших міст (Рієка) | Сутності: Rijeka, Gradsko vijeće, Most",
-        "• Nick Cave održat će dva koncerta na šibenskoj tvrđavi sv. Mihovila → Побут інших міст (Шибеник) | Сутності: Nick Cave, Šibenik, tvrđava sv. Mihovila",
-        "• Nick Cave idućeg ljeta dolazi na dva samostalna koncerta na šibensku t → Дубль (Концерт у Шибенику) | Сутності: Nick Cave, Šibenik, tvrđava sv. Mihovila",
-        "• Ponos zadarskoga kraja u Lisinskom; Mladi pobjednik Leonardo Rados u z → Не за тематикою (Дитячий концерт у Загребі) | Сутності: Leonardo Rados, Lisinski, Zagreb",
-        "• Večer uz Klapu Intrade zagrijat će srca publike → Побут інших міст (Дубровник) | Сутності: Klapa Intrade, Advent na Vojnoviću",
-        "• Jadrolinija odala počast svojim pomorcima poginulima u Domovinskom rat → Побут інших міст (Рієка) | Сутності: Jadrolinija, Rijeka, Domovinski rat",
-        "• U prodaji ulaznice za veliki donacijski koncert duhovne glazbe ‘Mreža  → Побут інших міст (Дубровник) | Сутності: Gospino polje, Dubrovnik, Mreža ljubavi",
-        "• Preminula bivša zagrebačka gradonačelnica Marina Matulović Dropulić → Побут інших міст (Загреб) | Сутності: Marina Matulović Dropulić, Zagreb",
-        "• Franković o udruzi Domino: Dojenje psa nije kultura, njima je mjesto n → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, udruga Domino",
-        "• Objavljen drugi nosač zvuka zadarske grupe Seven and Counting: pjesme  → Не за тематикою (Музичний альбом) | Сутності: Seven and Counting, Zadar",
-        "• Danas je sprovod Željka Gustina Žike, u čast junaku zastave u Gradu na → Побут інших міст (Дубровник) | Сутності: Željko Gustin Žika, Dubrovnik, Srđ",
-        "• Povlače se serije lijeka: Obratite se liječniku! → Вже публікувалось (Дубль новини 1) | Сутності: Belupo, Razagilin, HALMED",
-        "• Analizirati ćemo dodjelu državnog poljoprivrednog zemljišta, pojedine  → Вже публікувалось (Засідання уряду) | Сутності: Andrej Plenković, Vlada, poljoprivredno zemljište"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 9,
-        "Дубль": 1,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nikad veći proračun; Erlić otkrio detalje – evo koliko milijuna eura Zadar dogodine troši i koja je ",
-        "[URL /sport/] Učenici OŠ Mokošica prvaci Hrvatske u judu: dvije ekipe osvojile zlato, mješovitoj ekipi treće mjest",
-        "[košarka] Zadrani se vraćaju na parket, a Modrić protiv svog bivšeg kluba traži nastavak pobjedničkog niza",
-        "[promo] Advent u Toweru – blagdanska atmosfera, druženja i program za najmlađe",
-        "[promo] Finalisti otkrivaju turističko bogatstvo kontinentalne Hrvatske",
-        "[тег RSS nogomet] Odličan ždrijeb za Rijeku. Bijeli u četvrtfinalu Kupa igraju protiv osme momčadi Prve NL koju vodi –",
-        "[promo] DONO! stiže na tri lokacije: Na dan otvorenja isprobajte döner za samo jedan euro"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "023": 3,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-04 12:01:21",
     "execution_time": 136.5,
     "funnel": {
@@ -10192,6 +10073,99 @@
     "published_by_model": {
       "gemini-3.6-flash": 3,
       "gemma-4-31b-it": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-13 12:01:40",
+    "execution_time": 62.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaši": 1,
+        "URL /sport/": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• “Dođite zagrliti Draženku i Klaru”: Ova izložba otkriva lica bolesti k → Побут інших міст (Karlovac) | Сутності: Kino Edison, Karlovac, Sva lica multiple, Draženka, Klara",
+        "• Izlaznost do 11, 30 sati manja nego 2022. godine: evo u kojim se grads → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Grad Dubrovnik",
+        "• Outer Banks odveo Dubrovnik među pet finalista za EUFCN Location Award → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Mato Franković, EUFCN Location Awards, Outer Banks",
+        "• Priča iz Srbije koja kida srce: ‘Tražila sam majku i brata po bolnicam → Геоблок (Srbija) | Сутності: Prva iskra, Barič, Obrenovac, Telegraf"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
+        "[košarkaši] Zadrani su pronašli formulu pobjede, a sada imaju priliku za osvetu i skok prema vrhu ABA lige",
+        "[URL /sport/] Veliki udarac uoči Hajduka. Fruk propušta Jadranski derbi, a njegova budućnost na Rujevici visi o ko",
+        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
+        "[URL /sport/] HAJDUK – RIJEKA 15 SATI Evo kako bi mogla izgledati Kekova jedanaestorka na Poljudu bez Fruka"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 1
     }
   }
 ]

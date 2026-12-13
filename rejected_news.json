@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/rijeka-regija/odrzan-redoviti-zbor-hsp-podruznice-gospic/",
-    "title": "Održan redoviti zbor HSP podružnice Gospić",
-    "timestamp": 1797076900.6558285,
-    "root_event": "HSP podružnica — Redoviti zbor — Gospić"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/janaf-u-produljena-americka-licenca-za-nis/",
-    "title": "JANAF-u produljena američka licenca za NIS",
-    "timestamp": 1797076900.6558285,
-    "root_event": "JANAF — Produljenje američke licence — Zagreb"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/inicijativa-red-organizira-prijevoz-gradana-na-akciju-ciscenja-sume-izmedu-dikla-i-kozina-suma-nije-deponij-1595296",
-    "title": "Inicijativa RED organizira prijevoz građana na akciju čišćenja šume između Dikla i Kožina: „Šuma nije deponij!”",
-    "timestamp": 1797076900.6558285,
-    "root_event": "Inicijativa RED — Akcija čišćenja šume — Diklo i Kožin"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/spica/slatka-subota-na-stradunu-dubrovcani-se-osladili-na-torta-partyu-pa-uzivali-na-suncu-uz-andreu-susnjaru-1595293",
-    "title": "Slatka subota na Stradunu: Dubrovčani se osladili na Torta partyu pa uživali na suncu uz Andreu Šušnjaru",
-    "timestamp": 1797076900.6558285,
-    "root_event": "Udruga Rina Mašera — Humanitarni Torta Party — Dubrovnik"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/peki-otvorio-adventuru-u-dardinu-i-svojim-hitovima-rasplesao-kresimirov-grad-1595292",
-    "title": "Peki otvorio Adventuru u Đardinu i svojim hitovima rasplesao Krešimirov grad",
-    "timestamp": 1797076900.6558285,
-    "root_event": "Josip Pekas Peki — Otvorenje Adventure — Šibenik"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/video-odrzani-prosvjedi-mladih-u-hrvatskoj-odaziv-slab-domoljub-je-svatko-od-nas-dosta-je-nasilja-mita-ratova-i-mrznje/",
     "title": "VIDEO Održani prosvjedi mladih u Hrvatskoj, odaziv slab: “Domoljub je svatko od nas. Dosta je nasilja, mita, ratova i mržnje”",
     "timestamp": 1797080546.3749683,
@@ -436,5 +406,29 @@
     "title": "U 80-metara dubokoj jami na Kamešnici nastavljena predbožićna tradicija",
     "timestamp": 1797159891.6631596,
     "root_event": "Planinari — Kićenje božićnog drvca u jami Vranjača — Kamešnica"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/dodite-zagrliti-drazenku-i-klaru-ova-izlozba-otkriva-lica-bolesti-koju-mnogi-ne-razumiju/",
+    "title": "“Dođite zagrliti Draženku i Klaru”: Ova izložba otkriva lica bolesti koju mnogi ne razumiju",
+    "timestamp": 1797163308.210927,
+    "root_event": "Kino Edison u Karlovcu — otvorenje izložbe 'Sva lica multiple' — Karlovac"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/izlaznost-do-11-30-sati-manja-nego-2022-godine-evo-u-kojim-se-gradskim-kotarima-i-mjesnim-odborima-danas-pojavilo-najvise-biraca-1595440",
+    "title": "Izlaznost do 11, 30 sati manja nego 2022. godine: evo u kojim se gradskim kotarima i mjesnim odborima danas pojavilo najviše birača",
+    "timestamp": 1797163308.210927,
+    "root_event": "Grad Dubrovnik — izlaznost na izborima za kotare i mjesne odbore — Dubrovnik"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/outer-banks-odveo-dubrovnik-medu-pet-finalista-za-eufcn-location-awards-1595437",
+    "title": "Outer Banks odveo Dubrovnik među pet finalista za EUFCN Location Awards",
+    "timestamp": 1797163308.210927,
+    "root_event": "Netflix i Mato Franković — ulazak Dubrovnika u finaliste EUFCN Location Awards — Dubrovnik"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/prica-iz-srbije-koja-kida-srce-trazila-sam-majku-i-brata-po-bolnicama-majcino-tijelo-pronasli-su-na-katu-brata-nema-1595438",
+    "title": "Priča iz Srbije koja kida srce: ‘Tražila sam majku i brata po bolnicama. Majčino tijelo pronašli su na katu, brata nema‘",
+    "timestamp": 1797163308.210927,
+    "root_event": "Tvornica Prva iskra u Bariču — pronalazak tijela žrtve nakon eksplozije — Barič kod Obrenovca"
   }
 ]
