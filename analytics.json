@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 16:01:17",
-    "execution_time": 50.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "igračke": 1,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Semafori na ulazu na zaobilaznicu na Čvoru Vežica bit će isključeni u  → Побут інших міст (Вимкнення світлофорів у Рієці) | Сутності: Čvor Vežica, Rijeka, Prometni centar grada Rijeke",
-        "• Za Neretvu bez plastike: škole, udruge i lokalna zajednica udružuju sn → Не за тематикою (Екологічна ініціатива в Метковичі) | Сутності: dolina Neretve, Udruga Impact, Metković",
-        "• Predstavljen novi prijedlog Unije Kvarnera za proračun Primorsko-goran → Побут інших міст (Бюджетний проект у жупанії Рієки) | Сутності: Unija Kvarnera, Primorsko-goranska županija, Krk",
-        "• Vlakić Djeda Mraza od sutra ponovo vozi riječkim Korzom → Побут інших міст (Святковий паровозик у Рієці) | Сутності: Vlakić Djeda Mraza, Korzo, Rijeka",
-        "• U automobilu muškarca koji je pokušao pregaziti policajca nađeni kokai → Вже публікувалось (Знайдена droga у машині нападника) | Сутності: Poličnik, Zadar, kokain, marihuana",
-        "• Cesta Grohovski put zatvorena zbog velike količine leda → Побут інших міст (Перекриття дороги через лід у Рієці) | Сутності: Grohovski put, Rijeka, Rijeka plus",
-        "• Otvorenje klizališta na Frankopanskom trgu zbog bure odgođeno za utora → Побут інших міст (Перенесення відкриття ковзанки в Сені) | Сутності: Senj, Frankopanski trg, klizalište",
-        "• Udruga umirovljenika Grada Senja obilježila 80. godina svog kontinuira → Побут інших міст (Захід асоціації пенсіонерів у Сені) | Сутності: Udruga umirovljenika, Senj, Dom kulture"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
-        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
-        "[igračke] Pirotehnička sredstva nisu igračke! Mogu uzrokovati ozljede i požare te ugroziti ljude koji se okupl",
-        "[тег RSS košarka] Raspad sistema u NBA klubu: Igrač odbio poslušati trenera, uprava povukla radikalan potez",
-        "[тег RSS nogomet] Fabregas i Campbell primljeni u Kuću slavnih Premier lige"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-04 17:01:29",
     "execution_time": 91.5,
     "funnel": {
@@ -10157,6 +10054,108 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-13 17:01:52",
+    "execution_time": 154.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 10,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "nogometaša": 1,
+        "URL /sport/": 4,
+        "тег RSS nogomet": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• U Oklaju održana radionica ‘Čarobna kapljica putuje od Promine do mora → Побут інших міст (Оклай та Проміна) | Сутності: Oklaj, Dom kulture Oklaj, Općina Promina, ANA",
+        "• Iran tvrdi da je u Hormuškom tjesnacu pet tankera naletjelo na pomorsk → Геоблок (Іран та Ормузька протока) | Сутності: Hormuški tjesnac, Revolucionarna garda, Reuters, Ghannam, Musandam",
+        "• Opatijski kukali posjetili krajnji jug Hrvatske, okupali se na Prevlac → Побут інших міст (Опатія і Дубровник) | Сутності: Opatijski kukali, Prevlaka, Dubrovnik, Banje, Srđ",
+        "• DP za izlaz iz koalicije. Šušnjar u dopisu Penavi: “U vlastitoj kući n → Вже публікувалось (Рішення DP щодо коаліції) | Сутності: Domovinski pokret, Šušnjar, Penava, Sljeme"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Геоблок": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Prijenosni punjač u avionu: samo u ručnoj prtljazi, najviše dva i bez punjenja tijekom leta",
+        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
+        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
+        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
+        "[тег RSS nogomet] Ivor Pandur i Rangers osvojili škotski Liga kup",
+        "[тег RSS nogomet] Pobjeda Brightona, Vušković nastupio. Izbili na treće mjesto",
+        "[URL /sport/] Treneru Rijeke laknulo nakon trijumfa na Poljudu. Evo što je Kek rekao o Frukovu statusu",
+        "[тег RSS nogomet] Napadač Vatrenih nastavlja zabijati. S dva gola je odveo Freiburg do nove pobjede",
+        "[URL /sport/] Hrvatske rukometašice dramatičnim remijem u Katovicama otvorile drugi krug EP-a",
+        "[URL /sport/] Matjaž Kek je ponovo osvojio Poljud! Adu-Adjei i Lasickas donijeli radost Bijelima"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 1,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 1
     }
   }
 ]
