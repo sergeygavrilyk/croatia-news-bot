@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/kanada-zadala-tezak-udarac-trumpu-sklopljeno-saveznistvo-koje-je-prije-dvije-godine-bilo-nezamislivo-1595422",
-    "title": "Kanada zadala težak udarac Trumpu: sklopljeno savezništvo koje je prije dvije godine bilo nezamislivo",
-    "timestamp": 1797156194.8312984,
-    "root_event": "Kanada i Indija — potpisale sporazum o slobodnoj trgovini — Ottawa"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/ima-13-godina-slijep-je-i-cijeli-svoj-zivot-ceka-pravu-ljubav-medo-je-najstariji-pas-rijeckog-azila/",
-    "title": "Ima 13 godina, slijep je i cijeli svoj život čeka pravu ljubav. Medo je najstariji pas riječkog azila",
-    "timestamp": 1797156194.8312984,
-    "root_event": "Udruga Srce za nju — preuzela skrb o slijepom psu Medi — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/regionalne-stranke-su-u-sve-vecoj-krizi-suradnja-s-vladom-je-kao-dodir-kralja-mide/",
-    "title": "Regionalne stranke su u sve većoj krizi. Suradnja s vladom je kao dodir kralja Mide",
-    "timestamp": 1797156194.8312984,
-    "root_event": "Regionalne stranke u Hrvatskoj — suočavaju se s dubokom strukturnom krizom — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/policija-ga-zaustavila-u-bilicama-napuhao-dva-promila-i-ostao-bez-dvije-tisuce-eura-i-dozvole-na-tri-mjeseca-1595418",
-    "title": "Policija ga zaustavila u Bilicama, napuhao dva promila i ostao bez dvije tisuće eura i dozvole na tri mjeseca",
-    "timestamp": 1797156194.8312984,
-    "root_event": "Policijska uprava šibensko-kninska — uhitila 27-godišnjaka zbog vožnje u alkoholiziranom stanju — Bilice"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/njezina-prica-duboko-je-potresla-srbiju-pripadnica-zandarmerije-poginula-pokusavajuci-spasiti-djecu/",
-    "title": "Njezina priča duboko je potresla Srbiju. Pripadnica žandarmerije poginula pokušavajući spasiti djecu",
-    "timestamp": 1797156194.8312984,
-    "root_event": "Pripadnica srpske Žandarmerije — poginula spašavajući djecu nakon eksplozije — Barič"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/ovo-su-brojke-iza-splitskog-adventa-da-probijene-su-sve-granice-imamo-i-drzavnog-rekordera-1595416",
-    "title": "Splitski Advent ‘probio‘ sve granice, imaju i državnog rekordera",
-    "timestamp": 1797156194.8312984,
-    "root_event": "Turistička zajednica grada Splita — objavila statistiku i kuriozitete o Adventu — Split"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/nova-ruska-nuklearna-raketa-ulazi-u-operativnu-sluzbu-putin-objavio-da-je-sarmat-spreman/",
     "title": "Nova ruska nuklearna raketa ulazi u operativnu službu: Putin objavio da je Sarmat spreman",
     "timestamp": 1797159891.6631596,
@@ -436,5 +400,83 @@
     "title": "Dubrovački restauratori približili građanima tajne očuvanja umjetnina",
     "timestamp": 1797238974.7097938,
     "root_event": "Реставратори — День відкритих дверей у майстернях — Дубровник"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/otvorena-izlozba-kazalisnih-plakata-drzic-dizajn-u-domu-marina-drzica-1595602",
+    "title": "Otvorena izložba kazališnih plakata ‘Držić & Dizajn‘ u Domu Marina Držića",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Dom Marina Držića — Otvorena izložba kazališnih plakata ‘Držić & Dizajn‘ — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/koalicija-dp-a-i-hdz-a-na-rubu-pucanja-mlinaric-nismo-na-prodaju-spremni-smo-i-na-izbore/",
+    "title": "Koalicija DP-a i HDZ-a na rubu pucanja. Mlinarić: ‘Nismo na prodaju, spremni smo i na izbore’",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Stipo Mlinarić — Izjava o mogućem izlasku DP-a iz koalicije s HDZ-om — Zagreb"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/vicko-dragojevic-i-klapa-kase-u-saloci-od-zrcala-priblizili-povijest-i-duh-dubrovacke-kolende-1595600",
+    "title": "Vicko Dragojević i klapa Kaše u Saloči od zrcala približili povijest i duh dubrovačke kolende",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Vicko Dragojević i klapa Kaše — Predavanje o kolendavanju u Narodnoj knjižnici Grad — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/foto-bozicna-bajka-na-ucki-okupila-najmlade-i-obitelji-na-prijevoju-poklon/",
+    "title": "FOTO Božićna bajka na Učki okupila najmlađe i obitelji na prijevoju Poklon",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Park prirode Učka — Održana tradicionalna Božićna bajka — Poklon"
+  },
+  {
+    "url": "https://023.hr/2026/12/na-osljaku-pokusali-uzgojiti-i-ono-sto-na-otoku-ne-uspijeva-catrune-i-balancane/",
+    "title": "Na Ošljaku pokušali uzgojiti i ono što na otoku “ne uspijeva” – čatrune i balancane",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Udruga Kreativa-Lazaret — Završetak projekta Zeleni otok i radionice — Ošljak"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/neretva/odrzan-bozicni-sajam-u-plocama-kad-kupite-poklon-od-domacih-poduzetnika-bozic-je-ljepsi-i-u-njihovoj-kuci-1595595",
+    "title": "Održan Božićni sajam u Pločama: Kad kupite poklon od domaćih poduzetnika, Božić je ljepši i u njihovoj kući",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Udruga Iskra — Održan Božićni sajam lokalnih proizvoda — Ploče"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/dvojica-maloljetnika-napala-trojicu-vrsnjaka-u-parku-u-sesvetama-dvojicu-opljackali-trecega-ponizili/",
+    "title": "Dvojica maloljetnika napala trojicu vršnjaka u parku u Sesvetama. Dvojicu opljačkali, trećega ponizili",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Zagrebačka policija — Maloljetnici osumnjičeni za razbojništvo i napad u parku — Sesvete"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/plemenita-svrha-lindovci-odrzali-svoj-tradicionalni-humanitarni-koncert-povodom-svete-lucije-1595593",
+    "title": "Plemenita svrha: Linđovci održali svoj tradicionalni humanitarni koncert povodom svete Lucije",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Folklorni ansambl Linđo — Održan humanitarni koncert za svetu Luciju — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/life/jedna-namirnica-koju-nutricionisti-preporucuju-za-veci-unos-zeljeza/",
+    "title": "Jedna namirnica koju nutricionisti preporučuju za veći unos željeza",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Nutricionisti — Preporuka goveđe jetre kao izvora željeza — Svijet"
+  },
+  {
+    "url": "https://www.novilist.hr/life/pastirska-pita-omiljeni-je-zimski-klasik-ovo-je-jedini-recept-koji-ce-vam-trebati/",
+    "title": "Pastirska pita omiljeni je zimski klasik. Ovo je jedini recept koji će vam trebati",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Nepoznati autor — Recept za pripremu pastirske pite — Svijet"
+  },
+  {
+    "url": "https://www.novilist.hr/life/zasto-se-u-drustvu-roditelja-ponekad-ponovno-pocnemo-ponasati-kao-djeca/",
+    "title": "Zašto se u društvu roditelja ponekad ponovno počnemo ponašati kao djeca?",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Psiholozi — Analiza ponašanja odraslih u društvu roditelja — Svijet"
+  },
+  {
+    "url": "https://www.novilist.hr/life/zimska-kosa-bez-elektriciteta-sto-zapravo-pomaze-a-sto-samo-dodatno-otezava-vlas/",
+    "title": "Zimska kosa bez elektriciteta: što zapravo pomaže, a što samo dodatno otežava vlas?",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Stručnjaci — Savjeti za rješavanje elektriciteta kose zimi — Svijet"
+  },
+  {
+    "url": "https://www.novilist.hr/life/komad-tjedna-traperice-sa-sljokicama-koje-mozete-nositi-od-jutra-do-veceri/",
+    "title": "Komad tjedna: traperice sa šljokicama koje možete nositi od jutra do večeri",
+    "timestamp": 1797242612.7945268,
+    "root_event": "Modni stručnjaci — Preporuka traperica sa šljokicama za blagdane — Svijet"
   }
 ]
