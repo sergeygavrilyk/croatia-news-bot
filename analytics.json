@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 14:01:13",
-    "execution_time": 187.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 27,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "utakmice": 1,
-        "URL /sport/": 1,
-        "utakmici": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• U Hrvatskoj već vrijedi šest milijardi eura, a od ostataka piva i džin → Не за тематикою (Конференція про біоекономіку) | Сутності: Smart Agrar, Tugomir Majdak, Ministarstvo poljoprivrede, Hrvatska, biogospodarstvo",
-        "• Tragičan kraj nesreće u Međimurju: Biciklistica preminula nakon tjedan → Побут інших міст (ДТП у Меджимур'ї) | Сутності: Vratišinec, Čakovec, Međimurje, biciklistica, prometna nesreća",
-        "• Zagrebački HDZ proziva Tomaševića zbog – poledice: ‘Iznenadio ih je le → Побут інших міст (Ожеледиця у Загребі) | Сутності: Zagrebački HDZ, Tomislav Tomašević, Zagreb, poledica"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 1,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[utakmice] Maloljetnik u Zadru zatečen s petardama kategorije F3, mladić na Višnjiku palio bengalke za vrijeme ",
-        "[URL /sport/] Dubrovkinja Iva Oberan peta na Grand Slamu u Tokiju",
-        "[utakmici] Policija maloljetniku oduzela pirotehnička sredstva, na utakmici 20-godišnjak prijavljen zbog paljen",
-        "[тег RSS nogomet] Definitivno odgođena utakmica Slaven Belupa i Hajduka. Novi termin odredit će se naknadno"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-05 15:01:15",
     "execution_time": 97.5,
     "funnel": {
@@ -10287,5 +10195,124 @@
     "published_by_model": {
       "gemma-4-31b-it": 1
     }
+  },
+  {
+    "timestamp": "2026-12-14 15:01:51",
+    "execution_time": 133.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 3,
+        "nogometnim": 1,
+        "sportašice": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Kako u Google Photosu brzo pronaći fotografiju po tekstu, licima ili o → Світовий шум (Поради щодо використання додатку) | Сутності: Google Photos, Search, Internet",
+        "• Kamera osječkog Protostar Labsa na britanskom komercijalnom satelitu N → Не за тематикою (Технологічна новина з Осієка) | Сутності: Protostar Labs, NEO-1, Osijek",
+        "• Dubrovnik i Rueil-Malmaison obilježili 15 godina prijateljstva → Побут інших міст (Подія у Дубровнику) | Сутності: Dubrovnik, Rueil-Malmaison, Mato Franković",
+        "• Vučković: Da, dali smo suglasnost za spomen obitelji Zec. Nisam o tome → Не за тематикою (Політична дискусія) | Сутності: Marija Vučković, obitelj Zec, Zagreb",
+        "• Predrag Bilbija: ‘Umanjuje se problem Pelješkog mosta! Po tom je recep → Вже публікувалось (Коментар експерта щодо вже відомої проблеми) | Сутності: Pelješki most, Predrag Bilbija, Hrvatske ceste",
+        "• Rinčić primila predstavnike crkava i vjerskih zajednica: “Mnogo je tog → Побут інших міст (Подія у Рієці) | Сутності: Rijeka, Grad Rijeka, vjerske zajednice",
+        "• Grad objavio natječaj za zakup sedam garažnih mjesta u Novoj Mokošici → Побут інших міст (Комунальна новина Дубровника) | Сутності: Dubrovnik, Nova Mokošica, garaže",
+        "• Lukanović predstavio mjere za poduzetnike, za potpore osigurano 777.60 → Побут інших міст (Локальні заходи підтримки бізнесу) | Сутності: Ivica Lukanović, Primorsko-goranska županija, poduzetnici",
+        "• Prosinac je ljepši uz pravi modni detalj, a ovi brendovi imaju inspira → Світовий шум (Рекламний матеріал про моду) | Сутності: moda, blagdani, brendovi",
+        "• Dodijeljene 42 učeničke stipendije Grada Opatije → Побут інших міст (Локальна новина Опатії) | Сутності: Opatija, Fernando Kirigin, stipendije",
+        "• U Crikvenici izlijevali otpadne vode s gradilišta u more, kažnjeni su → Побут інших міст (Комунальний інцидент у Цриквениці) | Сутності: Crikvenica, MEŠIĆ COM, otpadne vode"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 2,
+        "Не за тематикою": 2,
+        "Побут інших міст": 6,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Rezanci s makom za Badnjak: slavonski obiteljski recept koji se prenosi generacijama",
+        "[тег RSS sport] Emanuela Kurtin s Kantrida kupa u Rijeci donijela srebro i broncu",
+        "[тег RSS sport] Košarkaši i košarkašice u istim ekipama igraju za Zaratiniće",
+        "[тег RSS sport] Kadeti Zadra 1954 prvaci Dalmacije, u Metkoviću pali i Opuzen i domaćin s dvojicom prvoligaša",
+        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č",
+        "[sportašice] Gradonačelnica Crikvenice primila uspješne sportašice",
+        "[тег RSS nogomet] Bivši direktor Milana i Monze je novi predsjednik Talijanskog nogometnog saveza",
+        "[тег RSS nogomet] Inter kontaktirao klubove Premier lige. Želi se riješiti iskusnog stopera"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
