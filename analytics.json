@@ -1,92 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 12:01:20",
-    "execution_time": 119.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "utakmice": 1,
-        "utakmici": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Osnivač Skypea i investitor u AI: ‘Nitko ne shvaća što se zbiva. Čovje → Світовий шум (Штучний інтелект) | Сутності: Skype, Jaan Tallinn, Anthropic, BBC",
-        "• Šibenska bolnica nabavlja novu kuhinjsku opremu vrijednu gotovo 250 ti → Побут інших міст (Шибеник) | Сутності: Šibenska bolnica, Bio Ekspert, Šibenik",
-        "• Ovo se ne propušta! U Kera Termu sniženje 30% na sav TOTAL alat – od s → Реклама (Знижка на інструменти) | Сутності: Kera Term, TOTAL, Hrvatska",
-        "• Iz Medicinske škole Ante Kuzmanića trinaest učenica i ove godine brilj → Вже публікувалось (Шкільне змагання) | Сутності: Medicinska škola Ante Kuzmanića, Zadar",
-        "• Danas smo temperaturni rekorder, ali ne treba se zanositi: Do sredine  → Побут інших міст (Дубровник) | Сутності: Dubrovnik, DHMZ",
-        "• Gradonačelnik Knina u zatvoru, upućeni kažu: Nije to slučajno, bio je  → Побут інших міст (Кнін) | Сутності: Knin, Mario Ćaćić, Šibenik"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Побут інших міст": 3,
-        "Реклама": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[utakmice] Maloljetnik u Zadru zatečen s petardama kategorije F3, mladić na Višnjiku palio bengalke za vrijeme ",
-        "[utakmici] Policija maloljetniku oduzela pirotehnička sredstva, na utakmici 20-godišnjak prijavljen zbog paljen",
-        "[тег RSS nogomet] Upitno odigravanje utakmice Slaven Belupa i Hajduka. Koprivnički travnjak je djelomično zaleđen"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-05 13:01:18",
     "execution_time": 49.9,
     "funnel": {
@@ -10203,5 +10116,135 @@
     "published_by_model": {
       "gemini-4-hydrogen": 3
     }
+  },
+  {
+    "timestamp": "2026-12-14 13:01:49",
+    "execution_time": 106.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "nogometnim": 1,
+        "turniru": 1,
+        "sporta": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 20,
+      "rejection_reasons_list": [
+        "• Požar na Poluotoku spriječio član obitelji, 73-godišnjaku pozlilo → Вже публікувалось (Подія вже була в історії) | Сутності: Zadar, Poluotok, Varoška ulica",
+        "• Dizel od sutra jeftiniji za šest centi, benzin i plin poskupljuju → Дубль (Дублює новину 13) | Сутності: Vlada RH, dizel, benzin",
+        "• Počinje prigodna prodaja božićnih jelki na mostu na Rječini → Побут інших міст (Локальна подія в Рієці) | Сутності: Rijeka, božićne jelke, hotel Continental",
+        "• Umirovljenica (83) ostala bez više tisuća eura nakon lažnog obećanja o → Побут інших міст (Кримінал в іншому місті) | Сутності: Otočac, prijevara, 7200 eura",
+        "• Izviđači Zarusa Betlehemsko svjetlo mira predali županu Bilaveru i gra → Не за тематикою (Протокольна подія) | Сутності: Zadar, Josip Bilaver, Šime Erlić",
+        "• INTERVJU Humanitarni koncert “Želim život” i ove godine vodi uigrani t → Не за тематикою (Локальна подія в Загребі) | Сутності: Zagreb, humanitarni koncert, Zaklada Ana Rukavina",
+        "• Dubrovački Studio Stage briljirao u Makarskoj: Osam prvih mjesta i čak → Побут інших міст (Локальна подія в Макарській) | Сутності: Makarska, Studio Stage, plesno natjecanje",
+        "• Hrvatska priprema novi model: Kolektivni ugovori trebali bi štititi vi → Не за тематикою (Політична ініціатива) | Сутності: Vlada RH, kolektivni ugovori, Krešimir Sever",
+        "• Dubrovački prometni stručnjak: ‘To jest olakšanje, ali nije rješenje.  → Побут інших міст (Локальна інфраструктура Дубровника) | Сутності: Dubrovnik, Park&Ride, Libertas",
+        "• Iggy Pop stiže u pulsku Arenu → Не за тематикою (Концерт в іншому місті) | Сутності: Pula, Iggy Pop, Arena",
+        "• Muškarac (60) ‘mrtav pijan‘ stigao na granični prijelaz, bio je toliko → Побут інших міст (Кримінал в іншому місті) | Сутності: Čepikuće, alkohol, policija",
+        "• Najavljeni HO HO HO – KIDS DAY u novom terminu → Побут інших міст (Локальна подія в Матулях) | Сутності: Matulji, Advent, Djed Mraz",
+        "• Plenković: Poruka za DP? Polako, polako. Malo napetost da raste → Не за тематикою (Політичні чвари) | Сутності: Andrej Plenković, Domovinski pokret, Zagreb",
+        "• Ministar Gordan Grlić Radman poručio: Dopustit ćemo Crnoj Gori da zatv → Геоблок (Зовнішня політика) | Сутності: Gordan Grlić Radman, Crna Gora, EU",
+        "• Lukanovića pitali tko je osmislio i koliko je plaćen novi slogan TZ Kv → Побут інших міст (Локальна подія в Рієці) | Сутності: Rijeka, TZ Kvarnera, Ivica Lukanović",
+        "• Od 15. prosinca dionice Croatia Airlinesa više nisu na Zagrebačkoj bur → Не за тематикою (Бізнес-новина) | Сутності: Croatia Airlines, Zagrebačka burza, dionice",
+        "• SDP-ova zastupnica Marković: Vlada spašava Croatia Airlines na teret z → Не за тематикою (Політична заява) | Сутності: Ivana Marković, Croatia Airlines, Sabor",
+        "• ‘Vaša je ušteđevina dio policijske istrage!‘ Žena iz Orebića povjerova → Побут інших міст (Кримінал в іншому місті) | Сутності: Orebić, prijevara, policija",
+        "• Troskot podržao građane Brezovice, traži odgovore od nadležnih → Побут інших міст (Локальна проблема в Загребі) | Сутності: Zagreb, Brezovica, Zvonimir Troskot",
+        "• Butković: HDZ ne pristaje na ucjene, o odluci DP-a raspravljat ćemo su → Не за тематикою (Політичні чвари) | Сутності: Oleg Butković, Domovinski pokret, HDZ"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Дубль": 1,
+        "Побут інших міст": 9,
+        "Не за тематикою": 8,
+        "Геоблок": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Emanuela Kurtin s Kantrida kupa u Rijeci donijela srebro i broncu",
+        "[тег RSS sport] Košarkaši i košarkašice u istim ekipama igraju za Zaratiniće",
+        "[тег RSS sport] Kadeti Zadra 1954 prvaci Dalmacije, u Metkoviću pali i Opuzen i domaćin s dvojicom prvoligaša",
+        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č",
+        "[turniru] Kadeti Rukometnog kluba Zadar 1954 osvojili naslov prvaka Dalmacije",
+        "[sporta] Dodijeljeno više od 700.000 eura za jačanje kadrova u turizmu",
+        "[тег RSS nogomet] Osasuna nudi novi ugovor napadaču Vatrenih: “Ante je klupska legenda…”"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "bad_response"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 2,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
