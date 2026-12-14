@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 11:01:23",
-    "execution_time": 123.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "utakmice": 1,
-        "utakmici": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Policija ga je lovila po Crikvenici, a onda je pokušao pobjeći pješice → Побут інших міст (Цриквениця) | Сутності: Crikvenica, policija, prekršaj",
-        "• Kujica Azra ostala bez skrbika, iz korčulanskog skloništa traže joj no → Побут інших міст (Корчула) | Сутності: Korčula, Blato, Azra, Papagalo",
-        "• Krvavi obračun u Jadranovu. Ubo 21-godišnjaka kuhinjskim nožem u prsa, → Побут інших міст (Ядраново) | Сутності: Jadranovo, policija, nož",
-        "• Vjerovali ili ne! Kobasica stara 10 godina našla se u prodaji - nakon  → Світовий шум (Старий продукт) | Сутності: Halo inspektore, kobasica",
-        "• Poledica puni zagrebačku Traumu, u samo par sati zaprimljene 23 osobe: → Побут інших міст (Загреб травматологія) | Сутності: Zagreb, KBC Sestre milosrdnice, poledica",
-        "• Bosilj nakon akcije EPPO-a: ‘Treba ispitati ne samo župana, nego i one → Вже публікувалось (Коментар щодо акції EPPO) | Сутності: Neven Bosilj, Varaždin, EPPO",
-        "• Zajednica udruga Domovinskog rata veliku humanitarnu akciju u Cerniku → Побут інших міст (Церник) | Сутності: Cernik, Domovinski rat, Zlatko Čibarić",
-        "• Na Škurinjama počeli radovi unatoč protivljenju dijela stanara. Kamion → Побут інших міст (Шкуриня) | Сутності: Škurinje, Viking Invest, Rijeka",
-        "• Ćorić o “planu B” ako se situacija pogorša: ‘Da, mogući su rezovi u ja → Вже публікувалось (Інтерв'ю про бюджет) | Сутності: Tomislav Ćorić, Vlada, BDP"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Світовий шум": 1,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[utakmice] Maloljetnik u Zadru zatečen s petardama kategorije F3, mladić na Višnjiku palio bengalke za vrijeme ",
-        "[utakmici] Policija maloljetniku oduzela pirotehnička sredstva, na utakmici 20-godišnjak prijavljen zbog paljen",
-        "[тег RSS nogomet] Upitno odigravanje utakmice Slaven Belupa i Hajduka. Koprivnički travnjak je djelomično zaleđen"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-05 12:01:20",
     "execution_time": 119.7,
     "funnel": {
@@ -10187,6 +10088,120 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-14 12:01:50",
+    "execution_time": 213.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 11,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "nogometnim": 1,
+        "turniru": 1,
+        "sportašima": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• U MasterChef stižu braća koja su u samo 12 sati pripremila 8.000 porci → Світовий шум (Шоу-бізнес та телевізійні плітки) | Сутності: MasterChef, Mario Mihelja, Hrvatska",
+        "• Veliki uspjeh BK Grobnik: Najbolji klub u Hrvatskoj u radu s mladima i → Спорт (Біциклісти та клубні успіхи) | Сутності: BK Grobnik, Hrvatska, Antunović",
+        "• ‘Zaljubljenici‘, ‘Ča je život vengo‘ i ‘Orašar‘ ovog tjedna u Kazališt → Побут інших міст (Театральна вистава у Дубровнику) | Сутності: Kazalište Marina Držića, Dubrovnik, Ivan Plazibat",
+        "• Od Kožina, preko Nina i Vrsi, do Ljupča - posljednji Camino Zadar dani → Вже публікувалось (Подія вже є в історії каналу) | Сутності: Camino Zadar, Kožino, Nin, Ljubač",
+        "• KUD “Učka” Matulji daruje publici novi božićni album “Božićni regal” → Побут інших міст (Концерт та альбом у Матульях) | Сутності: KUD Učka Matulji, Matulji, Božićni regal",
+        "• Radovi na Batali: Važna obavijest za vozače → Побут інших міст (Ремонт доріг у Дубровнику) | Сутності: Grad Dubrovnik, Batala, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Спорт": 1,
+        "Побут інших міст": 3,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Emanuela Kurtin s Kantrida kupa u Rijeci donijela srebro i broncu",
+        "[тег RSS sport] Košarkaši i košarkašice u istim ekipama igraju za Zaratiniće",
+        "[тег RSS sport] Kadeti Zadra 1954 prvaci Dalmacije, u Metkoviću pali i Opuzen i domaćin s dvojicom prvoligaša",
+        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č",
+        "[turniru] Kadeti Rukometnog kluba Zadar 1954 osvojili naslov prvaka Dalmacije",
+        "[sportašima] Dokumentarni film \"55 decibela\" stiže u Metković: Priča o hrvatskim sportašima koji ruše granice",
+        "[тег RSS sport] Ševeljević zatvorio vrata! Jadran potopio Bellevue u završnici",
+        "[URL /sport/] Šef momčadi Ferrarija podnio ostavku. Čini se da mu je presudio sukob Lewisa Hamiltona i Charlesa Le"
+      ]
+    },
+    "backlog": {
+      "total_size": 9,
+      "sources": {
+        "Slobodna dalmacija": 4,
+        "Zadarski list": 3,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "bad_response"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "filter: gemini-3.6-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
