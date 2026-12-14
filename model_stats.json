@@ -126,12 +126,13 @@
   }
  },
  "2026-12-14": {
-  "runs": 1,
+  "runs": 2,
   "tasks": {
    "filter": {
     "gemini-3-flash-preview": {
-     "calls": 1,
-     "deadline": 1
+     "calls": 2,
+     "deadline": 1,
+     "ok": 1
     },
     "gemini-3.6-flash": {
      "calls": 1,
@@ -140,6 +141,12 @@
    },
    "translate": {
     "gemini-3.6-flash": {
+     "calls": 2,
+     "deadline": 1,
+     "ok": 1,
+     "published": 3
+    },
+    "gemini-4-hydrogen": {
      "calls": 1,
      "ok": 1,
      "published": 3

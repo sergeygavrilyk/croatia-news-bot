@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/nesto-ce-se-dogoditi-na-kubi-trumpova-zagonetna-poruka-usred-nagadanja-o-americkoj-intervenciji/",
-    "title": "“Nešto će se dogoditi na Kubi”: Trumpova zagonetna poruka usred nagađanja o američkoj intervenciji",
-    "timestamp": 1797152511.3689413,
-    "root_event": "Donald Trump — заява про ситуацію та американську політику — Куба / США"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/zapaljena-cigareta-na-krevetu-izazvala-pozar-u-osijeku-smrtno-stradala-55-godisnja-zena/",
-    "title": "Zapaljena cigareta na krevetu izazvala požar u Osijeku. Smrtno stradala 55-godišnja žena",
-    "timestamp": 1797152511.3689413,
-    "root_event": "Пожежа в будинку через сигарету — загинула жінка — Осієк"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/netanyahuovi-pristase-divljaju-po-tel-avivu-on-porucuje-tek-smo-poceli/",
-    "title": "Netanyahuovi pristaše divljaju po Tel Avivu, on poručuje: ‘Tek smo počeli’",
-    "timestamp": 1797152511.3689413,
-    "root_event": "Прибічники та противники влади — протести та сутички — Тель-Авів, Ізраїль"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/tehnologija/anthropic-uvodi-zastitu-od-opasnosti-koje-donosi-ai-microsoft-upozorava-da-svijetu-ponestaje-vremena/",
-    "title": "Anthropic uvodi zaštitu od opasnosti koje donosi AI, Microsoft upozorava da svijetu ponestaje vremena",
-    "timestamp": 1797152511.3689413,
-    "root_event": "Anthropic та Microsoft — заходи та застереження щодо безпеки штучного інтелекту — США / Світ"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/znanost/nova-studija-otkriva-tragove-o-podrijetlu-tajanstvenog-kamena-u-sredistu-stonehengea/",
-    "title": "Nova studija otkriva tragove o podrijetlu tajanstvenog kamena u središtu Stonehengea",
-    "timestamp": 1797152511.3689413,
-    "root_event": "Науковці — дослідження походження каменя Стоунхенджа — Велика Британія"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/kanada-zadala-tezak-udarac-trumpu-sklopljeno-saveznistvo-koje-je-prije-dvije-godine-bilo-nezamislivo-1595422",
     "title": "Kanada zadala težak udarac Trumpu: sklopljeno savezništvo koje je prije dvije godine bilo nezamislivo",
     "timestamp": 1797156194.8312984,
@@ -424,5 +394,47 @@
     "title": "Objavljeno koliko je birača izašlo na kotarske izbore u Dubrovniku",
     "timestamp": 1797235446.383856,
     "root_event": "Grad Dubrovnik — izlaznost na kotarskim izborima — Dubrovnik"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/frankovic-o-kotarskim-izborima-uz-cetiri-puta-manju-izlaznost-hdz-je-osvojio-samo-314-glasova-manje-nego-sdp-srd-je-grad-i-mozemo-zajedno-na-lokalnim-izborima-1595591",
+    "title": "Franković o kotarskim izborima: ‘Uz četiri puta manju izlaznost, HDZ je osvojio samo 314 glasova manje nego SDP, Srđ je Grad i Možemo! zajedno na lokalnim izborima!‘",
+    "timestamp": 1797238974.7097938,
+    "root_event": "Мато Франкович — Результати виборів до міських районів — Дубровник"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/umirovljenicima-do-60-eura-za-dopunsko-roditeljima-jeftiniji-produzeni-boravak-sdp-predlaze-pet-mjera/",
+    "title": "Umirovljenicima do 60 eura za dopunsko, roditeljima jeftiniji produženi boravak: SDP predlaže pet mjera",
+    "timestamp": 1797238974.7097938,
+    "root_event": "SDP — Пропозиції до бюджету щодо виплат — Матулі"
+  },
+  {
+    "url": "https://023.hr/2026/12/objava-o-gasenju-interneta-za-42-sata-prosirila-se-bas-kad-su-zakazali-whatsapp-i-instagram/",
+    "title": "Objava o gašenju interneta za 42 sata proširila se baš kad su zakazali WhatsApp i Instagram",
+    "timestamp": 1797238974.7097938,
+    "root_event": "Skynet — Чутки про відключення інтернету — Світ"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/turizam-i-gospodarstvo/udruga-spasimo-male-iznajmljivace-dubrovnik-znacajno-mijenja-plan-nakon-javne-rasprave-zahtijevamo-novo-javno-savjetovanje-1595588",
+    "title": "Udruga ‘Spasimo male iznajmljivače‘: Dubrovnik značajno mijenja plan nakon javne rasprave - zahtijevamo novo javno savjetovanje!",
+    "timestamp": 1797238974.7097938,
+    "root_event": "Асоціація орендодавців — Вимога нових консультацій щодо плану — Дубровник"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/vinska-festa-prerasla-u-aferu-mozemo-sumnja-da-je-hrvoje-zekanovic-u-sukobu-interesa-smijesno-majo-opusti-se-1595586",
+    "title": "Vinska fešta prerasla u aferu; Možemo! sumnja da je Hrvoje Zekanović u sukobu interesa! ‘Smiješno! Majo, opusti se...‘",
+    "timestamp": 1797238974.7097938,
+    "root_event": "Možemo! — Звинувачення Хрвоє Зекановича у конфлікті інтересів — Шибеник"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/zupa/duper-o-miloslavicevim-izjavama-stjece-se-dojam-da-nacelniku-predstavljanje-proracuna-vise-sluzi-za-vlastitu-promociju-i-najavljivanje-velikih-projekata-1595584",
+    "title": "Duper o Miloslavićevim izjavama: ‘Stječe se dojam da načelniku predstavljanje proračuna više služi za vlastitu promociju i najavljivanje velikih projekata!‘",
+    "timestamp": 1797238974.7097938,
+    "root_event": "Ніколіна Дупер — Критика бюджетних заяв мера — Жупа дубровачка"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/dubrovacki-restauratori-priblizili-gradanima-tajne-ocuvanja-umjetnina-1595583",
+    "title": "Dubrovački restauratori približili građanima tajne očuvanja umjetnina",
+    "timestamp": 1797238974.7097938,
+    "root_event": "Реставратори — День відкритих дверей у майстернях — Дубровник"
   }
 ]
