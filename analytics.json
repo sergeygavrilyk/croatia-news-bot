@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 16:01:17",
-    "execution_time": 45.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 10,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "igračaka": 1,
-        "URL /sport/": 2,
-        "utakmici": 1,
-        "тег RSS nogomet": 5
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Šefica MI6 neuobičajeno otvoreno upozorila na opasnosti od AI-ja → Геоблок (Подія у Досі щодо штучного інтелекту) | Сутності: Blaise Metreweli, MI6, Doha, штучний інтелект",
-        "• ARK Mihelić blagdanskim druženjem u Viškovu najavio 30. obljetnicu → Побут інших міст (Святкування компанії у Вишково) | Сутності: ARK Mihelić, Viškovo, Toyota Ichiban",
-        "• Na Kaprije smo otišli zbog zubaca od 23 kila, a otkrili divnu priču: z → Побут інших міст (Місцева новина острова Каприє) | Сутності: острів Каприє, Шибеник, школа",
-        "• Zimska služba angažirala sve raspoložive ekipe u Zagrebu, intervencije → Побут інших міст (Прибирання ожеледиці в Загребі) | Сутності: Zimska služba, Zagrebački holding, Загреб",
-        "• Spektakularno otvorena Zimska Adventura u Trogiru: prvo klizalište, ča → Побут інших міст (Відкриття Адвенту в Трогірі) | Сутності: Трогір, Zimska Adventura, Toni Cetinski",
-        "• Sunčana subota izmamila je mnoge na Stradun, pogledajte tko je sve dan → Побут інших міст (Прогулянки та погода в Дубровнику) | Сутності: Страдун, Дубровник, свято св. Миколая"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 5
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Spuštene rolete noću smanjuju gubitak topline kroz prozor za oko 20 posto",
-        "[igračaka] Svatko pronašao nešto za sebe, a dječji osmijesi nikad širi: Božićni loppis nadmašio je sva očekivan",
-        "[URL /sport/] Dubrovkinja Iva Oberan peta na Grand Slamu u Tokiju",
-        "[utakmici] Policija maloljetniku oduzela pirotehnička sredstva, na utakmici 20-godišnjak prijavljen zbog paljen",
-        "[тег RSS nogomet] FOTO Prvoligaški lider pao na Krimeji. Franko Andrijašević zabio jedini pogodak",
-        "[тег RSS nogomet] Nezadovoljni navijači Manchester Uniteda ometali momčad prije utakmice. Pochettino razgovarao s njim",
-        "[тег RSS nogomet] Grobničan upisao peti uzastopni poraz. Trener Marin Mikac i dio Uprave podnijeli ostavke",
-        "[тег RSS nogomet] Nova odgoda u SHNL-u. Nakon Belupa i Hajduka, na travnjak neće niti Rudeš i Istra",
-        "[тег RSS nogomet] Chelsea uvjerljiv na svojem terenu protiv Liverpoola",
-        "[URL /sport/] Vratarka Hrvatske uoči drugog susreta na EP-u: “Čehinje igraju kući, ali nisu nepobjedive”"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-05 17:01:28",
     "execution_time": 193.3,
     "funnel": {
@@ -10356,5 +10261,97 @@
       "gemma-4-31b-it": 3
     },
     "translation_deferred": 2
+  },
+  {
+    "timestamp": "2026-12-14 17:01:50",
+    "execution_time": 114.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "тег RSS lifestyle": 2,
+        "тег RSS nogomet": 2,
+        "košarkaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Trener HNK Zadar Marin Miletić ulazi u stručni stožer Milanova kampa u Kranjskoj Gori",
+        "[тег RSS lifestyle] Ferrero torta bez pečenja od šest sastojaka: 20 minuta rada, ostalo odradi hladnjak",
+        "[тег RSS lifestyle] Rezanci s makom za Badnjak: slavonski obiteljski recept koji se prenosi generacijama",
+        "[тег RSS sport] Emanuela Kurtin s Kantrida kupa u Rijeci donijela srebro i broncu",
+        "[тег RSS sport] Košarkaši i košarkašice u istim ekipama igraju za Zaratiniće",
+        "[тег RSS sport] Kadeti Zadra 1954 prvaci Dalmacije, u Metkoviću pali i Opuzen i domaćin s dvojicom prvoligaša",
+        "[тег RSS nogomet] Podrška navijača Manchester Uniteda izgradnji novog stadiona se gotovo – prepolovila!",
+        "[тег RSS nogomet] Livaković sutra vjerojatno na vratima Barcelone u Kupu: “Bit će promjena”",
+        "[košarkaši] Rapski košarkaši organiziraju humanitarni turnir za udrugu “Pinokio”"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Zadarski list": 5,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.6-flash",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
