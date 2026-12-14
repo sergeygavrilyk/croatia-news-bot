@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 10:01:18",
-    "execution_time": 298.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "utakmice": 1,
-        "тег RSS sport": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Iranci povukli objavu da su srušili američki F-16: ‘Greškom ga je obor → Геоблок (Інцидент зі знищенням літака в Ірані) | Сутності: Іран, США, F-16, CENTCOM",
-        "• Polaganjem vijenaca na spomenicima na gradskom području odana počast s → Побут інших міст (Покладання вінків у Дубровнику) | Сутності: Дубровник, День захисників, Анте Войдович",
-        "• Dvadeset umjetnika i najmlađi stvaratelji na jednom mjestu: U Gospiću  → Побут інших міст (Виставка в Госпичі) | Сутності: Госпич, LikArt 12, Літко-сенська жупанія",
-        "• Uskoro “Najljepši glas za Pčelice” → Побут інших міст (Благодійна акція в Госпичі) | Сутності: Госпич, Пчеліце, Кіно Корзо",
-        "• Što je to toliko užasnulo Udrugu ‘Spasimo male obiteljske iznajmljivač → Побут інших міст (Дискусія про туризм у Дубровнику) | Сутності: Дубровник, План управління, Орендарі",
-        "• Dvorana u Gospiću bila je premala za sve posjetitelje: Pogledajte kako → Побут інших міст (Концерт фольклору в Госпичі) | Сутності: Госпич, Шірока Кула, Культурне товариство"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 5
-      },
-      "updates_marked": 1,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[utakmice] Maloljetnik u Zadru zatečen s petardama kategorije F3, mladić na Višnjiku palio bengalke za vrijeme ",
-        "[тег RSS sport] Alkar je na Višnjiku ubacio 31 poen u prvoj četvrtini i do posljednjih sekundi mučio Zadar, koji ost",
-        "[тег RSS nogomet] Upitno odigravanje utakmice Slaven Belupa i Hajduka. Koprivnički travnjak je djelomično zaleđen"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-05 11:01:23",
     "execution_time": 123.7,
     "funnel": {
@@ -10174,6 +10077,116 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-14 11:01:48",
+    "execution_time": 271.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "nogometnim": 1,
+        "тег RSS sport": 1,
+        "sportašima": 1,
+        "promo": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Europske burze u plusu na krilima rasta bankarskih dionica → Геоблок (Европейські біржі) | Сутності: Stoxx 600, Europska središnja banka",
+        "• Interaktivna predstava za djecu: Lovrjenac je ovog vikenda bio prepun  → Побут інших міст (Дубровник) | Сутності: Lovrjenac, Grinch, Saša Božić, Dubrovnik",
+        "• Meta svjesna “poteškoća” nakon prijava o padu Facebooka i Instagrama → Вже публікувалось (Збій у роботі соцмереж) | Сутності: Meta, Facebook, Instagram, Downdetector",
+        "• Zadar dobiva klizalište na Forumu! Ovog četvrtka otvara se Ice Wonderl → Дубль (Кінець про відкриття ковзанки) | Сутності: Zadar, Forum, Ice Wonderland",
+        "• Crobexi stagniraju uz negativni predznak → Побут інших міст (Загреб) | Сутності: Zagrebačka burza, Crobex, Auto Hrvatska, Končar",
+        "• “Otok živih priča”: TZ otoka Krka predstavila novi promotivni film → Побут інших міст (Крк) | Сутності: TZ otoka Krka, Level 52, Labin, Krk",
+        "• Nevjerojatan slučaj na graničnom prijelazu Čepikuće: 60-godišnjak se d → Побут інших міст (Дубровник) | Сутності: Čepikuće, Dubrovnik",
+        "• Rapisana četiri javna poziva za financiranje programa, projekata i man → Побут інших міст (Дубровник) | Сутності: Grad Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 5,
+        "Вже публікувалось": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č",
+        "[тег RSS sport] Taekwondo klub Ultima godinu zaključio s dva pehara i nizom medalja na Maksimir Openu",
+        "[sportašima] Dokumentarni film \"55 decibela\" stiže u Metković: Priča o hrvatskim sportašima koji ruše granice",
+        "[promo] Razvojni prioriteti Gorskog kotara nadilaze pitanje adrese Ureda",
+        "[URL /sport/] VIDEO Dotukao Hajduk u derbiju pa poručio: “Napravili smo što smo morali”"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
     }
   }
 ]
