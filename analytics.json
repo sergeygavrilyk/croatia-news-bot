@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04 20:01:20",
-    "execution_time": 300.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 14,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4,
-        "тег RSS nogomet": 1,
-        "тег RSS sport": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Predavanje „Mi smo došli kolendati“ Vicka Dragojevića u Saloči od zrca → Побут інших міст (Лекція в Дубровнику) | Сутності: Vicko Dragojević, Saloča od zrcala, Dubrovnik, Dubrovačke knjižnice",
-        "• Plenković nakon 10 godina u Predsjedništvu BiH, stigle prve reakcije → Геоблок (Візит Пленковича до Боснії і Герцеговини) | Сутності: Andrej Plenković, Predsjedništvo BiH, Sarajevo, Željko Komšić",
-        "• Izvješće o poslovanju Sanitata. Knežević: Postoje troškovi koji su nas → Побут інших міст (Міські справи Дубровника) | Сутності: Sanitat Dubrovnik, Viktorija Knežević, Dubrovnik, Državna revizija",
-        "• Vijenci i molitva za poginule pomorce → Побут інших міст (Вшанування моряків у Рієці) | Сутності: Rijeka, Robert Matić, Darko Glažar, Lučka kapetanija",
-        "• Hoće li dobre vijesti za Azil? Usvojen je proračun, na Grabovici se ‘d → Побут інших міст (Притулок для тварин у Дубровнику) | Сутності: Grabovica, Dubrovnik, Sklonište za životinje",
-        "• Pljušte reakcije na bagere na goranskoj rječici: “Uništili su mrijesti → Побут інших міст (Екологічний інцидент у Брод-на-Купі) | Сутності: Hrvatske vode, Curak, Brod na Kupi, Damir Juretić",
-        "• Klub vijećnika SDP-a u Županijskoj skupštini: Naši amandmani su odbije → Побут інших міст (Бюджет Дубровачко-Неретванської жупанії) | Сутності: SDP, Blaž Pezo, Dubrovačko-neretvanska županija",
-        "• Josip Brozović: TZ nije ni delnički ni mrkopaljski, on je goranski → Побут інших міст (Суперечка про туристичний офіс у Делниці) | Сутності: Josip Brozović, Delnice, Mrkopalj, Sunger, TZ Gorski kotar",
-        "• Otvorenje 6. međunarodne izložbe minijatura u Dubrovačkim knjižnicama → Побут інших міст (Виставка мініатюр у Дубровнику) | Сутності: Dubrovačke knjižnice, Dubrovnik, Narodna knjižnica Grad",
-        "• Sveučilište u Rijeci obilježilo 25 godina osiguravanja i razvoja kvali → Побут інших міст (Захід університету в Рієці) | Сутності: Sveučilište u Rijeci, Irena Vodopija Krstanović, Rijeka",
-        "• Zoran Krišković zamijenio Željka Šostarića Fumića na čelu Udruge Ružic → Побут інших міст (Подія спілки у Нові-Винодолськи) | Сутності: Zoran Krišković, Željko Šostarić Fumić, Novi Vinodolski, Ružica Vinodola",
-        "• Prijem opatijskog gradonačelnika: Bazen i školska dvorana najbitniji u → Побут інших міст (Прес-прийом мера Опатії) | Сутності: Fernando Kirigin, Opatija, press marenda"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Dezinficijens za ruke ne zamjenjuje sapun i vodu, objašnjava liječnik Cleveland Clinica",
-        "[тег RSS lifestyle] Kako pripremiti starinski podvarak od kiselog kupusa i dimljenih rebara u pećnici",
-        "[тег RSS lifestyle] Biberli iz švicarskog Appenzella: medenjaci s nadjevom od marcipana za blagdanski stol",
-        "[тег RSS lifestyle] Dječji kirurg upozorava na šest blagdanskih igračaka koje djeci mogu nanijeti teške ozljede",
-        "[тег RSS nogomet] Platini tuži FIFA-u, traži više od 50 milijuna eura odštete",
-        "[тег RSS sport] Hrvatske rukometašice svladale Austriju na otvaranju EP-a, Barišić donijela slavlje nakon isteka vre",
-        "[тег RSS košarka] Škrljevčani u Dubrovniku bili nadomak preokreta, ali ostali su praznih ruku"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-05 08:01:36",
     "execution_time": 348.5,
     "funnel": {
@@ -10180,6 +10070,117 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-14 08:01:39",
+    "execution_time": 297.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 6,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Subotnja zimska jutra u Dubrovniku: Organizira se tematski razgled ‘Du → Побут інших міст (Туристична подія в Дубровнику) | Сутності: Turistička zajednica grada Dubrovnika, Dubrovnik, Dubrovačka kolenda",
+        "• Čekala je vilu koja noću ulazi kroz prozor i nije htjela zaspati: uspo → Реклама (Роз розіграш подарунків від місцевих спонсорів) | Сутності: 023.hr, Zlatine domaće poslastice, Sugared & Co, Zadar",
+        "• Kvar Microsoftova sustava izazvao kaos diljem svijeta. Problemi zahvat → Світовий шум (Глобальний збій Microsoft та індійські авіалінії) | Сутності: Microsoft, Azure, IndiGo, Downdetector",
+        "• Dubrovački glumac i redatelj: ‘Bez ljudi nema grada, a u Dubrovniku je → Побут інших міст (Театральні нагороди та вистава у Дубровнику) | Сутності: Romano Nikolić, Arterarij, Kazalište Marina Držića, Dubrovnik",
+        "• Hrvatska olimpijka Marija Vrajić i Bepo Babara junaci dana, više od st → Спорт (Забіг у Біограді-на-Мору) | Сутності: AK Biograd, Biograd na Moru, Marija Vrajić, Božićna utrka",
+        "• Kao mlađa juniorka osvaja medalje među seniorkama. Uspjesi Ine Tomac p → Спорт (Плавання та орієнтувальне занурення в Дельницях) | Сутності: Ina Tomac, Petra Tomac, Delnice",
+        "• Ako čujete vatrogasce kod Studentskog centra, bez brige, riječ je o vj → Побут інших міст (Навчання пожежників у Дубровнику) | Сутності: JVP Dubrovački vatrogasci, Studentski centar, Dubrovnik",
+        "• “Brzo odrastanje”: Pred kraj godine smo dobili možda i najbolju predst → Побут інших міст (Театральна прем'єра поза Задаром) | Сутності: Filip Šovagović, Nina Violić, Nikolina Prkačin",
+        "• Matija Cvek ‘zagrijao‘ dubrovačku publiku: Jedan od najprepoznatljivij → Побут інших міст (Концерт у Дубровнику) | Сутності: Matija Cvek, Studentski dom, Dubrovnik",
+        "• Pogledao je više od 18.000 filmova u kinu. Rijeka večer posvećuje svom → Побут інших міст (Показ фільмів у Рієці) | Сутності: Art-kino, Marjan Štimac, Rijeka",
+        "• Na Sveučilištu u Zadru promoviran 21 prvostupnik Kulture i turizma → Дубль (Дублікат кандидат №0) | Сутності: Sveučilište u Zadru, Kultura i turizam, Jurica Grzunov, Zadar",
+        "• Kome je zapravo upućena ova jeziva uspavanka? Matija Ferlin donosi pre → Побут інших міст (Театральний фестиваль у Рієці) | Сутності: Matija Ferlin, Katana, TranziT, Jon Fosse",
+        "• Dubrovačka umjetnica Romana Milutin Fabris: ‘Boja me pokreće! Ne mogu  → Побут інших міст (Виставка художниці в Дубровнику) | Сутності: Romana Milutin Fabris, Umjetnička galerija Dubrovnik, Dubrovnik",
+        "• Otočna bajka. Iza malih lošinjskih balerina stoje trud, ljubav i ostva → Побут інших міст (Школа балету на Лошині) | Сутності: Katja Potočar, Lošinj, škola baleta",
+        "• Objavljeno koliko je birača izašlo na kotarske izbore u Dubrovniku → Побут інших міст (Районні вибори в Дубровнику) | Сутності: Dubrovnik, gradski kotari, mjesni odbori"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 10,
+        "Реклама": 1,
+        "Світовий шум": 1,
+        "Спорт": 2,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Square nakon gostovanja kod Dinama: Pa jedino naš vozač autobusa nije dobio žuti ili crveni karton u",
+        "[тег RSS nogomet] Talijani su pobjedom nad Španjolskom u finalu osvojili naslov svjetskih prvaka do 17 godina",
+        "[тег RSS nogomet] Nove pohvale Modriću nakon derbija: “Mogao bi igrati u papučama, a umjesto toga prvi pomaže u obrani",
+        "[тег RSS košarka] VIDEO Ivica Zubac odigrao je najbolju partiju ove sezone i odveo Pacerse do pobjede nad Pistonsima"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "023": 6
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
