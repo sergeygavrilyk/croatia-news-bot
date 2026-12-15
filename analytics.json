@@ -1,99 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 11:01:22",
-    "execution_time": 214.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 2,
-        "utakmica": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• U očekivanju svetog Nikole, najmlađe Dubrovčane zabavljao je mađioniča → Побут інших міст (Дитяче свято в Дубровнику) | Сутності: Дубровник, Святий Миколай, мажіонічар Спартанко",
-        "• Argola uspješna na Kupu Zagreb 2026.: četiri medalje i tri posebne nag → Побут інших міст (Змагання макетістів у Загребі) | Сутності: Рієка, Куп Загреб 2026, Аргола",
-        "• Zadranke oštro prozvale Severinu: ‘Pitate se gdje su. Mi ćemo vam reći → Вже публікувалось (Реакція на пісню співачки) | Сутності: Задар, Северина, Жене у Домівському рату",
-        "• U moru u Prtlogu u Istri pronađeno tijelo muškarca → Побут інших міст (Тіло чоловіка в Істрії) | Сутності: Істрія, Пртлог, поліція",
-        "• MVEP demantira: Hrvatska do sada nije protjerala osobe s diplomatskim  → Вже публікувалось (Спростування висилки дипломата) | Сутності: Загреб, Іран, МВЄП",
-        "• Umjetna inteligencija stigla na fakultete, pravila su različita: U Rij → Не за тематикою (Правила ШІ у вишах) | Сутності: Загреб, Рієка, Штучний інтелект"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Вже публікувалось": 2,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
-        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
-        "[тег RSS nogomet] Hajduk i Istra 1961 su objavili priopćenje nakon odgoda utakmica, reagirao je povjerenik SuperSport ",
-        "[URL /sport/] David Benavidez prekidom u trećoj rundi osvojio WBC naslov u kruzer kategoriji"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-06 12:01:15",
     "execution_time": 156.8,
     "funnel": {
@@ -10425,6 +10331,115 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-15 12:01:53",
+    "execution_time": 246.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "nogometni": 1,
+        "košarkaški": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Benčić: HDZ i DP su dotaknuli novo političko dno → Не за тематикою (Політичні заяви без ухвалених рішень) | Сутності: Sandra Benčić, Možemo!, Sabor, HDZ",
+        "• Pred Božić mnogi vjernici sjedaju sami za stol, a nova katolička platf → Реклама (Промоція платформи для знайомств) | Сутності: Katolička spajalica, Badnja večer, Božić",
+        "• Dođite na tradicionalni Božićni sajam u Lazaretima, evo kad počinje i  → Побут інших міст (Ярмарок у Дубровнику) | Сутності: Lazareti, Dubrovačka baština, Dubrovnik",
+        "• S 98 godina postavio svjetski rekord u sklekovima: “Bilo mi je lako” → Геоблок (Рекорд у Великій Британії) | Сутності: Bill Kober, Guinness World Records, Suffolk",
+        "• Luka Ploče uz 5G tehnologiju ulazi u novu eru digitalizacije: jedan od → Побут інших міст (Проєкт у порту Ploče) | Сутності: Luka Ploče, SmartPortPloče, CEF Digital",
+        "• “Druga zvijezda zdesna”: U Rijeci izložba koja posjetitelje vodi na pu → Побут інших міст (Виставка в Рієці) | Сутності: Filodrammatica, Korzo, Rijeka, INAF",
+        "• Ubio suprugu u Dubrovniku, tijelo bacio na građevinski otpad. Sada je  → Побут інших міст (Судовий процес у Дубровнику) | Сутності: Mustafa Kuralić, Općinski sud u Dubrovniku, Dubrovnik",
+        "• Crna Gora zatvorila još dva poglavlja, pa se oglasila o hrvatskom zaht → Геоблок (Переговори Чорногорії щодо вступу в ЄС) | Сутності: Milojko Spajić, Crna Gora, Bruxelles",
+        "• U Ilindenu tribina o kulturnim vezama i radionica o svadbenim običajim → Побут інших міст (Культурні заходи в Рієці) | Сутності: MKD Ilinden, Rijeka, Gordana Nikčevska",
+        "• VELIKI INTERVJU Alen Vitasović uoči koncerta u Rijeci: “Cijeli sam živ → Побут інших міст (Інтерв’ю та концерт у Рієці) | Сутності: Alen Vitasović, Exportdrvo, Rijeka",
+        "• Prije Božića u gospićkoj katedrali održat će se tradicionalni Božićni  → Побут інших міст (Концерт у Госпичі) | Сутності: Gospić, HKUD Degenija, katedrala Navještenja",
+        "• Turističko vijeće prihvatilo prijedlog Godišnjeg programa rada HTZ-a z → Не за тематикою (Внутрішній план турорганізації) | Сутності: HTZ, Turističko vijeće, Hrvatska"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Реклама": 1,
+        "Побут інших міст": 7,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[nogometni] Tamburica, dobra hrana i blagdansko veselje: Slavonija stiže na Šupjacu!",
+        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
+        "[тег RSS nogomet] Navijački poklič s posljednjeg SP-a u nogometu proglašen norveškom riječi godine"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Slobodna dalmacija": 3,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
     }
   }
 ]
