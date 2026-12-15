@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 12:01:15",
-    "execution_time": 156.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 2,
-        "utakmica": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Prijatelji životinja gradonačelniku Frankoviću: ‘Nastrano je da pas pi → Побут інших міст (Локальна дискусія довкола перформансу в Дубровнику) | Сутності: Mate Franković, Prijatelji životinja, Dubrovnik",
-        "• Loparsko vijeće u petak o proračunu za 2027., komunalnim ulaganjima i  → Побут інших міст (Місцевий бюджет громади Лопар) | Сутності: Općina Lopar, Općinsko vijeće, proračun 2027",
-        "• VIDEO Kakav moment na kninskom adventu! Ročnici krenuli natrag u vojar → Побут інших міст (Локальний концерт на адвенті в Кніні) | Сутності: Advent u Kninu, Daleka obala, Knin",
-        "• Svestrana ekonomistica Senka Rupić: “Moje je srce na daskama koje živo → Побут інших міст (Локальна монодрама та інтерв'ю у Рієці) | Сутності: Senka Rupić, Rijeka, Zagreb",
-        "• VIDEO Duh doba swinga u Kraljevici: Marko Tolja zabavio publiku progra → Побут інших міст (Місцевий концерт у Кралєвиці) | Сутності: Marko Tolja, Kraljevica, Sinatrovo"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
-        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
-        "[тег RSS nogomet] Hajduk i Istra 1961 su objavili priopćenje nakon odgoda utakmica, reagirao je povjerenik SuperSport ",
-        "[URL /sport/] David Benavidez prekidom u trećoj rundi osvojio WBC naslov u kruzer kategoriji"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-06 13:01:14",
     "execution_time": 305.0,
     "funnel": {
@@ -10440,6 +10355,114 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-15 13:01:50",
+    "execution_time": 199.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1,
+        "nogometni": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Franković pozvao Milatovića i podijelio dokument iz Arhiva: ‘Prevlaka  → Не за тематикою (Заява мера Дубровника про кордон) | Сутності: Mato Franković, Jakov Milatović, Prevlaka, Dubrovnik",
+        "• Brojni fanovi ostali kratkih rukava za Cavea u Šibeniku, organizatore  → Побут інших міст (Продаж квитків на концерт у Шибенику) | Сутності: Nick Cave, Šibenik, Tvrđava sv. Mihovila, Eventim",
+        "• U Bribiru naselja sv. Vid i Ugrini u srijedu bez vode → Побут інших міст (Відключення воды у Брибірі) | Сутності: Bribir, Sv. Vid, Ugrini, Žrnovnica",
+        "• Eurozastupnici podržali izbor Hernándeza de Cosa za čelnika Europske s → Геоблок (Призначення голови ЄЦБ у Брюсселі) | Сутності: Pablo Hernández de Cos, ESB, Europski parlament, Christine Lagarde",
+        "• Plenković otvorio Centar za starije u Dugoj Resi: Šaljemo poruku brige → Побут інших міст (Відкриття центру для літніх у Дугій Ресі) | Сутності: Andrej Plenković, Duga Resa, Centar za starije osobe",
+        "• “Jumanji: Otvoreni svijet” – velika avantura za Božić stiže u kina → Світовий шум (Анонс кінопрем'єри) | Сутності: Jumanji, Dwayne Johnson, Jack Black",
+        "• Šimpraga: Uklanjanje spomen-ploče Aleksandri Zec je negiranje sjećanja → Не за тематикою (Політична суперечка щодо пам'ятної дошки) | Сутності: Anja Šimpraga, Ivan Penava, Domovinski pokret, Sljeme"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Побут інших міст": 3,
+        "Геоблок": 1,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[URL /sport/] Square večeras protiv Fotexa lovi četvrtfinale Kupa!",
+        "[nogometni] Tamburica, dobra hrana i blagdansko veselje: Slavonija stiže na Šupjacu!"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Zadarski list": 4,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview",
+      "translate: gemini-4-hydrogen"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
