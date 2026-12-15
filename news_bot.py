@@ -94,6 +94,9 @@ REJECTED_FILE = "rejected_news.json"
 # T-35: денні підсумки по моделях для аналізу через місяць (analytics.json тримає лише 100 запусків ≈ 9 днів).
 MODEL_STATS_FILE = "model_stats.json"
 MODEL_STATS_KEEP_DAYS = 90
+# T-38 (R-32): опубліковані пости разом з оригіналом — для перевірки якості (quality_check.py).
+PUBLISHED_FILE = "published_posts.json"
+PUBLISHED_KEEP_DAYS = 7
 REJECTED_MEMORY_SECONDS = 24 * 60 * 60
 
 MAX_HISTORY_SIZE = 1000
@@ -476,6 +479,52 @@ def save_model_stats(stats: dict) -> None:
             f.flush()
             os.fsync(f.fileno())
         os.replace(temp_file, MODEL_STATS_FILE)
+    except Exception:
+        if os.path.exists(temp_file):
+            os.remove(temp_file)
+        raise
+
+
+def load_published_posts() -> list[dict]:
+    if not os.path.exists(PUBLISHED_FILE) or os.path.getsize(PUBLISHED_FILE) == 0:
+        return []  # the workflow «touch»-es the file before the first commit
+    try:
+        with open(PUBLISHED_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, json.JSONDecodeError):
+        logging.exception("Не вдалося прочитати %s; архів постів починається заново", PUBLISHED_FILE)
+        return []
+    return [post for post in data if isinstance(post, dict)] if isinstance(data, list) else []
+
+
+def remember_published(item: dict, translation: dict, model: str | None, pub_type: str,
+                       now: float | None = None) -> None:
+    """T-38 (R-32): keeps the published post next to the text the translator got, for PUBLISHED_KEEP_DAYS days.
+
+    Only for the quality check: the bot itself never reads this file to select or translate news."""
+    now = time.time() if now is None else now
+    posts = [post for post in load_published_posts()
+             if now - float(post.get("timestamp", 0)) <= PUBLISHED_KEEP_DAYS * 24 * 60 * 60]
+    posts.append({
+        "timestamp": int(now),
+        "url": item["url"],
+        "source": item.get("source", ""),
+        "model": model or "unknown",
+        "type": pub_type,  # image | text — as Telegram accepted it
+        "is_update": bool(item.get("is_update")),
+        "original_title": item.get("title", ""),
+        "original_text": item.get("description", ""),
+        "title": translation["title"],
+        "content": translation["content"],
+        "hashtags": translation["hashtags"],
+    })
+    temp_file = f"{PUBLISHED_FILE}.tmp"
+    try:
+        with open(temp_file, "w", encoding="utf-8") as f:
+            json.dump(posts, f, ensure_ascii=False, indent=1)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temp_file, PUBLISHED_FILE)
     except Exception:
         if os.path.exists(temp_file):
             os.remove(temp_file)
@@ -2769,6 +2818,11 @@ def process_backlog(stats: dict | None = None) -> None:
                 )
                 raise
 
+            try:
+                remember_published(item, translation, chunk_model, pub_type)
+            except Exception:
+                # T-38: archive for the quality check only — the post is already published and in history.
+                logging.exception("Не вдалося зберегти пост у %s", PUBLISHED_FILE)
             _count_translation_result(stats, chunk_model)
             item.pop("translation_failures", None)
             item.pop("retry_after", None)
@@ -2862,7 +2916,7 @@ def _enter_dry_run_sandbox() -> str:
     """
     sandbox = tempfile.mkdtemp(prefix="croatia-news-dry-run-")
     for name in (FEEDS_FILE, HISTORY_FILE, TITLES_FILE, BACKLOG_FILE,
-                 f"{BACKLOG_FILE}.bak", ANALYTICS_FILE, REJECTED_FILE, MODEL_STATS_FILE):
+                 f"{BACKLOG_FILE}.bak", ANALYTICS_FILE, REJECTED_FILE, MODEL_STATS_FILE, PUBLISHED_FILE):
         if os.path.exists(name):
             shutil.copy2(name, os.path.join(sandbox, name))
     os.chdir(sandbox)
