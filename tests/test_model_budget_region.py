@@ -55,10 +55,10 @@ def test_translate_defers_shared_model_when_budget_spent(bot):
     stats = bot._empty_stats()
     stats["model_attempts"] = [{"task": "filter", "model": SHARED, "outcome": "ok"}]
     cascade = bot.translate_cascade_with_budget(stats, runs, NOON_UTC)
-    assert cascade == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.5-flash-lite", SHARED]
+    assert cascade == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite", SHARED]
     assert stats["translate_budget_deferred"] == [SHARED]
     # фільтра бюджет не стосується
-    assert bot.FILTER_MODELS[1] == SHARED
+    assert bot.FILTER_MODELS[-1] == SHARED
 
 
 def test_lite_is_never_budgeted(bot):
@@ -66,8 +66,24 @@ def test_lite_is_never_budgeted(bot):
     lite = "gemini-3.5-flash-lite"
     runs = [run_with(PT_MIDNIGHT + 60, SHARED, 20), run_with(PT_MIDNIGHT + 60, lite, 30)]
     stats = bot._empty_stats()
-    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == ["gemma-4-31b-it", "gemini-4-hydrogen", lite, SHARED]
+    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == [
+        "gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash", lite, SHARED]
     assert stats["translate_budget_deferred"] == [SHARED]
+
+
+def test_budget_counts_every_shared_flash_model_separately(bot):
+    """R-34: у двох каскадах тепер три моделі з малою квотою; кожна має власний лічильник (R-16)."""
+    shared = ["gemini-4-hydrogen", "gemini-3.8-flash", SHARED]
+    budget = bot.SHARED_MODEL_TRANSLATE_BUDGET
+    runs = [run_with(PT_MIDNIGHT + 60, shared[0], budget), run_with(PT_MIDNIGHT + 60, shared[1], budget - 1)]
+    stats = bot._empty_stats()
+    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == [
+        "gemma-4-31b-it", "gemini-3.8-flash", SHARED, "gemini-3.5-flash-lite", "gemini-4-hydrogen"]
+    assert stats["translate_budget_deferred"] == ["gemini-4-hydrogen"]
+    # D-42: коли вичерпано всі три, lite опиняється другою — одразу після Gemma
+    runs = [run_with(PT_MIDNIGHT + 60, model, budget) for model in shared]
+    assert bot.translate_cascade_with_budget(bot._empty_stats(), runs, NOON_UTC) == [
+        "gemma-4-31b-it", "gemini-3.5-flash-lite", *shared]
 
 
 def test_budget_ignores_model_not_in_filter_cascade(load_bot):
@@ -90,11 +106,11 @@ def test_translation_uses_budget_cascade(bot, fake_gemini, monkeypatch, tmp_path
 
 
 def test_location_error_stops_cascade(bot, fake_gemini):
-    calls = fake_gemini(bot, {"gemini-3-flash-preview": [location_error()]})
+    calls = fake_gemini(bot, {bot.FILTER_MODELS[0]: [location_error()]})
     stats = bot._empty_stats()
     with pytest.raises(bot.GeminiRegionUnavailable):
         bot.call_gemini_json("prompt", stats)
-    assert calls == ["gemini-3-flash-preview"]  # решта каскаду не викликається
+    assert calls == [bot.FILTER_MODELS[0]]  # решта каскаду не викликається
     assert stats["model_attempts"][0]["outcome"] == "location"
 
 
@@ -106,7 +122,7 @@ def test_location_is_not_a_model_failure_for_memory(bot):
 
 
 def test_filter_location_error_propagates_without_alert(bot, fake_gemini, monkeypatch):
-    fake_gemini(bot, {"gemini-3-flash-preview": [location_error()]})
+    fake_gemini(bot, {bot.FILTER_MODELS[0]: [location_error()]})
     alerts = []
     monkeypatch.setattr(bot, "send_alert_to_admin", alerts.append)
     articles = [{"title": "Novost iz Zadra", "description": "Opis", "url": "https://023.hr/a/", "source": "023"}]
@@ -165,19 +181,19 @@ def test_weekly_report_lines(bot):
 
 
 # --- T-40 (R-33): Gemma — в обох каскадах, але денний бюджет перекладу (R-16) її не стосується ---
-def test_gemma_is_last_filter_reserve_and_not_under_translate_budget(bot):
+def test_gemma_is_first_in_both_cascades_and_not_under_translate_budget(bot):
     gemma = "gemma-4-31b-it"
-    assert bot.FILTER_MODELS[-1] == gemma and bot.TRANSLATE_MODELS[0] == gemma
+    assert bot.FILTER_MODELS[0] == gemma and bot.TRANSLATE_MODELS[0] == gemma
     assert not bot.has_small_daily_quota(gemma)
     stats = {"model_attempts": [{"task": "translate", "model": gemma, "outcome": "ok"}] * 20}
     assert bot.translate_cascade_with_budget(stats, []) == bot.TRANSLATE_MODELS
     assert "translate_budget_deferred" not in stats
 
 
-def test_gemma_filters_when_all_gemini_models_are_down(bot, fake_gemini):
+def test_last_filter_model_answers_when_the_rest_are_down(bot, fake_gemini):
     script = {model: [unavailable_error()] for model in bot.FILTER_MODELS[:-1]}
-    script["gemma-4-31b-it"] = [{"keep": [0], "rejected": []}]
+    script["gemini-3.6-flash"] = [{"keep": [0], "rejected": []}]
     calls = fake_gemini(bot, script)
     stats = bot._empty_stats()
     assert bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА").keep == [0]
-    assert calls[-1] == "gemma-4-31b-it" and stats["models_by_task"]["filter"] == "gemma-4-31b-it"
+    assert calls == bot.FILTER_MODELS and stats["models_by_task"]["filter"] == "gemini-3.6-flash"

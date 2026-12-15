@@ -115,7 +115,7 @@ def test_apply_model_memory(bot):
 
 
 def test_default_filter_cascade(bot):
-    assert bot.FILTER_MODELS[:3] == ["gemini-3-flash-preview", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    assert bot.FILTER_MODELS[:3] == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash"]
 
 
 def test_filter_prompt_other_source_same_event(bot, monkeypatch):

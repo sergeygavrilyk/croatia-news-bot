@@ -16,8 +16,8 @@ def run(day="2026-12-11", attempts=(), published=None, rejected=None):
 
 
 def test_translate_cascade_order(bot):
-    assert bot.TRANSLATE_MODELS == ["gemma-4-31b-it", "gemini-3.6-flash", "gemini-4-hydrogen",
-                                    "gemini-3.5-flash-lite"]
+    assert bot.TRANSLATE_MODELS == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash",
+                                    "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 
 
 def test_daily_totals_by_task_and_model(bot):

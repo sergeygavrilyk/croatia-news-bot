@@ -35,7 +35,8 @@ def test_sport_in_title_lead_or_hashtags_still_blocked(bot):
 
 @pytest.mark.parametrize("errors", [
     {"gemma-4-31b-it": [unavailable_error()], "gemini-3.6-flash": [deadline_error()],
-     "gemini-4-hydrogen": [unavailable_error()], "gemini-3.5-flash-lite": [quota_error()]},
+     "gemini-4-hydrogen": [unavailable_error()], "gemini-3.8-flash": [unavailable_error()],
+     "gemini-3.5-flash-lite": [quota_error()]},
 ])
 def test_all_models_unavailable_raises_gemini_unavailable(bot, fake_gemini, errors):
     fake_gemini(bot, errors)
@@ -45,7 +46,8 @@ def test_all_models_unavailable_raises_gemini_unavailable(bot, fake_gemini, erro
 
 def test_two_bad_answers_are_still_a_real_error(bot, fake_gemini):
     fake_gemini(bot, {"gemma-4-31b-it": ["not json"], "gemini-3.6-flash": ["not json"],
-                      "gemini-4-hydrogen": [unavailable_error()], "gemini-3.5-flash-lite": [unavailable_error()]})
+                      "gemini-4-hydrogen": [unavailable_error()], "gemini-3.8-flash": [unavailable_error()],
+                      "gemini-3.5-flash-lite": [unavailable_error()]})
     with pytest.raises(RuntimeError) as exc:
         bot.generate_news_texts_json("p", {0}, bot._empty_stats())
     assert not isinstance(exc.value, bot.GeminiUnavailable)
@@ -55,7 +57,8 @@ def test_two_bad_answers_are_still_a_real_error(bot, fake_gemini):
 def test_one_bad_answer_and_the_rest_down_is_outage_in_translation(bot, fake_gemini):
     """14.12 13:01 UTC: Gemma — bad_response, решта — 503."""
     fake_gemini(bot, {"gemma-4-31b-it": ["not json"], "gemini-3.6-flash": [unavailable_error()],
-                      "gemini-4-hydrogen": [deadline_error()], "gemini-3.5-flash-lite": [quota_error()]})
+                      "gemini-4-hydrogen": [deadline_error()], "gemini-3.8-flash": [unavailable_error()],
+                      "gemini-3.5-flash-lite": [quota_error()]})
     stats = bot._empty_stats()
     with pytest.raises(bot.GeminiUnavailable, match="одна модель дала некоректну відповідь"):
         bot.generate_news_texts_json("p", {0}, stats)
@@ -78,6 +81,7 @@ def test_wrong_ids_twice_from_one_model_count_as_one_bad_model(bot, fake_gemini)
     from conftest import translations
     fake_gemini(bot, {"gemma-4-31b-it": [translations(5, 6), translations(5, 6)],
                       "gemini-3.6-flash": [unavailable_error()], "gemini-4-hydrogen": [unavailable_error()],
+                      "gemini-3.8-flash": [unavailable_error()],
                       "gemini-3.5-flash-lite": [unavailable_error()]})
     with pytest.raises(bot.GeminiUnavailable):
         bot.generate_news_texts_json("p", {0, 1}, bot._empty_stats())
@@ -102,7 +106,8 @@ def test_mixed_outage_keeps_failure_counter(bot, fake_gemini, monkeypatch, tmp_p
     monkeypatch.setattr(bot.time, "time", lambda: now + 100)
     monkeypatch.setattr(bot, "deduplicate_news", lambda a, h=None, stats=None: (a, []))
     fake_gemini(bot, {"gemma-4-31b-it": ["not json"], "gemini-3.6-flash": [unavailable_error()],
-                      "gemini-4-hydrogen": [unavailable_error()], "gemini-3.5-flash-lite": [unavailable_error()]})
+                      "gemini-4-hydrogen": [unavailable_error()], "gemini-3.8-flash": [unavailable_error()],
+                      "gemini-3.5-flash-lite": [unavailable_error()]})
     stats = bot._empty_stats()
     with pytest.raises(bot.GeminiUnavailable):
         bot.process_backlog(stats)
