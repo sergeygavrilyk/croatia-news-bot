@@ -137,11 +137,15 @@ RETRY_COOLDOWN_SECONDS = 60 * 60
 # ділить денну квоту з перекладом — при 429 каскад перейде до lite (і «пам'ять» нижче).
 # 15.12.2026 (T-40, R-33): останнім резервом — gemma-4-31b-it. У тестовому запуску вона відібрала ті самі
 # 8 новин, що й робочий фільтр; відповідь на 16 кандидатів — 62 с.
-DEFAULT_FILTER_MODELS = ("gemini-3-flash-preview,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite,"
-                         "gemma-4-31b-it")
+# 15.12.2026 (T-42, R-34, рішення власника): новий порядок — Gemma 4 перша; gemini-3-flash-preview і
+# gemini-3.1-flash-lite у фільтрі більше не використовуються (коментарі вище — історія попередніх каскадів).
+DEFAULT_FILTER_MODELS = ("gemma-4-31b-it,gemini-4-hydrogen,gemini-3.8-flash,gemini-3.5-flash-lite,"
+                         "gemini-3.6-flash")
 # T-35 (11.12, рішення власника): Gemma 4 31B — перша (окрема квота, ~1500 запитів/добу), Gemini 4 Hydrogen —
 # третя, lite — остання (11.12 lite переписала два пости хорватською замість перекладу, D-38).
-DEFAULT_TRANSLATE_MODELS = "gemma-4-31b-it,gemini-3.6-flash,gemini-4-hydrogen,gemini-3.5-flash-lite"
+# T-42 (15.12, R-34, рішення власника): Hydrogen — друга, повернуто 3.8-flash (третя), 3.6-flash — четверта.
+DEFAULT_TRANSLATE_MODELS = ("gemma-4-31b-it,gemini-4-hydrogen,gemini-3.8-flash,gemini-3.6-flash,"
+                            "gemini-3.5-flash-lite")
 # Таймаут одного запиту: модель, що «зависла», не блокує запуск — каскад перейде до наступної.
 # 90 с: звичайна відповідь — 5–40 с; 30.10 увечері перевантажені моделі мовчали по 3 хв (504).
 GEMINI_TIMEOUT_MS = 90_000
@@ -176,7 +180,8 @@ MODEL_MEMORY_LOOKBACK_SECONDS = 24 * 60 * 60
 # Мінус 10 хв — запас на «плаваючий» старт запусків (cron-job.org + черга GitHub Actions).
 MODEL_PROBE_INTERVAL_SECONDS = 3 * 60 * 60 - 10 * 60
 MODEL_FAILURE_OUTCOMES = {"unavailable", "deadline", "timeout", "quota"}
-# Денний бюджет моделі, що стоїть в обох каскадах (зараз gemini-3.6-flash, D-14): її free tier
+# Денний бюджет моделі, що стоїть в обох каскадах (D-14; з 15.12, R-34, — gemini-4-hydrogen,
+# gemini-3.8-flash і gemini-3.6-flash, кожна рахується окремо): її free tier
 # (20 запитів/добу) — спільний для фільтра й перекладу. Lite-моделі (500 запитів/добу — AI Studio,
 # 31.10) під бюджет не потрапляють (`has_small_daily_quota()`). Рішення власника 31.10 (R-16): квоту береже
 # фільтр — переклад відкладає таку модель у кінець свого каскаду, коли за добу вже зроблено
