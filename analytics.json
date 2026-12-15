@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 13:01:14",
-    "execution_time": 305.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Muškarac poginuo u padu s električnog romobila u Baškoj Vodi → Побут інших міст (ДТП у Башкій Воді) | Сутності: Baška Voda, električni romobil, policija",
-        "• Komemorativni skup na Srđu uz Dan dubrovačkih branitelja → Побут інших міст (Захід у Дубровнику) | Сутності: Srđ, Dubrovnik, Dan dubrovačkih branitelja",
-        "• Skijanje sve skuplje, a Kronplatz opet pun Hrvata: “Zagoreni pomfri je → Геоблок (Лижний сезон в Італії) | Сутності: Kronplatz, Dolomiti, Hrvatska",
-        "• Šibenski pomorci položili vijence u more u spomen poginulim i nestalim → Побут інших міст (Подія у Шибенику) | Сутності: Šibenik, blagdan sv. Nikole, pomorci",
-        "• Tesa je prva beba rođena na blagdan sv. Nikole u KBC-u Rijeka: Zajedni → Побут інших міст (Події в пологовому будинку Рієки) | Сутності: Rijeka, KBC Rijeka, Domovinski rat",
-        "• FOTOGALERIJA Pogledajte tko se sve sredio za šetnju gradom. Šibenska š → Побут інших міст (Прогулянка у Шибенику) | Сутності: Šibenik, gradska jezgra, Cropix",
-        "• Otočac je zahvalio svojim brojnim volonterima → Побут інших міст (Нагородження волонтерів у Оточаці) | Сутності: Otočac, Gacko pučko otvoreno učilište, volonteri",
-        "• ‘Zahvaljujući našim braniteljima, križ je ostao na Srđu i zaštitio gra → Побут інших міст (Крісний шлях на Srđu) | Сутності: Srđ, Dubrovnik, Policijska škola Josip Jović"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
-        "[URL /sport/] Formula 1 uvodi niz promjena. Utrke će biti kraće, a TV gledatelji moći će pratiti otkucaje srca voz"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-06 14:01:16",
     "execution_time": 95.7,
     "funnel": {
@@ -10464,5 +10365,135 @@
     "published_by_model": {
       "gemini-4-hydrogen": 3
     }
+  },
+  {
+    "timestamp": "2026-12-15 14:01:53",
+    "execution_time": 222.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "URL /sport/": 2,
+        "nogometni": 1,
+        "тег RSS nogomet": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Ugovoreno uključivanje željeznice u sustav javnog prijevoza u Rijeci i → Побут інших міст (Локальний транспортний проект у Рієці.) | Сутності: Rijeka, HŽ Putnički prijevoz, Autotrolej",
+        "• U Sponzi se otvara izložba ‘Pozdrav iz Dubrovnika: Ivan Kulišić, nakla → Не за тематикою (Локальна виставка у Дубровнику.) | Сутності: Dubrovnik, Ivan Kulišić, Sponza",
+        "• Legendarni Deep Purple nastupit će 5. lipnja u pulskoj Areni → Не за тематикою (Концерт у Пулі.) | Сутності: Deep Purple, Pula, Arena",
+        "• Klapa Kaše uoči Dore zamijenila mandoline i nošnje kombinezonima i lop → Не за тематикою (Локальна подія у Дубровнику.) | Сутності: Klapa Kaše, Dubrovnik, Dora",
+        "• Viniciju B. Lupisu i Muzejima i galerijama Konavala posebna ICOM-ova p → Не за тематикою (Нагорода у сфері культури.) | Сутності: Vinicije B. Lupis, ICOM, Zagreb",
+        "• dm donirao Centar izvor Selce → Побут інших міст (Благодійна акція у Сельце.) | Сутності: dm, Selce, Izvor Selce",
+        "• Raspisan natječaj za ravnatelja Kuće halubajskega zvončara. Damiš: Jav → Побут інших міст (Кадровий конкурс у Вішково.) | Сутності: Viškovo, Dominik Damiš, Kuća halubajskega zvončara",
+        "• Rijeka Gateway donacijom i angažmanom zaposlenika uljepšao blagdane št → Побут інших міст (Благодійна акція у Рієці.) | Сутності: Rijeka Gateway, Rijeka, Ivana Brlić Mažuranić",
+        "• Klub 100 kapi otoka Krka: I nakon stotinu darivanja nastavljaju pomaga → Побут інших міст (Діяльність клубу на острові Крк.) | Сутності: Klub 100 kapi, Krk, Zabok",
+        "• Crometeo pokrenuo mrežu s više od tisuću meteoroloških postaja → Не за тематикою (Технічний проект метеорологічної мережі.) | Сутності: Crometeo, meteorološke postaje",
+        "• Predstavnici hrvatskih kompanija posjetili brodogradilište Naval Grupe → Геоблок (Візит у Францію.) | Сутності: Naval Grupa, Lorient, Hrvatska ratna mornarica"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Не за тематикою": 5,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[URL /sport/] Poznata imena stižu na ovogodišnji Dubrovnik Prestige: ‘Od Bake Sliškovića do Jerka Leka‘",
+        "[URL /sport/] Square večeras protiv Fotexa lovi četvrtfinale Kupa!",
+        "[nogometni] Tamburica, dobra hrana i blagdansko veselje: Slavonija stiže na Šupjacu!",
+        "[тег RSS nogomet] Wayne Rooney o igračima Uniteda: “Ponašaju se kao djeca, ne trče, ne idu agresivno u duele…”",
+        "[promo] Addiko banka osvojila broncu na European Excellence Awards za kampanju „Glasno o novcu”"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Zadarski list": 4,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 7,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
