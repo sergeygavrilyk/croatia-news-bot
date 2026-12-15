@@ -1,80 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 15:01:18",
-    "execution_time": 4.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 28,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Analitičar: Plenković politički nadilazi konkurente, a SDP već desetlj → Не за тематикою (Політичний аналіз загальнонаitiчної політики) | Сутності: Andrej Plenković, Aleksandar Musić, SDP, Hrvatska",
-        "• Rapski učenik Antonio Fafanđel u Puli najbolji u otvaranju i posluživa → Побут інших міст (Шкільне змагання сомельє в Пулі) | Сутності: Antonio Fafanđel, Rab, Pula, Junior Sommelier Cup",
-        "• Matica slovačka Rijeka održala tradicionalni koncert “Božić dolazi” → Побут інших міст (Концерт у Рієці) | Сутності: Rijeka, Trsat, Matica slovačka, Ermina Duraj"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 24,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Domaća orahnjača po starinski: kako dobiti mekano tijesto i sočan nadjev od oraha",
-        "[тег RSS lifestyle] Zašto grah u ekspres loncu ostaje tvrd, a umak zagori i kako to izbjeći",
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[URL /sport/] Kad ih ide, ide ih: Lucija Ćirić Bagarić osvojila svoj četvrti WTA turnir, smiješi joj se Grand Slam"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-06 16:01:14",
     "execution_time": 32.6,
     "funnel": {
@@ -10501,6 +10426,98 @@
     "errors_count": 0,
     "gemini_retries": 5,
     "batch_size": 6,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-15 16:02:19",
+    "execution_time": 102.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Stručnjaci sa Stanforda objašnjavaju koliko proteina zapravo trebamo i koje su zablude najčešće",
+        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
+        "[URL /sport/] Poznata imena stižu na ovogodišnji Dubrovnik Prestige: ‘Od Bake Sliškovića do Jerka Leka‘",
+        "[URL /sport/] Square večeras protiv Fotexa lovi četvrtfinale Kupa!"
+      ]
+    },
+    "backlog": {
+      "total_size": 29,
+      "sources": {
+        "Zadarski list": 17,
+        "Slobodna dalmacija": 8,
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.6-flash",
+      "translate: gemma-4-31b-it",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 9,
     "filter_candidates_limit": 40
   }
 ]
