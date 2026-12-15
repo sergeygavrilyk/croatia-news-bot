@@ -8,6 +8,10 @@ on:
         description: "Тестовий запуск: пости — в адмін-чат з позначкою ТЕСТ, файли стану не змінюються"
         type: boolean
         default: false
+      filter_models:
+        description: "Лише для тестового запуску: моделі фільтра через кому (порожньо — звичайний каскад)"
+        type: string
+        default: ""
       weekly_report:
         description: "Лише тижневий звіт адміну (без новин і публікацій, стан не змінюється)"
         type: boolean
@@ -57,7 +61,8 @@ jobs:
         DRY_RUN: ${{ inputs.dry_run }}
         # Каскади моделей Gemini (T-04): Settings -> Secrets and variables -> Actions -> Variables.
         # Якщо змінну не створено — беруться значення за замовчуванням з news_bot.py.
-        GEMINI_FILTER_MODELS: ${{ vars.GEMINI_FILTER_MODELS }}
+        # T-40: filter_models діє лише разом з галочкою «Тестовий запуск» — робочі запуски його ігнорують.
+        GEMINI_FILTER_MODELS: ${{ (inputs.dry_run && inputs.filter_models) || vars.GEMINI_FILTER_MODELS }}
         GEMINI_TRANSLATE_MODELS: ${{ vars.GEMINI_TRANSLATE_MODELS }}
       run: python news_bot.py ${{ inputs.weekly_report && '--weekly-report' || '' }}
 
