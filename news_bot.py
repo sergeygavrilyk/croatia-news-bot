@@ -1532,6 +1532,7 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
 
     last_error = None
     outcomes: list[str] = []
+    outcomes_by_model: dict[str, set[str]] = {}
     for model_name in available:
         # Retry a transient failure once per model; otherwise move to fallback model.
         # Exhausted quota (429) is not retried: the model is skipped until the end of the run.
@@ -1585,6 +1586,7 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
             except Exception as exc:
                 last_error = exc
                 outcomes.append(classify_model_error(exc))
+                outcomes_by_model.setdefault(model_name, set()).add(outcomes[-1])
                 _record_model_attempt(stats, task, model_name, outcomes[-1])
                 if stats is not None:
                     stats["gemini_retries"] += 1
@@ -1625,7 +1627,24 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
             f"{operation}: Gemini недоступний — усі моделі каскаду ({', '.join(available)}) "
             f"відповіли 503 / 504 / таймаутом / квотою"
         ) from last_error
+    if is_mixed_outage(cascade, outcomes_by_model):
+        raise GeminiUnavailable(
+            f"{operation}: Gemini недоступний — одна модель дала некоректну відповідь, решта каскаду "
+            f"({', '.join(cascade)}) — 503 / 504 / таймаут / квота"
+        ) from last_error
     raise RuntimeError(f"Усі моделі Gemini не змогли виконати операцію {operation}") from last_error
+
+
+def is_mixed_outage(cascade: list[str], outcomes_by_model: dict[str, set[str]]) -> bool:
+    """D-41 (R-33): exactly one model gave a bad answer and every other model was unavailable.
+
+    14.12: Gemma returned a bad answer, the other three — 503; the run was red and the three articles got
+    a translation failure, though there was no model left to retry with. Two or more models with a bad
+    answer are still a real error: then the request or the article is the likely cause. A model missing
+    from outcomes_by_model was skipped because its quota had run out — it counts as unavailable."""
+    bad = [model for model, outcomes in outcomes_by_model.items() if not outcomes <= MODEL_FAILURE_OUTCOMES]
+    return len(bad) == 1 and len(set(cascade)) > 1 \
+        and outcomes_by_model[bad[0]] <= MODEL_FAILURE_OUTCOMES | {"bad_response"}
 
 
 def root_events_by_id(roots: list[RootEvent], candidate_ids: set[int]) -> dict[int, str]:
