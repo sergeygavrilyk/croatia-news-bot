@@ -1,106 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 10:01:16",
-    "execution_time": 248.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "utakmica": 1,
-        "turniru": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Dječji advent u Velom Lošinju donosi jedanaest dana veselja za djecu → Побут інших міст (Дитячий адвент у Великому Лошині) | Сутності: Veli Lošinj, Veloselski dječji advent, udruga Relive, Magic Leon",
-        "• Danas se s dubokim pijetetom sjećamo svih poginulih branitelja i civil → Побут інших міст (День захисників у Дубровнику) | Сутності: Dubrovnik, Mato Franković, Dan dubrovačkih branitelja, 6. prosinca 1991.",
-        "• Rekordnih 45 momčadi po buri i hladnoći izvuklo više od 41 kilograma l → Спорт (Змагання з лову кальмарів на Вірі) | Сутності: Vir, Virski lignjolov, Josip Bašić, udruga Zaratinići",
-        "• Splitski TBF zatvorio subotnju adventsku večer na Trgu Petra Zoranića → Вже публікувалось (Концерт TBF у Задарі вже публікувався) | Сутності: TBF, Zadar, Trg Petra Zoranića, Mia Dimšić",
-        "• Emin Teskeredžić – zagrebački znanstvenik s riječkom praksom → Побут інших міст (Некролог науковця з Загреба та Рієки) | Сутності: Emin Teskeredžić, Zagreb, Rijeka, Veli Srakane",
-        "• Mia Dimšić prvim koncertom na Forumu otvorila novu adventsku lokaciju  → Вже публікувалось (Концерт Мії Дімшич у Задарі вже публікувався) | Сутності: Mia Dimšić, Zadar, Forum, TBF",
-        "• U subotu, 12. prosinca, u Bilaju se održava komemoracija za poginule r → Побут інших міст (Комеморація у Білаї) | Сутності: Bilaj, Rijeka, Gospić, UHDDR Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 4,
-        "Спорт": 1,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
-        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
-        "[turniru] Više od 200 djece igralo na Belvederu na Memorijalnom turniru „Tonči Smolčić – Smola”"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-06 11:01:22",
     "execution_time": 214.4,
     "funnel": {
@@ -10411,6 +10310,121 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-15 11:02:01",
+    "execution_time": 287.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "nogometni": 1,
+        "košarkaški": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• AI može nacrtati Komižu, ali ne i zvuk “Porca miseria!” iz kuhinje: Pr → Побут інших міст (Подія в Коміжі, не стосується Задара.) | Сутності: Dragan Petric, Komiška nona, Komiža",
+        "• “Se lipote čuda svita…”: otkrivamo koliko je koštao novi slogan TZ Kva → Побут інших міст (Локальна подія в Рієці.) | Сутності: TZ Kvarnera, Marijana Kalčić, Rijeka",
+        "• Zadrani zapalili atmosferu na šibenskom koncertu ‘Zdravo, o zvijezdo m → Побут інших міст (Концерт у Шибенику.) | Сутності: Tomislav Bralić, Klapa Intrade, Šibenik",
+        "• Riječani se ponovo žele upoznavati uživo: Više od 140 sudionika na Off → Побут інших міст (Локальна подія в Рієці.) | Сутності: Rijeka, Off.line večeri, Speed dating",
+        "• ESB otkrio novi izgled eura, a prve novčanice stižu početkom 2030-ih → Вже публікувалось (Інформація вже була в історії.) | Сутності: ESB, Euronovčanice, Atelier Goppel-Toperngpong",
+        "• Počinju 19. Mirisi Božića u Konavlima: prvi vikend donosi tri posebna  → Побут інших міст (Локальна подія в Конавле.) | Сутності: Konavle, Mirisi Božića, Čilipi",
+        "• Predstavljanje knjige autorice Barbare Bojčić ”Rijeka u najboljim godi → Побут інших міст (Локальна подія в Рієці.) | Сутності: Barbara Bojčić, Rijeka, Gradska knjižnica",
+        "• Sniježničarke i Sniježničari počeli zimski dio sezone uspona: više neg → Побут інших міст (Локальна подія за межами Задара.) | Сутності: HPD Sniježnica, Orjen, Brgat",
+        "• Posljednja ovogodišnja Kino učionica u Palachu posvećena organiziranju → Побут інших міст (Локальна подія в Рієці.) | Сутності: Palach, Rijeka, Kino učionica",
+        "• Banjol proslavio svetu Luciju uz pjesmu školaraca i klapa → Побут інших міст (Локальна подія в Баньолі.) | Сутності: Banjol, Udruga sv. Lucija, Rab"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 9,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
+        "[nogometni] Tamburica, dobra hrana i blagdansko veselje: Slavonija stiže na Šupjacu!",
+        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
+        "[тег RSS nogomet] PSG prijavio prihod od 802 milijuna eura za prošlu sezonu, dva europska velikana uprihodila su više "
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
