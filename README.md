@@ -19,7 +19,7 @@ cron-job.org ──(HTTP POST, щогодини вдень)──▶ GitHub Acti
    Google Gemini (AI Studio) ◀──────────────────│    3. finally: analytics.json, звіт адміну в Telegram
    Telegram Bot API ◀───────────────────────────│
                                                 └─ git commit + push файлів стану
-                                                   (posted_news.txt, posted_titles.txt, news_backlog.json, analytics.json, rejected_news.json, model_stats.json)
+                                                   (posted_news.txt, posted_titles.txt, news_backlog.json, analytics.json, rejected_news.json, model_stats.json, published_posts.json)
 ```
 \* У дужках — під час надолуження: після запусків із «☁️ Gemini недоступний» партія +3 за кожен такий запуск поспіль, до 12 (R-27).
 
@@ -38,6 +38,8 @@ Python 3.11 · `feedparser` · `cloudscraper` + `beautifulsoup4` (повний �
 | `news_backlog.json` | Черга новин — **пише бот** |
 | `analytics.json` | Статистика 100 останніх запусків — **пише бот** |
 | `model_stats.json` | Денні підсумки по моделях Gemini за 90 днів (виклики, 503/504/квоти, опубліковані й відхилені переклади) — **пише бот** |
+| `published_posts.json` | Опубліковані пости за 7 днів разом з оригіналом, для перевірки якості — **пише бот** |
+| `quality_check.py` | Відбір постів для перевірки якості: підозрілі + 5 випадкових (лише читає файли, без мережі) |
 | `requirements.txt` | Залежності |
 | `.github/workflows/news_bot_run.yml` | Запуск у хмарі + коміт стану |
 | `check_models.py`, `ping_gemini.py`, `test_rss.py` | Ручні утиліти |
@@ -81,6 +83,9 @@ python test_rss.py            # чи відповідають RSS-адреси
 - **Тестовий запуск (`DRY_RUN`)** — перевірити зміну (промпт, модель, джерело) без публікації в канал і без зміни файлів стану: GitHub → **Actions → Croatia News Automator → Run workflow** → обрати гілку (зазвичай гілку PR) → поставити галочку **«Тестовий запуск»** → Run. В адмін-чат прийдуть до 3 готових постів з позначкою «🧪 ТЕСТ» і звіт «ТЕСТОВИЙ ЗАПУСК» (з причинами відхилень). RSS, фільтр і переклад — справжні, тож витрачається 1 запит до моделі фільтра і 1 до моделі перекладу; не запускати десятки разів на день. Локально: `$env:DRY_RUN=1; python news_bot.py` (потрібен `ADMIN_CHAT_ID` у `.env`).
 
 - **Тижневий звіт** — приходить в адмін-чат сам, з першим запуском понеділка. Отримати зараз: **Actions → Croatia News Automator → Run workflow** → галочка **«Лише тижневий звіт»** → Run (новини не збираються, стан не змінюється).
+
+### Перевірка якості постів
+Після `git pull`: `python quality_check.py --days 2`. Друкує підозрілі пости (мова, числа, 🇺🇦, хештеги, довжина) і 5 випадкових — з оригіналом і перекладом поруч, заголовки всіх постів (для пошуку дублів) і відхилене фільтром про Задар. Підозра — ще не помилка: висновок робить людина або Claude.
 
 ## Перевірки коду (тести)
 
