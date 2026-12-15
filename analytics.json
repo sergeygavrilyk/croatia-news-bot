@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 09:01:20",
-    "execution_time": 337.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "utakmica": 1,
-        "turniru": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Sastaju se Meloni i Le Pen: tema je stvaranje blokirajuće manjine u Vi → Геоблок (Зустріч політиків у Римі) | Сутності: Marine Le Pen, Giorgia Meloni, Rim, Vijeće EU-a",
-        "• Neki trenuci se ne planiraju: ročnici morali nazad u vojarnu, Daleka o → Побут інших міст (Концерт у Кніні) | Сутності: Knin, Daleka obala, ročnici, Advent",
-        "• Iva Rinčić o prosvjedu pod njezinim prozorom: “Keleminec zastrašuje, a → Побут інших міст (Протест під будинком у Рієці) | Сутності: Iva Rinčić, Dražen Keleminec, Rijeka, prosvjed",
-        "• Mia Dimišić pjevala na Forumu, TBF nastupili na Trgu Petra Zoranića → Вже публікувалось (Концерти в Задарі) | Сутності: Mia Dimšić, TBF, Forum, Trg Petra Zoranića",
-        "• Slovenci danas glasaju na referendumu o Janšinim reformama, on traži l → Геоблок (Референдум у Словенії) | Сутності: Janez Janša, Slovenija, referendum, Ljubljana",
-        "• Trag u beskraju Straduna: Dubrovčani su sinoć uživali u vječnim hitovi → Побут інших міст (Концерт у Дубровнику) | Сутності: Dubrovnik, Stradun, Oliver Dragojević, Zorica Kondža",
-        "• Zadranin Vito Cicero prešao u Mladost iz Bjelovara! → Спорт (Трансфер ватерполіста) | Сутності: Vito Cicero, VK Mladost Bjelovar, VK Zadar, vaterpolo",
-        "• Slave se dvije velike obljetnice: stručno vodstvo ‘Korijeni nastanka M → Побут інших міст (Екскурсія в музеї Шибеника) | Сутності: Muzej grada Šibenika, Šibenik, obljetnica"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 4,
-        "Вже публікувалось": 1,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[URL /sport/] U Gospinom polju pala Spačva, Ardiaei pobijedio s čak 12 razlike",
-        "[utakmica] U Biogradu se danas igra odgođena utakmica - u 15. kolu Zadru bod, Vitez poražen!",
-        "[turniru] Više od 200 djece igralo na Belvederu na Memorijalnom turniru „Tonči Smolčić – Smola”",
-        "[тег RSS košarka] Boston i Memphis kompletirali polufinalne parove NBA kupa. Detroit i Portland ispali"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-06 10:01:16",
     "execution_time": 248.0,
     "funnel": {
@@ -10398,6 +10296,121 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-15 10:02:00",
+    "execution_time": 245.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "sporta": 1,
+        "košarkaški": 1,
+        "тег RSS nogomet": 1,
+        "turniru": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Jazine u nedjelju bez mobitela: KK Diadora i Marionata Zadar zovu na a → Спорт (Баскетбольний турнір у Задарі) | Сутності: KK Diadora, Marionata Zadar, Jazine, Zadar",
+        "• Novi paket mjera u Kostreni: Povećana socijalna prava i prava starijih → Побут інших міст (Соціальні виплати в Кострені) | Сутності: Općina Kostrena, Kostrena, Centar za starije osobe Kostrena",
+        "• Na magistrali u Kuparima sudar dva vozila; ozlijeđeno je više osoba, p → Побут інших міст (ДТП у Купарах біля Дубровника) | Сутності: Kupari, Opća bolnica Dubrovnik, magistrala",
+        "• Vuk Vuković pristao na trajnu zabranu trgovanja vrijednosnim papirima  → Геоблок (Фінансовий скандал у США) | Сутності: Vuk Vuković, SEC, Oraclum Capital LLC, SAD",
+        "• U teškoj prometnoj nesreći u Žaboriću poginuo 43-godišnjak; u okuci iz → Побут інших міст (Смертельне ДТП у Жаборичі) | Сутності: Žaborić, D-8, Šibenik"
+      ],
+      "rejected_by_reason": {
+        "Спорт": 1,
+        "Побут інших міст": 3,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
+        "[sporta] Učenici iz Zadra i Gospića skupljat će bakine recepte i od njih napraviti turistički suvenir",
+        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
+        "[тег RSS nogomet] PSG prijavio prihod od 802 milijuna eura za prošlu sezonu, dva europska velikana uprihodila su više ",
+        "[turniru] Vaterpolo i humanost. Legende ponovno uskaču u bazen, ovoga puta za osmijehe djece"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "023": 4,
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
     }
   }
 ]
