@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-12-05 20:01:15",
-    "execution_time": 207.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 13,
-      "rejected_by_keywords": 12,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 5,
-        "sport": 1,
-        "igračaka": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 1,
-        "nogometa": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Na Rabu se otvara Prostor za mlade: Druženje, radionice i besplatno ps → Побут інших міст (Острів Раб) | Сутності: Rab, Crveni križ Rab, Prostor za mlade, Ministarstvo rada",
-        "• Nema do Tata! Pokreću veliki humanitarni projekt ‘Zajedno do krova‘ → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Tata je Tata Dubrovnik, Zajedno do krova, Dubrovačko-neretvanska županija",
-        "• Zbog radova cesta u Banjolu zatvara se za vozila od 7. do 14. prosinca → Побут інших міст (Острів Раб) | Сутності: Banjol, Grad Rab, cesta BN 33",
-        "• Preminuo je Ivo Brnada Ćifo, dubrovački branitelj i legenda Grada. Mno → Побут інших міст (Дубровник) | Сутності: Ivo Brnada Ćifo, Dubrovnik, Branitelji Dubrovnika",
-        "• Priča o medvjedima potaknula djecu na izradu gitara → Побут інших міст (Лопар) | Сутності: Lopar, Mala čitaonica, Zelda Bašić, Mirta Mitrović",
-        "• Opatijska Ledena čarolija otvorena u čarobnom ambijentu amfiteatra Lje → Побут інших міст (Опатія) | Сутності: Opatija, Ledena čarolija, Ljetna pozornica",
-        "• Napustio nas je Ivo Brnada Ćifo, dubrovački branitelj i legenda Grada → Дубль (Дубль новини 4) | Сутності: Ivo Brnada Ćifo, Dubrovnik, Branitelji Dubrovnika",
-        "• Franković se okomio na udrugu zbog ‘žene koja doji psa‘ i ‘lizanja pet → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, udruga Domino"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koliko svinjske masti dodati u mljeveno meso da okruglice i sarma ostanu sočne",
-        "[тег RSS sport] Zadar protiv najmlađe momčadi ABA lige traži uzvrat za poraz koji ga je u Beogradu skupo stajao",
-        "[тег RSS lifestyle] Spuštene rolete noću smanjuju gubitak topline kroz prozor za oko 20 posto",
-        "[sport] Održana humanitarna utrka Stazom deva 2026., u čast ljudima koji su nosili opremu i hranu dubrovački",
-        "[igračaka] Svatko pronašao nešto za sebe, a dječji osmijesi nikad širi: Božićni loppis nadmašio je sva očekivan",
-        "[URL /sport/] Dubrovkinja Iva Oberan peta na Grand Slamu u Tokiju",
-        "[тег RSS sport] Primorje EB uvjerljivo poraženo: Lakši pucački trening riječkih Mladostaša",
-        "[тег RSS sport] Rukometaši Zameta pobijedili u Zadru i zasjeli na vrh ljestvice",
-        "[тег RSS sport] Odbojkašice Rijeke poražene od Mladosti u posljednjoj domaćoj utakmici godine. Liderice ipak preveli",
-        "[тег RSS sport] Riječani posrnuli u Nedelišću u izjednačenoj utakmici i pali na pretposljednje mjesto ljestvice",
-        "[тег RSS košarka] Crikveničani pobijedili prošlogodišnjeg finalista Prve lige i na trećem su mjestu ljestvice",
-        "[nogometa] Tri dana nogometa za Pinokio: Prihodi od ulaznica i donacije za pomoć djeci i obiteljima"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-06 08:01:19",
     "execution_time": 144.2,
     "funnel": {
@@ -10381,6 +10277,110 @@
     "filter_candidates_limit": 40,
     "published_by_model": {
       "gemini-4-hydrogen": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-15 08:01:48",
+    "execution_time": 310.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 10,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "sporta": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• U prometnoj nesreći u Kuparima ozlijeđeno više osoba → Побут інших міст (ДТП у Kupari біля Дубровника) | Сутності: Kupari, Opća bolnica Dubrovnik, magistrala",
+        "• Željko Raguž o Radničkom domu u Gružu: ‘Nismo htjeli kratkoročni najam → Побут інших міст (Ремонт будівлі у Дубровнику) | Сутності: Željko Raguž, Radnički dom, Gruž, Libertas, Luka Dubrovnik",
+        "• Kiša, dekica i još jedan komad kolača: Valerija i Lucija iz Zadra osvo → Реклама (Промо-розіграш подарунків порталу) | Сутності: 023.hr, Capo Grill, Hara centar Zadar, OPG Matulić, Slatka tajna",
+        "• “Štefica Cvek” i “Na čijoj strani”: Dvije predstave, dva različita odg → Побут інших міст (Театральні вистави у Загребі) | Сутності: HNK2, Štefica Cvek, Na čijoj strani, Lenka Udovički, Zagreb",
+        "• Opatijski Kukali nisu kukali zbog hladnog mora: ‘ Oduvijek nam je bila → Побут інших міст (Локальна подія купальників у Дубровнику) | Сутності: Opatijski kukali, Banje, Prevlaca, Dubrovnik, Konavle",
+        "• FOTO Riječki mališani zaplesali “Orašara” uz profesionalne baletne sol → Побут інших міст (Дитячий балет у Рієці) | Сутності: HKD na Sušaku, Plesna radionica M, Rijeka, HNK Split, Orašar",
+        "• Ivan Babić dobitnik Književne nagrade Stipana Bilića-Prcića → Не за тематикою (Вручення літературної премії у Загребі) | Сутності: Ivan Babić, Književna nagrada Stipana Bilića-Prcića, HAZU, Zagreb, Zvonko Kusić"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Реклама": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
+        "[sporta] Učenici iz Zadra i Gospića skupljat će bakine recepte i od njih napraviti turistički suvenir",
+        "[тег RSS nogomet] Ivan Jurić glavna je priča u Serie A. Prvi put u karijeri nadmudrio je Spallettija kojemu se sprema ",
+        "[тег RSS nogomet] Englezi slave taktičko remek-djelo hrvatskog stručnjaka, Tottenham na stupu srama",
+        "[тег RSS košarka] Lakersi slomili Pelicanse i bez Luke Dončića. Warriorsi doživjeli prvi poraz po povratku Curryja",
+        "[тег RSS košarka] Susjedski košarkaški derbi opravdao je očekivanja. Kvarneru je opet presudila jedna lopta…"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 4,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3-flash-preview",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
     }
   }
 ]
