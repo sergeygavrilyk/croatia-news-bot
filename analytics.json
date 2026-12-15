@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 16:01:14",
-    "execution_time": 32.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 9,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "URL /sport/": 1,
-        "тег RSS sport": 3,
-        "тег RSS nogomet": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Položeni vijenci u pločanski akvatorij za poginule, umrle i nestale po → Побут інших міст (Локальний захід у місті Плоче) | Сутності: Ploče, Sindikat pomoraca Hrvatske, Sveti Nikola",
-        "• Sveti Nikola razveselio najmlađe Riječane na Korzu → Побут інших міст (Локальне святкування у місті Рієка) | Сутності: Rijeka, Korzo, Sveti Nikola",
-        "• Tisuće ljudi na plaži Bondi odale počast žrtvama antisemitskog napada → Геоблок (Подія в Австралії) | Сутності: Bondi, Sydney, Anthony Albanese, Hanuka",
-        "• Čelnik demokrata u američkom Senatu Chuck Schumer povlači se 2028. → Геоблок (Політичні новини США) | Сутності: Chuck Schumer, Senat SAD, New York Times"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Masnoća nakon pečenja ne ide u sudoper: kako je skupiti uz pomoć aluminijske folije",
-        "[тег RSS lifestyle] Domaća orahnjača po starinski: kako dobiti mekano tijesto i sočan nadjev od oraha",
-        "[тег RSS lifestyle] Zašto grah u ekspres loncu ostaje tvrd, a umak zagori i kako to izbjeći",
-        "[URL /sport/] Kad ih ide, ide ih: Lucija Ćirić Bagarić osvojila svoj četvrti WTA turnir, smiješi joj se Grand Slam",
-        "[тег RSS sport] VIDEO Matjaž Kek uoči sutrašnje utakmice: “U nogometu treba gledati optimistično i prema naprijed”",
-        "[тег RSS nogomet] Ante Budimir zabio svoj stoti gol u dresu Osasune",
-        "[тег RSS sport] Kozala bolja od Buzeta unatoč snažnom otporu gostujuće momčadi",
-        "[тег RSS sport] Max Verstappen pobjednik posljednje utrke sezone. Antonelli treći u Abu Dhabiju",
-        "[тег RSS košarka] FOTO Kvarner se vratio pobjedama rutinskim slavljem nad Samoborom"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1
-  },
-  {
     "timestamp": "2026-12-06 17:01:18",
     "execution_time": 8.6,
     "funnel": {
@@ -10518,6 +10422,100 @@
     "errors_count": 0,
     "gemini_retries": 5,
     "batch_size": 9,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-15 17:02:20",
+    "execution_time": 10.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Stručnjaci sa Stanforda objašnjavaju koliko proteina zapravo trebamo i koje su zablude najčešće",
+        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
+        "[URL /sport/] Poznata imena stižu na ovogodišnji Dubrovnik Prestige: ‘Od Bake Sliškovića do Jerka Leka‘",
+        "[тег RSS nogomet] Lionel Messi je opet dobio nagradu za najkorisnijeg igrača MLS lige: “Ove godine nismo ostvarili cil"
+      ]
+    },
+    "backlog": {
+      "total_size": 42,
+      "sources": {
+        "Zadarski list": 26,
+        "Slobodna dalmacija": 11,
+        "023": 5
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 12,
     "filter_candidates_limit": 40
   }
 ]
