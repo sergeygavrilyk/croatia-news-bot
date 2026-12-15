@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 08:01:19",
-    "execution_time": 144.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 7,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 3,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Na svetog Nikolu otvoren je šesti prozorčić adventskog kalendara 023.h → Реклама (Промо-акція та розіграш подарунків від місцевого порталу) | Сутності: 023.hr, Zadar, Donji Zemunik",
-        "• Franković digao buru zbog umjetnice koja doji psa, ona mu uzvraća: ‘Tk → Побут інших міст (Локальний культурно-політичний конфлікт у Дубровнику) | Сутності: Mato Franković, Dubrovnik, Udruga Domino",
-        "• Ministar obrane Ivan Anušić podržao Frankovića: ‘Izgleda da ja i grado → Побут інших міст (Реакція міністра на події в Дубровнику) | Сутності: Ivan Anušić, Mato Franković, Dubrovnik",
-        "• Vrijeme je da uđemo u MUO Galeriju: mjesto gdje grad ostaje prisutan i → Побут інших міст (Відкриття філії музею в Загребі) | Сутності: MUO Galerija, Zagreb, Ilica",
-        "• Dnevnik Džemile Bukovice najbolje govori o tom užasu u prosincu 1991.: → Побут інших міст (Історичні спогади про облогу Дубровника) | Сутності: Džemila Bukovica, Dubrovnik, Stradun",
-        "• Prihvaćen zagrebački proračun “težak” 3,3 milijardi eura: amandman o k → Побут інших міст (Ухвалення міського бюджету Загреба) | Сутності: Tomislav Tomašević, Zagreb, proračun",
-        "• Danas obilježavamo dan dubrovačkih branitelja → Побут інших міст (День захисників міста Дубровник) | Сутності: Dubrovnik, branitelji, 6. prosinca",
-        "• Dubrovnik obilježava 35. obljetnicu herojske obrane grada; u rano jutr → Побут інших міст (Річниця оборони Дубровника) | Сутності: Dubrovnik, tvrđava Imperial, Srđ",
-        "• Danas sunčano i hladno: nova kiša dolazi krajem idućeg tjedna → Дубль (Загальний прогноз, є детальніший для Задара (ID 15)) | Сутності: DHMZ, Jadran, Hrvatska",
-        "• Velik odaziv Dubrovčana na projekciji dokumentarnog serijala „Zagonetk → Побут інших міст (Кінопоказ документального серіалу в Дубровнику) | Сутності: Dubrovnik, hotel Adria, Oliver Pezo",
-        "• Mato Franković pred kamerama obećao ostavku pa se predomislio: ‘Nije a → Побут інших міст (Політичні обіцянки мера Дубровника) | Сутності: Mato Franković, Dubrovnik, GUP",
-        "• Upaljena druga adventska svijeća - svijeća mira → Побут інших міст (Запалення адвентської свічки в Дубровнику) | Сутності: Marko Potrebica, Dubrovnik, Knežev dvor"
-      ],
-      "rejected_by_reason": {
-        "Реклама": 1,
-        "Побут інших міст": 10,
-        "Дубль": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski boksači iz Primorskog Dolca donijeli dva zlata, Domagoj Kurtov proglašen najboljim boksačem",
-        "[тег RSS košarka] Boston i Memphis kompletirali polufinalne parove NBA kupa. Detroit i Portland ispali",
-        "[тег RSS nogomet] Vatreni će danas saznati koje prepreke moraju preskočiti da bi izborili osmi nastup na EURO-u",
-        "[тег RSS nogomet] Marko Vešović dolazi na Rujevicu u dresu Lokomotive: “Između Rijeke i moje obitelji postoji posebna ",
-        "[URL /sport/] Hrvatske rukometašice danas pobjedom nad domaćinom EP-a mogu izboriti drugi krug natjecanja",
-        "[тег RSS nogomet] Vodeća Lokomotiva primila čak pet pogodaka od Banjola, Cres pobjedom do jesenske titule"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0
-  },
-  {
     "timestamp": "2026-12-06 09:01:20",
     "execution_time": 337.4,
     "funnel": {
@@ -10381,6 +10285,119 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-15 09:02:02",
+    "execution_time": 243.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "sporta": 1,
+        "košarkaški": 1,
+        "turniru": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Glumi Djeda Mraza drugoj djeci, a za vlastitu kćer već 12 godina čuva  → Не за тематикою (Соціальна проблематика) | Сутності: Hrvatska udruga za ravnopravno roditeljstvo, pravobraniteljica za djecu",
+        "• Penava udario po Plenkoviću: ‘Našao se u ofsajdu. Prije dvije godine n → Вже публікувалось (Політичний конфлікт у коаліції) | Сутності: Ivan Penava, Andrej Plenković, SDSS, Domovinski pokret",
+        "• Ovakvo što rijetko se viđa: kilogram ovog mesa jeftinije od glavice sa → Світовий шум (Ціни на продукти) | Сутності: svinjetina, zelena salata",
+        "• Sukob još od lanjskog listopada. Otkrivamo detalje sastanka na kojem s → Вже публікувалось (Політичний конфлікт у коаліції) | Сутності: Andrej Plenković, Banski dvori, David Vlajčić, Milorad Pupovac",
+        "• Idealno za provod na kućicama: od utorka do četvrtka na Jadranu pretež → Вже публікувалось (Прогноз погоди) | Сутності: DHMZ, Jadran",
+        "• Akcija Uskoka u Brodsko-posavskoj županiji. Među uhićenima zbog korupc → Побут інших міст (Криминал у Славонії) | Сутності: Uskok, Pnuskok, Brodsko-posavska županija",
+        "• Velike mašne, šljokice i boje: zašto se vraća maksimalističko božićno  → Світовий шум (Різдвяні тренди) | Сутності: merrymaxxing",
+        "• Ove sastojke uvijek vrijedi imati u kuhinji za pripremu brzih zimskih  → Світовий шум (Поради з кулінарії) | Сутності: smočnica",
+        "• Gripa se širi, cjepiva nema barem do siječnja. U PGŽ-u broj oboljelih  → Побут інших міст (Ситуація з грипом у Рієці) | Сутності: NZJZ PGŽ, Rijeka, Primorsko-goranska županija"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Вже публікувалось": 3,
+        "Світовий шум": 3,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
+        "[sporta] Učenici iz Zadra i Gospića skupljat će bakine recepte i od njih napraviti turistički suvenir",
+        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
+        "[turniru] Vaterpolo i humanost. Legende ponovno uskaču u bazen, ovoga puta za osmijehe djece",
+        "[тег RSS nogomet] Ivan Jurić glavna je priča u Serie A. Prvi put u karijeri nadmudrio je Spallettija kojemu se sprema ",
+        "[тег RSS nogomet] Englezi slave taktičko remek-djelo hrvatskog stručnjaka, Tottenham na stupu srama"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemini-3-flash-preview"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
