@@ -135,7 +135,10 @@ RETRY_COOLDOWN_SECONDS = 60 * 60
 # 31.10.2026 (T-21, рішення власника): між preview і lite — gemini-3.6-flash. preview того дня
 # відповідала 503 у кожному запуску, і весь відбір робила lite, яка пропускала дублі. 3.6-flash
 # ділить денну квоту з перекладом — при 429 каскад перейде до lite (і «пам'ять» нижче).
-DEFAULT_FILTER_MODELS = "gemini-3-flash-preview,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
+# 15.12.2026 (T-40, R-33): останнім резервом — gemma-4-31b-it. У тестовому запуску вона відібрала ті самі
+# 8 новин, що й робочий фільтр; відповідь на 16 кандидатів — 62 с.
+DEFAULT_FILTER_MODELS = ("gemini-3-flash-preview,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite,"
+                         "gemma-4-31b-it")
 # T-35 (11.12, рішення власника): Gemma 4 31B — перша (окрема квота, ~1500 запитів/добу), Gemini 4 Hydrogen —
 # третя, lite — остання (11.12 lite переписала два пости хорватською замість перекладу, D-38).
 DEFAULT_TRANSLATE_MODELS = "gemma-4-31b-it,gemini-3.6-flash,gemini-4-hydrogen,gemini-3.5-flash-lite"
@@ -725,8 +728,11 @@ def model_calls_today(runs: list[dict], model: str, now: float | None = None) ->
 
 
 def has_small_daily_quota(model: str) -> bool:
-    """Free tier (AI Studio, 31.10): Flash models — 20 requests/day, Flash Lite — 500."""
-    return "lite" not in model.lower()
+    """Free tier (AI Studio, 31.10): Flash models — 20 requests/day, Flash Lite — 500.
+
+    Gemma is in both cascades since T-40 and has a separate, much larger quota: without this exception
+    the R-16 budget would push it to the end of the translation cascade after 8 calls (like D-26)."""
+    return not any(name in model.lower() for name in ("lite", "gemma"))
 
 
 def translate_cascade_with_budget(stats: dict | None, runs: list[dict],
@@ -1527,7 +1533,7 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
         )
 
     # T-36 (R-30): only the filter passes rules as system_instruction; translation does not
-    # (its cascade starts with Gemma, where system_instruction is not verified).
+    # (R-31: its rules stay in the prompt). Gemma 4 accepts system_instruction — checked 15.12 (T-40).
     extra_config = {"system_instruction": system_instruction} if system_instruction else {}
 
     last_error = None

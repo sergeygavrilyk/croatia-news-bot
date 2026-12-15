@@ -110,7 +110,7 @@ def test_apply_model_memory(bot):
     runs = [run(7000, ("filter", first, "unavailable")), run(3600, ("filter", first, "unavailable"))]
     stats = bot._empty_stats()
     bot.apply_model_memory(stats, runs, NOW)
-    assert bot.FILTER_MODELS[-1] == first and len(bot.FILTER_MODELS) == 4
+    assert bot.FILTER_MODELS[-1] == first and len(bot.FILTER_MODELS) == 5
     assert stats["demoted_models"] == [f"filter: {first}"]
 
 

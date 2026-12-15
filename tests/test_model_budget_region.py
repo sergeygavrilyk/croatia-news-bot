@@ -4,7 +4,7 @@ import time
 
 import pytest
 
-from conftest import FakeAPIError, Recorder, translations
+from conftest import FakeAPIError, Recorder, translations, unavailable_error
 
 SHARED = "gemini-3.6-flash"
 
@@ -162,3 +162,22 @@ def test_weekly_report_lines(bot):
     assert "🌍 Gemini недоступний з регіону раннера GitHub: 1 запусків" in text
     assert "💰 Переклад без спільної з фільтром моделі (денний бюджет): у 1 запусках" in text
     assert "🌍×1" in text
+
+
+# --- T-40 (R-33): Gemma — в обох каскадах, але денний бюджет перекладу (R-16) її не стосується ---
+def test_gemma_is_last_filter_reserve_and_not_under_translate_budget(bot):
+    gemma = "gemma-4-31b-it"
+    assert bot.FILTER_MODELS[-1] == gemma and bot.TRANSLATE_MODELS[0] == gemma
+    assert not bot.has_small_daily_quota(gemma)
+    stats = {"model_attempts": [{"task": "translate", "model": gemma, "outcome": "ok"}] * 20}
+    assert bot.translate_cascade_with_budget(stats, []) == bot.TRANSLATE_MODELS
+    assert "translate_budget_deferred" not in stats
+
+
+def test_gemma_filters_when_all_gemini_models_are_down(bot, fake_gemini):
+    script = {model: [unavailable_error()] for model in bot.FILTER_MODELS[:-1]}
+    script["gemma-4-31b-it"] = [{"keep": [0], "rejected": []}]
+    calls = fake_gemini(bot, script)
+    stats = bot._empty_stats()
+    assert bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА").keep == [0]
+    assert calls[-1] == "gemma-4-31b-it" and stats["models_by_task"]["filter"] == "gemma-4-31b-it"
