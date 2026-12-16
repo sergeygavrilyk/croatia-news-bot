@@ -1,91 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07 11:01:22",
-    "execution_time": 183.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 2,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski Optimist sa završnog kola Dalmatinske karate lige vratio se s 22 medalje",
-        "[košarkaši] Mladost protiv Puntamike došla do prve pobjede u sezoni, Jazine na fenomenalnom drugom mjestu",
-        "[košarkaši] Zadrani protiv Mege žele naplatiti stare dugove i produžiti seriju pobjeda",
-        "[URL /sport/] CRO Race i Riječanin Vladimir Miholjević na audijenciji kod pape Lava XIV. u Vatikanu",
-        "[тег RSS nogomet] Španjolski mediji tvrde da su Atletico i Betis odigrali utakmicu stoljeća. Palo je čak 11 golova"
-      ]
-    },
-    "backlog": {
-      "total_size": 14,
-      "sources": {
-        "Zadarski list": 7,
-        "023": 4,
-        "Slobodna dalmacija": 3
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4
-  },
-  {
     "timestamp": "2026-12-07 12:01:22",
     "execution_time": 199.6,
     "funnel": {
@@ -10599,5 +10513,133 @@
     "gemini_retries": 5,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-16 12:01:43",
+    "execution_time": 440.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "sporta": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Bonačić Obradović: ‘Franković je nasjeo na jeftini pregovarački trik M → Не за тематикою (Місцева політична суперечка в Дубровнику) | Сутності: Anita Bonačić Obradović, Mato Franković, Prevlaka, Dubrovnik, Jakov Milatović",
+        "• VELIKI INTERVJU Dražen Turina Šajeta uoči Exporta: “Bit će višesatna f → Не за тематикою (Інтерв'ю про локальний концерт у Рієці) | Сутності: Dražen Turina Šajeta, Alen Vitasović, Exportdrvo, Rijeka",
+        "• Baćinci na nogama, odlučno poručuju: ‘Odbijamo da se taj projekt koris → Побут інших міст (Місцевий земельний конфлікт у Плоче) | Сутності: Baćinska jezera, Grad Ploče, Ustav RH",
+        "• Đujić: “DP-ovci sami sebe sada ruše, a hoće li Penava ostati majstor,  → Вже публікувалось (Коментар щодо коаліційної кризи HDZ і DP) | Сутності: Saša Đujić, SDP, HDZ, Domovinski pokret, Ivan Penava",
+        "• Zvonimir Dobrović iz Udruge Domino: ‘Svi naši programski i financijski → Не за тематикою (Локальна суперечка в Дубровнику та Загребі) | Сутності: Zvonimir Dobrović, Udruga Domino, Mato Franković, Grad Dubrovnik, Nigiri Zagreb",
+        "• TkoJeToni: “Ja sam bad boy koji pokušava biti dobrica” → Світовий шум (Естрада, реліз музичного кліпу) | Сутності: TkoJeToni, Antonio Šćuric, Trešnjevka, Milano",
+        "• VIDEO Severina odjenula hrvatsku trobojnicu pa koncert u zagrebačkoj A → Світовий шум (Шоу-бізнес, обговорення вбрання співачки) | Сутності: Severina, Arena Zagreb, Dalibor Petko Show",
+        "• Starinska baklava s orasima: vruće kore, ohlađena agda i najmanje šest → Світовий шум (Кулінарний рецепт випічки) | Сутності: baklava, orasi, agda",
+        "• Matijević: “Vojnik sam stranke i tu sam kako bih uskočio kad treba” → Вже публікувалось (Коментар політика про вже висвітлену кризу в коаліції) | Сутності: Ivan Matijević, David Vlajčić, Ministarstvo poljoprivrede, DP",
+        "• Hrskavi pečeni krumpir s grizom koji ne omekša ni pola sata nakon što  → Світовий шум (Кулінарний рецепт страви) | Сутності: pečeni krumpir, griz, pećnica",
+        "• Bačić: Dobio sam dojam da bi Šipić i Šušnjar željeli ostati u vladi → Вже публікувалось (Коментар щодо коаліційної кризи в уряді) | Сутності: Branko Bačić, Ivan Šipić, Ante Šušnjar, HDZ, DP",
+        "• Domaća majoneza od jednog žumanjka: cijela je tajna u tankom mlazu ulj → Світовий шум (Кулінарний рецепт соусу) | Сутності: domaća majoneza, žumanjak, ulje",
+        "• Domaći bageli na njujorški način: tijesto se kratko kuha u vodi s medo → Світовий шум (Кулінарний рецепт випічки) | Сутності: bageli, New York, tijesto, med"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Побут інших міст": 1,
+        "Вже публікувалось": 3,
+        "Світовий шум": 6
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
+        "[sporta] Zadarski Advent u utrci za najljepši u Hrvatskoj, glasati se može do utorka",
+        "[URL /sport/] Na krilima mladih snaga: Square osigurao četvrtfinale Kupa!",
+        "[URL /sport/] HMNK Rijeka dočekuje prvaka iz Omiša: “Idemo na pobjedu pa makar i s četvoricom igrača”",
+        "[тег RSS nogomet] Izgradnja kampa HNS-a ide odličnom dinamikom. Useljenje je predviđeno za ljeto 2027.",
+        "[URL /sport/] Rijeka je pustila u prodaju polusezonske pakete pretplata. Važit će i za ogled protiv Slaven Belupa!",
+        "[promo] Gdje na Badnjak, Božić i silvestarsku večeru u Rijeci? doca donosi posebne blagdanske menije uz more"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 6,
+      "sources": {
+        "023": 6
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 2,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3,
+      "gemini-3.8-flash": 3
+    }
   }
 ]
