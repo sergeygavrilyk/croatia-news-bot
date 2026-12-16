@@ -257,24 +257,30 @@
   }
  },
  "2026-12-16": {
-  "runs": 2,
+  "runs": 3,
   "tasks": {
    "filter": {
     "gemini-4-hydrogen": {
-     "calls": 1,
-     "ok": 1
+     "calls": 2,
+     "ok": 2
     },
     "gemma-4-31b-it": {
-     "calls": 2,
+     "calls": 3,
      "ok": 1,
-     "unavailable": 1
+     "unavailable": 2
     }
    },
    "translate": {
+    "gemini-4-hydrogen": {
+     "calls": 1,
+     "ok": 1,
+     "published": 3
+    },
     "gemma-4-31b-it": {
-     "calls": 2,
+     "calls": 3,
      "ok": 2,
-     "published": 6
+     "published": 6,
+     "unavailable": 1
     }
    }
   }
