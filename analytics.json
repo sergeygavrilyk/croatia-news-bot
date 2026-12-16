@@ -1,99 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07 14:01:22",
-    "execution_time": 15.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 3,
-        "nogometnog": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako za manje od pet minuta sušilom za kosu očistiti prašinu iz radijatora",
-        "[тег RSS sport] Zadarski Optimist sa završnog kola Dalmatinske karate lige vratio se s 22 medalje",
-        "[URL /sport/] RIJEKA – LOKOMOTIVA 18 SATI Bijeli traže povratak pobjedama i bodove za bijeg sa šeste pozicije",
-        "[URL /sport/] Marcel Hirscher se nakon dvije godine vraća skijanju: “Ovo je pokušaj – test u stvarnim uvjetima”",
-        "[тег RSS nogomet] Konzorcij Jeffa Bezosa dobio je odobrenje regulatora za kupnju udjela u Liverpoolu",
-        "[тег RSS nogomet] Osječani se žale na suđenje nakon sedmice u Maksimiru: “Sudac je pogriješio kada je isključio Heiste",
-        "[тег RSS nogomet] Poznat je točan raspored utakmica Vatrenih u kvalifikacijama za EURO 2028.",
-        "[nogometnog] HNK Rijeka razveselio najmlađe pacijente i unio radost u njihove blagdanske dane"
-      ]
-    },
-    "backlog": {
-      "total_size": 30,
-      "sources": {
-        "Slobodna dalmacija": 12,
-        "023": 4,
-        "Zadarski list": 14
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 3
-  },
-  {
     "timestamp": "2026-12-07 15:01:25",
     "execution_time": 8.0,
     "funnel": {
@@ -10645,6 +10551,101 @@
     "errors_count": 0,
     "gemini_retries": 5,
     "batch_size": 6,
+    "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-16 15:02:24",
+    "execution_time": 198.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "turniru": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 3,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Kako zamotati poklon kad nedostaje nekoliko centimetara papira: okrenite kutiju dijagonalno",
+        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
+        "[turniru] Mlada Zadranka Anđela Gambiraža tri dana zaredom na pobjedničkom postolju u Slovačkoj, odličan i Bep",
+        "[promo] Čajanka s Bakom i Djedom Božićnjakom u Toweru ove subote 19.12. u 10 sati"
+      ]
+    },
+    "backlog": {
+      "total_size": 42,
+      "sources": {
+        "023": 5,
+        "Slobodna dalmacija": 19,
+        "Zadarski list": 18
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 9,
     "filter_candidates_limit": 40
   }
 ]
