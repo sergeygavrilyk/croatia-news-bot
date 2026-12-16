@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/crna-kronika/u-prometnoj-nesreci-u-kuparima-ozlijedeno-vise-osoba-1595771",
-    "title": "U prometnoj nesreći u Kuparima ozlijeđeno više osoba",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Vozači dvaju vozila — Prometna nesreća s više ozlijeđenih osoba — Kupari"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zeljko-raguz-o-radnickom-domu-u-gruzu-nismo-htjeli-kratkorocni-najam-investiciju-cemo-vratiti-kroz-sest-godina-1595761",
-    "title": "Željko Raguž o Radničkom domu u Gružu: ‘Nismo htjeli kratkoročni najam, investiciju ćemo vratiti kroz šest godina‘",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Luka Dubrovnik i Libertas — Obnova Radničkog doma za radnike tvrtke Libertas — Dubrovnik"
-  },
-  {
-    "url": "https://023.hr/2026/12/kisa-dekica-i-jos-jedan-komad-kolaca-valerija-i-lucija-iz-zadra-osvojile-su-darove-14-prozora-adventskog-kalendara/",
-    "title": "Kiša, dekica i još jedan komad kolača: Valerija i Lucija iz Zadra osvojile su darove 14. prozora adventskog kalendara",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Portal 023.hr — Podjela nagrada u sklopu adventskog kalendara — Zadar"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/kazaliste/stefica-cvek-i-na-cijoj-strani-dvije-predstave-dva-razlicita-odgovora-na-politicki-otpor/",
-    "title": "“Štefica Cvek” i “Na čijoj strani”: Dvije predstave, dva različita odgovora na politički otpor",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Gostujući autorski timovi — Izvedba predstava Štefica Cvek i Na čijoj strani u HNK2 — Zagreb"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/konavle/opatijski-kukali-nisu-kukali-zbog-hladnog-mora-oduvijek-nam-je-bila-zelja-okupati-se-na-najjuznijoj-tocki-lijepe-nase-1595731",
-    "title": "Opatijski Kukali nisu kukali zbog hladnog mora: ‘ Oduvijek nam je bila želja okupati se na najjužnijoj točki Lijepe naše...‘",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Udruga Opatijski kukali — Zimsko kupanje u moru u sklopu blagdanskog druženja — Dubrovnik i Prevlaca"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/kazaliste/foto-rijecki-malisani-zaplesali-orasara-uz-profesionalne-baletne-soliste-iz-splita/",
-    "title": "FOTO Riječki mališani zaplesali “Orašara” uz profesionalne baletne soliste iz Splita",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Plesna radionica M — Izvedba dječjeg baleta Orašar u HKD-u na Sušaku — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/knjizevnost/ivan-babic-dobitnik-knjizevne-nagrade-stipana-bilica-prcica/",
-    "title": "Ivan Babić dobitnik Književne nagrade Stipana Bilića-Prcića",
-    "timestamp": 1797321862.4645169,
-    "root_event": "Zaklada HAZU — Dodjela Književne nagrade Stipana Bilića-Prcića pjesniku Ivanu Babiću — Zagreb"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/hrvatska/glumi-djeda-mraza-drugoj-djeci-a-za-vlastitu-kcer-vec-12-godina-cuva-neotvorene-poklone/",
     "title": "Glumi Djeda Mraza drugoj djeci, a za vlastitu kćer već 12 godina čuva neotvorene poklone",
     "timestamp": 1797325420.0568388,
@@ -556,5 +514,35 @@
     "title": "Kreće istraga koja predstavlja noćnu moru za Netanyahua. Nova vlada otvara dosje 7. listopada",
     "timestamp": 1797408190.1498048,
     "root_event": "Розслідування нападів 7 жовтня — Ізраїль"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/preminula-operna-pjevacica-i-glazbena-pedagoginja-dunja-vejzovic-1595965",
+    "title": "Preminula operna pjevačica i glazbena pedagoginja Dunja Vejzović",
+    "timestamp": 1797411750.9818256,
+    "root_event": "Дуня Вейзович — померла у віці 84 років — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/neretva/mostovci-iz-metkovica-traze-1-000-eura-za-prvo-dijete-umjesto-dosadasnjih-350-eura-1595963",
+    "title": "Mostovci iz Metkovića traže 1.000 eura za prvo dijete umjesto dosadašnjih 350 eura!",
+    "timestamp": 1797411750.9818256,
+    "root_event": "Депутати партії Most — подали поправки до бюджету щодо збільшення виплат на першу дитину — Меткович"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dubrovacki-branitelj-duro-kovacevic-ajant-u-dokumentarnom-filmu-nedjeljom-u-2-mi-je-500-posto-promijenilo-zivot-1595961",
+    "title": "Dubrovački branitelj Đuro Kovačević Ajant u dokumentarnom filmu: ‘Nedjeljom u 2 mi je 500 posto promijenilo život!‘",
+    "timestamp": 1797411750.9818256,
+    "root_event": "Джуро Ковачевич Аянт — з'явився в уривку документального фільму про телешоу — Дубровник"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/srce-pod-povecalom-tradicionalna-bozicna-akcija-dubrovackih-lionsa-na-placi-u-gruzu-1595958",
+    "title": "Srce pod povećalom - tradicionalna božićna akcija dubrovačkih Lionsa na placi u Gružu!",
+    "timestamp": 1797411750.9818256,
+    "root_event": "Lions club sveti Vlaho — організовує різдвяну благодійну акцію — Груж, Дубровник"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/dubrovnik/klizaliste-lapad-i-mokosica-1595956",
+    "title": "Klizalište Lapad i Mokošica",
+    "timestamp": 1797411750.9818256,
+    "root_event": "Місто Дубровник — працюють святкові ковзанки — Лапад і Мокошиця, Дубровник"
   }
 ]
