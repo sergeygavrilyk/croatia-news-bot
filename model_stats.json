@@ -255,5 +255,23 @@
     }
    }
   }
+ },
+ "2026-12-16": {
+  "runs": 1,
+  "tasks": {
+   "filter": {
+    "gemma-4-31b-it": {
+     "calls": 1,
+     "ok": 1
+    }
+   },
+   "translate": {
+    "gemma-4-31b-it": {
+     "calls": 1,
+     "ok": 1,
+     "published": 3
+    }
+   }
+  }
  }
 }

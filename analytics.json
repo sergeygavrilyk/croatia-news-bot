@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06 20:01:29",
-    "execution_time": 177.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 11,
-      "rejected_by_keywords": 13,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 5,
-        "sporta": 1,
-        "igrač": 1,
-        "turniru": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 2,
-        "тег RSS sport": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Jedna osoba poginula u prometnoj nesreći kod Gračaca → Дубль (Дублікат новини ID 2 про ДТП біля Грачаця) | Сутності: Gračac, Štikada, zadarske oznake, Novi list",
-        "• Doznali smo zašto je skraćena šibenska Adventura: ‘Smatramo odgovornim → Побут інших міст (Скорочення різдвяної програми у Шибенику) | Сутності: Šibenik, Adventura, Poljana, Park",
-        "• Sveti Nikola razveselio najmlađe, a trg ispred crkve sv. Mateja zasjao → Побут інших міст (Локальне свято Миколая у Вішково) | Сутності: Viškovo, crkva sv. Mateja, Sveti Nikola",
-        "• Za Karate klub Bibinje 25 medalja i četiri ukupna pobjednika lige u Bi → Спорт (Результати турніру з карате) | Сутності: Karate klub Bibinje, Biograd na Moru, Dalmatinska karate liga",
-        "• Izmjena polazaka na linijama 18, 18B i 18C → Побут інших міст (Зміна графіків міських автобусів у Рієці) | Сутності: Rijeka, Autotrolej, Kastav, Rubeši",
-        "• Dva zlata i titula najboljeg boksača na prvenstvu Dalmacije za zadarsk → Спорт (Результати чемпіонату Далмації з боксу) | Сутності: Ares Diabolik, Domagoj Kurtov, Hrvoje Rados, Primorski Dolac",
-        "• Ugašen požar u napuštenoj zgradi bivšeg Dalmacijavina → Побут інших міст (Дрібна пожежа сміття у Спліті) | Сутності: Split, Dalmacijavino, JVP Split, DVD Split",
-        "• Bakljada na Kapelici, Srđu i Belvedereu u čast dubrovačkih branitelja → Побут інших міст (Місцевий захід пам'яті у Дубровнику) | Сутності: Dubrovnik, Kapelica, Srđ, Belvedere",
-        "• Što je zapravo promijenio izbor Darijane Filipović? Politolog upozorav → Геоблок (Аналітика політики у Боснії та Герцеговині) | Сутності: Darijana Filipović, Ivan Kraljević, Bosna i Hercegovina, Mostar"
-      ],
-      "rejected_by_reason": {
-        "Дубль": 1,
-        "Побут інших міст": 5,
-        "Спорт": 2,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako u prosincu obuzdati želju za slatkim bez strogih zabrana i odricanja",
-        "[тег RSS lifestyle] Kalendar blagdana za 2027.: četiri prilike za devet slobodnih dana uz samo četiri dana godišnjeg",
-        "[тег RSS lifestyle] Masnoća nakon pečenja ne ide u sudoper: kako je skupiti uz pomoć aluminijske folije",
-        "[тег RSS lifestyle] Domaća orahnjača po starinski: kako dobiti mekano tijesto i sočan nadjev od oraha",
-        "[тег RSS lifestyle] Zašto grah u ekspres loncu ostaje tvrd, a umak zagori i kako to izbjeći",
-        "[sporta] U istoj „ravnini“ Abeceda i Raštane završili polusezonu!",
-        "[igrač] Neretvanac nosi bod u Opuzen! Dobro je i prošlo jer je Primorac do poluvremena dva puta vadio loptu ",
-        "[turniru] Na Božićnom turniru u Splitu Zadranima čak 11 odličja!",
-        "[URL /sport/] Kad ih ide, ide ih: Lucija Ćirić Bagarić osvojila svoj četvrti WTA turnir, smiješi joj se Grand Slam",
-        "[тег RSS nogomet] Bilić nakon ždrijeba: “Zadovoljan sam. O Austriji sve znamo, vaga tu ide na našu stranu…”",
-        "[тег RSS nogomet] Dinamo zabio sedam komada Osijeku i zasjeo na vrh s utakmicom više od Hajduka",
-        "[тег RSS sport] Hrvatske rukometašice pobijedile Češku i osigurale plasman u drugi krug EP-a",
-        "[тег RSS košarka] Oslabljeni FSV s praktički juniorskom ekipom namučio Rajkovićevu Ragusu"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-07 08:01:24",
     "execution_time": 280.9,
     "funnel": {
@@ -10610,5 +10496,103 @@
       "gemini-3.8-flash": 1
     },
     "time_budget_deferred": 5
+  },
+  {
+    "timestamp": "2026-12-16 08:01:59",
+    "execution_time": 235.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 9,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "promo": 1,
+        "URL /sport/": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Eksplozije u Srbiji zadale novi udarac Europi. Sve je veći problem s o → Геоблок (Подія в Сербії) | Сутності: Srbija, TNT, Ukrajina",
+        "• Baćinci poručuju: Odbijamo da se projekt zaštite od poplava koristi ka → Побут інших міст (Локальний протест у Плочі) | Сутності: Grad Ploča, Baćinska jezera, Ustav RH",
+        "• Ićo u petak pjeva u Privlaci, a u subotu Djed Mraz dijeli darove svoj  → Не за тематикою (Локальний концерт у Привлаці) | Сутності: Ivica Sikirić Ićo, Privlaca, Bibinje",
+        "• U cijeloj Hrvatskoj samo jedan razred: ‘Imali smo slučajeve da netko z → Не за тематикою (Загальна стаття про освіту) | Сутності: Hrvatski zavod za zapošljavanje, osmaši, maturanti",
+        "• Kod Trumpa se na summitu G20 plaća čak i voda. Bočica s njegovim imeno → Геоблок (Подія в США) | Сутності: Trump, G20, Miami",
+        "• Dirljiv apel iz dubrovačkog azila: ‘Svi su drugi otišli kući, samo nji → Побут інших міст (Притулок для тварин у Дубровнику) | Сутності: dubrovački azil, Dina, Lea",
+        "• Kućica u cvijeću kao mučilište. Potresna priča o djevojčici koja nikad → Світовий шум (Огляд книги) | Сутності: Gabriela Rukelj Kraškovič, roman",
+        "• “Snaga tišine” u fokusu lošinjskih fotografa: Jedanaest autora predsta → Побут інших міст (Виставка у Лошині) | Сутності: Foto-klub Lošinj, galerija Fritzi, Lošinjski muzej",
+        "• Iza jedne od najpoznatijih riječkih palača stoji mađarski arhitekt: Ot → Побут інших міст (Виставка в Рієці) | Сутності: Palača šećera, Gyózó Czigler, Rijeka",
+        "• Kreće istraga koja predstavlja noćnu moru za Netanyahua. Nova vlada ot → Геоблок (Подія в Ізраїлі) | Сутності: Gadija Eisenkota, Benjamin Netanyahu, Izrael"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 4,
+        "Не за тематикою": 2,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Višnje pod snijegom: kolač s višnjama i parfe kremom za koji se biskvit peče 20 minuta",
+        "[promo] Po stoti put pod dekicom uz isti film: blagdanske preporuke čitateljica donijele su darove 15. dana ",
+        "[URL /sport/] Igor Računica sudjelovao na humanitarnom turniru ‘Četiri tvrđave – četiri kapetana. Jedan Šibenik‘",
+        "[тег RSS košarka] VIDEO Victor Wembanyama je ponovo briljirao u pobjedi Spursa. Hezonja je to promatrao s klupe"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 6,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 2
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
+    }
   }
 ]
