@@ -257,33 +257,34 @@
   }
  },
  "2026-12-16": {
-  "runs": 10,
+  "runs": 11,
   "tasks": {
    "filter": {
     "gemini-3.5-flash-lite": {
-     "calls": 6,
-     "unavailable": 6
+     "calls": 7,
+     "unavailable": 7
     },
     "gemini-3.6-flash": {
-     "calls": 6,
+     "calls": 7,
      "deadline": 5,
-     "ok": 1
+     "ok": 1,
+     "unavailable": 1
     },
     "gemini-3.8-flash": {
-     "calls": 6,
-     "deadline": 4,
+     "calls": 7,
+     "deadline": 5,
      "unavailable": 2
     },
     "gemini-4-hydrogen": {
-     "calls": 9,
-     "deadline": 2,
+     "calls": 10,
+     "deadline": 3,
      "ok": 3,
      "unavailable": 4
     },
     "gemma-4-31b-it": {
-     "calls": 9,
+     "calls": 10,
      "ok": 1,
-     "unavailable": 8
+     "unavailable": 9
     }
    },
    "translate": {
