@@ -1,110 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07 12:01:22",
-    "execution_time": 199.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Akcija USKOK-a u Rijeci! U tijeku su uhićenja → Побут інших міст (Кримінальна операція в Рієці) | Сутності: USKOK, Rijeka, uhićenja",
-        "• Pijan i bez dozvole izazvao nesreću, lijepo su mu ‘zapaprili‘ → Побут інших міст (ДТП у Дубровнику) | Сутності: Dubrovnik, alkohol, prometna nesreća",
-        "• Papa Lav XIV. u svibnju 2027. dolazi u Hrvatsku, prihvatio je poziv pr → Вже публікувалось (Повтор новини про візит Папи) | Сутності: Papa Lav XIV, Zoran Milanović, Hrvatska",
-        "• Mario Mihelj preuzima mentorsku palicu, Kandidati MasterChefa za začin → Світовий шум (Телевізійне шоу) | Сутності: MasterChef, Mario Mihelj, kulinarski show",
-        "• Mađioničar Spartanko, sveti Nikola i Krampus oduševili dječicu → Побут інших міст (Дитячий захід у Дубровнику) | Сутності: Dubrovnik, Sveti Nikola, mađioničar",
-        "• Krenuo je električnim motociklom, a završio iza rešetaka! Ono što je p → Побут інших міст (Порушення ПДР у Плоче) | Сутності: Ploče, policija, električni motocikl",
-        "• I Prevail predvode veliki metalcore spektakl u Areni Zagreb → Побут інших міст (Концерт у Загребі) | Сутності: I Prevail, Arena Zagreb, koncert",
-        "• Papa Lav XIV. u svibnju u Hrvatskoj → Вже публікувалось (Повтор новини про візит Папи) | Сутності: Papa Lav XIV, Vatikan, Hrvatska",
-        "• Na današnji dan prije 23 godine dogodila se tragedija koja je duboko p → Побут інших міст (Річниця трагедії у Шибенику) | Сутності: Šibenik, prometna nesreća, tragedija",
-        "• Zeleni Kastav danas od 14 do 17 sati na Šporovoj jami → Побут інших міст (Локальний ярмарок у Каставі) | Сутності: Zeleni Kastav, Kastav, sajam",
-        "• Zvonimir Treskot iz Dubrovnika: Pokrećemo inicijativu za ustavnu zašti → Побут інших міст (Політична заява у Дубровнику) | Сутності: Zvonimir Troskot, Most, Dubrovnik",
-        "• Advent va Vinodolu donosi bogat program ispunjen druženjima i tradicij → Побут інших міст (Локальний адвент у Вінодолі) | Сутності: Advent va Vinodolu, Vinodol, manifestacija",
-        "• Sutra zatvorena ulica Marka Marojice, ide završni sloj asfalta → Побут інших міст (Ремонт дороги у Дубровнику) | Сутності: Dubrovnik, asfaltiranje, promet",
-        "• Dan za IVEX: Više od 50 aktivnosti i milijun razloga za čuvati važan d → Побут інших міст (Культурна подія у Рієці) | Сутності: IVEX, Rijeka, kultura"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Вже публікувалось": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 2,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski Optimist sa završnog kola Dalmatinske karate lige vratio se s 22 medalje"
-      ]
-    },
-    "backlog": {
-      "total_size": 12,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "023": 4,
-        "Zadarski list": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2
-  },
-  {
     "timestamp": "2026-12-07 13:01:26",
     "execution_time": 87.0,
     "funnel": {
@@ -10641,5 +10536,101 @@
       "gemini-4-hydrogen": 3,
       "gemini-3.8-flash": 3
     }
+  },
+  {
+    "timestamp": "2026-12-16 13:01:54",
+    "execution_time": 306.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "sporta": 1,
+        "URL /sport/": 3,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
+        "[sporta] Zadarski Advent u utrci za najljepši u Hrvatskoj, glasati se može do utorka",
+        "[URL /sport/] Na krilima mladih snaga: Square osigurao četvrtfinale Kupa!",
+        "[URL /sport/] Olimpijska pobjednica iz Pariza pozvala vaterpolsku zajednicu na akciju kako bi se spriječilo izbaci",
+        "[URL /sport/] HMNK Rijeka dočekuje prvaka iz Omiša: “Idemo na pobjedu pa makar i s četvoricom igrača”",
+        "[тег RSS nogomet] Izgradnja kampa HNS-a ide odličnom dinamikom. Useljenje je predviđeno za ljeto 2027."
+      ]
+    },
+    "backlog": {
+      "total_size": 17,
+      "sources": {
+        "023": 4,
+        "Slobodna dalmacija": 7,
+        "Zadarski list": 6
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.5-flash-lite",
+      "translate: gemma-4-31b-it"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
