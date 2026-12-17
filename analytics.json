@@ -1,133 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 12:01:18",
-    "execution_time": 134.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 8,
-      "rejected_by_keywords": 11,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "sportaša": 1,
-        "URL /sport/": 2,
-        "košarkaški": 1,
-        "sponzora": 1,
-        "igrač": 1,
-        "тег RSS sport": 2,
-        "тег RSS košarka": 1,
-        "nogometaš": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 16,
-      "rejection_reasons_list": [
-        "• Prijem zamjenice pročelnika bez javnog natječaja pod inspekcijskim nad → Вже публікувалось (Політична дискусія про призначення без конкурсу) | Сутності: Helena Mikulandra, Matea Bakmaz, Zadarska županija, Josip Bilaver",
-        "• Čavjanski kalići osvojili još jedno priznanje – brončanu povelju Sunco → Побут інших міст (Локальна туристична нагорода в Чатле) | Сутності: Čavjanski kalići, Čavle, Suncokret ruralnog turizma",
-        "• SDP-ovi vijećnici nisu pozvani na dodjelu turističkih nagrada, župan s → Вже публікувалось (Політична суперечка щодо списку запрошених) | Сутності: SDP, Josip Bilaver, Zadarska županija",
-        "• Dubrovački kulturnjaci stali uz Frankovića: ‘Kakva je to umjetnost? To → Побут інших міст (Культурний скандал у Дубровнику) | Сутності: Dubrovnik, Mato Franković, udruga Domino",
-        "• Novi Vinodolski kupio nekretninu vrijednu 835.000 eura za novi dječji  → Побут інших міст (Купівля нерухомості для садочка в Нові-Винодолському) | Сутності: Novi Vinodolski, dječji vrtić, Tomislav Cvitković",
-        "• Više od dva desetljeća studentske solidarnosti: Kako je humanitarna au → Побут інших міст (Студентська акція в Дубровнику) | Сутності: RIT Croatia, Dubrovnik, humanitarna aukcija",
-        "• Radionica “Pogled s drugog broda” u Domu mladih → Побут інших міст (Локальний дитячий воркшоп у Рієці) | Сутності: Rijeka, Dom mladih, Lucija Brkljačić",
-        "• Mladoj ženi neugodno u ljekarni pa po kontracepciju šalje majku, župan → Вже публікувалось (Політична дискусія про права жінок) | Сутності: Marina Polovina, kontracepcija, Zadarska županija",
-        "• Četvrtu godinu zaredom, vraća se već u Gradu dobro poznat Sajam susjed → Побут інших міст (Локальний ярмарок у Дубровнику) | Сутності: Dubrovnik, Sajam susjedstva, Lazareti",
-        "• Penava osudio ubojstvo obitelji Zec, pa napao SDSS i SNV → Вже публікувалось (Політична реакція на історичну подію) | Сутності: Ivan Penava, obitelj Zec, SDSS, Zagreb",
-        "• Crnogorci predlažu sastanak pregovaračkih timova oko granice na Prevla → Дубль (Дублює новину 14 про переговори щодо кордону) | Сутності: Crna Gora, Hrvatska, Prevlaka, granica",
-        "• Perović traži novac za obnovu partizanskih spomenika, Lukić traži da s → Вже публікувалось (Політична дискусія про пам'ятники) | Сутності: Goran Perović, Mate Lukić, Zadarska županija, spomenici",
-        "• Kod Knina spriječeno krijumčarenje ljudi; u kombiju ih prevozio 28-god → Не за тематикою (Локальний кримінал у Кніні) | Сутності: Knin, krijumčarenje ljudi, policija",
-        "• U srijedu predstavljanje romana Jožice Mikičić “Izgubljena Rijeka”, uz → Побут інших міст (Презентація книги в Рієці) | Сутності: Rijeka, Jožica Mikičić, književnost",
-        "• Internetska prijevara u Varaždinu: Muškarac (71) zbog lažnog ulaganja  → Побут інших міст (Шахрайство у Вараждині) | Сутності: Varaždin, internetska prijevara, policija",
-        "• Vozače u Hrvatskoj čekaju nova pravila: ovo bi mnogima moglo zakomplic → Не за тематикою (Загальні правила для водіїв) | Сутності: Hrvatska, tehnički pregled, vozači"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 5,
-        "Побут інших міст": 8,
-        "Дубль": 1,
-        "Не за тематикою": 2
-      },
-      "updates_marked": 4,
-      "already_rejected": 3,
-      "rejected_by_code_examples": [
-        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
-        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
-        "[URL /sport/] Miho Miloglav uvjerljivo slavio u klasi Optimist na 35. regati sv. Nikole u Puli",
-        "[URL /sport/] Stolnoteniski spektakl stiže u Gospino polje!",
-        "[košarkaški] Dva zadarska brenda nastavljaju suradnju: Maraska povećala izdvajanja za KK Zadar",
-        "[sponzora] Šibenčani su stvorili nešto posebno, na njihovo Stipanje stiže se i iz Zagreba! I sve bez sponzora, ",
-        "[igrač] Umro je najstariji igrač DOŠK-a, šjor Stanko Petranović (Školovani): ‘Otišao je dobri duh našeg Drni",
-        "[тег RSS sport] Odbojkaši Mladosti sutra u Poljskoj otvaraju natjecanje u Ligi prvaka: “Jedna su od najboljih momčad",
-        "[тег RSS košarka] Hrvatski trener dobio otkaz nakon poraza od Real Madrida. Momčad je devet puta izgubila u prvih 10 k",
-        "[тег RSS sport] Hrvatska futsalska reprezentacija sutra dočekuje Litvu: “Favoriti smo, zanimaju nas samo tri boda”",
-        "[nogometaš] Wayne Rooney okrunjen kao Kralj džungle: Bivši nogometaš pobijedio u showu I’m a Celebrity 2026"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-08 13:01:23",
     "execution_time": 56.3,
     "funnel": {
@@ -10874,5 +10746,116 @@
     "translation_rejected": [
       "чужий алфавіт: акоυσтичною — Pipsi na Božićnom gramofonu, Ragazzi i Miach na Trgu: glazbeni petak n"
     ]
+  },
+  {
+    "timestamp": "2026-12-17 13:01:56",
+    "execution_time": 248.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "igračaka": 1,
+        "URL /sport/": 2,
+        "sport": 1,
+        "oglas": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Rekordan odaziv na poziv za ugradnju fotonaponskih elektrana na obitel → Побут інших міст (Dubrovnik) | Сутності: Mato Franković, Dubrovnik, fotonaponske elektrane",
+        "• INWENTURA 2026. Fotoklub Rijeka u humanitarnoj akciji: “Pomažemo – pom → Побут інших міст (Rijeka) | Сутності: Fotoklub Rijeka, Borislav Božić, Rijeka",
+        "• Milaković poduzetnicima: EU fondovi mogu biti vrlo korisni, ali mogu p → Побут інших міст (Rijeka) | Сутності: Aleksandar Milaković, Rijeka, Hartera Days",
+        "• Palačinka mog života – božićno izdanje ide dalje → Побут інших міст (Rijeka) | Сутності: Gradsko kazalište lutaka Rijeka, Palačinka mog života, Rijeka",
+        "• Šibenik najviše sluša svoj radio, a sada ga nosi i u džepu → Побут інших міст (Šibenik) | Сутності: Radio Šibenik, Šibenik, Ipsos",
+        "• Dragica Rogić: “Ljubav prema folkloru se ne može kubiti ili tek tako d → Побут інших міст (Gospić) | Сутності: Folklorni ansambl Dr. Ante Starčević, Gospić, Dragica Rogić"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
+        "[URL /sport/] Arena Golden Fight 15 - Memorijal Maro Perak: Dvanaest borbi, pet dubrovačkih gladijatora i jedna po",
+        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
+        "[oglas] Muškarac (74) u Dubrovniku postao žrtva prevare: htio brzu zaradu a onda ostao bez golemog iznosa no",
+        "[URL /sport/] Od najnižeg ranga hrvatskog rukometa do velikog Zagreba - kruna povijesne godine Ardiaeija!"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
