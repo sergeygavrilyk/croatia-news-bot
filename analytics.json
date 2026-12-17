@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 15:01:26",
-    "execution_time": 10.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sporta": 1,
-        "sportaša": 1,
-        "тег RSS košarka": 1,
-        "turniru": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
-        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
-        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
-        "[тег RSS sport] Hrvatske vaterpolistice poražene od Francuske u Svjetskom kupu",
-        "[тег RSS košarka] U Zagrebu obilježeno 30 godina od prijema Krešimira Ćosića u Košarkašku kuću slavnih",
-        "[turniru] Četrnaestogodišnji David Barbiš u juniorskoj reprezentaciji Hrvatske"
-      ]
-    },
-    "backlog": {
-      "total_size": 21,
-      "sources": {
-        "Zadarski list": 15,
-        "023": 1,
-        "Slobodna dalmacija": 5
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 9,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-08 16:01:31",
     "execution_time": 420.6,
     "funnel": {
@@ -10889,5 +10797,102 @@
     "gemini_retries": 5,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-17 16:01:56",
+    "execution_time": 276.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "igračaka": 1,
+        "URL /sport/": 2,
+        "oglas": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
+        "[URL /sport/] Najtrofejniji već na praznicima, ali i bez njih želja je sa ‘šest od šest’ zaključiti 2026. godinu!",
+        "[URL /sport/] Predstavnici Karate kluba ‘Kakato‘ ostvarili zapažene rezultate u 4. kolu Dalmatinske lige, trener Ž",
+        "[oglas] Dubrovčanin ostao bez životne ušteđevine! Pogledajte kako su ga namamili i koliko je izgubio: od izn"
+      ]
+    },
+    "backlog": {
+      "total_size": 27,
+      "sources": {
+        "Zadarski list": 16,
+        "Slobodna dalmacija": 9,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.6-flash",
+      "translate: gemma-4-31b-it",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
