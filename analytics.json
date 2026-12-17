@@ -1,124 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 13:01:23",
-    "execution_time": 56.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 13,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "sportaša": 1,
-        "URL /sport/": 2,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Opet popadali dileri u Dubrovniku; žena i muškarac dilali amfetamin i  → Побут інших міст (Кримінальна хроніка в Дубровнику) | Сутності: Dubrovnik, policija, droga, amfetamin",
-        "• Mađarska i BiH nakon odlaska Orbána obnavljaju odnose → Геоблок (Відносини Угорщини та Боснії) | Сутності: Mađarska, BiH, András Baka, Viktor Orbán",
-        "• Pala petorka: Dva odvojena istraživanja otkrila mrežu preprodaje amfet → Дубль (Дублікат новини 0) | Сутності: Dubrovnik, policija, droga",
-        "• Kultni Planinarski dom Paklenica stavio ključ u bravu, evo što je razl → Не за тематикою (Закриття гірського притулку) | Сутності: Paklenica, Velebit, planinarski dom",
-        "• Dubrovački pomorski policajci nagrađeni za sudjelovanje u međunarodnim → Побут інших міст (Нагороди поліції в Дубровнику) | Сутності: Dubrovnik, policija, FRONTEX",
-        "• Zviždačica Adrijana Cvrtila: Punih pet godina čekam djelotvornu sudsku → Побут інших міст (Судова справа в Кутині) | Сутності: Adrijana Cvrtila, Eko Moslavina, Ustavni sud",
-        "• Dubrovački pomorski policajci nagrađeni za sudjelovanje u međunarodnim → Дубль (Дублікат новини 6) | Сутності: Dubrovnik, policija, FRONTEX",
-        "• Rijeka financijski podržava izvođenje sveučilišnog programa Urbani stu → Побут інших міст (Фінансування університету в Рієці) | Сутності: Rijeka, DeltaLab, Sveučilište u Rijeci",
-        "• I zubaci se love na 100 metara dubine. Ribari povukli koću pa izvukli  → Світовий шум (Рибальська історія) | Сутності: ribari, zubatac, koća",
-        "• Što ove godine staviti pod bor? Olival donosi nekoliko odličnih opcija → Реклама (Поради щодо подарунків) | Сутності: Olival, kozmetika, pokloni",
-        "• Klub Akcije mladih podnio 23 amandmana na Proračun PGŽ-a → Побут інших міст (Бюджетні поправки в Рієці) | Сутності: Primorsko-goranska županija, Akcija mladih, proračun"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Геоблок": 1,
-        "Дубль": 2,
-        "Не за тематикою": 1,
-        "Світовий шум": 1,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
-        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
-        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
-        "[URL /sport/] Miho Miloglav uvjerljivo slavio u klasi Optimist na 35. regati sv. Nikole u Puli",
-        "[URL /sport/] Stolnoteniski spektakl stiže u Gospino polje!",
-        "[promo] Novo Nordisk u Hrvatskoj predstavio novi brend Novo kojim će dodatno približiti znanost ljudima"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "Zadarski list": 5,
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-08 14:01:21",
     "execution_time": 98.6,
     "funnel": {
@@ -10857,5 +10738,173 @@
     "gemini_retries": 5,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-17 14:01:50",
+    "execution_time": 563.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "igračaka": 1,
+        "URL /sport/": 2,
+        "oglas": 1,
+        "sport": 1,
+        "igrač": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Prvi binski majstor u Hrvata slavi pola stoljeća rada: ‘Na koncertu Se → Не за тематикою (Ювілей сценічного техніка і спогади про концерти) | Сутності: Zdenko Nikolić Šajo, Severina, Parni Valjak, Prljavo kazalište, Zagreb",
+        "• Opatija željno iščekuje nadograđeni Dom zdravlja, na gradilištu se rad → Побут інших міст (Реконструкція поліклініки в Опатії) | Сутності: Opatija, Dom zdravlja PGŽ, Nikola Osojnak, Robert Matić, Nova cesta",
+        "• Program “Živi muzej – putnici kroz vrijeme” u petak u Kući Nugent → Побут інших міст (Локальний музейний захід у Рієці) | Сутності: Kuća Nugent, Trsat, Rijeka, Guvernerova palača, Alajos Hauszmann",
+        "• Dugoročne prognoze pokazuju slabljenje polarnog vrtloga i moguće naglo → Світовий шум (Довгостроковий науковий прогноз на 2027 рік) | Сутності: ECMWF AIFS-SUBS, Sudden Stratospheric Warming, SSW, polarni vrtlog",
+        "• Tradicionalni Dubrovački božićni koncert u ponedjeljak u Valamar Lacro → Побут інших міст (Локальний різдвяний концерт у Дубровнику) | Сутності: Dubrovački simfonijski orkestar, Valamar Lacroma, Dubrovnik, Jacques Houdek, Renata Sabljak",
+        "• Veliko srce opatijskih Lionsa za najmlađe pacijente KBC-a Rijeka → Побут інших міст (Благодійна передача обладнання лікарні в Рієці) | Сутності: Lions klub Opatija, KBC Rijeka, Milena Peršić, Gordana Grgurina, Gervais",
+        "• Koliko se plaćaju zaručnički tečaj i vjenčanje? Iz nekih dubrovačkih ž → Побут інших міст (Правила та тарифи для наречених у парафіях Дубровника) | Сутності: Dubrovačka biskupija, Dubrovnik, zaručnički tečaj, 40 eura",
+        "• Požar im je uništio sve! Obrtnici pokrenuli veliku akciju za pet koleg → Не за тематикою (Благодійна допомога ремісникам в Оміші) | Сутності: Omiš, Obrtnik nikad ne zaboravlja obrtnika, 108.525,79 eura",
+        "• Izložba Tomislava Hršaka “NEBO+” u petak u Galeriji suvremene umjetnos → Побут інших міст (Локальна художня виставка у Гробніку) | Сутності: Tomislav Hršak, Galerija suvremene umjetnosti Grobnik, NEBO+",
+        "• Dodjeljene godišnje nagrade za udomiteljstvo, zahvalilo im se na preda → Не за тематикою (Церемонія вручення нагород прийомним батькам) | Сутності: Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike, Mara Anđelić, Brodsko-posavska županija, Ramona Antić"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Побут інших міст": 6,
+        "Світовий шум": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
+        "[URL /sport/] Predstavnici Karate kluba ‘Kakato‘ ostvarili zapažene rezultate u 4. kolu Dalmatinske lige, trener Ž",
+        "[oglas] Dubrovčanin ostao bez životne ušteđevine! Pogledajte kako su ga namamili i koliko je izgubio: od izn",
+        "[URL /sport/] Arena Golden Fight 15 - Memorijal Maro Perak: Dvanaest borbi, pet dubrovačkih gladijatora i jedna po",
+        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
+        "[igrač] Lukavi Lasickas: Junak Rijekine pobjede nad Hajdukom položio vozački ispit"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "translate: gemma-4-31b-it",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.8-flash",
+      "gemini-4-hydrogen"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 11,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    },
+    "translation_deferred": 3
   }
 ]
