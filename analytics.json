@@ -1,126 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 14:01:21",
-    "execution_time": 98.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "sportaša": 1,
-        "URL /sport/": 2,
-        "sportu": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Zimski kupači posebna su ekipa; otkrivaju nam taktiku ulaska, u čemu j → Вже публікувалось (Подія про зимових плавців у Задарі вже висвітлювалася) | Сутності: Zadar, Dalmacija, zimski kupači",
-        "• Šest ozlijeđenih na primorsko-goranskom području tijekom prošlih blagd → Побут інших міст (Травмування від пиротехніки у Приморсько-Горанській жупанії) | Сутності: Primorsko-goranska županija, policija, Mir i dobro",
-        "• Završeno uređenje dječjeg igrališta u Luci Šipanskoj → Побут інших міст (Ремонт дитячого майданчика на острові Шіпан) | Сутності: Luka Šipanska, Šipan, Ministarstvo demografije",
-        "• Dubrovački tate pokrenuli veliki humanitarni projekt: ‘Želimo obitelji → Побут інших міст (Локальний гуманітарний проєкт у Дубровнику) | Сутності: Tata je Tata, Dubrovnik, Zagreb, Split",
-        "• Pogledajte kakva skulptura je osvanula na šibenskoj Adventuri! Posveće → Побут інших міст (Встановлення скульптури на адвенті в Шибенику) | Сутності: Šibenik, Adventura, Ivan Vitić",
-        "• Poskupljenje kerozina “otopilo” dobit zrakoplovnih tvrtki. Najžešći ud → Не за тематикою (Глобальний звіт про прибутки світових авіакомпаній) | Сутності: IATA, kerozin, zrakoplovne tvrtke",
-        "• SDP o aferi u Varaždinu: To je obrazac HDZ-ova upravljanja zdravstvom → Вже публікувалось (Політична реакція на корупційний скандал у Вараждині) | Сутності: SDP, Možemo, Varaždin, EPPO",
-        "• Podravka pristupila globalnoj inicijativi za održivu poljoprivredu → Не за тематикою (Приєднання компанії до міжнародної ініціативи) | Сутності: Podravka, SAI Platform",
-        "• Čudesni lijek za debljinu Wegovy u Hrvatskoj uskoro dostupan i u table → Реклама (Презентація фармпрепарату компанії Novo Nordisk) | Сутності: Novo Nordisk, Wegovy, Hrvatska",
-        "• Habijan: Možemo traži povjerenstvo za policajca, a ne i za afere u Zag → Вже публікувалось (Коментар міністра щодо справи про витік інформації) | Сутності: Damir Habijan, Možemo, Varaždin, Zagreb"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Побут інших міст": 4,
-        "Не за тематикою": 2,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
-        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
-        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
-        "[URL /sport/] Miho Miloglav uvjerljivo slavio u klasi Optimist na 35. regati sv. Nikole u Puli",
-        "[URL /sport/] Stolnoteniski spektakl stiže u Gospino polje!",
-        "[sportu] Možemo! predlaže zakonske izmjene za hitnu zaštitu od zlostavljanja za djecu u sportu"
-      ]
-    },
-    "backlog": {
-      "total_size": 11,
-      "sources": {
-        "Zadarski list": 8,
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-08 15:01:26",
     "execution_time": 10.4,
     "funnel": {
@@ -10906,5 +10785,109 @@
       "gemini-3.6-flash": 3
     },
     "translation_deferred": 3
+  },
+  {
+    "timestamp": "2026-12-17 15:01:56",
+    "execution_time": 174.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "igračaka": 1,
+        "URL /sport/": 2,
+        "oglas": 1,
+        "sport": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS sport": 1,
+        "igrač": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
+        "[URL /sport/] Predstavnici Karate kluba ‘Kakato‘ ostvarili zapažene rezultate u 4. kolu Dalmatinske lige, trener Ž",
+        "[oglas] Dubrovčanin ostao bez životne ušteđevine! Pogledajte kako su ga namamili i koliko je izgubio: od izn",
+        "[URL /sport/] Arena Golden Fight 15 - Memorijal Maro Perak: Dvanaest borbi, pet dubrovačkih gladijatora i jedna po",
+        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
+        "[тег RSS nogomet] Branič Barcelone seli u englesku Premier ligu? Liverpool i Man United zainteresirani",
+        "[тег RSS nogomet] Bayern u problemima s ozljedama i porazima: “Nalazimo se u situaciji u kojoj nema mjesta izgovorima”",
+        "[тег RSS sport] Talijan Dominik Paris pobjednik spusta u Val Gardeni",
+        "[igrač] Lukavi Lasickas: Junak Rijekine pobjede nad Hajdukom položio vozački ispit"
+      ]
+    },
+    "backlog": {
+      "total_size": 14,
+      "sources": {
+        "Zadarski list": 8,
+        "Slobodna dalmacija": 4,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-3.6-flash",
+      "translate: gemma-4-31b-it",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.5-flash-lite"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
