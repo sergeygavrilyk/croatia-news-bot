@@ -6,6 +6,12 @@ import pytest
 
 from conftest import Recorder, deadline_error, quota_error, unavailable_error
 
+
+@pytest.fixture(autouse=True)
+def one_pass_only(bot):
+    """Тут перевіряється одне коло каскаду; друге коло (T-47) — у test_second_pass.py."""
+    bot.SECOND_PASS_USED = True
+
 LEAD = "Župan Bilaver predstavio je Zadarsku županiju na sajmu WTM u Londonu. " * 5  # > 300 символів
 
 

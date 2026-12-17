@@ -1,7 +1,16 @@
 """T-33 (02.12): у звіті 504 — окремо від 503, «Невдалих викликів Gemini» замість «Повторних спроб»."""
 import time
 
+import pytest
+
 from conftest import Recorder, deadline_error, quota_error, translations, unavailable_error
+
+
+@pytest.fixture(autouse=True)
+def one_pass_only(bot):
+    """Тут перевіряється одне коло каскаду; друге коло (T-47) — у test_second_pass.py."""
+    bot.SECOND_PASS_USED = True
+
 
 NOW = 1_900_000_000
 

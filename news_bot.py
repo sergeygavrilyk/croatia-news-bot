@@ -116,6 +116,11 @@ TRANSLATE_CHUNK_SIZE = 3
 # решта лишається в беклозі (workflow: timeout-minutes 20).
 RUN_TIME_BUDGET_SECONDS = 13 * 60
 RUN_STARTED: float | None = None  # час старту запуску; задає main()
+# Друге коло каскаду (T-47, R-37, рішення власника 17.12.2026): усі моделі недоступні (503 / 504 / таймаут /
+# квота) → пауза й ще один прохід тим самим каскадом. Один раз за запуск (фільтр або переклад) і лише в межах
+# RUN_TIME_BUDGET_SECONDS: якщо пауза вже не вміщається — без другого кола.
+SECOND_PASS_PAUSE_SECONDS = 3 * 60
+SECOND_PASS_USED = False  # у цьому запуску друге коло вже було
 MAX_TRANSLATION_FAILURES = 5
 # L5 (CODE_REVIEW): фільтру достатньо заголовка й початку опису; переклад отримує повний текст
 FILTER_DESCRIPTION_CHARS = 600
@@ -822,6 +827,16 @@ def check_source_health(stats: dict, history: list[dict]) -> list[str]:
     return alerts
 
 
+def _second_pass_line(stats: dict) -> str:
+    """T-47: «🔁 Друге коло (фільтр, пауза 3 хв): допомогло ✅»; empty when there was no second pass."""
+    second = stats.get("second_pass")
+    if not second:
+        return ""
+    task = "фільтр" if second.get("task") == "filter" else "переклад"
+    return (f"\n🔁 Друге коло ({task}, пауза {SECOND_PASS_PAUSE_SECONDS // 60} хв): "
+            f"{'допомогло ✅' if second.get('ok') else 'не допомогло'}")
+
+
 def _short_model(name: str | None) -> str:
     return (name or "—").replace("gemini-", "")
 
@@ -899,6 +914,7 @@ def send_analytics_to_admin(stats: dict) -> None:
            if stats.get("exhausted_models") else "")
         + (f"\n🧾 Спроби: {html.escape(_model_attempts_summary(stats))}"
            if stats.get("model_attempts") else "")
+        + _second_pass_line(stats)
         + (f"\n⏬ Відкладено в кінець каскаду (не відповідали 2 запуски поспіль; пробна спроба — раз на 3 год): "
            f"{html.escape(', '.join(stats['demoted_models']))}"
            if stats.get("demoted_models") else "")
@@ -1520,13 +1536,47 @@ def _url_number_aliases(batch: list[dict]) -> dict[int, int]:
     return {number: next(iter(idxs)) for number, idxs in owners.items() if len(idxs) == 1}
 
 
+def second_pass_allowed(cascade: list[str]) -> bool:
+    """T-47 (R-37): one second pass per run, only if a model with quota is left and the pause still fits
+    into RUN_TIME_BUDGET_SECONDS."""
+    if SECOND_PASS_USED or all(model in EXHAUSTED_MODELS for model in cascade):
+        return False
+    return RUN_STARTED is None or \
+        time.time() - RUN_STARTED + SECOND_PASS_PAUSE_SECONDS <= RUN_TIME_BUDGET_SECONDS
+
+
 def _generate_structured_response(prompt: str, schema, stats: dict | None, operation: str,
-                                  expected_ids: set[int] | None = None,
-                                  temperature: float = 0.0,
-                                  id_aliases: dict[int, int] | None = None,
-                                  models: list[str] | None = None,
-                                  task: str = "filter",
-                                  system_instruction: str | None = None):
+                                  models: list[str] | None = None, task: str = "filter", **options):
+    """The model cascade plus the second pass (T-47, R-37): when every model is unavailable, wait
+    SECOND_PASS_PAUSE_SECONDS and go through the same cascade once more."""
+    global SECOND_PASS_USED
+    cascade = models if models is not None else FILTER_MODELS
+    try:
+        return _run_model_cascade(prompt, schema, stats, operation, models=cascade, task=task, **options)
+    except GeminiRegionUnavailable:
+        raise  # D-13: the runner's region does not change during the run
+    except GeminiUnavailable as exc:
+        if not second_pass_allowed(cascade):
+            raise
+        SECOND_PASS_USED = True
+        logging.warning("%s — пауза %s с і друге коло каскаду", exc, SECOND_PASS_PAUSE_SECONDS)
+    if stats is not None:
+        stats["second_pass"] = {"task": task, "ok": False}
+    time.sleep(SECOND_PASS_PAUSE_SECONDS)
+    result = _run_model_cascade(prompt, schema, stats, operation, models=cascade, task=task, **options)
+    if stats is not None:
+        stats["second_pass"]["ok"] = True
+    logging.info("%s: друге коло каскаду допомогло", operation)
+    return result
+
+
+def _run_model_cascade(prompt: str, schema, stats: dict | None, operation: str,
+                       expected_ids: set[int] | None = None,
+                       temperature: float = 0.0,
+                       id_aliases: dict[int, int] | None = None,
+                       models: list[str] | None = None,
+                       task: str = "filter",
+                       system_instruction: str | None = None):
     if client is None:
         raise RuntimeError("Gemini-клієнт не ініціалізований")
 
@@ -1545,6 +1595,12 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
     outcomes: list[str] = []
     outcomes_by_model: dict[str, set[str]] = {}
     for model_name in available:
+        if SECOND_PASS_USED and not time_budget_left():
+            # T-47: after the 3-minute pause the remaining models could run past the job limit (20 min).
+            raise GeminiUnavailable(
+                f"{operation}: Gemini недоступний — запуск триває понад {RUN_TIME_BUDGET_SECONDS // 60} хв, "
+                f"решту моделей не пробуємо"
+            ) from last_error
         # Retry a transient failure once per model; otherwise move to fallback model.
         # Exhausted quota (429) is not retried: the model is skipped until the end of the run.
         for attempt in range(2):
@@ -2921,6 +2977,7 @@ def _empty_stats() -> dict:
         "model_attempts": [],
         "exhausted_models": [],
         "demoted_models": [],
+        "second_pass": None,  # T-47: {"task": "filter" | "translate", "ok": bool}
         "translate_budget_deferred": [],
         "gemini_region_blocked": False,
         "gemini_unavailable": False,
