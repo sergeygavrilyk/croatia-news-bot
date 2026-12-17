@@ -1,112 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 11:01:20",
-    "execution_time": 401.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 13,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS lifestyle": 1,
-        "КАПС у заголовку": 1,
-        "košarkaški": 1,
-        "sponzora": 1,
-        "igrač": 1,
-        "prvenstvo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Poznata pulska plesačica i mladi glumac potvrdili ljubavnu vezu → Не за тематикою (Новини шоу-бізнесу та романтичних стосунків у Пулі) | Сутності: Helena Janjušević, Lovro Juraga, Pula, Ples sa zvijezdama",
-        "• Dubrovačke Tate pokreću veliki humanitarni projekt za djecu na liječen → Побут інших міст (Місцевий благодійний проєкт у Дубровнику) | Сутності: Tata je Tata Dubrovnik, Dubrovnik, Zagreb, Split",
-        "• Eva Rac: Nastojim uživati i razvijati se kroz ljubav prema glazbi → Не за тематикою (Інтерв'ю співачки з Рієки про сольну кар'єру) | Сутності: Eva Rac, Rijeka, Grupa 777",
-        "• Torta Party ove subote na Stradunu za Udrugu „Rina Mašera“ → Побут інших міст (Локальний святковий захід у Дубровнику) | Сутності: Torta Party, Stradun, Dubrovnik, Rina Mašera",
-        "• Treći susret za rastavljene i ponovno civilne vjenčane → Побут інших міст (Локальна зустріч пасторальної програми у Рієці) | Сутності: Rijeka, Škurinje, Riječka nadbiskupija",
-        "• Lidl Hrvatska i ove godine za blagdane bez pirotehnike → Реклама (Корпоративна PR-заява мережі супермаркетів) | Сутності: Lidl Hrvatska, пиротехника, Хорватія",
-        "• Mandić o Deklaraciji: To je bio nužni preduvjet kako bismo se bavili s → Побут інших міст (Дискусії у міській раді Рієки) | Сутності: Petra Mandić, Most, Rijeka, Gradsko vijeće",
-        "• Ploče domaćin promocije romana „Tajna Rogotinskog mosta“ → Побут інших міст (Презентація книги у місті Плоче) | Сутності: Ploče, Tajna Rogotinskog mosta, Neretva",
-        "• Rapski učenici o ovisnostima uče kroz radionice, predavanja i izložbe → Побут інших міст (Шкільні освітні заходи на острові Раб) | Сутності: Rab, OŠ Ivana Rabljanina, Mjesec borbe protiv ovisnosti"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 6,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Plovanija sezonu zatvorila s pet zlata na Jastreb Openu, Stipan Atelj peti put zaredom najbolji dječ",
-        "[тег RSS lifestyle] Izvana lička kućica, iznutra dom za osmero: Mali Medo u Bužimu gostima nudi saunu, grijani bazen i a",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “ASTERIX: KRALJEVSTVO NUBIJE” u Cinestaru Zada",
-        "[košarkaški] Dva zadarska brenda nastavljaju suradnju: Maraska povećala izdvajanja za KK Zadar",
-        "[sponzora] Šibenčani su stvorili nešto posebno, na njihovo Stipanje stiže se i iz Zagreba! I sve bez sponzora, ",
-        "[igrač] Umro je najstariji igrač DOŠK-a, šjor Stanko Petranović (Školovani): ‘Otišao je dobri duh našeg Drni",
-        "[prvenstvo] Traži se nova “Arena paklena”: RTL raspisao natječaj za novu navijačku pjesmu"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Slobodna dalmacija": 4,
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-08 12:01:18",
     "execution_time": 134.2,
     "funnel": {
@@ -10830,5 +10723,156 @@
     "gemini_retries": 5,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-17 12:02:03",
+    "execution_time": 494.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "igračaka": 1,
+        "sport": 1,
+        "oglas": 1,
+        "URL /sport/": 1,
+        "košarkaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 19,
+      "rejection_reasons_list": [
+        "• Milanović odlikovao i jako nahvalio Radimira Čačića: “Izgradili ste sa → Геоблок (Нагородження у Загребі) | Сутності: Milanović, Čačić, Kovač, Zagreb",
+        "• Otvoren Božićni sajam u Lazaretima: Bogata ponuda domaćih izlagača uz  → Побут інших міст (Ярмарок у Дубровнику) | Сутності: Lazareti, Dubrovnik, Advent",
+        "• Josip Dabro: Ni ja ni Ivica Mesić nismo izašli iz Kluba zastupnika DP- → Вже публікувалось (Події в партії DP) | Сутності: Josip Dabro, Ivica Mesić, DP, Zagreb",
+        "• Strateški projekt ili mazanje očiju? Što se događa s aerodromom kod Dr → Побут інших міст (Бюджет аеродрому біля Дрніша) | Сутності: Pokrovnik, Drniš, Šibenik",
+        "• Vlada kupuje dodatnih 10,96 posto Vjesnika za 1,67 milijuna eura → Геоблок (Купівля комплексу в Загребі) | Сутності: Vlada, Vjesnik, Zagreb",
+        "• Veliki keksi s bijelom čokoladom koji u sredini skrivaju rastopljeni n → Світовий шум (Рецепт печива) | Сутності: Biscoff, Recept",
+        "• Neretvanin oduševio sve na splitskoj Bradatoj aukciji! Nije samo obrij → Побут інших міст (Акція у Спліті) | Сутності: Bradata aukcija, Split, Oršulić",
+        "• Pijani vozač u Dramlju vrijeđao policajce: napuhao 1,41 promila bez vo → Побут інших міст (Інцидент у Драмлі) | Сутності: Dramalj, Policija",
+        "• Ako namjeravate putovati, obratite pažnju: posebno u ovom razdoblju oč → Дубль (Дублює новину 14) | Сутності: Dubrovnik, Karasovići",
+        "• Čovjek lajao na psa, psovao ga i gađao kamenjem. Evo kakvu je kaznu do → Побут інших міст (Суд у Делницях) | Сутності: Delnice, Rijeka",
+        "• Kreće blagdanski prometni val, očekuju se gužve na cestama i graničnim → Вже публікувалось (Чергові затори на півдні) | Сутності: Dubrovnik, Karasovići",
+        "• Plenković na Vladi bez komentara o razlazu s DP-om → Вже публікувалось (Виплата пенсіонерам) | Сутності: Plenković, Zagreb, Zakon o mirovinskom osiguranju",
+        "• Usvojen Nacionalni plan za razvoj umjetne inteligencije do 2032. godin → Геоблок (План штучного інтелекту) | Сутності: Vlada, Zagreb, AI",
+        "• Uskok i Europol razbili tri zločinačke skupine, sumnjiče se za krijumč → Геоблок (Операція мігрантів) | Сутності: USKOK, Europol, Zagreb, Split",
+        "• Bakarski Kaštel ovoga vikenda postaje mjesto susreta blagdanske čaroli → Побут інших міст (Подія у Бакарі) | Сутності: Bakar, Kaštel",
+        "• Ministar Šušnjar stigao na sjednicu Vlade, Šipić se ipak nije pojavio: → Вже публікувалось (Урядова криза з DP) | Сутності: Ante Šušnjar, Ivan Šipić, Zagreb",
+        "• Ministarstvo nabavlja satelitske snimke Hrvatske za otkrivanje ilegaln → Геоблок (Спутникове зйомкування) | Сутності: Ministarstvo, Zagreb",
+        "• Koncert Gustafa na matuljskom Štacionu seli sa subote, 19. prosinca na → Побут інших міст (Концерт у Матулях) | Сутності: Matulji, Gustafi",
+        "• Njujorški post-punk velikani Interpol nastupaju na INmusicu → Спорт (Фестиваль і музика) | Сутності: Interpol, INmusic, Zagreb"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 5,
+        "Побут інших міст": 7,
+        "Вже публікувалось": 4,
+        "Світовий шум": 1,
+        "Дубль": 1,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
+        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
+        "[oglas] Muškarac (74) u Dubrovniku postao žrtva prevare: htio brzu zaradu a onda ostao bez golemog iznosa no",
+        "[URL /sport/] Od najnižeg ranga hrvatskog rukometa do velikog Zagreba - kruna povijesne godine Ardiaeija!",
+        "[košarkaši] Mirčeta se vraća na poznati parket, a Zadar u Samoboru želi nastaviti pobjednički niz u domaćem prve"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 7,
+      "ukraine_priority": 0,
+      "with_images": 7,
+      "text_only": 0,
+      "og_images_found": 5,
+      "sources": {
+        "023": 5,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 4
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.6-flash",
+      "translate: gemma-4-31b-it",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.8-flash",
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 3,
+    "batch_size": 9,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 7
+    },
+    "translation_rejected_by_model": {
+      "gemini-3.5-flash-lite": {
+        "чужий алфавіт": 1
+      }
+    },
+    "translation_rejected": [
+      "чужий алфавіт: акоυσтичною — Pipsi na Božićnom gramofonu, Ragazzi i Miach na Trgu: glazbeni petak n"
+    ]
   }
 ]
