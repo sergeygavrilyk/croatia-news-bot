@@ -30,6 +30,15 @@ def test_main_block_goes_before_numbered_rules(bot):
         assert fragment in prompt, fragment
 
 
+def test_self_check_before_answer_r36(bot):
+    """T-44 (R-36): дослівний текст, погоджений власником 17.12; останній пункт блоку «ГОЛОВНЕ»."""
+    prompt = build(bot)
+    line = ("\n- Перед відповіддю звір з оригіналом: хто саме що сказав чи зробив; чи не зникло заперечення "
+            "звинувачень; чи немає суду, затримання або іншої події, якої немає в тексті.\n")
+    assert prompt.count(line) == 1
+    assert prompt.index("- ФОРМАТ:") < prompt.index(line) < prompt.index("ПРАВИЛА ПЕРЕКЛАДУ ТА ФОРМАТУВАННЯ:")
+
+
 def test_numbered_rules_owner_text(bot):
     prompt = build(bot)
     for fragment in (
