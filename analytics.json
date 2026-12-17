@@ -1,128 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 17:01:20",
-    "execution_time": 125.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 9,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 1,
-        "sporta": 2,
-        "sportaša": 1,
-        "nogometnih": 1,
-        "turniru": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Lažni član južnokorejskog benda izvukao 24-godišnjoj Bjelovarki 5000 e → Геоблок (Кримінал в Бєловарі не стосується Задара) | Сутності: Bjelovar, južnokorejski bend, prijevara",
-        "• Ličko-senjska županija postala je prostor vrhunskog ruralnog turizma → Побут інших міст (Туризм у Лицько-сенській жупанії) | Сутності: Ličko-senjska županija, ruralni turizam, Novalja",
-        "• Ilegalno odlaganje otpada problem u cijeloj Europi. Na simpoziju u Zag → Побут інших міст (Симпозиум у Загребі) | Сутності: Zagreb, otpad, simpozij",
-        "• Božićna čarolija mladih plesača: Plesni poklon učenika riječkih plesni → Побут інших міст (Рієка та Опатія) | Сутності: Rijeka, Opatija, balet",
-        "• Šestorka obijala bankomate na izrazito sofisticiran način, pokrali viš → Вже публікувалось (Аналогічні кримінальні справи вже є в історії) | Сутності: Uskok, bankomati, Hrvatska",
-        "• Orešković, Paus i Piližota osnovali Klub zastupnika → Не за тематикою (Локальна політична мікро-подія в Саборі) | Сутності: Hrvatski sabor, Dalija Orešković, Dalibor Paus",
-        "• Penava zaprijetio: Ako se ovo dogodi, momentalno napuštamo vladajuću k → Не за тематикою (Політичні заяви Пенави) | Сутності: Ivan Penava, DP, Aleksandra Zec",
-        "• Crna Gora Hrvatskoj predložila sastanak. Spominju i sud u Haagu → Не за тематикою (Переговори про кордон з Чорногорією) | Сутності: Crna Gora, Hrvatska, granica"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 1,
-        "Не за тематикою": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Veterinar objasnio pri kojim temperaturama psu zimska šetnja postaje rizična i kako ga zaštititi",
-        "[тег RSS lifestyle] Voćna mađarica na gotovim korama: krema od soka naranče, pudinga i 300 grama voća",
-        "[тег RSS sport] KKOI Zadar s tri pobjede osvojio međunarodni turnir u Pečuhu, Nikola Bistrović MVP",
-        "[sporta] Otvorene prijave za XXI. Škraping – otok Pašman ponovno okuplja ljubitelje sporta i avanture",
-        "[sportaša] Vatrogasni brod iz šibenske Iskre stiže u kolovozu 2027., a Županija je platila liječničke preglede ",
-        "[nogometnih] Mlada slastičarka Ana Bilandžija radi čuda od medenjaka: ‘Privlači me njihov miris, a odlični su jer",
-        "[sporta] U Senju zasađeno 10 sadnica maslina",
-        "[turniru] Ekipa Gacke ponovno ostvarila odličan uspjeh i kući donijela ukupno 10 medalja",
-        "[тег RSS nogomet] Haaland razmišlja o odlasku iz Manchester Cityja? Navodno je već odabrao klub u kojem želi nastaviti"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 4
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-08 20:01:24",
     "execution_time": 548.6,
     "funnel": {
@@ -10936,6 +10813,124 @@
     "filter_candidates_limit": 40,
     "published_by_model": {
       "gemini-3.6-flash": 4
+    }
+  },
+  {
+    "timestamp": "2026-12-17 20:01:56",
+    "execution_time": 190.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "URL /sport/": 4,
+        "utakmica": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 11,
+      "rejection_reasons_list": [
+        "• Ustavna praznina o kojoj se godinama šuti. Plenković može smijeniti mi → Геоблок (Політична ситуація загальнодержавного рівня) | Сутності: Plenković, Zagrebu, Vlada, Ustav",
+        "• U Biogradu pripremaju posebne žive jaslice: bivši ovisnici postali anđ → Побут інших міст (Біоград на Мору) | Сутності: Cenacolo, Biograd na Moru, Ivan",
+        "• Što je s idejom izgradnje POS-ovih stanova u Delnicama? → Побут інших міст (Делниці) | Сутності: Delnicama, Davor Hilak, Igor Pleše",
+        "• Tradicionalno blagdansko druženje Turističke zajednice okupilo dubrova → Побут інших міст (Дубровник) | Сутності: Dubrovnika, Miro Drašković, Aida Čakić, Kate Lujo",
+        "• Vukušić: Mufić svu odgovornost za probleme u gradu pokušava prebaciti  → Побут інших міст (Врбовсько) | Сутності: Vrbovsko, Arsen Vukušić, Mufić",
+        "• Ni diploma ni siguran posao nisu dovoljni: u Dubrovniku je gotovo nemo → Побут інших міст (Дубровник) | Сутності: Dubrovnik",
+        "• Nova generacija prvostupnika i magistara PAR-a → Побут інших міст (Рієка) | Сутності: Rijeka, Gordana Nikolić",
+        "• Rapski policajac upozorio osnovnoškolce na opasnosti pirotehnike, rodi → Побут інших міст (Раб) | Сутності: Rab, Josip Perkić",
+        "• Laura Prtorić ostvarila najbolji rezultat na međunarodnom seminaru iz  → Побут інших міст (Рієка) | Сутності: Rijeka, Laura Prtorić, Salzburg",
+        "• Općina Jelenje dodijelit će 15 stipendija za deficitarna zanimanja → Побут інших міст (Єленє) | Сутності: Jelenje",
+        "• Nesvakidašnji prizor: Dva mlada medvjeda spustila se u naselje Bregi → Побут інших міст (Бреги) | Сутності: Bregi, Matulji, Učku"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 10
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Zašto nam je s godinama sve hladnije i što preporučuju liječnica, nutricionistica i fizioterapeutkin",
+        "[тег RSS lifestyle] Rok od 14 dana za odustajanje ne vrijedi za ulaznice: kad ipak imate pravo na povrat",
+        "[URL /sport/] \"Šest od šest\", Drobac i Lončar euro debi okrunili pogocima. Završni račun: Nema nove ‘kante‘ u vitr",
+        "[utakmica] Zadar u Samoboru odradio lakši trening: utakmica je praktički bila riješena već nakon osam minuta!",
+        "[URL /sport/] Najtrofejniji već na praznicima, ali i bez njih želja je sa ‘šest od šest’ zaključiti 2026. godinu!",
+        "[URL /sport/] Jug AO natjecanje u skupini okončao sa stopostotnim učinkom",
+        "[URL /sport/] Bivši svjetski prvak Oscar Freire priveden zbog napada na bivšu suprugu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash",
+      "gemini-3.8-flash",
+      "gemini-4-hydrogen"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 1
     }
   }
 ]
