@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08 09:01:22",
-    "execution_time": 266.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "КАПС у заголовку": 1,
-        "тег RSS sport": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Dvadeset godina dubrovačkog turizma: desetljeće rasta između dvije sta → Побут інших міст (Аналіз туризму в Дубровнику) | Сутності: Dubrovnik, Andro Vlahušić, turistički promet, 2005.-2025.",
-        "• SDP poslao “dosje” o klizalištu na Forumu, gradonačelnik već ranije po → Вже публікувалось (Політична заява щодо ковзанки) | Сутності: SDP Zadar, klizalište na Forumu, Poljana Ivana Pavla II, Wonderland Factory",
-        "• U Gospiću će na Adventu nastupiti Lidija Bačić Lille i klapa Bonaca → Побут інших міст (Концерт у Ґоспичі) | Сутності: Gospić, Ličko-senjska županija, Lidija Bačić Lille, klapa Bonaca",
-        "• Jake Gyllenhaal nabacio još malo mišića za drugi dio akcijskog hita Ro → Світовий шум (Трейлер до фільму) | Сутності: Jake Gyllenhaal, Road House 2, Prime Video, Patrick Swayze",
-        "• Kako spriječiti da božićno drvce izgubi iglice prije nego što blagdani → Світовий шум (Поради щодо догляду за ялинкою) | Сутності: božićno drvce, iglice, blagdani, njega biljaka",
-        "• Zaboravite na klasične božićne kolače: ovaj talijanski desert pun je o → Світовий шум (Рецепт тосканського десерту) | Сутності: Panforte, Toskana, Siena, talijanski desert",
-        "• Kozmetika bez vode: što su waterless beauty proizvodi i jesu li doista → Світовий шум (Поради про косметичні тренди) | Сутності: waterless beauty, kozmetika bez vode, serumi, okoliš",
-        "• Jednostavna crna haljina može izgledati potpuno drugačije uz ovih pet  → Світовий шум (Поради щодо вибору одягу) | Сутності: mala crna haljina, modni dodaci, nakit, stil",
-        "• Kupujete božićnu zvijezdu? Na ove detalje obratite pozornost prije kup → Світовий шум (Поради з вибору кімнатної рослини) | Сутності: božićna zvijezda, biljke, cvjetovi, savjeti za kupnju"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Вже публікувалось": 1,
-        "Світовий шум": 6
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Izvana lička kućica, iznutra dom za osmero: Mali Medo u Bužimu gostima nudi saunu, grijani bazen i a",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “ASTERIX: KRALJEVSTVO NUBIJE” u Cinestaru Zada",
-        "[тег RSS sport] EUSA-ini inspektori obišli Višnjik, Forum i dvorane: Zadar sljedećeg srpnja dočekuje najbolje sveuči",
-        "[promo] Pandroba ispod peke i zadnje dvije sarme na dnu lonca osvojile darove sedmog dana, danas se traži na"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-08 10:01:26",
     "execution_time": 239.0,
     "funnel": {
@@ -10778,5 +10686,142 @@
     "published_by_model": {
       "gemini-3.5-flash-lite": 2
     }
+  },
+  {
+    "timestamp": "2026-12-17 10:02:09",
+    "execution_time": 309.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "promo": 2,
+        "тег RSS sport": 3,
+        "oglas": 1,
+        "URL /sport/": 1,
+        "košarkaši": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Vozač (79) na pješačkom prijelazu u Šibeniku naletio na pješaka (55);  → Побут інших міст (ДТП з пішоходом у Шибенику) | Сутності: Šibenik, Ulica Stjepana Radića, Opća bolnica",
+        "• Fužine najavljuju četvrti adventski vikend, počela prodaja karata za n → Побут інших міст (Локальні святкові заходи у Фужине) | Сутності: Fužine, Rijeka, špilja Vrelo, Puhački orkestar Fužine",
+        "• Darovne kartice za masažu u Zadru do kraja godine s 10% popusta, u pon → Реклама (Знижки на послуги масажного салону) | Сутності: Asian Massage Studio, Poluotok, Zadar, Ulica Kraljskog Dalmatina",
+        "• Dubrovačko-neretvanska županija osigurala isplatu božićnica za 2.119 u → Побут інших міст (Місцеві виплати пенсіонерам іншої жупанії) | Сутності: Dubrovačko-neretvanska županija, Hrvatski zavod za mirovinsko osiguranje, Dubrovnik",
+        "• Krk u znaku fritula, žlahtine i lampica slavi šesti advent u opuštenom → Побут інших міст (Локальний різдвяний ярмарок на Крку) | Сутності: Krk, Advent u Krku, Ana Križanec"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[promo] Grad koji se rušio, a dušu nije izgubio: zadarske priče za cijeli svijet donijele su darove 16. dana",
+        "[тег RSS sport] Rukometaš iz Sikova David Zupčić dobio poziv u reprezentaciju, u siječnju igra protiv Austrije",
+        "[тег RSS sport] Lea Šimurina prva zadarska badmintonašica s kategorizacijom HOO-a, a klub je krenuo s dva treninga t",
+        "[тег RSS sport] Zadar bez poraza otvara drugi krug u Samoboru, Mirčeta: “Vraćam se u Samobor u drugom dresu”",
+        "[oglas] Muškarac (74) u Dubrovniku postao žrtva prevare: htio brzu zaradu a onda ostao bez golemog iznosa no",
+        "[URL /sport/] Od najnižeg ranga hrvatskog rukometa do velikog Zagreba - kruna povijesne godine Ardiaeija!",
+        "[košarkaši] Mirčeta se vraća na poznati parket, a Zadar u Samoboru želi nastaviti pobjednički niz u domaćem prve",
+        "[promo] Zajedno do života bez cigareta uz Školu nepušenja Nastavnog zavoda  za javno zdravstvo Primorsko-gor",
+        "[тег RSS košarka] Kakav povratak. Nestvarni Dončić se vratio od ozljede i odmah u prvoj četvrtini zabio – 31 poen"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.8-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 9,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
