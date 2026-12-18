@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09 10:01:22",
-    "execution_time": 189.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sportaše": 1,
-        "sport": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Europi se predviđa gospodarski rast, ali gorivo će najviše opteretiti  → Не за тематикою (Загальний економічний прогноз для Європи) | Сутності: Europsko gospodarstvo, Mastercard Economics Institute, 2027. godina",
-        "• Nema Božića bez pšenice na stolu: kad se sije, što su po njoj gatali s → Світовий шум (Поради щодо вирощування різдвяної пшениці) | Сутності: sveta Luce, Božićna pšenica, Zadar, Dalmacija",
-        "• Zašto su se europske majke bojale „strašnih Hrvata”? Izložba u Gospiću → Побут інших міст (Виставка в музеї Госпича) | Сутності: Gospić, Muzej Like, Damir Stanić",
-        "• Vrijedni riječki filmovi mogli bi zauvijek nestati: Za spas baštine ne → Побут інших міст (Захід кіноклубу в Рієці) | Сутності: Rijeka, Muzej moderne i suvremene umjetnosti, Foto i kinoklub Jadran",
-        "• Gospić dobio mural slikara Miroslava Kraljevića → Побут інших міст (Відкриття муралу в Госпичі) | Сутності: Gospić, Miroslav Kraljević, Rotary klub Gospić"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Світовий шум": 1,
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
-        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij",
-        "[sport] Kostrena prigodno obilježila Dane općine. Višednevni program spojio baštinu, sport i okupio sve gene",
-        "[тег RSS nogomet] Arsenal čeka domaću pobjedu od 7. studenog, a večeras Topnicima stiže – Jose Mourinho",
-        "[тег RSS nogomet] Vincent Kompany odgovara kritičarima: “Nitko nije toliko velik da ne bi mogao izgubiti”"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-09 11:01:23",
     "execution_time": 295.6,
     "funnel": {
@@ -10950,5 +10859,90 @@
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
     }
+  },
+  {
+    "timestamp": "2026-12-18 11:02:19",
+    "execution_time": 192.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Uzvrat u Gružu: Jug izvukao najjeftinije, ali i najteže gostovanje, stiže veliki rival,\nCavtaćani ra"
+      ]
+    },
+    "backlog": {
+      "total_size": 12,
+      "sources": {
+        "Slobodna dalmacija": 4,
+        "023": 2,
+        "Zadarski list": 6
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "translate: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
