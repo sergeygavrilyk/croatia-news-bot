@@ -137,16 +137,21 @@ RETRY_COOLDOWN_SECONDS = 60 * 60
 # 8 новин, що й робочий фільтр; відповідь на 16 кандидатів — 62 с.
 # 15.12.2026 (T-42, R-34, рішення власника): новий порядок — Gemma 4 перша; gemini-3-flash-preview і
 # gemini-3.1-flash-lite у фільтрі більше не використовуються (коментарі вище — історія попередніх каскадів).
-DEFAULT_FILTER_MODELS = ("gemma-4-31b-it,gemini-4-hydrogen,gemini-3.8-flash,gemini-3.5-flash-lite,"
-                         "gemini-3.6-flash")
+# 18.12.2026 (T-52, R-41, рішення власника): 3.6-flash — третя, lite — остання, 3.8-flash прибрано з фільтра
+# (15–18.12 відповіла 1 раз з 22, 15 разів мовчала по 90 с). Як у молдовському боті (його R-27).
+DEFAULT_FILTER_MODELS = "gemma-4-31b-it,gemini-4-hydrogen,gemini-3.6-flash,gemini-3.5-flash-lite"
 # T-35 (11.12, рішення власника): Gemma 4 31B — перша (окрема квота, ~1500 запитів/добу), Gemini 4 Hydrogen —
 # третя, lite — остання (11.12 lite переписала два пости хорватською замість перекладу, D-38).
 # T-42 (15.12, R-34, рішення власника): Hydrogen — друга, повернуто 3.8-flash (третя), 3.6-flash — четверта.
-DEFAULT_TRANSLATE_MODELS = ("gemma-4-31b-it,gemini-4-hydrogen,gemini-3.8-flash,gemini-3.6-flash,"
+# T-52 (18.12, R-41, рішення власника): 3.6-flash — перша, решта порядку без змін.
+DEFAULT_TRANSLATE_MODELS = ("gemini-3.6-flash,gemma-4-31b-it,gemini-4-hydrogen,gemini-3.8-flash,"
                             "gemini-3.5-flash-lite")
 # Таймаут одного запиту: модель, що «зависла», не блокує запуск — каскад перейде до наступної.
 # 90 с: звичайна відповідь — 5–40 с; 30.10 увечері перевантажені моделі мовчали по 3 хв (504).
 GEMINI_TIMEOUT_MS = 90_000
+# T-52 (R-41, Q-19): переклад чекаємо довше, як у молдовському боті, — там вдалі відповіді 3.6-flash
+# приходили і за 125 с. Фільтр — 90 с.
+TRANSLATE_TIMEOUT_MS = 180_000
 # Таймаут запитів до Telegram API: sendPhoto за URL — Telegram сам завантажує картинку з сайту,
 # це буває довше 15 с (30.10 усі запити по 10–15 с падали за таймаутом). Як у молдовському боті.
 TELEGRAM_TIMEOUT_SECONDS = 60
@@ -1412,11 +1417,19 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
     # T-36 (R-30): only the filter passes rules as system_instruction; translation does not
     # (R-31: its rules stay in the prompt). Gemma 4 accepts system_instruction — checked 15.12 (T-40).
     extra_config = {"system_instruction": system_instruction} if system_instruction else {}
+    if task == "translate":
+        extra_config["http_options"] = types.HttpOptions(timeout=TRANSLATE_TIMEOUT_MS)
 
     last_error = None
     outcomes: list[str] = []
     outcomes_by_model: dict[str, set[str]] = {}
     for model_name in available:
+        # T-52: with 180 s per model a silent cascade could outlive the job's timeout-minutes: 20 — GitHub
+        # would kill the run without saving the state. After RUN_TIME_BUDGET_SECONDS no new model is tried.
+        if task == "translate" and outcomes and not time_budget_left():
+            logging.warning("⏱ %s: запуск триває понад %s хв — решту моделей не пробуємо",
+                            operation, RUN_TIME_BUDGET_SECONDS // 60)
+            break
         # Retry a transient failure once per model; otherwise move to fallback model.
         # Exhausted quota (429) is not retried: the model is skipped until the end of the run.
         for attempt in range(2):
@@ -1634,7 +1647,7 @@ def deduplicate_news(articles: list[dict], history_titles: list[str] | None = No
 1. СПОРТ: Будь-які матчі (зокрема баскетбольний клуб Задар), турніри, результати, дербі, спортсмени, тайми.
 2. РЕКЛАМА: Спонсорські матеріали, промо-акції, розіграші.
 3. ПОБУТ ЧУЖИХ МІСТ: Ремонти доріг, відключення води, локальні затори, страйки комунальників, дрібні ДТП у Загребі, Спліті, Рієці чи будь-якому іншому місті, ОКРІМ Задара. Виняток — великі концерти й фестивалі загальнонаціонального рівня (див. КРОК 5.2).
-4. ІНШІ КРАЇНИ (ГЕОБЛОК): Будь-які події за межами Хорватії та України (навіть масові вбивства, теракти, вибори, катастрофи чи великий кримінал у Польщі, США, Франції тощо), якщо вони прямо не стосуються українських біженців або українців. УВАГА: події В УКРАЇНІ (Київ, фронт, будь-яке українське місто) і події за кордоном, що прямо стосуються війни в Україні (мирні переговори, санкції, допомога Україні), — це НЕ геоблок: оцінюй їх за КРОКОМ 5.3.
+4. ІНШІ КРАЇНИ (ГЕОБЛОК): Будь-які події за межами Хорватії та України (навіть масові вбивства, теракти, вибори, катастрофи чи великий кримінал у Польщі, США, Франції тощо), якщо вони прямо не стосуються українських біженців або українців. УВАГА: події В УКРАЇНІ (Київ, фронт, Крим, будь-яке українське місто) і події за кордоном, що прямо стосуються війни в Україні (мирні переговори, санкції, допомога Україні), — це НЕ геоблок: оцінюй їх за КРОКОМ 5.3. Рішення уряду, міністерств, Сабору й президента Хорватії та операції хорватської поліції й USKOK — теж НЕ геоблок, навіть якщо в новині згадано Загреб чи інше місто: оцінюй їх за КРОКОМ 5.2.
 5. СВІТОВИЙ ШУМ: Абстрактна наука, поради дієтологів, рецепти, естрада й плітки про знаменитостей, гороскопи.
 
     КРОК 5. ТЕМАТИКА (ЩО ЗАЛИШИТИ):

@@ -62,7 +62,7 @@ def test_one_bad_answer_and_the_rest_down_is_outage_in_translation(bot, fake_gem
     stats = bot._empty_stats()
     with pytest.raises(bot.GeminiUnavailable, match="одна модель дала некоректну відповідь"):
         bot.generate_news_texts_json("p", {0}, stats)
-    assert stats["model_attempts"][0]["outcome"] == "bad_response"  # у звіті причину видно, як і раніше
+    assert "bad_response" in [a["outcome"] for a in stats["model_attempts"]]  # у звіті причину видно, як і раніше
 
 
 def test_one_bad_answer_and_the_rest_down_is_outage_in_filter(bot, fake_gemini, monkeypatch):

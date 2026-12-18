@@ -31,15 +31,15 @@ def test_all_models_503_or_504_is_still_gemini_unavailable(bot, fake_gemini):
     stats = bot._empty_stats()
     with pytest.raises(bot.GeminiUnavailable):
         bot.generate_news_texts_json("p", {0}, stats)
-    assert [a["outcome"] for a in stats["model_attempts"]] == ["deadline", "unavailable", "unavailable", "unavailable",
+    assert [a["outcome"] for a in stats["model_attempts"]] == ["unavailable", "deadline", "unavailable", "unavailable",
                                                               "deadline"]
     assert stats["gemini_retries"] == 5
 
 
 def test_no_retry_on_same_model_after_504(bot, fake_gemini):
-    calls = fake_gemini(bot, {"gemma-4-31b-it": [deadline_error()], "gemini-4-hydrogen": [translations(0)]})
+    calls = fake_gemini(bot, {"gemini-3.6-flash": [deadline_error()], "gemma-4-31b-it": [translations(0)]})
     bot.generate_news_texts_json("p", {0}, bot._empty_stats())
-    assert calls == ["gemma-4-31b-it", "gemini-4-hydrogen"]
+    assert calls == ["gemini-3.6-flash", "gemma-4-31b-it"]
 
 
 def test_admin_report_shows_504_and_failed_calls(bot, monkeypatch):
@@ -71,31 +71,32 @@ def test_weekly_report_shows_504(bot):
 # --- R-39 (18.12): модель, що змовчала, до кінця запуску не викликається ---
 def test_silent_in_filter_is_skipped_in_translation(bot, fake_gemini):
     gemma, hydrogen = bot.FILTER_MODELS[:2]
-    calls = fake_gemini(bot, {gemma: [deadline_error()],
+    flash = bot.TRANSLATE_MODELS[0]
+    calls = fake_gemini(bot, {gemma: [deadline_error()], flash: [unavailable_error()],
                               hydrogen: [{"keep": [0], "rejected": []}, translations(0)]})
     stats = bot._empty_stats()
     bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА")
     bot.generate_news_texts_json("p", {0}, stats)
-    assert calls == [gemma, hydrogen, hydrogen]
+    assert calls == [gemma, hydrogen, flash, hydrogen]
 
 
 def test_silent_in_translation_is_skipped_in_next_chunk(bot, fake_gemini):
-    gemma, hydrogen = bot.TRANSLATE_MODELS[:2]
-    calls = fake_gemini(bot, {gemma: [RuntimeError("Read timed out")], hydrogen: [translations(0), translations(1)]})
+    first, second = bot.TRANSLATE_MODELS[:2]
+    calls = fake_gemini(bot, {first: [RuntimeError("Read timed out")], second: [translations(0), translations(1)]})
     stats = bot._empty_stats()
     bot.generate_news_texts_json("p", {0}, stats)
     bot.generate_news_texts_json("p", {1}, stats)
-    assert calls == [gemma, hydrogen, hydrogen]
+    assert calls == [first, second, second]
 
 
 def test_503_is_not_silence(bot, fake_gemini):
     """503 приходить одразу: таку модель у наступній частині пробуємо знову."""
-    gemma, hydrogen = bot.TRANSLATE_MODELS[:2]
-    calls = fake_gemini(bot, {gemma: [unavailable_error(), translations(1)], hydrogen: [translations(0)]})
+    first, second = bot.TRANSLATE_MODELS[:2]
+    calls = fake_gemini(bot, {first: [unavailable_error(), translations(1)], second: [translations(0)]})
     stats = bot._empty_stats()
     bot.generate_news_texts_json("p", {0}, stats)
     bot.generate_news_texts_json("p", {1}, stats)
-    assert calls == [gemma, hydrogen, gemma]
+    assert calls == [first, second, first]
 
 
 def test_all_models_silent_earlier_is_gemini_unavailable(bot, fake_gemini):
@@ -110,3 +111,38 @@ def test_all_models_silent_earlier_is_gemini_unavailable(bot, fake_gemini):
 def test_silence_is_forgotten_in_the_next_run(load_bot):
     load_bot().SILENT_MODELS.add("gemma-4-31b-it")
     assert load_bot().SILENT_MODELS == set()
+
+
+# --- R-41 (18.12): переклад чекає 180 с, фільтр — 90 с (таймаут клієнта) ---
+def test_only_translation_waits_longer(bot):
+    import json
+    import types
+    timeouts = []
+
+    def generate_content(model, contents, config):
+        timeouts.append(config.http_options.timeout if config.http_options else None)
+        return types.SimpleNamespace(text=json.dumps({"keep": [0], "rejected": [], **translations(0)}))
+
+    bot.client = types.SimpleNamespace(models=types.SimpleNamespace(generate_content=generate_content))
+    bot.call_gemini_json("prompt", bot._empty_stats(), system_instruction="ПРАВИЛА")
+    bot.generate_news_texts_json("p", {0}, bot._empty_stats())
+    assert timeouts == [None, bot.TRANSLATE_TIMEOUT_MS]
+
+
+def test_translation_tries_no_new_model_after_time_budget(bot, fake_gemini, monkeypatch):
+    """Job — 20 хв: після 13 хв нових спроб не починаємо, інакше GitHub обірве запуск без коміту стану."""
+    import pytest
+    first = bot.TRANSLATE_MODELS[0]
+    calls = fake_gemini(bot, {first: [deadline_error()]})
+    monkeypatch.setattr(bot, "time_budget_left", lambda: False)
+    with pytest.raises(bot.GeminiUnavailable):
+        bot.generate_news_texts_json("p", {0}, bot._empty_stats())
+    assert calls == [first]
+
+
+def test_filter_is_not_limited_by_time_budget(bot, fake_gemini, monkeypatch):
+    gemma, hydrogen = bot.FILTER_MODELS[:2]
+    calls = fake_gemini(bot, {gemma: [unavailable_error()], hydrogen: [{"keep": [0], "rejected": []}]})
+    monkeypatch.setattr(bot, "time_budget_left", lambda: False)
+    bot.call_gemini_json("prompt", bot._empty_stats(), system_instruction="ПРАВИЛА")
+    assert calls == [gemma, hydrogen]

@@ -29,15 +29,15 @@ NOON_UTC = 1_793_448_000  # 31.10.2026 12:00 UTC
 
 
 def test_translation_order_ignores_calls_already_made_today(bot, fake_gemini, monkeypatch, tmp_path):
-    """R-38: після 8+ викликів за добу 3.6-flash лишається на своєму місці — перед lite."""
+    """R-38: виклики за добу не змінюють порядок — до lite черга доходить останньою."""
     shared = ["gemini-4-hydrogen", "gemini-3.8-flash", SHARED]
     json.dump([run_with(NOON_UTC - 3600, model, 15) for model in shared], open(tmp_path / "analytics.json", "w"))
     monkeypatch.setattr(bot.time, "time", lambda: NOON_UTC)
     script = {model: [unavailable_error()] for model in bot.TRANSLATE_MODELS[:3]}
-    script[SHARED] = [translations(0)]
+    script["gemini-3.8-flash"] = [translations(0)]
     calls = fake_gemini(bot, script)
     assert bot.generate_news_texts_json("prompt", {0}, bot._empty_stats())[0]["id"] == 0
-    assert calls == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash", SHARED]
+    assert calls == [SHARED, "gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash"]
 
 
 def test_failed_runs_do_not_change_cascades(bot, monkeypatch, tmp_path):
@@ -136,8 +136,8 @@ def test_weekly_report_lines(bot):
 
 def test_last_filter_model_answers_when_the_rest_are_down(bot, fake_gemini):
     script = {model: [unavailable_error()] for model in bot.FILTER_MODELS[:-1]}
-    script["gemini-3.6-flash"] = [{"keep": [0], "rejected": []}]
+    script["gemini-3.5-flash-lite"] = [{"keep": [0], "rejected": []}]
     calls = fake_gemini(bot, script)
     stats = bot._empty_stats()
     assert bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА").keep == [0]
-    assert calls == bot.FILTER_MODELS and stats["models_by_task"]["filter"] == "gemini-3.6-flash"
+    assert calls == bot.FILTER_MODELS and stats["models_by_task"]["filter"] == "gemini-3.5-flash-lite"

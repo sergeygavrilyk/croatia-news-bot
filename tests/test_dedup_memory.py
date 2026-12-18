@@ -43,7 +43,7 @@ def test_scraper_skips_rejected_url_and_title(bot, monkeypatch, tmp_path):
 
 
 def test_default_filter_cascade(bot):
-    assert bot.FILTER_MODELS[:3] == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash"]
+    assert bot.FILTER_MODELS[:3] == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.6-flash"]
 
 
 def test_filter_prompt_other_source_same_event(bot, monkeypatch):
@@ -59,7 +59,8 @@ def test_filter_prompt_other_source_same_event(bot, monkeypatch):
 
 
 def test_filter_prompt_geoblock_not_for_ukraine(bot, monkeypatch):
-    """R-20 (03.11): lite відхиляла новини про Україну як «Геоблок» — уточнення власника в КРОЦІ 4.4."""
+    """R-20 (03.11): lite відхиляла новини про Україну як «Геоблок» — уточнення власника в КРОЦІ 4.4.
+    R-42 (18.12): «Крим» і речення про владу та поліцію Хорватії (D-46)."""
     captured = {}
 
     def fake_call(prompt, stats=None, system_instruction=None):
@@ -69,8 +70,10 @@ def test_filter_prompt_geoblock_not_for_ukraine(bot, monkeypatch):
     monkeypatch.setattr(bot, "call_gemini_json", fake_call)
     bot.deduplicate_news([{"title": "T", "description": "D", "url": "https://a/1"}], [], bot._empty_stats())
     assert ("якщо вони прямо не стосуються українських біженців або українців. УВАГА: події В УКРАЇНІ "
-            "(Київ, фронт, будь-яке українське місто) і події за кордоном, що прямо стосуються війни в Україні "
-            "(мирні переговори, санкції, допомога Україні), — це НЕ геоблок: оцінюй їх за КРОКОМ 5.3.\n"
+            "(Київ, фронт, Крим, будь-яке українське місто) і події за кордоном, що прямо стосуються війни в Україні "
+            "(мирні переговори, санкції, допомога Україні), — це НЕ геоблок: оцінюй їх за КРОКОМ 5.3. "
+            "Рішення уряду, міністерств, Сабору й президента Хорватії та операції хорватської поліції й USKOK — "
+            "теж НЕ геоблок, навіть якщо в новині згадано Загреб чи інше місто: оцінюй їх за КРОКОМ 5.2.\n"
             "5. СВІТОВИЙ ШУМ") in captured["prompt"]
 
 
