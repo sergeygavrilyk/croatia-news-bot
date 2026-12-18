@@ -30,7 +30,7 @@ AI на кожну задачу:
 - **запускати `news_bot.py`** або workflow з робочими секретами (це публікація в канал і коміт стану в `main`) і надсилати повідомлення в канал чи адміну; тестовий запуск `DRY_RUN` — теж лише з дозволу (він шле повідомлення в адмін-чат і витрачає запити Gemini);
 - **вручну редагувати або чистити файли стану** (`posted_news.txt`, `posted_titles.txt`, `news_backlog.json`, `analytics.json`, `rejected_news.json`, `model_stats.json`, `published_posts.json`): помилка тут = дублі в каналі або втрачені новини;
 - **мовчки змінювати формат файлів стану** (поля елемента беклогу, структура `analytics.json`);
-- змінювати **моделі Gemini**, частоту запусків, `BATCH_SIZE`, `MAX_CANDIDATES_PER_FILTER`, `MAX_AGE_SECONDS`, паузи — усе, що впливає на вартість, квоти або обсяг публікацій; так само **таймаути, кількість повторів, пороги, ліміти й денні бюджети викликів** (`GEMINI_TIMEOUT_MS`, `TELEGRAM_TIMEOUT_SECONDS`, `SHARED_MODEL_TRANSLATE_BUDGET`, `MODEL_PROBE_INTERVAL_SECONDS`, `STOP_WORDS_DESCRIPTION_CHARS` тощо) — і нові такі константи теж;
+- змінювати **моделі Gemini**, частоту запусків, `BATCH_SIZE`, `MAX_CANDIDATES_PER_FILTER`, `MAX_AGE_SECONDS`, паузи — усе, що впливає на вартість, квоти або обсяг публікацій; так само **таймаути, кількість повторів, пороги, ліміти й денні бюджети викликів** (`GEMINI_TIMEOUT_MS`, `TELEGRAM_TIMEOUT_SECONDS`, `STOP_WORDS_DESCRIPTION_CHARS` тощо) — і нові такі константи теж;
 - вмикати платні функції або **збільшувати витрати** (бюджети GitHub, платний тариф Gemini);
 - змінювати видимість репозиторію, секрети, токени, доступи, GitHub Environments, задачі cron-job.org;
 - переписувати історію git (`push --force`, `filter-repo`) — у т. ч. для видалення старих секретів: спершу рішення власника;
