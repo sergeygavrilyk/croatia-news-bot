@@ -19,11 +19,8 @@ def test_classify_504_as_deadline(bot):
 
 
 def test_deadline_counts_as_model_failure(bot):
-    """«Пам'ять» моделей (R-19) і «Gemini недоступний» (R-22) рахують 504 так само, як і раніше."""
+    """«Gemini недоступний» (R-22) рахує 504 так само, як 503."""
     assert "deadline" in bot.MODEL_FAILURE_OUTCOMES
-    runs = [{"timestamp": ts(7000), "model_attempts": [{"task": "filter", "model": "p", "outcome": "deadline"}]},
-            {"timestamp": ts(3600), "model_attempts": [{"task": "filter", "model": "p", "outcome": "unavailable"}]}]
-    assert bot.demoted_models(runs, "filter", NOW) == {"p"}
 
 
 def test_all_models_503_or_504_is_still_gemini_unavailable(bot, fake_gemini):

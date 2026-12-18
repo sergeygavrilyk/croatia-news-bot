@@ -1,4 +1,4 @@
-"""D-14 (R-16): денний бюджет спільної моделі для перекладу; D-13: 400 «User location is not supported»."""
+"""R-38: порядок каскаду сталий (без «пам'яті» моделей і бюджету перекладу); D-13: 400 «User location is not supported»."""
 import json
 import time
 
@@ -20,89 +20,49 @@ def ts(epoch):
 
 
 def run_with(epoch, model, n, task="filter", outcome="ok"):
-    return {"timestamp": ts(epoch), "model_attempts": [{"task": task, "model": model, "outcome": outcome}] * n}
+    return {"timestamp": ts(epoch), "model_attempts": [{"task": task, "model": model, "outcome": outcome}] * n,
+            # поля, які писали запуски до R-38: старий analytics.json має читатись без помилок
+            "demoted_models": [f"{task}: {model}"], "translate_budget_deferred": [model]}
 
 
-# 31.10.2026 12:00 UTC = 05:00 за тихоокеанським літнім часом (UTC-7) → доба квоти почалась о 07:00 UTC.
-NOON_UTC = 1_793_448_000
-PT_MIDNIGHT = NOON_UTC - 5 * 60 * 60
+NOON_UTC = 1_793_448_000  # 31.10.2026 12:00 UTC
 
 
-def test_quota_day_start_is_pacific_midnight(bot):
-    assert bot.quota_day_start(NOON_UTC) == PT_MIDNIGHT
-
-
-def test_model_calls_today_counts_only_current_quota_day(bot):
-    runs = [run_with(PT_MIDNIGHT - 60, SHARED, 5),            # учора за PT — не рахується
-            run_with(PT_MIDNIGHT + 60, SHARED, 2),
-            run_with(PT_MIDNIGHT + 3600, SHARED, 1, task="translate", outcome="unavailable"),
-            run_with(PT_MIDNIGHT + 7200, SHARED, 3, outcome="location"),  # регіон — не рахується
-            run_with(PT_MIDNIGHT + 7200, "gemini-3.5-flash-lite", 4)]
-    assert bot.model_calls_today(runs, SHARED, NOON_UTC) == 3
-
-
-def test_translate_keeps_shared_model_under_budget(bot):
-    runs = [run_with(PT_MIDNIGHT + 60, SHARED, bot.SHARED_MODEL_TRANSLATE_BUDGET - 2)]
-    stats = bot._empty_stats()
-    stats["model_attempts"] = [{"task": "filter", "model": SHARED, "outcome": "ok"}]
-    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == bot.TRANSLATE_MODELS
-    assert stats["translate_budget_deferred"] == []
-
-
-def test_translate_defers_shared_model_when_budget_spent(bot):
-    # попередні запуски + фільтр цього запуску = бюджет → переклад відкладає 3.6-flash у кінець
-    runs = [run_with(PT_MIDNIGHT + 60, SHARED, bot.SHARED_MODEL_TRANSLATE_BUDGET - 1)]
-    stats = bot._empty_stats()
-    stats["model_attempts"] = [{"task": "filter", "model": SHARED, "outcome": "ok"}]
-    cascade = bot.translate_cascade_with_budget(stats, runs, NOON_UTC)
-    assert cascade == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite", SHARED]
-    assert stats["translate_budget_deferred"] == [SHARED]
-    # фільтра бюджет не стосується
-    assert bot.FILTER_MODELS[-1] == SHARED
-
-
-def test_lite_is_never_budgeted(bot):
-    """03.11: lite (500/добу) теж ставала «у кінець», і 3.6-flash поверталась на 2-ге місце."""
-    lite = "gemini-3.5-flash-lite"
-    runs = [run_with(PT_MIDNIGHT + 60, SHARED, 20), run_with(PT_MIDNIGHT + 60, lite, 30)]
-    stats = bot._empty_stats()
-    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == [
-        "gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash", lite, SHARED]
-    assert stats["translate_budget_deferred"] == [SHARED]
-
-
-def test_budget_counts_every_shared_flash_model_separately(bot):
-    """R-34: у двох каскадах тепер три моделі з малою квотою; кожна має власний лічильник (R-16)."""
+def test_translation_order_ignores_calls_already_made_today(bot, fake_gemini, monkeypatch, tmp_path):
+    """R-38: після 8+ викликів за добу 3.6-flash лишається на своєму місці — перед lite."""
     shared = ["gemini-4-hydrogen", "gemini-3.8-flash", SHARED]
-    budget = bot.SHARED_MODEL_TRANSLATE_BUDGET
-    runs = [run_with(PT_MIDNIGHT + 60, shared[0], budget), run_with(PT_MIDNIGHT + 60, shared[1], budget - 1)]
-    stats = bot._empty_stats()
-    assert bot.translate_cascade_with_budget(stats, runs, NOON_UTC) == [
-        "gemma-4-31b-it", "gemini-3.8-flash", SHARED, "gemini-3.5-flash-lite", "gemini-4-hydrogen"]
-    assert stats["translate_budget_deferred"] == ["gemini-4-hydrogen"]
-    # D-42: коли вичерпано всі три, lite опиняється другою — одразу після Gemma
-    runs = [run_with(PT_MIDNIGHT + 60, model, budget) for model in shared]
-    assert bot.translate_cascade_with_budget(bot._empty_stats(), runs, NOON_UTC) == [
-        "gemma-4-31b-it", "gemini-3.5-flash-lite", *shared]
-
-
-def test_budget_ignores_model_not_in_filter_cascade(load_bot):
-    bot = load_bot(GEMINI_FILTER_MODELS="gemini-3.5-flash-lite")
-    runs = [run_with(PT_MIDNIGHT + 60, SHARED, 50, task="translate")]
-    assert bot.translate_cascade_with_budget(bot._empty_stats(), runs, NOON_UTC) == bot.TRANSLATE_MODELS
-
-
-def test_translation_uses_budget_cascade(bot, fake_gemini, monkeypatch, tmp_path):
-    json.dump([run_with(PT_MIDNIGHT + 60, SHARED, bot.SHARED_MODEL_TRANSLATE_BUDGET)],
-              open(tmp_path / "analytics.json", "w"))
+    json.dump([run_with(NOON_UTC - 3600, model, 15) for model in shared], open(tmp_path / "analytics.json", "w"))
     monkeypatch.setattr(bot.time, "time", lambda: NOON_UTC)
-    calls = fake_gemini(bot, {"gemini-3.8-flash": [Exception("503 UNAVAILABLE")] * 2,
-                              "gemini-3.5-flash-lite": [translations(0)]})
-    stats = bot._empty_stats()
-    result = bot.generate_news_texts_json("prompt", {0}, stats)
-    assert result[0]["id"] == 0
-    assert SHARED not in calls  # lite відповіла раніше, ніж черга дійшла до 3.6-flash
-    assert stats["translate_budget_deferred"] == [SHARED]
+    script = {model: [unavailable_error()] for model in bot.TRANSLATE_MODELS[:3]}
+    script[SHARED] = [translations(0)]
+    calls = fake_gemini(bot, script)
+    assert bot.generate_news_texts_json("prompt", {0}, bot._empty_stats())[0]["id"] == 0
+    assert calls == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.8-flash", SHARED]
+
+
+def test_failed_runs_do_not_change_cascades(bot, monkeypatch, tmp_path):
+    """R-38: моделі, що не відповідали в попередніх запусках, у main() не відкладаються; старі файли читаються."""
+    before = list(bot.FILTER_MODELS), list(bot.TRANSLATE_MODELS)
+    json.dump([run_with(time.time() - ago, model, 1, task=task, outcome="unavailable")
+               for ago in (7000, 3600) for task, model in (("filter", before[0][0]), ("translate", SHARED))],
+              open(tmp_path / "analytics.json", "w"))
+    seen = []
+    monkeypatch.setattr(bot, "scrape_feeds", lambda stats=None: None)
+
+    def unavailable(stats=None):  # запуск «☁️ Gemini недоступний» — звіт адміну надсилається
+        seen.append((list(bot.FILTER_MODELS), list(bot.TRANSLATE_MODELS)))
+        raise bot.GeminiUnavailable("фільтрація новин: 503")
+
+    monkeypatch.setattr(bot, "process_backlog", unavailable)
+    monkeypatch.setattr(bot.genai, "Client", lambda **kw: None)
+    recorder = Recorder()
+    monkeypatch.setattr(bot.requests, "post", recorder)
+    bot.main()
+    assert seen == [before]
+    saved = json.load(open(tmp_path / "analytics.json"))[-1]
+    assert "demoted_models" not in saved and "translate_budget_deferred" not in saved
+    texts = "".join(item["data"]["text"] for item in recorder.sent)
+    assert "Звіт" in texts and "⏬" not in texts and "💰" not in texts
 
 
 def test_location_error_stops_cascade(bot, fake_gemini):
@@ -112,13 +72,6 @@ def test_location_error_stops_cascade(bot, fake_gemini):
         bot.call_gemini_json("prompt", stats)
     assert calls == [bot.FILTER_MODELS[0]]  # решта каскаду не викликається
     assert stats["model_attempts"][0]["outcome"] == "location"
-
-
-def test_location_is_not_a_model_failure_for_memory(bot):
-    now = NOON_UTC
-    runs = [run_with(now - 1800, "gemini-3-flash-preview", 1, outcome="location"),
-            run_with(now - 600, "gemini-3-flash-preview", 1, outcome="location")]
-    assert bot.demoted_models(runs, "filter", now) == set()
 
 
 def test_filter_location_error_propagates_without_alert(bot, fake_gemini, monkeypatch):
@@ -172,22 +125,13 @@ def test_weekly_report_lines(bot):
     now = NOON_UTC
     runs = [{"timestamp": ts(now - 3600), "gemini_region_blocked": True, "model_attempts": [
                 {"task": "filter", "model": "gemini-3-flash-preview", "outcome": "location"}]},
-            {"timestamp": ts(now - 1800), "translate_budget_deferred": [SHARED], "model_attempts": [
+            {"timestamp": ts(now - 1800), "demoted_models": [f"filter: {SHARED}"],
+             "translate_budget_deferred": [SHARED], "model_attempts": [
                 {"task": "translate", "model": "gemini-3.5-flash-lite", "outcome": "ok"}]}]
     text = bot.build_weekly_report(runs, now=now)
     assert "🌍 Gemini недоступний з регіону раннера GitHub: 1 запусків" in text
-    assert "💰 Переклад без спільної з фільтром моделі (денний бюджет): у 1 запусках" in text
+    assert "⏬" not in text and "💰" not in text  # R-38: старі поля в analytics.json ігноруються
     assert "🌍×1" in text
-
-
-# --- T-40 (R-33): Gemma — в обох каскадах, але денний бюджет перекладу (R-16) її не стосується ---
-def test_gemma_is_first_in_both_cascades_and_not_under_translate_budget(bot):
-    gemma = "gemma-4-31b-it"
-    assert bot.FILTER_MODELS[0] == gemma and bot.TRANSLATE_MODELS[0] == gemma
-    assert not bot.has_small_daily_quota(gemma)
-    stats = {"model_attempts": [{"task": "translate", "model": gemma, "outcome": "ok"}] * 20}
-    assert bot.translate_cascade_with_budget(stats, []) == bot.TRANSLATE_MODELS
-    assert "translate_budget_deferred" not in stats
 
 
 def test_last_filter_model_answers_when_the_rest_are_down(bot, fake_gemini):

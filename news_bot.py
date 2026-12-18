@@ -30,7 +30,6 @@ import sys
 import tempfile
 import time
 import unicodedata
-from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlunparse
 
@@ -42,7 +41,6 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 from typing import Literal, get_args
-from zoneinfo import ZoneInfo
 
 from pydantic import BaseModel, Field
 from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
@@ -134,7 +132,7 @@ RETRY_COOLDOWN_SECONDS = 60 * 60
 # на 3.6-flash / 3.8-flash (фактично витрачають їхню квоту).
 # 31.10.2026 (T-21, рішення власника): між preview і lite — gemini-3.6-flash. preview того дня
 # відповідала 503 у кожному запуску, і весь відбір робила lite, яка пропускала дублі. 3.6-flash
-# ділить денну квоту з перекладом — при 429 каскад перейде до lite (і «пам'ять» нижче).
+# ділить денну квоту з перекладом — при 429 каскад перейде до lite.
 # 15.12.2026 (T-40, R-33): останнім резервом — gemma-4-31b-it. У тестовому запуску вона відібрала ті самі
 # 8 новин, що й робочий фільтр; відповідь на 16 кандидатів — 62 с.
 # 15.12.2026 (T-42, R-34, рішення власника): новий порядок — Gemma 4 перша; gemini-3-flash-preview і
@@ -166,31 +164,8 @@ FILTER_MODELS = parse_models("GEMINI_FILTER_MODELS", DEFAULT_FILTER_MODELS)
 TRANSLATE_MODELS = parse_models("GEMINI_TRANSLATE_MODELS", DEFAULT_TRANSLATE_MODELS)
 # Моделі, чия квота (429) вичерпана в цьому запуску, — до кінця запуску більше не викликаються.
 EXHAUSTED_MODELS: set[str] = set()
-# «Пам'ять» про недоступні моделі (T-21, R-19): модель, яка в останніх MODEL_DEMOTE_AFTER_RUNS
-# запусках, де її пробували (за MODEL_MEMORY_LOOKBACK_SECONDS), не відповіла жодного разу
-# (503 / таймаут / квота), іде в кінець каскаду і лишається там, доки з її останньої спроби не мине
-# MODEL_PROBE_INTERVAL_SECONDS — тоді одна пробна спроба на звичному місці. Раніше (до 03.11)
-# відкладена модель не пробувалась, старі невдачі випадали з 3-годинного вікна, і вже через запуск
-# вона знову була першою (03.11: preview відкладалась лише в 3 з 9 запусків). 503 теж списують
-# денну квоту (2.11: 429 у 3.6-flash після 21 виклику, з них лише 5 успішних).
-# Дані — з analytics.json (model_attempts).
-MODEL_DEMOTE_AFTER_RUNS = 2
-MODEL_MEMORY_LOOKBACK_SECONDS = 24 * 60 * 60
-# «Раз на 3 години»: остання спроба о 09:01 → відкладена о 10:01 і 11:01, пробна спроба о 12:01.
-# Мінус 10 хв — запас на «плаваючий» старт запусків (cron-job.org + черга GitHub Actions).
-MODEL_PROBE_INTERVAL_SECONDS = 3 * 60 * 60 - 10 * 60
+# Результати виклику, за яких модель вважається недоступною (R-22, R-33), а не такою, що відповіла некоректно.
 MODEL_FAILURE_OUTCOMES = {"unavailable", "deadline", "timeout", "quota"}
-# Денний бюджет моделі, що стоїть в обох каскадах (D-14; з 15.12, R-34, — gemini-4-hydrogen,
-# gemini-3.8-flash і gemini-3.6-flash, кожна рахується окремо): її free tier
-# (20 запитів/добу) — спільний для фільтра й перекладу. Lite-моделі (500 запитів/добу — AI Studio,
-# 31.10) під бюджет не потрапляють (`has_small_daily_quota()`). Рішення власника 31.10 (R-16): квоту береже
-# фільтр — переклад відкладає таку модель у кінець свого каскаду, коли за добу вже зроблено
-# SHARED_MODEL_TRANSLATE_BUDGET її викликів (8 = ~20 − 11 запусків фільтра − 1 запас).
-# Рахуються всі виклики моделі, крім відмов «location» (D-13): 503 теж списують квоту
-# (2.11: 429 після 21 виклику, з них лише 5 успішних).
-SHARED_MODEL_TRANSLATE_BUDGET = 8
-# Денні квоти Gemini API скидаються опівночі за тихоокеанським часом.
-QUOTA_RESET_TZ = "America/Los_Angeles"
 client = None  # Created inside main(), after environment validation.
 
 
@@ -628,61 +603,6 @@ def _run_epoch(run: dict) -> float | None:
         return None
 
 
-def demoted_models(runs: list[dict], task: str, now: float | None = None) -> set[str]:
-    """T-21, R-19: models that did not answer at all (503 / timeout / quota) in each of the last
-    MODEL_DEMOTE_AFTER_RUNS runs where they were tried for this task (within the lookback), and
-    whose last try was less than MODEL_PROBE_INTERVAL_SECONDS ago. Runs where the model was not
-    tried (it was demoted, or an earlier model answered) do not break the streak; a run with only
-    a «location» refusal (D-13) is not counted at all."""
-    now = time.time() if now is None else now
-    per_model: dict[str, list[tuple[float, bool]]] = {}
-    for run in sorted(runs, key=lambda r: _run_epoch(r) or 0):
-        started = _run_epoch(run)
-        if started is None or now - started > MODEL_MEMORY_LOOKBACK_SECONDS:
-            continue
-        outcomes: dict[str, set[str]] = {}
-        for attempt in run.get("model_attempts") or []:
-            if isinstance(attempt, dict) and attempt.get("task") == task and attempt.get("model"):
-                outcomes.setdefault(attempt["model"], set()).add(attempt.get("outcome"))
-        for model, seen in outcomes.items():
-            if seen <= {"location"}:
-                continue
-            per_model.setdefault(model, []).append(
-                (started, "ok" not in seen and bool(seen & MODEL_FAILURE_OUTCOMES))
-            )
-    demoted = set()
-    for model, tried in per_model.items():
-        last = tried[-MODEL_DEMOTE_AFTER_RUNS:]
-        if (len(last) == MODEL_DEMOTE_AFTER_RUNS and all(failed for _, failed in last)
-                and now - last[-1][0] < MODEL_PROBE_INTERVAL_SECONDS):
-            demoted.add(model)
-    return demoted
-
-
-def reorder_cascade(cascade: list[str], demoted: set[str]) -> list[str]:
-    """Demoted models go to the end (in their original order); the cascade never gets shorter."""
-    return [m for m in cascade if m not in demoted] + [m for m in cascade if m in demoted]
-
-
-def apply_model_memory(stats: dict | None, runs: list[dict], now: float | None = None) -> None:
-    global FILTER_MODELS, TRANSLATE_MODELS
-    demoted_all = []
-    for task, cascade in (("filter", FILTER_MODELS), ("translate", TRANSLATE_MODELS)):
-        demoted = demoted_models(runs, task, now) & set(cascade)
-        if not demoted:
-            continue
-        reordered = reorder_cascade(cascade, demoted)
-        if task == "filter":
-            FILTER_MODELS = reordered
-        else:
-            TRANSLATE_MODELS = reordered
-        demoted_all += [f"{task}: {m}" for m in cascade if m in demoted]
-        logging.warning("Моделі %s відкладено в кінець каскаду (%s): %s",
-                        ", ".join(sorted(demoted)), task, ", ".join(reordered))
-    if stats is not None:
-        stats["demoted_models"] = demoted_all
-
-
 # R-22: алерт адміну, коли Gemini недоступний стільки запусків поспіль (менше — лише рядок у звіті).
 GEMINI_UNAVAILABLE_ALERT_AFTER_RUNS = 3
 
@@ -706,58 +626,6 @@ def choose_batch_size(runs: list[dict]) -> int:
 def time_budget_left() -> bool:
     """T-34: False once the run has been going for RUN_TIME_BUDGET_SECONDS (no limit outside main())."""
     return RUN_STARTED is None or time.time() - RUN_STARTED <= RUN_TIME_BUDGET_SECONDS
-
-
-def quota_day_start(now: float | None = None) -> float:
-    """Epoch of the last midnight in QUOTA_RESET_TZ — when Gemini daily quotas reset."""
-    now = time.time() if now is None else now
-    try:
-        tz = ZoneInfo(QUOTA_RESET_TZ)
-    except Exception:  # no tz database on the machine — Pacific standard time is close enough
-        tz = timezone(timedelta(hours=-8))
-    local = datetime.fromtimestamp(now, tz)
-    return local.replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
-
-
-def _counted_calls(attempts, model: str) -> int:
-    return sum(1 for attempt in attempts or []
-               if isinstance(attempt, dict) and attempt.get("model") == model
-               and attempt.get("outcome") != "location")
-
-
-def model_calls_today(runs: list[dict], model: str, now: float | None = None) -> int:
-    """Calls of `model` (any task) in the runs of the current quota day (D-14)."""
-    start = quota_day_start(now)
-    return sum(_counted_calls(run.get("model_attempts"), model)
-               for run in runs if (_run_epoch(run) or 0) >= start)
-
-
-def has_small_daily_quota(model: str) -> bool:
-    """Free tier (AI Studio, 31.10): Flash models — 20 requests/day, Flash Lite — 500.
-
-    Gemma is in both cascades since T-40 and has a separate, much larger quota: without this exception
-    the R-16 budget would push it to the end of the translation cascade after 8 calls (like D-26)."""
-    return not any(name in model.lower() for name in ("lite", "gemma"))
-
-
-def translate_cascade_with_budget(stats: dict | None, runs: list[dict],
-                                  now: float | None = None) -> list[str]:
-    """R-16: a model that is in both cascades goes to the end of the translation cascade once
-    SHARED_MODEL_TRANSLATE_BUDGET of its calls were made today (earlier runs + this run)."""
-    current = (stats or {}).get("model_attempts")
-    over = {model for model in TRANSLATE_MODELS if model in FILTER_MODELS
-            and has_small_daily_quota(model)
-            and model_calls_today(runs, model, now) + _counted_calls(current, model)
-            >= SHARED_MODEL_TRANSLATE_BUDGET}
-    if not over:
-        return list(TRANSLATE_MODELS)
-    reordered = reorder_cascade(TRANSLATE_MODELS, over)
-    if stats is not None:
-        stats["translate_budget_deferred"] = sorted(over)
-    logging.warning("Денний бюджет перекладу (%s викликів) вичерпано для %s — квоту береже фільтр; "
-                    "каскад перекладу: %s", SHARED_MODEL_TRANSLATE_BUDGET, ", ".join(sorted(over)),
-                    ", ".join(reordered))
-    return reordered
 
 
 def send_alert_to_admin(message: str) -> None:
@@ -899,12 +767,6 @@ def send_analytics_to_admin(stats: dict) -> None:
            if stats.get("exhausted_models") else "")
         + (f"\n🧾 Спроби: {html.escape(_model_attempts_summary(stats))}"
            if stats.get("model_attempts") else "")
-        + (f"\n⏬ Відкладено в кінець каскаду (не відповідали 2 запуски поспіль; пробна спроба — раз на 3 год): "
-           f"{html.escape(', '.join(stats['demoted_models']))}"
-           if stats.get("demoted_models") else "")
-        + (f"\n💰 Переклад: {html.escape(', '.join(_short_model(m) for m in stats['translate_budget_deferred']))} "
-           f"— у кінці каскаду, денну квоту береже фільтр (бюджет перекладу {SHARED_MODEL_TRANSLATE_BUDGET} викликів)"
-           if stats.get("translate_budget_deferred") else "")
         + (f"\n⏩ Надолуження: партія до {stats['batch_size']} новин, фільтр — до "
            f"{stats.get('filter_candidates_limit', CATCH_UP_CANDIDATES_PER_FILTER)} кандидатів "
            f"(попередні запуски — Gemini недоступний)"
@@ -1695,17 +1557,11 @@ def clean_generated_field(value: str) -> str:
 
 def generate_news_texts_json(prompt: str, expected_ids: set[int], stats: dict | None = None,
                              id_aliases: dict[int, int] | None = None) -> list[dict]:
-    # The original translation operation used temperature=0.1; models — TRANSLATE_MODELS cascade,
-    # with the model shared with the filter moved to the end once its daily budget is spent (R-16).
-    try:
-        cascade = translate_cascade_with_budget(stats, load_analytics())
-    except Exception:
-        logging.exception("Не вдалося застосувати денний бюджет моделей перекладу")
-        cascade = list(TRANSLATE_MODELS)
+    # The original translation operation used temperature=0.1; models — TRANSLATE_MODELS cascade.
     result = _generate_structured_response(
         prompt, TranslationResponse, stats, "переклад новин",
         expected_ids=expected_ids, temperature=0.1, id_aliases=id_aliases,
-        models=cascade, task="translate",
+        models=TRANSLATE_MODELS, task="translate",
     )
     translations = [item.model_dump() for item in result.translations]
     for item in translations:
@@ -2920,8 +2776,6 @@ def _empty_stats() -> dict:
         "models_by_task": {"filter": None, "translate": None},
         "model_attempts": [],
         "exhausted_models": [],
-        "demoted_models": [],
-        "translate_budget_deferred": [],
         "gemini_region_blocked": False,
         "gemini_unavailable": False,
         "errors_count": 0,
@@ -3062,17 +2916,11 @@ def build_weekly_report(runs: list[dict], now: float | None = None,
     stats_by: dict[str, dict[str, dict[str, int]]] = {}
     quota_days: dict[str, set[str]] = {}
     attempt_runs = 0
-    demoted_runs = 0
-    budget_runs = 0
     region_runs = 0
     unavailable_runs = 0
     for run in week:
         if run.get("model_attempts"):
             attempt_runs += 1
-        if run.get("demoted_models"):
-            demoted_runs += 1
-        if run.get("translate_budget_deferred"):
-            budget_runs += 1
         if run.get("gemini_region_blocked"):
             region_runs += 1
         if run.get("gemini_unavailable"):
@@ -3109,10 +2957,6 @@ def build_weekly_report(runs: list[dict], now: float | None = None,
             for m, d in sorted(quota_days.items(), key=lambda kv: -len(kv[1]))))
     elif stats_by:
         lines.append("⛽ Квоти не вичерпувались")
-    if demoted_runs:
-        lines.append(f"⏬ Модель відкладалась у кінець каскаду в {demoted_runs} запусках")
-    if budget_runs:
-        lines.append(f"💰 Переклад без спільної з фільтром моделі (денний бюджет): у {budget_runs} запусках")
     if region_runs:
         lines.append(f"🌍 Gemini недоступний з регіону раннера GitHub: {region_runs} запусків")
     if unavailable_runs:
@@ -3204,13 +3048,6 @@ def main() -> None:
     except Exception:
         logging.exception("Не вдалося перевірити, чи час тижневого звіту")
         weekly_due = False
-    try:
-        apply_model_memory(stats, load_analytics())
-    except Exception:
-        logging.exception("Не вдалося застосувати «пам'ять» про недоступні моделі")
-    if stats.get("demoted_models"):
-        logging.info("Каскад фільтра на цей запуск: %s", ", ".join(FILTER_MODELS))
-        logging.info("Каскад перекладу на цей запуск: %s", ", ".join(TRANSLATE_MODELS))
 
     try:
         scrape_feeds(stats)
