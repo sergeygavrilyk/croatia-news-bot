@@ -164,6 +164,10 @@ FILTER_MODELS = parse_models("GEMINI_FILTER_MODELS", DEFAULT_FILTER_MODELS)
 TRANSLATE_MODELS = parse_models("GEMINI_TRANSLATE_MODELS", DEFAULT_TRANSLATE_MODELS)
 # Моделі, чия квота (429) вичерпана в цьому запуску, — до кінця запуску більше не викликаються.
 EXHAUSTED_MODELS: set[str] = set()
+# R-39 (18.12): моделі, що в цьому запуску змовчали (504 / таймаут), — до кінця запуску більше не викликаються
+# (ні у фільтрі, ні в перекладі): кожна така спроба — до GEMINI_TIMEOUT_MS чекання. Наступний запуск
+# починається з порожнього списку, порядок каскаду не змінюється.
+SILENT_MODELS: set[str] = set()
 # Результати виклику, за яких модель вважається недоступною (R-22, R-33), а не такою, що відповіла некоректно.
 MODEL_FAILURE_OUTCOMES = {"unavailable", "deadline", "timeout", "quota"}
 client = None  # Created inside main(), after environment validation.
@@ -1393,10 +1397,10 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
         raise RuntimeError("Gemini-клієнт не ініціалізований")
 
     cascade = models if models is not None else FILTER_MODELS
-    available = [model for model in cascade if model not in EXHAUSTED_MODELS]
+    available = [model for model in cascade if model not in EXHAUSTED_MODELS | SILENT_MODELS]
     if not available:
         raise GeminiUnavailable(
-            f"{operation}: квоту вичерпано для всіх моделей каскаду ({', '.join(cascade)})"
+            f"{operation}: усі моделі каскаду в цьому запуску вже без квоти або змовчали ({', '.join(cascade)})"
         )
 
     # T-36 (R-30): only the filter passes rules as system_instruction; translation does not
@@ -1478,13 +1482,17 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
                     logging.warning("%s: квоту моделі %s вичерпано — до кінця запуску не використовуємо",
                                     operation, model_name)
                     break
+                if is_slow_gemini_failure(exc):
+                    SILENT_MODELS.add(model_name)
+                    logging.warning("%s: модель %s не відповіла вчасно — до кінця запуску не використовуємо",
+                                    operation, model_name)
+                    break
                 # A wrong-ID answer or a network glitch (connection reset) is worth one more try on
                 # the same model before the fallback. A 5xx (503 «high demand») is not (R-19): the
                 # retry helped 7 times out of 53 (31.10–03.11) and each one costs a request of the
-                # daily quota. A timeout / 504 is not either: the model already kept us waiting for
-                # up to GEMINI_TIMEOUT_MS. In both cases we go to the next model at once.
+                # daily quota — we go to the next model at once (a timeout / 504 is handled above).
                 should_retry_same_model = (
-                    attempt == 0 and not is_slow_gemini_failure(exc)
+                    attempt == 0
                     and classify_model_error(exc) != "unavailable"
                     and (is_transient_gemini_error(exc) or isinstance(exc, TranslationIdMismatch))
                 )
@@ -1514,7 +1522,7 @@ def is_mixed_outage(cascade: list[str], outcomes_by_model: dict[str, set[str]]) 
     14.12: Gemma returned a bad answer, the other three — 503; the run was red and the three articles got
     a translation failure, though there was no model left to retry with. Two or more models with a bad
     answer are still a real error: then the request or the article is the likely cause. A model missing
-    from outcomes_by_model was skipped because its quota had run out — it counts as unavailable."""
+    from outcomes_by_model was skipped (no quota left, or silent earlier in the run) — it counts as unavailable."""
     bad = [model for model, outcomes in outcomes_by_model.items() if not outcomes <= MODEL_FAILURE_OUTCOMES]
     return len(bad) == 1 and len(set(cascade)) > 1 \
         and outcomes_by_model[bad[0]] <= MODEL_FAILURE_OUTCOMES | {"bad_response"}

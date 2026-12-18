@@ -66,3 +66,47 @@ def test_weekly_report_shows_504(bot):
     report = bot.build_weekly_report(runs, NOW)
     assert "3-flash-preview — виконала 0% | спроб 2, вдалих 0 (0%) | 503×1 · ⏱ 504×1" in report \
         or "3-flash-preview — виконала 0% | спроб 2, вдалих 0 (0%) | ⏱ 504×1 · 503×1" in report
+
+
+# --- R-39 (18.12): модель, що змовчала, до кінця запуску не викликається ---
+def test_silent_in_filter_is_skipped_in_translation(bot, fake_gemini):
+    gemma, hydrogen = bot.FILTER_MODELS[:2]
+    calls = fake_gemini(bot, {gemma: [deadline_error()],
+                              hydrogen: [{"keep": [0], "rejected": []}, translations(0)]})
+    stats = bot._empty_stats()
+    bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА")
+    bot.generate_news_texts_json("p", {0}, stats)
+    assert calls == [gemma, hydrogen, hydrogen]
+
+
+def test_silent_in_translation_is_skipped_in_next_chunk(bot, fake_gemini):
+    gemma, hydrogen = bot.TRANSLATE_MODELS[:2]
+    calls = fake_gemini(bot, {gemma: [RuntimeError("Read timed out")], hydrogen: [translations(0), translations(1)]})
+    stats = bot._empty_stats()
+    bot.generate_news_texts_json("p", {0}, stats)
+    bot.generate_news_texts_json("p", {1}, stats)
+    assert calls == [gemma, hydrogen, hydrogen]
+
+
+def test_503_is_not_silence(bot, fake_gemini):
+    """503 приходить одразу: таку модель у наступній частині пробуємо знову."""
+    gemma, hydrogen = bot.TRANSLATE_MODELS[:2]
+    calls = fake_gemini(bot, {gemma: [unavailable_error(), translations(1)], hydrogen: [translations(0)]})
+    stats = bot._empty_stats()
+    bot.generate_news_texts_json("p", {0}, stats)
+    bot.generate_news_texts_json("p", {1}, stats)
+    assert calls == [gemma, hydrogen, gemma]
+
+
+def test_all_models_silent_earlier_is_gemini_unavailable(bot, fake_gemini):
+    import pytest
+    calls = fake_gemini(bot, {})
+    bot.SILENT_MODELS.update(bot.TRANSLATE_MODELS)
+    with pytest.raises(bot.GeminiUnavailable):
+        bot.generate_news_texts_json("p", {0}, bot._empty_stats())
+    assert calls == []
+
+
+def test_silence_is_forgotten_in_the_next_run(load_bot):
+    load_bot().SILENT_MODELS.add("gemma-4-31b-it")
+    assert load_bot().SILENT_MODELS == set()
