@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09 20:01:21",
-    "execution_time": 316.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 11,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4,
-        "тег RSS sport": 1,
-        "sportom": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Evo i to sam izgovorio: Vratite nam adventske kućice na Stradun! Fale  → Побут інших міст (Дубровник) | Сутності: Stradun, Dubrovnik, adventske kućice",
-        "• Rapski vijećnici o prijedlogu proračuna: planira se 22,46 milijuna eur → Побут інших міст (Острів Раб) | Сутності: Grad Rab, proračun, 22.46 milijuna eura",
-        "• Možda ste i vi na njima: u arhivi smo pronašli super fotke sa dočeka n → Побут інших міст (Дубровник) | Сутності: Stradun, Dubrovnik, doček Nove godine 1995.",
-        "• Gradskoj knjižnici Rijeka 2028. stiže novi bibliobus → Побут інших міст (Рієка) | Сутності: Gradska knjižnica Rijeka, bibliobus, Rijeka",
-        "• Godišnja priznanja Josipu Oriškoviću i Petri Fredrović na skupštini Ud → Побут інших міст (Опатія) | Сутності: Udruženje obrtnika Liburnije, Opatija, Bregi",
-        "• Retrospektiva Romane Milutin Fabris uskoro u Umjetničkoj galeriji Dubr → Побут інших міст (Дубровник) | Сутності: Romana Milutin Fabris, Umjetnička galerija Dubrovnik, Jelena Tamindžija",
-        "• Zlatnoj ribici i OŠ Pećine računala za širenje znanja i društvene uklj → Побут інших міст (Рієка) | Сутності: DV Zlatna ribica, OŠ Pećine, Rijeka, Kostrena",
-        "• Prazni grobovi uzburkali duhove: Knežević za rješavanje manjka mjesta  → Побут інших міст (Дубровник) | Сутності: Zakon o grobljima, Knežević, Potrebica, Dubrovnik",
-        "• Tko ne govori istinu o građevinskoj dozvoli za tvornicu litija u Gospi → Побут інших міст (Госпич) | Сутності: tvornica litija, Gospić, Ivica Kovačević",
-        "• Ulaznice za Nicka Cavea planule za minutu: dodan treći koncert u Šiben → Вже публікувалось (Концерт у Шибенику) | Сутності: Nick Cave, Tvrđava sv. Mihovila, Šibenik",
-        "• Teolog o Papinu dolasku: ‘Prilika je to da se malo otrijeznimo, neke v → Вже публікувалось (Коментар щодо візиту Папи) | Сутності: Papa Lav XIV., Tonči Matulić, Duhovi",
-        "• Damir Urban uz pratnju gudačkog orkestra dobit će 45.000 eura za doček → Побут інших міст (Загреб) | Сутності: Damir Urban, Zagreb, doček Nove godine, 45.000 eura",
-        "• Uprava Novog lista o otkazima: “Cilj je restrukturiranje radi dugoročn → Побут інших міст (Рієка) | Сутності: Novi list, Rijeka, Hrvoje Zovko, HND"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako složiti hladnjak pred Božić: gdje držati puricu, sir i umake, a što izvaditi",
-        "[тег RSS lifestyle] Kako od kore naranče napraviti kandirani arancin, slatkiš koji traje tjednima",
-        "[тег RSS lifestyle] Tamna čokolada bolji je izbor od mliječne, ali dijetetičarka savjetuje porciju od 20 do 30 grama",
-        "[тег RSS lifestyle] Namještaj odmaknut deset centimetara od zida pomaže spriječiti plijesan tijekom zime",
-        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
-        "[sportom] Završena obnova sportskog terena u Trstenom",
-        "[тег RSS košarka] Škrljevčani pobijedili Virtus u Zagrebu i izborili Final Eight Kupa “Krešimir Ćosić”!"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-10 08:01:24",
     "execution_time": 143.3,
     "funnel": {
@@ -10981,5 +10871,120 @@
       "gemini-3.6-flash": 8
     },
     "time_budget_deferred": 1
+  },
+  {
+    "timestamp": "2026-12-18 20:02:08",
+    "execution_time": 208.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 3,
+        "sporta": 1,
+        "URL /sport/": 2,
+        "košarka": 1,
+        "košarkaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 18,
+      "rejection_reasons_list": [
+        "• Nagrada ‘Marco Polo‘ kao vjetar u leđa jubilarnom 30. Festivalu dalmat → Не за тематикою (Культурна нагорода фестивалю в Шибенику) | Сутності: FIJET Croatia, Festival dalmatinske šansone, Šibenik, Tommi Mischell, Esplanade",
+        "• Kostrenski poduzetnici na druženju posvećenom razvoju poslovanja → Не за тематикою (Локальна зустріч підприємців у Кострені) | Сутності: Općina Kostrena, Alen Marot, Optimum, Kostrena",
+        "• Pogledajte koliko novca će dobivati članovi Mjesnih odbora u Šibeniku. → Побут інших міст (Місцеві виплати комітетам у Шибенику) | Сутності: Šibenik, Mjesni odbori, Grad Šibenik",
+        "• Linzer kiflice s marmeladom od marelica oblikuju se slastičarskom vreć → Світовий шум (Кулінарний рецепт печива) | Сутності: Linzer kiflice, Linzer Kipferl, marmelada od marelica",
+        "• Ličko-senjska županija donijela proračun za 2027. godinu → Побут інших міст (Локальний бюджет іншої жупанії) | Сутності: Ličko-senjska županija, Gospić, Ernest Petry",
+        "• U loparskom hotelu Sahara uvježbavali evakuaciju i spašavanje u slučaj → Побут інших міст (Пожежні навчання в готелі в Лопарі) | Сутності: Lopar, Hotel Sahara, DVD Lopar, Rab",
+        "• Gradu Rijeci gotovo 50 tisuća eura za kvalitetniju suradnju s mladima → Побут інших міст (Локальний молодіжний проєкт у Рієці) | Сутності: Grad Rijeka, Erasmus+, Grad po MjeRI mladih 3",
+        "• Otočac i dalje vodi po broju nezaposlenih i novčanih naknada nezaposle → Не за тематикою (Локальна статистика безробіття в Оточці) | Сутності: Otočac, Gospić, Hrvatski zavod za zapošljavanje",
+        "• Nagrada Zaklade “Dr. Viktor Ružić” Dorotei Žuteg → Не за тематикою (Локальна студентська нагорода в Рієці) | Сутності: Zaklada dr. Viktor Ružić, Dorotea Žuteg, Sveučilište u Rijeci, Tomislav Sabljar",
+        "• Gradonačelnica Malog Lošinja otkrila novost o vrtiću “Cvrčak”, pa izaz → Побут інших міст (Бюджет і новини Малого Лошиня) | Сутності: Mali Lošinj, Cvrčak, Akcija mladih, Mario Okmažić",
+        "• Novi službeni podaci o žrtvama eksplozija u Bariču: Poginulo 16 ljudi → Геоблок (Вибухи на заводі в Сербії) | Сутності: Barič, Srbija, Luka Čaušić, MUP Srbije",
+        "• Jednoglasno usvojen lovranski proračun → Побут інших міст (Бюджет громади Ловран) | Сутності: Općina Lovran, Bojan Simonič, Lovran",
+        "• Advent u Rijeci donosi bogat program: Svaka lokacija ima svoju priču → Побут інших міст (Святкова програма в Рієці) | Сутності: Advent u Rijeci, Korzo, Rijeka",
+        "• Božićna pjesma Krka za Leonarda: Večer glazbe, zajedništva i humanosti → Не за тематикою (Шкільний різдвяний концерт на острові Крк) | Сутності: Krk, PŠ Baška, Srednja škola Hrvatski kralj Zvonimir, OŠ Fran Krsto Frankopan",
+        "• Penava otkrio pravi uzrok raskida s HDZ-om: “Ovo se svaki Hrvat danas  → Вже публікувалось (Коментар про розпад коаліції без нових рішень) | Сутності: Ivan Penava, Domovinski pokret, HDZ, David Vlajčić, Sljeme",
+        "• Nova medicinska oprema stiže i na otok Krk → Побут інших міст (Регіональна закупівля медобладнання для Крку) | Сутності: Primorsko-goranska županija, Krk, Rijeka",
+        "• Hrvatska, BiH i indijska tvrtka gradit će 20 kilometara autoceste do D → Вже публікувалось (Вибір підрядників для траси вже в історії) | Сутності: HAC, Texo Molior, Euro Asfalt, Afcons Infrastructure Limited, Dubrovnik",
+        "• Vrbnik jednoglasno usvojio proračun od 5,34 milijuna eura: Najviše nov → Побут інших міст (Місцевий бюджет громади Врбник) | Сутності: Vrbnik, Dragan Zahija, Vitezićev dom"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 5,
+        "Побут інших міст": 9,
+        "Світовий шум": 1,
+        "Геоблок": 1,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Ulja od sjemenki nisu otrov: dijetetičarka objašnjava gdje je stvarni problem",
+        "[тег RSS lifestyle] Srčani udar i srčani zastoj nisu isto: po čemu se razlikuju i kako pomoći",
+        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
+        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
+        "[URL /sport/] Libertas ima najbolju juniorku Hrvatske, a već stiže nova nada dubrovačkog tenisa. Marla Bender pobj",
+        "[košarka] Božićni domjenak okupio generacije koje veže isto – zadarska košarka! Pogledajte tko je sve bio u VI",
+        "[URL /sport/] Dubrovnik domaćin 9. Međunarodnog otvorenog božićnog turnira u stolnom tenisu: Sport, natjecateljski",
+        "[košarkaši] Košarkaši Kvarnera posjetili male pacijente na Sušaku"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Zadarski list": 8
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 3,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
