@@ -169,10 +169,10 @@ FILTER_MODELS = parse_models("GEMINI_FILTER_MODELS", DEFAULT_FILTER_MODELS)
 TRANSLATE_MODELS = parse_models("GEMINI_TRANSLATE_MODELS", DEFAULT_TRANSLATE_MODELS)
 # Моделі, чия квота (429) вичерпана в цьому запуску, — до кінця запуску більше не викликаються.
 EXHAUSTED_MODELS: set[str] = set()
-# R-39 (18.12): моделі, що в цьому запуску змовчали (504 / таймаут), — до кінця запуску більше не викликаються
-# (ні у фільтрі, ні в перекладі): кожна така спроба — до GEMINI_TIMEOUT_MS чекання. Наступний запуск
-# починається з порожнього списку, порядок каскаду не змінюється.
-SILENT_MODELS: set[str] = set()
+# R-39, R-43 (18.12): (задача, модель), що в цьому запуску змовчали (504 / таймаут), — у ТІЙ САМІЙ задачі до кінця
+# запуску більше не викликаються (переклад іде частинами, кожна спроба — до 180 с чекання). Мовчання у фільтрі
+# переклад не обмежує: 3.6-flash там перша і має більше часу. Наступний запуск — з порожнього списку.
+SILENT_MODELS: set[tuple[str, str]] = set()
 # Результати виклику, за яких модель вважається недоступною (R-22, R-33), а не такою, що відповіла некоректно.
 MODEL_FAILURE_OUTCOMES = {"unavailable", "deadline", "timeout", "quota"}
 client = None  # Created inside main(), after environment validation.
@@ -1408,7 +1408,8 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
         raise RuntimeError("Gemini-клієнт не ініціалізований")
 
     cascade = models if models is not None else FILTER_MODELS
-    available = [model for model in cascade if model not in EXHAUSTED_MODELS | SILENT_MODELS]
+    available = [model for model in cascade
+                 if model not in EXHAUSTED_MODELS and (task, model) not in SILENT_MODELS]
     if not available:
         raise GeminiUnavailable(
             f"{operation}: усі моделі каскаду в цьому запуску вже без квоти або змовчали ({', '.join(cascade)})"
@@ -1502,8 +1503,8 @@ def _generate_structured_response(prompt: str, schema, stats: dict | None, opera
                                     operation, model_name)
                     break
                 if is_slow_gemini_failure(exc):
-                    SILENT_MODELS.add(model_name)
-                    logging.warning("%s: модель %s не відповіла вчасно — до кінця запуску не використовуємо",
+                    SILENT_MODELS.add((task, model_name))
+                    logging.warning("%s: модель %s не відповіла вчасно — у цій задачі до кінця запуску не використовуємо",
                                     operation, model_name)
                     break
                 # A wrong-ID answer or a network glitch (connection reset) is worth one more try on
