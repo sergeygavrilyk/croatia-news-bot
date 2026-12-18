@@ -68,16 +68,16 @@ def test_weekly_report_shows_504(bot):
         or "3-flash-preview — виконала 0% | спроб 2, вдалих 0 (0%) | ⏱ 504×1 · 503×1" in report
 
 
-# --- R-39 (18.12): модель, що змовчала, до кінця запуску не викликається ---
-def test_silent_in_filter_is_skipped_in_translation(bot, fake_gemini):
-    gemma, hydrogen = bot.FILTER_MODELS[:2]
-    flash = bot.TRANSLATE_MODELS[0]
-    calls = fake_gemini(bot, {gemma: [deadline_error()], flash: [unavailable_error()],
-                              hydrogen: [{"keep": [0], "rejected": []}, translations(0)]})
+# --- R-39, R-43 (18.12): модель, що змовчала, до кінця запуску не викликається — лише в тій самій задачі ---
+def test_silent_in_filter_is_still_tried_in_translation(bot, fake_gemini):
+    gemma, _, flash, lite = bot.FILTER_MODELS
+    calls = fake_gemini(bot, {gemma: [unavailable_error()], "gemini-4-hydrogen": [deadline_error()],
+                              flash: [deadline_error(), translations(0)], lite: [{"keep": [0], "rejected": []}]})
     stats = bot._empty_stats()
     bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА")
     bot.generate_news_texts_json("p", {0}, stats)
-    assert calls == [gemma, hydrogen, flash, hydrogen]
+    assert flash == bot.TRANSLATE_MODELS[0] == "gemini-3.6-flash"
+    assert calls == [*bot.FILTER_MODELS, flash]
 
 
 def test_silent_in_translation_is_skipped_in_next_chunk(bot, fake_gemini):
@@ -102,14 +102,14 @@ def test_503_is_not_silence(bot, fake_gemini):
 def test_all_models_silent_earlier_is_gemini_unavailable(bot, fake_gemini):
     import pytest
     calls = fake_gemini(bot, {})
-    bot.SILENT_MODELS.update(bot.TRANSLATE_MODELS)
+    bot.SILENT_MODELS.update(("translate", model) for model in bot.TRANSLATE_MODELS)
     with pytest.raises(bot.GeminiUnavailable):
         bot.generate_news_texts_json("p", {0}, bot._empty_stats())
     assert calls == []
 
 
 def test_silence_is_forgotten_in_the_next_run(load_bot):
-    load_bot().SILENT_MODELS.add("gemma-4-31b-it")
+    load_bot().SILENT_MODELS.add(("filter", "gemma-4-31b-it"))
     assert load_bot().SILENT_MODELS == set()
 
 
