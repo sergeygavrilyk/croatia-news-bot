@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09 17:01:30",
-    "execution_time": 31.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 2,
-        "sportom": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Popularizacija talijanskog jezika i kulture: učenici OŠ Pehlin napravi → Побут інших міст (Локальна шкільна подія в Рієці) | Сутності: OŠ Pehlin, Rijeka, talijanski jezik, radionica",
-        "• Zračna luka Rijeka najbolja je ove godine u Hrvatskoj po jednome: ukup → Побут інших міст (Статистика аеропорту Рієки) | Сутності: Zračna luka Rijeka, DZS, statistika putnika, Hrvatska",
-        "• Nova analiza otkrila velike razlike. PGŽ najmanje ovisan o turizmu, a  → Не за тематикою (Аналіз економічної залежності від туризму) | Сутності: PGŽ, turizam, BDP, Zadarska županija"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 19,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Tamna čokolada bolji je izbor od mliječne, ali dijetetičarka savjetuje porciju od 20 do 30 grama",
-        "[тег RSS lifestyle] Namještaj odmaknut deset centimetara od zida pomaže spriječiti plijesan tijekom zime",
-        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
-        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
-        "[sportom] Završena obnova sportskog terena u Trstenom",
-        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
-        "[URL /sport/] Hrvatske rukometašice stigle u Poljsku: “Sad nas čeka glavni dio prvenstva”"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-09 20:01:21",
     "execution_time": 316.5,
     "funnel": {
@@ -10929,5 +10837,149 @@
     "gemini_retries": 4,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-18 17:28:17",
+    "execution_time": 783.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "sporta": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1,
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 27,
+      "rejection_reasons_list": [
+        "• Koliko danas košta božićni stol? Otvorili smo stare račune i usporedil → Не за тематикою (Огляд цін продуктів) | Сутності: Hrvatska",
+        "• Poskupljenja u Viškovu ostaju. Vladajuća koalicija SDP-PGS nije uvažil → Побут інших міст (Вишково) | Сутності: Viškovo, SDP, PGS, Bojan Kurelić",
+        "• Za promet se otvara dionica od Ulice bana Josipa Jelačića do Ulice Nik → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Ulica bana Josipa Jelačića, CVH",
+        "• Gradonačelnik Milinović dodijelio božićnice roditeljima i skrbnicima d → Побут інших міст (Госпич) | Сутності: Gospić, Darko Milinović",
+        "• Puretina ili piletina u gustom varivu s batatom, paprikom i korjenasti → Світовий шум (Рецепт страви) | Сутності: Hrvatska",
+        "• Valamar projektom “Tanjur više” donira 3.800 obroka za potrebite u Rij → Побут інших міст (Рієка) | Сутності: Valamar, Rijeka, Krk, Istra, Caritas",
+        "• Edukativna predavanja u školama za sprječavanje ovisnosti → Побут інших міст (Сень) | Сутності: Senj, PU ličko-senjska",
+        "• HDZ: Penava je taj koji je pognuo glavu pred ljevicom → Вже публікувалось (Конфликт в правительстве и DP) | Сутності: HDZ, Ivan Penava, Andrej Plenković, Vukovar",
+        "• Šibenik završava godinu s gotovo 10 milijuna € minusa! A već se planir → Побут інших міст (Шибеник) | Сутності: Šibenik",
+        "• Delegacija pčelara PGŽ na povijesnoj audijenciji kod pape Lava XIV → Геоблок (Ватикан) | Сутності: Papa Lav XIV, Apimondia, Vatikan",
+        "• “Božićne čestitke s povijesne preše” za senjske učenike → Побут інших міст (Сень) | Сутності: Senj, Gradski muzej Senj, Josip Vukelić",
+        "• Još jedna obitelj s četvero djece useljava u gradski stan unutar povij → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Mato Franković, Vlado Obradović",
+        "• Kao dječak gledao je profesora Baltazara, danas istražuje kako su nast → Світовий шум (Астрофізика) | Сутності: Vibor Jelić, LOFAR",
+        "• Jadranka turizam zaposlenicima isplatila bonus u visini plaće, a u 202 → Не за тематикою (Корпоративні бонуси) | Сутності: Jadranka turizam",
+        "• Senjska djeca izrađivala divne blagdanske aranžmane → Побут інших міст (Сень) | Сутності: Senj, Marija Tomljanović Mihalić",
+        "• Čavle planiraju podzemnu garažu. Proračun za 2027. donosi više razvojn → Побут інших міст (Чавле) | Сутності: Čavle, Tamara Kovačić Relja",
+        "• Betlehemsko svjetlo mira stiglo u Crikvenicu → Побут інших міст (Цриквениця) | Сутності: Crikvenica, Vjekoslava Glavan",
+        "• Kreativni sajam obrtnika otvoren u Dječjoj kući: Doživite drugačije bl → Побут інших міст (Рієка) | Сутності: Rijeka, Udruženje obrtnika Rijeka",
+        "• Ovo su senjski najčitači → Побут інших міст (Сень) | Сутності: Senj, Tea Rukavina, Maro Anić",
+        "• Lukanović najavio prve rezultate novog razvojnog ciklusa PGŽ: Od golub → Побут інших міст (Опатія) | Сутності: Opatija, Ivica Lukanović, PGŽ",
+        "• U Krasnu svečano obilježen Međunarodni dan planina 2026. → Побут інших міст (Красно) | Сутності: Krasno, Nacionalni park Sjeverni Velebit",
+        "• Predbožićno čudo na Pehlinu: Nakon četiri godine završili radove na 2, → Побут інших міст (Рієка) | Сутності: Rijeka, Pehlinska cesta, Godina",
+        "• Velike izmjene u programu Novi Adventa ovog vikenda → Побут інших міст (Новий Винодолський) | Сутності: Novi Vinodolski, Mija Dimšić, Danko Ažić",
+        "• Ipak Tončić Petešić umjesto Palačinke mog života → Побут інших міст (Рієка) | Сутності: Rijeka, GKL Rijeka, Serđo Dlačić",
+        "• Goldstein: Svinjarija je SNV i mene povezivati s Kapetanom Draganom → Геоблок (Белград) | Сутності: Ivo Goldstein, Dragan Vasiljković, Milorad Pupovac, Beograd",
+        "• Porto Morto uoči koncerta u Palachu: Zanima nas taj prostor između euf → Побут інших міст (Рієка) | Сутності: Porto Morto, Palach, Rijeka, Roko Crnić",
+        "• Izložba ”Božićni sajam” u Omišlju spaja kreativnost i humanost → Побут інших міст (Омишаль) | Сутності: Omišalj, Ines Boban-Štiglić"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Побут інших міст": 20,
+        "Світовий шум": 2,
+        "Вже публікувалось": 1,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Srčani udar i srčani zastoj nisu isto: po čemu se razlikuju i kako pomoći",
+        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
+        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
+        "[URL /sport/] Dubrovnik domaćin 9. Međunarodnog otvorenog božićnog turnira u stolnom tenisu: Sport, natjecateljski",
+        "[тег RSS nogomet] Američki mediji: Roberto Martinez preuzima SAD",
+        "[тег RSS sport] Bijeli sutra igraju posljednju utakmicu u godini: “Znamo kako je protiv njih izgledalo u prvom susre"
+      ]
+    },
+    "backlog": {
+      "total_size": 17,
+      "sources": {
+        "Zadarski list": 16,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 8,
+      "ukraine_priority": 0,
+      "with_images": 7,
+      "text_only": 1,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 6,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 3
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 9,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 8
+    },
+    "time_budget_deferred": 1
   }
 ]
