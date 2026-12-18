@@ -64,7 +64,8 @@ def test_url_number_aliases(bot):
 
 
 def test_default_cascades(bot):
-    assert bot.FILTER_MODELS == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+    assert bot.FILTER_MODELS == ["gemma-4-31b-it", "gemini-4-hydrogen", "gemini-3.6-flash", "gemini-3.5-flash-lite",
+                                 "gemma-4-26b-a4b-it", "gemini-3.1-flash-lite"]
     assert bot.TRANSLATE_MODELS == ["gemini-3.6-flash", "gemma-4-31b-it", "gemini-4-hydrogen",
                                     "gemini-3.8-flash", "gemini-3.5-flash-lite"]
     assert bot.GEMINI_TIMEOUT_MS == 90_000 and bot.TRANSLATE_TIMEOUT_MS == 180_000
