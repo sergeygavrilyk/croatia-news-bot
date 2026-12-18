@@ -1,121 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09 14:01:19",
-    "execution_time": 37.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sportaše": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Milanović obišao hrvatske vojnike u misiji KFOR-a: Ovdje ste u hrvatsk → Геоблок (Подія за межами Хорватії та України (Косово)) | Сутності: Milanović, KFOR, Kosovo",
-        "• Projekt qPort vrijedan 2,68 milijuna eura predstavljen u Rijeci → Побут інших міст (Локальний цифровий проект у Рієці) | Сутності: qPort, Rijeka, EU",
-        "• Penava se izjasnio o spomen-parku Aleksandri Zec i izlasku iz koalicij → Вже публікувалось (Реакція на політичну дискусію, що вже є в історії) | Сутності: Ivan Penava, Domovinski pokret, Aleksandra Zec",
-        "• Ni grobovi više nisu sigurni! Tko ne plati ostaje bez počivališta svoj → Дубль (Повний дублікат новини під номером 6) | Сутності: Zadar, Dubrovnik, grobna mjesta",
-        "• Godinama se ovako nešto nije čulo u Saboru. Pogledajte što je Jurčević → Не за тематикою (Політичні суперечки в Саборі без практичного значення) | Сутності: Hrvatski sabor, Aleksandar Maršavelski, Dalija Orešković",
-        "• Iz Dubrovnika do Istanbula od ljeta avionom za male novce; pojedini le → Побут інших міст (Авіарейси з Дубровника) | Сутності: Pegasus Airlines, Dubrovnik, Istanbul",
-        "• U EU-u 93 milijuna ljudi u riziku od siromaštva, nova koalicija povezu → Світовий шум (Абстрактна європейська статистика та ініціативи) | Сутності: EU, Bruxelles, siromaštvo",
-        "• Jandroković o sukobu s DP-om: HDZ je spreman na sve opcije → Вже публікувалось (Черговий коментар щодо стабільності коаліції) | Сутності: Gordan Jandroković, HDZ, DP",
-        "• Dirljiva objava Pločanke o novoj Sevinoj pjesmi: ‘Govorim kao žena s i → Вже публікувалось (Реакція на пісню Северини, яка вже обговорювалась) | Сутності: Severina, Ploče, Ivana Nikolac",
-        "• Kralj: HDZ-ov nerad i nesposobnost opet moraju plaćati građani → Побут інших міст (Проблема вивозу сміття у місті Врбовець) | Сутності: Denis Kralj, Vrbovec, otpad",
-        "• Dirljiva objava Pločanke o novoj Sevinoj pjesmi: ‘Govorim kao žena s i → Дубль (Повний дублікат новини під номером 16) | Сутності: Severina, Ploče, Ivana Nikolac",
-        "• Druženje na Volčićevom trgu u petak uz doček Djeda i Bake Mraz → Побут інших міст (Локальний адвент-захід у Рієці) | Сутності: Kozala, Rijeka, Advent",
-        "• Bizaran gaf Ministarstva kulture širi se mrežama: ‘Evo koliko im je st → Не за тематикою (Курйоз про використання ШІ міністерством) | Сутності: Ministarstvo kulture, AI, Hrvatska drama",
-        "• Inspekcija iz područja zaštite na radu tijekom održavanja vijadukta Du → Побут інших міст (Ремонт віадука в Кріквениці) | Сутності: Crikvenica, Dubračina, DC8"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 5,
-        "Вже публікувалось": 3,
-        "Дубль": 2,
-        "Не за тематикою": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 2,
-      "already_rejected": 3,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Četiri srebra Dore Babić i tri štafetne medalje: plivači Jadere iz Splita se vraćaju sa sedam odličj",
-        "[тег RSS sport] Cibona i Zadar u četvrtak igraju derbi neporaženih, Modrić uoči puta u Zagreb broji ozlijeđene igrač",
-        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij",
-        "[URL /sport/] Treće izdanje turnira Dubrovnik Prestige 26. prosinca u Gospinom polju!",
-        "[тег RSS nogomet] VIDEO Layecova komisija zaključila da igrač Osijeka nije trebao biti isključen u Maksimiru"
-      ]
-    },
-    "backlog": {
-      "total_size": 14,
-      "sources": {
-        "Zadarski list": 6,
-        "Slobodna dalmacija": 7,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 9,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-09 15:01:26",
     "execution_time": 303.1,
     "funnel": {
@@ -10937,5 +10821,199 @@
     "gemini_retries": 5,
     "batch_size": 12,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-18 15:02:23",
+    "execution_time": 825.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "sporta": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 31,
+      "rejection_reasons_list": [
+        "• Pijani vozač u Šmriki izazvao sudar, iznenadila ga kolona na cesti: oz → Геоблок (Prometna nesreća izvan Zadarske županije) | Сутності: Šmrika, Kraljevica, DC 8",
+        "• Objavljena monografija “Liburnija u Domovinskom ratu” Roberta Žigulića → Побут інших міст (Opatija) | Сутності: Opatija, Robert Žigulić, Liburnija",
+        "• Na području Benkovca odloženo 4.500 kubika građevinskog otpada na više → Дубль (Дублює новину 25) | Сутності: Benkovac, građevinski otpad",
+        "• Ravna Gora dobila automatsku autopraonicu, za početak pranje po 1 euro → Побут інших міст (Ravna Gora) | Сутності: Ravna Gora, Mišel Šćuka, Turmin",
+        "• Zadarski studenti etnologije dobili nagradu “Milovan Gavazzi” za teren → Вже публікувалось (Подія вже була у попередніх зведеннях) | Сутності: Sveučilište u Zadru, Ivan Čulina, Kristina Valjan, Milovan Gavazzi",
+        "• Od ukradenog čamca do izgubljenog kofera, popis je zanimljiv; što se d → Не за тематикою (Оглядова стаття про загублені речі) | Сутності: Policijska uprava zadarska, Nalazni ured",
+        "• “Bestijalno”: Nives Celzijus opako partijala, pa za svoj rođendan pože → Світовий шум (Шоу-бізнес) | Сутності: Nives Celzijus, Bestijalno",
+        "• Zvona u ponoć označila luncijanje u Arbanasima, ove godine u znaku 300 → Вже публікувалось (Подія вже згадувалася в історіях) | Сутності: Arbanasi, Zadar, luncijanje",
+        "• Miletić: Nećemo dopustiti da političkim igrama otvore kamenolom u Ciga → Побут інших міст (Delnice) | Сутності: Delnice, Ciganska dražica, Marin Miletić",
+        "• Hiljson Mandela i Miach na Stradunu, tradicionalna kolenda i blagdansk → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Stradun, Hiljson Mandela, Miach",
+        "• Nevera odlazi bez nasljednika, a proizvodnja je ostala daleko od najav → Не за тематикою (Автомобільна промисловість) | Сутності: Rimac Automobili, Nevera",
+        "• U Sponzi otvorena izložba ‘Pozdrav iz Dubrovnika - Ivan Kulišić, nakla → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Ivan Kulišić, Sponza",
+        "• Fronta za Božić objavljuje “Bratstvo i jedinstvo”: Pjesma univerzalne  → Спорт (Музичний реліз) | Сутності: Fronta za Božić, Bratstvo i jedinstvo",
+        "• Pogledajte tko je sve došao na blagdanski domjenak Dubrovačko - neretv → Побут інших міст (Dubrovnik) | Сутності: Dubrovačko-neretvanska županija, Blaž Pezo, Sheraton",
+        "• Uspješno zaključena humanitarna akcija KBC-a Rijeka za Kuću utočišta → Побут інших міст (Rijeka) | Сутності: KBC Rijeka, Kuća utočišta",
+        "• Potpisan ugovor za izgradnju luke Perna koja će povezati Korčulu i Pel → Дубль (Дублює новину 23) | Сутності: Luka Perna, Orebić, Texo Molior",
+        "• Katarina Alamat Kusijanović otvorila izložbu ‘Ja i moja none, moja maj → Побут інших міст (Dubrovnik) | Сутності: Katarina Alamat Kusijanović, Lazareti, Dubrovnik",
+        "• Divlja odlagališta pune se brže nego što sustav pronalazi odgovorne → Світовий шум (Загальна екологічна стаття) | Сутності: Udruga gradova, Sonja Polonijo",
+        "• Potpisan ugovor s izvođačem radova na izgradnji luke Perna na Pelješcu → Побут інших міст (Pelješac) | Сутності: Luka Perna, Pelješac, Oleg Butković, Texo Molior",
+        "• Staro željezo odlazi, a Praško pristanište se širi: Kreće projekt od 1 → Побут інших міст (Rijeka) | Сутності: Europska komisija, Rijeka, Praško pristanište",
+        "• Blagdanski đir Rijekom, od Trsata i Paviljona do klizališta u Exportu → Побут інших міст (Rijeka) | Сутності: Rijeka, Korzo, Export",
+        "• Ovo su važni vinski datumi u 2027.: En Primeur mladih malvazija 8. vel → Не за тематикою (Винні події) | Сутності: Vinistra, En Primeur, Poreč, Zagreb",
+        "• Drvored - zeleni prsten oko Grada: završen projekt uređenja prostora U → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Mato Franković, Uz Posat",
+        "• Kako rade ljekarne tijekom božićnih i novogodišnjih blagdana: Objavlje → Побут інших міст (Rijeka) | Сутності: Ljekarne Jadran, Rijeka",
+        "• Šibenik među 15 europskih gradova domaćina EU Kickathona 2027. – prija → Побут інших міст (Šibenik) | Сутності: Šibenik, Trokut Šibenik, EU Kickathon",
+        "• MO Školjić-Stari grad daruje mališane, Djed Božićnjak dolazi ove subot → Побут інших міст (Rijeka) | Сутності: Školjić-Stari grad, Rijeka, RiHub",
+        "• Advent u znaku humanosti i zajedništva na Zvekovici → Побут інших міст (Zvekovica) | Сутності: Zvekovica, Tata je tata",
+        "• Belfast Food na matuljskom Štacionu svira odmah nakon Gustafa → Побут інших міст (Matulji) | Сутності: Matulji, Gustafi, Belfast Food",
+        "• Plesna grupa Flame napunila HKD: 27 koreografija i blagdansko raspolož → Побут інших міст (Rijeka) | Сутності: Rijeka, HKD, Plesna grupa Flame",
+        "• Kandidati MasterChefa kuhaju za priliku koja bi im mogla promijeniti ž → Світовий шум (Телешоу) | Сутності: MasterChef, Juan, Pavla",
+        "• Ako idete prema Župi, naoružajte se strpljenjem: Gužva na Ilijinoj gla → Побут інших міст (Dubrovnik) | Сутності: Župa dubrovačka, Ilijina glavica"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 19,
+        "Дубль": 2,
+        "Вже публікувалось": 2,
+        "Не за тематикою": 3,
+        "Світовий шум": 3,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 2,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
+        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
+        "[URL /sport/] Dubrovnik domaćin 9. Međunarodnog otvorenog božićnog turnira u stolnom tenisu: Sport, natjecateljski"
+      ]
+    },
+    "backlog": {
+      "total_size": 28,
+      "sources": {
+        "Slobodna dalmacija": 9,
+        "Zadarski list": 19
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Slobodna dalmacija": 3,
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2,
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "filter: gemini-3.5-flash-lite",
+      "filter: gemini-3.6-flash"
+    ],
+    "translate_budget_deferred": [
+      "gemini-3.6-flash",
+      "gemini-3.8-flash",
+      "gemini-4-hydrogen"
+    ],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 10,
+    "batch_size": 12,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 3,
+      "gemini-4-hydrogen": 3
+    },
+    "time_budget_deferred": 3
   }
 ]
