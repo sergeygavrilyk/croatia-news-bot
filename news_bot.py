@@ -182,6 +182,8 @@ RejectionCategory = Literal[
     "Побут інших міст", "Геоблок", "Світовий шум", "Не за тематикою",
 ]
 REJECTION_CATEGORIES = get_args(RejectionCategory)
+# T-50 (R-40): лише ці причини знімають схвалення, отримане в попередньому запуску.
+DUPLICATE_REASONS = ("Дубль", "Вже публікувалось")
 UPDATE_PREFIX = "🔄 [ОНОВЛЕНО]: "
 
 
@@ -775,6 +777,10 @@ def send_analytics_to_admin(stats: dict) -> None:
            f"{stats.get('filter_candidates_limit', CATCH_UP_CANDIDATES_PER_FILTER)} кандидатів "
            f"(попередні запуски — Gemini недоступний)"
            if stats.get("batch_size", BATCH_SIZE) > BATCH_SIZE else "")
+        + (f"\n📌 Фільтр недоступний — у роботу взято новини, схвалені раніше: {stats['approved_without_filter']}"
+           if stats.get("approved_without_filter") else "")
+        + (f"\n📌 Схвалені раніше, повторну відмову фільтра не враховано: {stats['approved_kept']}"
+           if stats.get("approved_kept") else "")
         + (f"\n⏸ Переклад відкладено (Gemini недоступний посеред партії): "
            f"{stats['translation_deferred']} новин лишились у черзі"
            if stats.get("translation_deferred") else "")
@@ -1699,6 +1705,19 @@ def deduplicate_news(articles: list[dict], history_titles: list[str] | None = No
                 "; ".join(articles[idx]["title"][:70] for idx in sorted(unclassified_ids)),
             )
 
+        # T-50 (R-40): an article approved in an earlier run keeps its approval — a second verdict may only
+        # say that it has become a duplicate (candidate of this run or a post already in HISTORY).
+        remembered = [item for item in result.rejected
+                      if articles[item.id].get("approved_at") and item.reason not in DUPLICATE_REASONS]
+        if remembered:
+            remembered_ids = {item.id for item in remembered}
+            result.rejected = [item for item in result.rejected if item.id not in remembered_ids]
+            for item in remembered:
+                logging.info("📌 Схвалено раніше, нову відмову (%s) не враховуємо: %s",
+                             item.reason, articles[item.id]["title"])
+            if stats is not None:
+                stats["approved_kept"] = len(remembered)
+
         # L6 (R-12): the filter sees HISTORY, so it decides what is an update; code adds the prefix.
         update_ids = set(result.updates or [])
         ignored_updates = update_ids - set(keep_ids)
@@ -1719,7 +1738,7 @@ def deduplicate_news(articles: list[dict], history_titles: list[str] | None = No
         for idx, root in sorted(root_events.items()):
             logging.info("Корінь [%s]: %s | %s", idx, root, articles[idx]["title"][:70])
 
-        filtered = [articles[idx] for idx in keep_ids]
+        filtered = [articles[idx] for idx in [*keep_ids, *(item.id for item in remembered)]]
         rejected = [{**item.model_dump(), "root_event": root_events.get(item.id, "")}
                     for item in result.rejected]
         rejection_log = []
@@ -2577,11 +2596,33 @@ def process_backlog(stats: dict | None = None) -> None:
     history_titles = load_history(TITLES_FILE)
 
     # If filtering fails or its output is inconsistent, this raises before the backlog is altered.
-    approved_articles, rejected_items = deduplicate_news(candidate_batch, history_titles, stats)
+    filter_answered = True
+    try:
+        approved_articles, rejected_items = deduplicate_news(candidate_batch, history_titles, stats)
+    except GeminiRegionUnavailable:
+        raise  # D-13: the translation would get the same 400
+    except GeminiUnavailable:
+        # T-50 (R-40): no filter in this run — the articles approved earlier do not need it. New ones wait.
+        # No duplicates: approval survives only while every later filter answer confirms it (below), so the
+        # article has been compared with everything published since.
+        approved_articles = [item for item in candidate_batch if item.get("approved_at")]
+        if not approved_articles:
+            raise
+        rejected_items = []
+        filter_answered = False
+        logging.warning("📌 Фільтр недоступний — беремо %s новин, схвалених раніше", len(approved_articles))
+        if stats is not None:
+            stats["approved_without_filter"] = len(approved_articles)
+    for item in approved_articles:
+        item.setdefault("approved_at", now)
     approved_urls = {item["url"] for item in approved_articles}
     rejected_urls = {candidate_batch[item["id"]]["url"] for item in rejected_items}
     # L4: articles the filter did not classify are not "evaluated" — they stay in the backlog.
     evaluated_urls = approved_urls | rejected_urls
+    if filter_answered:
+        for item in backlog:
+            if item["url"] not in approved_urls:
+                item.pop("approved_at", None)  # T-50: not compared in this run — the filter decides anew
     if stats is not None:
         stats["funnel"]["duplicates_removed_by_ai"] += len(rejected_urls)
     try:
@@ -2590,7 +2631,7 @@ def process_backlog(stats: dict | None = None) -> None:
     except Exception:
         # Not critical: without the memory the article may be judged again next run.
         logging.exception("Не вдалося запам'ятати відхилені новини")
-    if DRY_RUN:
+    if DRY_RUN and filter_answered:
         send_dry_run_filter_report(candidate_batch, approved_articles, rejected_items, stats, batch_size)
 
     batch = approved_articles[:batch_size]
