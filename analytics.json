@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09 09:01:25",
-    "execution_time": 171.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "sportaše": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Turistička zajednica Zadarske županije predstavila gastronomsku baštin → Спорт (Захід у Загребі на честь спортсмена) | Сутності: Turistička zajednica Zadarske županije, Zagreb, Krešimir Ćosić",
-        "• Švedska ima samo 3,7 posto svakodnevnih pušača: Može li njezin model b → Геоблок (Конференція в Лондоні про Швецію) | Сутності: Švedska, London, Quit Like Sweden, EU",
-        "• Dabro ponovno o Paveliću, napao Pupovca i Mesića: ‘Je li nam država po → Не за тематикою (Політичні суперечки депутатів) | Сутності: Josip Dabro, Milorad Pupovac, Stjepan Mesić, Ante Pavelić",
-        "• Branka se vratila iz Australije, a ono što danas radi malo tko bi oček → Побут інших міст (Локальна історія з Метковича) | Сутності: Branka Pratežina, Australija, Metković, Neretva",
-        "• Udruge stale uz ministra Vlajčića: “U Domovinskom ratu ubijeno je 402  → Вже публікувалось (Реакція та коментарі до заяв міністра) | Сутності: David Vlajčić, Aleksandra Zec, Zajednica udruga hrvatskih civilnih stradalnika",
-        "• Kako nositi metalik komade, a da ne izgledate kao da ste krenuli na no → Світовий шум (Поради з моди) | Сутності: metalik odjeća, blagdani, iStock",
-        "• Kako pripremiti kožu za blagdanski make up ako je već nadražena od hla → Світовий шум (Поради з догляду за шкірою) | Сутності: koža, make up, zima",
-        "• Gljive, karamelizirani luk i lisnato tijesto: jednostavno predjelo za  → Світовий шум (Кулінарний рецепт) | Сутності: gljive, lisnato tijesto, karamelizirani luk",
-        "• Je li bolje jesti cijele orašaste plodove ili maslac od orašastih plod → Світовий шум (Поради щодо харчування) | Сутності: orašasti plodovi, maslac od orašastih plodova, Real Simple"
-      ],
-      "rejected_by_reason": {
-        "Спорт": 1,
-        "Геоблок": 1,
-        "Не за тематикою": 1,
-        "Побут інших міст": 1,
-        "Вже публікувалось": 1,
-        "Світовий шум": 4
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[sportaše] Ime Krešimira Ćosića od iduće godine nosit će nagrada za sportaše koji Hrvatsku predstavljaju u svij"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-09 10:01:22",
     "execution_time": 189.9,
     "funnel": {
@@ -10891,6 +10798,103 @@
       "total_size": 1,
       "sources": {
         "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "demoted_models": [
+      "filter: gemma-4-31b-it",
+      "filter: gemini-4-hydrogen",
+      "filter: gemini-3.8-flash",
+      "translate: gemma-4-31b-it",
+      "translate: gemini-4-hydrogen",
+      "translate: gemini-3.8-flash"
+    ],
+    "translate_budget_deferred": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-18 10:01:50",
+    "execution_time": 132.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "sportašima": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Kandidatkinja prijavila vlasnika dubrovačke autoškole: Namamio je u ur → Побут інших міст (Кримінал у Дубровнику) | Сутності: Dubrovačka policija, autoškola, Dubrovnik",
+        "• Film renomiranog gitarista Damira Halilića Hala »6 9 12«: Glazbeno put → Побут інших міст (Музичний проєкт у Рієці) | Сутності: Damir Halilić Hal, Rijeka, Guliver bar",
+        "• Tradicionalni koncert kolendi i božićnih pjesama večeras u Maloj braći → Побут інших міст (Концерт у Дубровнику) | Сутності: Folklorni ansambl Linđo, Crkva Male braće, Dubrovnik",
+        "• Debitantski album ženske alt-rock četvorke Linija 109: Bučno, agesivno → Побут інших міст (Альбом рок-гурту із Загреба) | Сутності: Linija 109, Zagreb, Protufaza",
+        "• Za bezbrižno kupanje na Belviju: Radovi sanacije odrona u Uvali Mirama → Побут інших міст (Ремонтні роботи в Дубровнику) | Сутності: Uvala Miramare, Dubrovnik, Octopus",
+        "• Rimski luk obnovljen je prema pravilima struke, ekspertiza potvrdila d → Побут інших міст (Об'єкт у Рієці) | Сутності: Rimski luk, Rijeka, Umjetnička akademija Split",
+        "• Odgađa se humanitarna utrka DU24RUN: ‘I sami smo s nestrpljenjem čekal → Побут інших міст (Подія у Дубровнику) | Сутності: DU24RUN, Stadion Lapad, Dubrovnik",
+        "• Crnogorski predsjednik predložio posredovanje EU-a u razgraničenju Crn → Геоблок (Відносини Чорногорії та ЄС) | Сутності: Jakov Milatović, Europska unija, Hrvatska, Crna Gora"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[sportašima] Dodijeljene stipendije sportašima i sredstva za nabavu sportske opreme"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Slobodna dalmacija": 1
       }
     },
     "published": {

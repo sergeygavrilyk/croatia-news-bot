@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/hrvatska/dvojica-zastupnika-napustaju-klub-dp-a-oglasio-se-cipe-bar-dvije-trecine-hrvata-ne-zeli-pupovcevu-hrvatsku/",
-    "title": "Dvojica zastupnika napuštaju Klub DP-a, oglasio se Ćipe: ‘Bar dvije trećine Hrvata ne želi Pupovčevu Hrvatsku’",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Mladen Barać — izlazak zastupnika iz Kluba DP-a — Zagreb"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/u-tijeku-radovi-na-preuredenju-biskupskog-dvora-u-vrtic-za-vise-od-120-djece-nosit-ce-ime-pape-ivana-pavla-ii-1596156",
-    "title": "U tijeku radovi na preuređenju Biskupskog dvora u vrtić za više od 120 djece, nosit će ime pape Ivana Pavla II.",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Grad Dubrovnik — preuređenje Biskupskog dvora u vrtić — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/u-gospickoj-knjiznici-odrzan-kviz-o-adventu-i-bozicu/",
-    "title": "U gospićkoj knjižnici održan kviz o Adventu i Božiću",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Samostalna narodna knjižnica Gospić — održavanje Božićnog kviza — Gospić"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/tehnologija/planiranih-130-plinskih-elektrana-za-podatkovne-centre-u-sad-u-ispustat-ce-co2-kao-cijela-njemacka/",
-    "title": "Planiranih 130 plinskih elektrana za podatkovne centre u SAD-u ispuštat će CO2 kao cijela Njemačka",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Environmental Integrity Project — analiza emisija plinskih elektrana — Sjedinjene Države"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/siri-se-istraga-oko-eksplozije-u-srpskoj-tvornici-eksploziva-ministru-obrane-oduzet-mobitel/",
-    "title": "Širi se istraga oko eksplozije u srpskoj tvornici eksploziva. Ministru obrane oduzet mobitel",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Nadležne institucije — istraga eksplozije u vojnoj tvornici — Barič"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/jeziva-nedjela-dvojica-mladica-u-bjelovaru-optuzena-za-silovanje-i-trgovinu-ljudima/",
-    "title": "Jeziva nedjela. Dvojicu mladića u Bjelovaru istražuje se zbog silovanja i trgovine ljudima",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Županijsko državno odvjetništvo u Bjelovaru — istraga dvojice mladića zbog silovanja i trgovine ljudima — Bjelovar"
-  },
-  {
-    "url": "https://www.novilist.hr/life/lisca-ima-neodoljive-komade-donjeg-rublja-kojima-je-ovih-blagdana-osobito-tesko-odoljeti/",
-    "title": "Lisca ima neodoljive komade donjeg rublja kojima je ovih blagdana osobito teško odoljeti",
-    "timestamp": 1797498122.1422725,
-    "root_event": "Lisca — predstavljanje ponude donjeg rublja — Hrvatska"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/vozac-79-na-pjesackom-prijelazu-u-sibeniku-naletio-na-pjesaka-55-tesko-je-ozlijeden-zadrzan-je-u-bolnici-1596172",
     "title": "Vozač (79) na pješačkom prijelazu u Šibeniku naletio na pješaka (55); teško je ozlijeđen, zadržan je u bolnici",
     "timestamp": 1797501852.2976122,
@@ -700,5 +658,53 @@
     "title": "Povratak SDSS-a u vladajuću većinu više nije politički tabu. Hoće li HDZ pokucati na poznata vrata?",
     "timestamp": 1797584513.6031168,
     "root_event": "Predsjedništvo HDZ-a — rasprava o mogućem povratku SDSS-a u većinu — Zagreb"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/crna-kronika/kandidatkinja-prijavila-vlasnika-dubrovacke-autoskole-namamio-je-u-ured-i-uhvatio-za-straznjicu-uz-komentar-1596354",
+    "title": "Kandidatkinja prijavila vlasnika dubrovačke autoškole: Namamio je u ured i uhvatio za stražnjicu uz komentar...",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Dubrovačka policija — privela vlasnika autoškole zbog napastovanja polaznice — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/film-renomiranog-gitarista-damira-halilica-hala-6-9-12-glazbeno-putovanje-kroz-cetiri-gitaristicka-svijeta/",
+    "title": "Film renomiranog gitarista Damira Halilića Hala »6 9 12«: Glazbeno putovanje kroz četiri gitaristička svijeta",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Damir Halilić Hal — predstavlja film 6 9 12 — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/tradicionalni-koncert-kolendi-i-bozicnih-pjesama-veceras-u-maloj-braci-1596352",
+    "title": "Tradicionalni koncert kolendi i božićnih pjesama večeras u Maloj braći",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Folklorni ansambl Linđo — održava božićni koncert kolendi — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/debitantski-album-zenske-alt-rock-cetvorke-linija-109-bucno-agesivno-i-zestoko-udarnicki/",
+    "title": "Debitantski album ženske alt-rock četvorke Linija 109: Bučno, agesivno i žestoko udarnički",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Linija 109 — izdala debitantski album Protufaza — Zagreb"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/za-bezbrizno-kupanje-na-belviju-radovi-sanacije-odrona-u-uvali-miramare-u-punom-jeku-1596349",
+    "title": "Za bezbrižno kupanje na Belviju: Radovi sanacije odrona u Uvali Miramare u punom jeku",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Tvrtka Octopus — sanira odron u Uvali Miramare — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rimski-luk-obnovljen-je-prema-pravilima-struke-ekspertiza-potvrdila-da-nema-kulturocida/",
+    "title": "Rimski luk obnovljen je prema pravilima struke, ekspertiza potvrdila da nema kulturocida",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Grad Rijeka — proveo obnovu Rimskog luka prema stručnim pravilima — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zivot/odgada-se-humanitarna-utrka-du24run-i-sami-smo-s-nestrpljenjem-cekali-taj-dan-ali-zelimo-se-okupiti-u-sigurnim-uvjetima-1596344",
+    "title": "Odgađa se humanitarna utrka DU24RUN: ‘I sami smo s nestrpljenjem čekali taj dan, ali želimo se okupiti u sigurnim uvjetima!‘",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Udruga Tata je Tata — odgodila humanitarnu utrku DU24RUN — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crnogorski-predsjednik-predlozio-posredovanje-eu-a-u-razgranicenju-crne-gore-i-hrvatske/",
+    "title": "Crnogorski predsjednik predložio posredovanje EU-a u razgraničenju Crne Gore i Hrvatske",
+    "timestamp": 1797588123.4458022,
+    "root_event": "Jakov Milatović — predložio posredovanje EU u razgraničenju — Podgorica"
   }
 ]
