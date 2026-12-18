@@ -70,14 +70,14 @@ def test_weekly_report_shows_504(bot):
 
 # --- R-39, R-43 (18.12): модель, що змовчала, до кінця запуску не викликається — лише в тій самій задачі ---
 def test_silent_in_filter_is_still_tried_in_translation(bot, fake_gemini):
-    gemma, _, flash, lite = bot.FILTER_MODELS
+    gemma, _, flash, lite = bot.FILTER_MODELS[:4]
     calls = fake_gemini(bot, {gemma: [unavailable_error()], "gemini-4-hydrogen": [deadline_error()],
                               flash: [deadline_error(), translations(0)], lite: [{"keep": [0], "rejected": []}]})
     stats = bot._empty_stats()
     bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА")
     bot.generate_news_texts_json("p", {0}, stats)
     assert flash == bot.TRANSLATE_MODELS[0] == "gemini-3.6-flash"
-    assert calls == [*bot.FILTER_MODELS, flash]
+    assert calls == [*bot.FILTER_MODELS[:4], flash]
 
 
 def test_silent_in_translation_is_skipped_in_next_chunk(bot, fake_gemini):

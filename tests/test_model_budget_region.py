@@ -136,8 +136,8 @@ def test_weekly_report_lines(bot):
 
 def test_last_filter_model_answers_when_the_rest_are_down(bot, fake_gemini):
     script = {model: [unavailable_error()] for model in bot.FILTER_MODELS[:-1]}
-    script["gemini-3.5-flash-lite"] = [{"keep": [0], "rejected": []}]
+    script["gemini-3.1-flash-lite"] = [{"keep": [0], "rejected": []}]
     calls = fake_gemini(bot, script)
     stats = bot._empty_stats()
     assert bot.call_gemini_json("prompt", stats, system_instruction="ПРАВИЛА").keep == [0]
-    assert calls == bot.FILTER_MODELS and stats["models_by_task"]["filter"] == "gemini-3.5-flash-lite"
+    assert calls == bot.FILTER_MODELS and stats["models_by_task"]["filter"] == "gemini-3.1-flash-lite"
