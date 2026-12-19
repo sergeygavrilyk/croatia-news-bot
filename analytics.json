@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 17:01:40",
-    "execution_time": 99.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "igrač": 1,
-        "sponzorima": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 3,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Božićnu zvijezdu maknite s prozorske daske jer joj i kratka hladnoća može naškoditi",
-        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
-        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
-        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
-        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
-        "[URL /sport/] Dagur Sigurdsson objavio širi popis igrača za prvu fazu priprema za SP u Njemačkoj"
-      ]
-    },
-    "backlog": {
-      "total_size": 40,
-      "sources": {
-        "Zadarski list": 26,
-        "023": 4,
-        "Slobodna dalmacija": 10
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 12,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-10 20:01:18",
     "execution_time": 590.6,
     "funnel": {
@@ -10981,5 +10890,103 @@
     "published_by_model": {
       "gemini-3.6-flash": 1
     }
+  },
+  {
+    "timestamp": "2026-12-19 17:01:39",
+    "execution_time": 91.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Ni diploma ni siguran posao nisu dovoljni: u Dubrovniku je gotovo nemo → Побут інших міст (Проблема оренди в Дубровнику) | Сутності: Dubrovnik, podstanar",
+        "• Usvojen bakarski proračun za 2027., uvode naknadu od 400€ za obiteljsk → Побут інших міст (Бюджет міста Бакар) | Сутності: Bakar, Tomislav Klarić, proračun"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Rekordno polaganje u Taekwondo klubu Plovanija: viši pojas zaslužilo 117 članova",
+        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
+        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
+        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
+        "[тег RSS sport] RIJEKA – S. BELUPO 0:0 Bijeli krenuli u posljednju utakmicu ove godine",
+        "[тег RSS nogomet] Newcastle uvjerljiv u gostima kod Brentforda"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Zadarski list": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
