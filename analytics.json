@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 09:01:25",
-    "execution_time": 124.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "igračke": 1,
-        "košarkaši": 1,
-        "utakmica": 1,
-        "тег RSS nogomet": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Komercijalni smještaj u listopadu i prvih 10 mjeseci donio više turist → Не за тематикою (Статистика туризму в Хорватії) | Сутності: Državni zavod za statistiku, Zagreb, listopad, turisti",
-        "• Grinchovanje na Lovrjencu treću godinu zaredom! Rezervirajte ovaj vike → Побут інших міст (Дитяча вистава в Дубровнику) | Сутності: Grinchovanje, Lovrjenac, Dubrovnik, Saša Božić",
-        "• Općina Čavle donirala ABI uređaj Domu zdravlja → Побут інших міст (Медичне обладнання в Чавлах) | Сутності: Općina Čavle, Dom zdravlja, ABI uređaj, Ivana Cvitan Polić",
-        "• Na pošti Lapad ‘old school‘ čekanje autobusa na zidiću: uklonjene sve  → Побут інших міст (Лавки на зупинці в Дубровнику) | Сутності: Lapad, Dubrovnik, autobusna stanica",
-        "• Pehlin će i ove godine zasjati u božićnom izdanju → Побут інших міст (Адвент на Пехлині в Рієці) | Сутності: Pehlin, Rijeka, Advent, Fritulijada",
-        "• Luka Modrić kupio vilu u istarskom kompleksu od 38 milijuna eura, a do → Спорт (Віла футболіста в Істрії) | Сутності: Luka Modrić, San Canzian, Buje, Grožnjan"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Побут інших міст": 4,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[igračke] Menadžer četvrte najveće tvrtke za igračke na svijetu iznenadio sedamdesetak mališana iz virskog vrt",
-        "[košarkaši] Jazine namučile premijerligaša, ali nisu uspjele izboriti četvrtfinale Kupa Krešimira Ćosića",
-        "[utakmica] NBA zvijezda na sudu priznala namještanje utakmica. Trebao mu je novac za pokrivanje kockarskih dugo",
-        "[тег RSS nogomet] Talijani su ogorčeni nakon što je Niko Kovač povukao potez iz “trenerskih udžbenika” i režirao preok",
-        "[URL /sport/] Španjolski mediji slave povijesnu pobjedu Reala, Mbappe ponovo očarao nogometni svijet"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-10 10:01:31",
     "execution_time": 9.9,
     "funnel": {
@@ -11001,6 +10898,119 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-19 09:01:50",
+    "execution_time": 196.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "URL /sport/": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Večeras paljenje četvrte adventske svijeće → Побут інших міст (Запалення адвент-свічки у Дубровнику) | Сутності: mons. Roko Glasnović, Knežev dvor, don Marin Lučić, Dubrovnik",
+        "• Stanislavu Mihelčiću drugi mandat na čelu Općinskog suda → Побут інших міст (Призначення голови суду в Рієці) | Сутності: Stanislav Mihelčić, Općinski sud u Rijeci, Državno sudbeno vijeće, Velimir Radošević",
+        "• Olujno jugo i obilna kiša pred blagdane, Badnjak i Božić donose sunce  → Вже публікувалось (Прогноз погоди в Задарі вже повідомлявся) | Сутності: Zadar, Benkovac, Gračac, Badnjak, Božić",
+        "• Talentirana Kastavka sutra u finalu »Supertalenta« Nove TV: “Bit će ma → Світовий шум (ТВ-шоу Supertalent) | Сутності: Supertalent, Nova TV, Arena Zagreb, Elizabeth Zacero, Kastav",
+        "• Danas novi prosvjedi protiv “visokih troškova života” u Francuskoj, vl → Геоблок (Протести у Франції) | Сутності: Pariz, Francuska, prosvjedi"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1,
+        "Світовий шум": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
+        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
+        "[тег RSS sport] Predbožićno druženje okupilo generacije zadarske košarke, Jurlina: “KK Zadar je puno više od samog k",
+        "[URL /sport/] Jugaš Vlaho Nenadić među laureatima Hrvatskog olimpijskog odbora!",
+        "[тег RSS sport] Dan kad je Kek stigao na Kantridu: Matjaž, velike čestitke i – idemo po pobjede",
+        "[тег RSS košarka] VIDEO Luka Dončić i Austin Reaves ponovo zajedno ubacili 77 poena Wolvesima"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.8-flash": 1
     }
   }
 ]
