@@ -1,94 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 15:01:24",
-    "execution_time": 7.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "igrač": 1,
-        "sponzorima": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
-        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
-        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
-        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu"
-      ]
-    },
-    "backlog": {
-      "total_size": 26,
-      "sources": {
-        "Zadarski list": 16,
-        "023": 3,
-        "Slobodna dalmacija": 7
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 9,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-10 16:01:39",
     "execution_time": 9.3,
     "funnel": {
@@ -10972,6 +10883,106 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-19 15:01:40",
+    "execution_time": 252.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• INWENTURA 2026. u Principiju: Fotografija nije luksuz, nego trajna pot → Побут інших міст (Виставка у Рієці) | Сутності: Galerija Principij, Fotoklub Rijeka, INWENTURA 2026, Rijeka",
+        "• Predsjednik šibensko-kninskog DP-a osuo paljbu po Šušnjaru i Šipiću: ‘ → Вже публікувалось (Коментарі до кризи в DP) | Сутності: Boris Solomun, Ante Šušnjar, Ivan Šipić, Domovinski pokret",
+        "• Domaće kobasice po starom slavonskom receptu: koliko mesa, slanine i p → Світовий шум (Кулінарний рецепт) | Сутності: Slavonija, Đurđa, kobasice",
+        "• Lustig o Penavinom “Jasenovcu 2”: Ovo jednako onima koji komemoriraju  → Вже публікувалось (Політичні коментарі без рішень) | Сутності: Sara Lustig, Ivan Penava, Jasenovac 2, IHRA",
+        "• HSS-ovci se opet okupljaju u jedinstvenu stranku: “Dugo smo bili podij → Не за тематикою (Внутрішньопартійні об'єднання HSS) | Сутності: Hrvatska seljačka stranka, Darko Vuletić, Stjepan Kožić, Darko Koren",
+        "• Tri uspješne dekade postojanja gospićkog folklora → Побут інших міст (Місцевий ювілей у Ґоспичі) | Сутності: Folklorni ansambl dr. Ante Starčević, Gospić, Dragica Rogić"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 2,
+        "Світовий шум": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Rekordno polaganje u Taekwondo klubu Plovanija: viši pojas zaslužilo 117 članova",
+        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
+        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
+        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
+        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
+        "[тег RSS nogomet] Newcastle uvjerljiv u gostima kod Brentforda",
+        "[тег RSS nogomet] Bivši junior Rijeke odveo Goricu do važne pobjede u borbi za ostanak u HNL-u"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
