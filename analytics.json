@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 16:01:39",
-    "execution_time": 9.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "igrač": 1,
-        "sponzorima": 1,
-        "URL /sport/": 2,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
-        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
-        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
-        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
-        "[URL /sport/] Dagur Sigurdsson objavio širi popis igrača za prvu fazu priprema za SP u Njemačkoj",
-        "[promo] Dječja predstava Vilibaldovo božićno čudo stiže u Tower ovu nedjelju 13.12."
-      ]
-    },
-    "backlog": {
-      "total_size": 32,
-      "sources": {
-        "Zadarski list": 20,
-        "023": 3,
-        "Slobodna dalmacija": 9
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 12,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-10 17:01:40",
     "execution_time": 99.2,
     "funnel": {
@@ -10983,6 +10891,95 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-19 16:02:12",
+    "execution_time": 219.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Beljak ne demantira lukavi plan kojim SDP želi HDZ dovesti u probleme  → Не за тематикою (Політичні інтриги партій Хорватії) | Сутності: HSS, SDP, HDZ, Sabor",
+        "• Moj Devon i Dubrovnik dijele isti problem: Ljeti su krcati, a zimi ods → Світовий шум (Особиста колонка/роздуми автора) | Сутності: Devon, Dubrovnik, Chris Rea",
+        "• Domaći prešani čvarci: od pet kilograma sala do zlatno smeđih zalogaja → Світовий шум (Рецепт приготування їжі) | Сутності: čvarci, salo",
+        "• Volonteri podijelili pakete pomoći romskoj zajednici → Побут інших міст (Локальна благодійна акція в Рієці) | Сутності: Crveni križ, Rijeka, Udruga RoMorčić",
+        "• Završio još jedan ciklus Dub Pub kviza: Nikad više objekata, nikad viš → Побут інших міст (Локальний квіз у Дубровнику) | Сутності: Dub Pub kviz, Dubrovnik, Stradun",
+        "• Predškolci u RiHubu dočekali Djeda Božićnjaka → Побут інших міст (Свято для дітей у Рієці) | Сутності: RiHub, Rijeka, Djeda Božićnjaka",
+        "• Vozač (22) uletio u dućan na benzinskoj postaji, prošao samo s novčano → Побут інших міст (ДТП у Скрадині) | Сутності: A1, Skradin, Albanija"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Світовий шум": 2,
+        "Побут інших міст": 4
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Rekordno polaganje u Taekwondo klubu Plovanija: viši pojas zaslužilo 117 članova",
+        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
+        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
+        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
+        "[тег RSS sport] RIJEKA – S. BELUPO 18 SATI Posljednja utakmica Bijelih u 2026. godini",
+        "[тег RSS nogomet] Newcastle uvjerljiv u gostima kod Brentforda"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 1,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
     }
   }
 ]
