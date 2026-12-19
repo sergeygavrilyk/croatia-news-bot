@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 14:01:28",
-    "execution_time": 20.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "igrač": 1,
-        "sponzorima": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 2,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pušači stariji od 50 godina imaju više od tri puta veći rizik od zaraze gripom",
-        "[igrač] Sretnik osvojio 100.000 eura uz ulog od dva eura! Zna se gdje je uplaćen dobitni listić",
-        "[sponzorima] Veliko zanimanje Šibenčana za koncert ‘Zdravo, o zvijezdo mora‘; Mikuličin: ‘Pjesmom ćemo se sjetiti",
-        "[URL /sport/] Impresivnih 2000 mladih nogometaša. Velika novost: Svi rezultati uživo na HNS Semaforu",
-        "[тег RSS nogomet] Lionel Messi u reklami za novu HBO-ovu seriju “Harry Potter i Kamen mudraca”",
-        "[promo] Mlinar parkirao božićni kamion u srcu Rijeke i počastio građane omiljenim blagdanskim kolačima – dar",
-        "[тег RSS nogomet] FIFA odustala od dodjele nagrade za mir. Infantino ju je prošle godine uručio Donaldu Trumpu"
-      ]
-    },
-    "backlog": {
-      "total_size": 20,
-      "sources": {
-        "Zadarski list": 12,
-        "023": 3,
-        "Slobodna dalmacija": 5
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.1-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-10 15:01:24",
     "execution_time": 7.7,
     "funnel": {
@@ -10963,5 +10870,108 @@
     "gemini_retries": 3,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-19 14:02:16",
+    "execution_time": 209.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Trump je prošao put od svjetskog vođe do dvorske lude: vrijede li išta → Геоблок (Події в США) | Сутності: Trump, Obama, Kennedy, Eisenhower, Bijela kuća",
+        "• Do Božića je šest dana, hoće li napokon biti ‘bijel‘? Šolić otkriva če → Не за тематикою (Загальна метеорологічна колонка) | Сутності: Šolić, Sveti Rok, Dalmacija",
+        "• Šušnjar: “Plenković će predstaviti novu vladajuću većinu u utorak, bit → Вже публікувалось (Повторення заяви про більшість у Владі) | Сутності: Šušnjar, Plenković, Ante Šušnjar, Ivan Šipić, Domovinski pokret",
+        "• Nacionalni sindikat policije donirao vrijednu opremu riječkoj pedijatr → Побут інших міст (Благодійна акція в Рієці) | Сутності: Nacionalni sindikat policije, KBC Rijeka, Dubrovnik, Vukovar"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 1,
+        "Побут інших міст": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
+        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
+        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
+        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
+        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
+        "[тег RSS nogomet] Bivši junior Rijeke odveo Goricu do važne pobjede u borbi za ostanak u HNL-u",
+        "[URL /sport/] Zbog loših vremenskih uvjeta otkazan superveleslalom u St. Moritzu i spust u Val Gardeni"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
+    }
   }
 ]
