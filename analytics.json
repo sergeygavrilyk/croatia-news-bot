@@ -1,93 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 10:01:31",
-    "execution_time": 9.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "igračke": 1,
-        "derbi": 1,
-        "košarkaši": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[igračke] Menadžer četvrte najveće tvrtke za igračke na svijetu iznenadio sedamdesetak mališana iz virskog vrt",
-        "[derbi] Lani je puklo zadarsko trogodišnje kraljevstvo, a večeras je na rasporedu prvi obračun s novim prvak",
-        "[košarkaši] Jazine namučile premijerligaša, ali nisu uspjele izboriti četvrtfinale Kupa Krešimira Ćosića",
-        "[promo] Laser House Rijeka – europski standardi laserskog uklanjanja dlačica na Kvarneru"
-      ]
-    },
-    "backlog": {
-      "total_size": 16,
-      "sources": {
-        "023": 6,
-        "Zadarski list": 7,
-        "Slobodna dalmacija": 3
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-10 11:01:29",
     "execution_time": 502.4,
     "funnel": {
@@ -11011,6 +10923,110 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.8-flash": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-19 10:01:39",
+    "execution_time": 411.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Slaviši Vargašu četiri godine zatvora i 450.000 eura za krijumčarenje  → Не за тематикою (Рієка) | Сутності: Slaviša Vergaš, Županijski sud u Rijeci, Damira Delost, Viškovo",
+        "• Od Pipsa do Miach: petak na zadarskom Adventu u znaku rocka, hip hopa  → Вже публікувалось (Програма адвенту в Задарі) | Сутності: Pips, Chips & Videoclips, Miach, Zadar, Trg Petra Zoranića",
+        "• Dio posla američkih kontrolora leta preuzima umjetna inteligencija → Геоблок (США) | Сутності: FAA, Bryan Bedford, New York Times, Washington",
+        "• Evo kako možete uloviti puno liganja. Trebate samo naći pravu stranu p → Світовий шум (Поради для риболовлі) | Сутності: Dino Salkić, Zadar",
+        "• Dugootočani ponovno udružuju snage za humanitarni Advent: ove godine p → Вже публікувалось (Згадується в інших новинах про Адвент) | Сутності: Dugi otok, Sali, Udruga Zaratinići",
+        "• Kombi se zabio u benzinsku postaju na A1 kod Skradina i kroz staklo za → Побут інших міст (Скарадїн) | Сутності: A1, Skradin, Prokljan jug, Sanja Baljkas",
+        "• Sporan veliki projekt izgradnje vjetroelektrane, više od 1500 mještana → Побут інших міст (Шибеник) | Сутності: Most, Mihovil Klarić, Ministarstvo, Tisno"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Вже публікувалось": 2,
+        "Геоблок": 1,
+        "Світовий шум": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
+        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
+        "[тег RSS sport] Dan kad je Kek stigao na Kantridu: Matjaž, velike čestitke i – idemo po pobjede"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
