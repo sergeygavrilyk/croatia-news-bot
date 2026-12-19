@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 08:01:24",
-    "execution_time": 143.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 10,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "igračke": 1,
-        "URL /sport/": 2,
-        "utakmica": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Nesuđeni 007 Idris Elba kao astronaut u oceanu besmisla → Геоблок (Кіноновина про британського актора) | Сутності: Idris Elba, Robert Pattinson, agent 007",
-        "• Bijes mještana Grobnišćine zbog raskopanih cesta urodio plodom. Polici → Побут інших міст (Ремонт доріg у місті Рієка) | Сутності: Grobnišćina, Strabag, GP Mikić, Rijeka",
-        "• Koga je to Rezervat Lokrum podupirao proteklih godina: među brojnima i → Не за тематикою (Туристична статистика острова Локрум) | Сутності: Lokrum, Pelješac",
-        "• Ne vole umjetnu inteligenciju, ali je ipak slušaju. Istraživanje otkri → Світовий шум (Дослідження про штучний інтелект) | Сутності: UK, USA, University of London",
-        "• Giuliano i Diktatori zagrijali publiku na Adventu na Vojnoviću → Побут інших міст (Концерт у Дубровнику) | Сутності: Giuliano, Diktatori, Dubrovnik",
-        "• Netanyahu pred odlaskom s vlasti. Izraelski parlament danas odlučuje o → Геоблок (Політичні події в Ізраїлі) | Сутності: Benjamin Netanyahu, Gadi Eisenkot, BBC",
-        "• Predsjednik Crne Gore: ‘Zagrebu ne treba popustiti ni milimetra! Što j → Геоблок (Заяви президента Чорногорії про Хорватію) | Сутності: Jakov Milatović, Zagreb, Crna Gora",
-        "• Božićna produkcija danas i sutra u opatijskom Centru »Gervais« → Побут інших міст (Дитячий балет у Опатії) | Сутності: Opatija, Centar Gervais, Rijeka",
-        "• Osvrt na “Josephine”. Otac joj je govorio da se nema čega bojati. Onda → Не за тематикою (Літературна рецензія) | Сутності: Josephine"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 3,
-        "Побут інших міст": 3,
-        "Не за тематикою": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[igračke] Menadžer četvrte najveće tvrtke za igračke na svijetu iznenadio sedamdesetak mališana iz virskog vrt",
-        "[URL /sport/] Hrvatska pregazila Litvu, a večer u Osijeku posebno će pamtiti Marko Kuraja – evo i zašto!",
-        "[utakmica] NBA zvijezda na sudu priznala namještanje utakmica. Trebao mu je novac za pokrivanje kockarskih dugo",
-        "[тег RSS nogomet] Talijani su ogorčeni nakon što je Niko Kovač povukao potez iz “trenerskih udžbenika” i režirao preok",
-        "[URL /sport/] Španjolski mediji slave povijesnu pobjedu Reala, Mbappe ponovo očarao nogometni svijet",
-        "[тег RSS nogomet] FIFA još uvijek nije isplatila novac navijačima koji su preprodali ulaznice za SP putem njezine plat"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-10 09:01:25",
     "execution_time": 124.3,
     "funnel": {
@@ -10985,6 +10875,132 @@
     "approved_kept": 3,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-19 08:02:15",
+    "execution_time": 498.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 7,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 4,
+        "URL /sport/": 3,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Puhovski: “Penava želi Kristalnu noć protiv Srba. To je više za psihij → Геоблок (Політичні заяви у Загребі) | Сутності: Žarko Puhovski, Ivan Penava, Milorad Pupovac, Domovinski pokret",
+        "• Usvojen proračun od 152 milijuna eura: HDZ prihvatio dva SDP-ova amand → Побут інших міст (Шибеник) | Сутності: Šibensko-kninska županija, Paško Rakić, SDP, HDZ",
+        "• U prekidu je niz katamaranskih linija, evo popisa → Вже публікувалось (Проблеми з транспортними лініями через вітер) | Сутності: HAK, Pula, Zadar, Rijeka, Split",
+        "• Gradonačelnik otvorio dušu nakon uhićenja: ‘Suočen sam s politički mon → Побут інших міст (Кнін) | Сутності: Marijo Ćaćić, Knin, Huknet, Komunalno poduzeće",
+        "• Spektakularan bijeg iz belgijskog zatvora: prepilili rešetke i spustil → Геоблок (Бельгія) | Сутності: Mons, Belga, Bruxelles",
+        "• Unutrašnjost Drezvenika bit će sjajan spoj povijesti i sadašnjosti, po → Побут інших міст (Дубровник) | Сутності: Kula Drezvenik, Dubrovnik, Minčeta, Buža",
+        "• Recept koji zna samo baka i breskvice koje je šteta pojesti: blagdansk → Реклама (Розіграш податків та промо) | Сутності: 023.hr, Mama Nina, Capo Grill, Nin, Petrčane",
+        "• Danas kiša uz kratko poslijepodnevno razvedravanje: najviše kiše palo  → Вже публікувалось (Прогноз погоди на вихідні) | Сутності: Hrvatska, Kvarner, Gorski kotar, Jadran",
+        "• Tradicionalni koncert Folklornog ansambla Linđo uz izvedbe kolendi i b → Побут інших міст (Дубровник) | Сутності: Folklorni ansambl Linđo, Vedran Ivanković, Enes Omerčahić, Dubrovnik",
+        "• Broj zaraženih koronavirusom udvostručio se u tjedan dana, gripa već o → Вже публікувалось (Епідемія грипу та коронавірусу) | Сутності: HZJZ, Goranka Petrović, Hrvatska",
+        "• Probaj gutljaj? Ovo nije bezazlena zabava, djeca kojoj se nudi alkohol → Світовий шум (Абстрактне дослідження про алкоголь) | Сутності: Craig Colder, Washington, Buffalo",
+        "• HZZO nadzire skupe lijekove: Bolnice će od 1. siječnja morati dostavlj → Вже публікувалось (Нагляд за дорогими ліками) | Сутності: HZJZ, HZZO, Zagreb",
+        "• Rastu rate na dio postojećih kredita, novi će biti još skuplji: sve je → Вже публікувалось (Рішення ЄЦБ про ставки) | Сутності: Europska središnja banka, Euribor, Zagreb"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 4,
+        "Вже публікувалось": 5,
+        "Реклама": 1,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 5,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
+        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
+        "[тег RSS sport] Predbožićno druženje okupilo generacije zadarske košarke, Jurlina: “KK Zadar je puno više od samog k",
+        "[URL /sport/] Jugaš Vlaho Nenadić među laureatima Hrvatskog olimpijskog odbora!",
+        "[URL /sport/] Službeno vaganje u slici: Gladiatori spremni, ulaznica još malo, a pred organizatorima duga noć u Go",
+        "[тег RSS sport] Dan kad je Kek stigao na Kantridu: Matjaž, velike čestitke i – idemo po pobjede",
+        "[тег RSS košarka] VIDEO Luka Dončić i Austin Reaves ponovo zajedno ubacili 77 poena Wolvesima",
+        "[URL /sport/] Danijel Gospić i Josip Urti četvrti put za redom pobijedili na Kupu gradova u podvodnom ribolovu"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
