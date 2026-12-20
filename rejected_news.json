@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/veceras-paljenje-cetvrte-adventske-svijece-1596510",
-    "title": "Večeras paljenje četvrte adventske svijeće",
-    "timestamp": 1797670977.206761,
-    "root_event": "Mons. Roko Glasnović — paljenje četvrte adventske svijeće — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/stanislavu-mihelcicu-drugi-mandat-na-celu-opcinskog-suda/",
-    "title": "Stanislavu Mihelčiću drugi mandat na čelu Općinskog suda",
-    "timestamp": 1797670977.206761,
-    "root_event": "Državno sudbeno vijeće — reizbor predsjednika Općinskog suda — Rijeka"
-  },
-  {
-    "url": "https://023.hr/2026/12/olujno-jugo-i-obilna-kisa-pred-blagdane-badnjak-i-bozic-donose-sunce-i-zahladenje/",
-    "title": "Olujno jugo i obilna kiša pred blagdane, Badnjak i Božić donose sunce i zahlađenje",
-    "timestamp": 1797670977.206761,
-    "root_event": "DHMZ — vremenska prognoza za jugo, kišu i zahlađenje — Zadar"
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/talentirana-kastavka-sutra-u-finalu-supertalenta-nove-tv-bit-ce-magicno-i-u-zraku/",
-    "title": "Talentirana Kastavka sutra u finalu »Supertalenta« Nove TV: “Bit će magično i u zraku”",
-    "timestamp": 1797670977.206761,
-    "root_event": "Elizabeth Zacero — finale natjecanja Supertalent — Zagreb"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/danas-novi-prosvjedi-protiv-visokih-troskova-zivota-u-francuskoj-vlast-strahuje-od-nereda/",
-    "title": "Danas novi prosvjedi protiv “visokih troškova života” u Francuskoj, vlast strahuje od nereda",
-    "timestamp": 1797670977.206761,
-    "root_event": "Francuska policija — sigurnosne mjere povodom prosvjeda — Pariz"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/slavisi-vargasu-cetiri-godine-zatvora-i-450-000-eura-za-krijumcarenje-droge-iz-meksika/",
     "title": "Slaviši Vargašu četiri godine zatvora i 450.000 eura za krijumčarenje droge iz Meksika: skladište je imao kod Viškova",
     "timestamp": 1797674645.466742,
@@ -430,5 +400,35 @@
     "title": "Prosvjed Netanyahuovih pristaša pretvorio se u kaos: Ozlijeđeno 29 policajaca, više od 20 uhićenih",
     "timestamp": 1797757349.7741818,
     "root_event": "Policija — prosvjed protiv nove vlade i sukobi — Tel Aviv"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/dr-luigi-bio-je-zaluden-balotama-a-dr-nino-zaluden-je-maslinama-i-cvita-kad-mu-kazu-ulje-van-je-likarija-1596665",
+    "title": "Dr. Luigi bio je zaluđen balotama, a dr. Nino zaluđen je - maslinama! I cvita kad mu kažu: ‘Ulje van je likarija!‘",
+    "timestamp": 1797761019.6666741,
+    "root_event": "Dr. Nino Brajković — bavi se maslinarstvom — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/novi-skandal-lickog-zupana-ernesta-petryja-policija-ga-zaustavila-pijanog-napuhao-je-118-promila/",
+    "title": "Novi skandal ličkog župana Ernesta Petryja. Policija ga zaustavila pijanog, napuhao je 1,18 promila",
+    "timestamp": 1797761019.6666741,
+    "root_event": "Ernest Petry — zaustavljen pijan u vožnji — Gospić"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/zupa/predavanje-vedrana-mezeija-u-srebrenom-zivoti-veci-od-zaborava-nesvakidasnje-price-iz-zupe-dubrovacke-1596659",
+    "title": "Predavanje Vedrana Mezeija u Srebrenom: ‘Životi veći od zaborava – nesvakidašnje priče iz Župe dubrovačke‘",
+    "timestamp": 1797761019.6666741,
+    "root_event": "Vedran Mezei — održao predavanje — Župa dubrovačka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/u-sibeniku-tesko-ozlijeden-31-godisnji-egipcanin-vozio-je-prebrzo-policija-mu-uzela-krv-i-urin-1596657",
+    "title": "U Šibeniku teško ozlijeđen 31-godišnji Egipćanin, vozio je prebrzo. Policija mu uzela krv i urin",
+    "timestamp": 1797761019.6666741,
+    "root_event": "31-godišnji Egipćanin — prometna nesreća biciklom — Šibenik"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/sa-skoro-dva-promila-alkohola-u-krvi-skrivio-prometnu-nesrecu-policija-ga-smjestila-u-posebnu-prostoriju-1596655",
+    "title": "Sa skoro dva promila alkohola u krvi skrivio prometnu nesreću, policija ga smjestila u posebnu prostoriju",
+    "timestamp": 1797761019.6666741,
+    "root_event": "68-godišnjak — izazvao prometnu nesreću pod utjecajem alkohola — Žaborić"
   }
 ]
