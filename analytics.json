@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11 16:01:25",
-    "execution_time": 188.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "nogometnog": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
-        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
-        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen"
-      ]
-    },
-    "backlog": {
-      "total_size": 12,
-      "sources": {
-        "Zadarski list": 11,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-11 17:01:32",
     "execution_time": 446.4,
     "funnel": {
@@ -11041,5 +10956,101 @@
     "gemini_retries": 3,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-20 16:02:28",
+    "execution_time": 91.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "turnira": 1,
+        "тег RSS nogomet": 2,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Francuski krumpir s kobasicama, jajima i kiselim vrhnjem peče se 25 mi → Світовий шум (Кулінарний рецепт) | Сутності: Francuski krumpir, kobasice, jaja, kiselo vrhnje",
+        "• Uklanja se bor na Vojnoviću → Побут інших міст (Зрізання дерева у Дубровнику) | Сутності: JVP Dubrovački vatrogasci, Vojnović, Dubrovnik",
+        "• Mažar: DP je podlegao smišljenoj provokaciji ljevice → Вже публікувалось (Чергові коментарі щодо коаліції без нових рішень) | Сутності: Nikola Mažar, HDZ, Domovinski pokret, Vlada RH"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Побут інших міст": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar večeras dočekuje Cluj, Modrić: “Oni su lagani favoriti”",
+        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
+        "[turnira] Zadarnova najuspješniji klub međunarodnog turnira u Hercegovini: mladi Zadrani osvojili zlato, srebr",
+        "[тег RSS nogomet] Twente uvjerljiv protiv Feyenoorda, Pjaca ostao na klupi",
+        "[URL /sport/] Filip Zubčić dobrom drugom vožnjom u Alta Badiji ostvario najbolji rezultat sezone",
+        "[тег RSS nogomet] Riječki stručnjak na klupi prvoligaša dobio otkaz: “Vijest je stigla iznenada, preko mobitela…”",
+        "[URL /sport/] Netsi će uoči utakmice protiv Houstona organizirati večer posvećenu Draženu Petroviću"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
+    }
   }
 ]
