@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11 12:01:29",
-    "execution_time": 74.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS nogomet": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Izvarao staricu da joj je kćer završila hitno u bolnici, predala mu u  → Вже публікувалось (Телефонні шахрайства в Шибенику) | Сутності: Шибеник, Поліція, Шахрайство, Лікар",
-        "• Priuštivi stanovi bez komunalnog doprinosa, ulagačima u zoni Crno popu → Побут інших міст (Шибеник) | Сутності: Шибеник, Шіме Ерліч, Комунальний внесок, Црно",
-        "• Advent u Mušaluku nije samo blagdansko okupljanje, on ima srce, dušu i → Побут інших міст (Лика та Госпич) | Сутності: Лика, Госпич, Мушалук, Адвент",
-        "• Prvi put su se bojali i prići konju, a na kraju su sami jahali: šest m → Вже публікувалось (Проєкт терапії для дітей у Задарі) | Сутності: Задар, Удруга Зариничі, Терапія з конями, Діти",
-        "• Evo što kozalska “Kuća dobrih osjećaja” nudi do kraja godine → Побут інших міст (Рієка) | Сутності: Рієка, Козала, Кућа добрих осјећаја, Радіониці",
-        "• Može li se brza cesta od Dubrovnika do Čilipa izgraditi EU sredstvima? → Побут інших міст (Дубровник і Каštели) | Сутності: Дубровник, Чиліпи, Вучевиця, Жупан Пезо",
-        "• Riječki Tajni agenti iz kućnih kina stigli u Edison, a u Karlovcu već  → Побут інших міст (Рієка та Карловац) | Сутності: Рієка, Карловац, Таємні агенти, Духовні фільми",
-        "• Nova knjiga proze Edija Matića »Tri pisma«: Roman originalnog kriminal → Не за тематикою (Книга у Спліті) | Сутності: Спліт, Еді Матич, Три писма, Наклада Фрагмент",
-        "• Marin Miletić o registru kućnih ložišta: “Europa se sve više pretvara  → Вже публікувалось (Реакція Моста на реєстр вогнищ) | Сутності: Рієка, Марін Милетич, Мост, Реєстр вогнищ"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Побут інших міст": 5,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
-        "[тег RSS nogomet] HNS donio odluku: Hrvatska protiv Gibraltara u Osijeku",
-        "[тег RSS nogomet] Klopp se veseli povratku u Dortmund: “Trebamo podršku naših navijača”",
-        "[тег RSS košarka] Kostrena se sprema za veliki primorski derbi, Škrljevo poziva najmlađe da ispune tribine"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "translation_rejected": [
-      "чужий алфавіт: вعїзду — Teško ozlijeđen motociklist u Zadru: Vozačica mu oduzela prednost na r"
-    ]
-  },
-  {
     "timestamp": "2026-12-11 13:01:23",
     "execution_time": 120.9,
     "funnel": {
@@ -11039,6 +10936,109 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-20 12:01:47",
+    "execution_time": 216.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 27,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaši": 1,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• “Ti si mi smjestio otkaz”: Otpušteni policajac napao načelnika splitsk → Побут інших міст (Напад на поліцейського у Спліті) | Сутності: Marko Srdarević, PU splitsko-dalmatinska, Split",
+        "• Izglasan proračun od 150 milijuna eura: Gradonačelnik usvojio samo jed → Побут інших міст (Бюджет Шибеника) | Сутності: Šibenik, Željko Burić, Daniela Ručević",
+        "• Najmlađi u Cavtatu izradili božićne čestitke i ubacili ih u sandučić,  → Побут інших міст (Дитячий майстерклас у Цавтаті) | Сутності: Cavtat, Kuća Bukovac, Šarena školica"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
+        "[košarkaši] Modrić uoči Cluja: „Moramo zaustaviti skok, pogotovo Plavšića, i, naravno, imati bolji šuterski dan ",
+        "[URL /sport/] Filip Zubčić 20. nakon prve vožnje veleslalom u Alta Badiji. U vodstvu Pinheiro Braathen",
+        "[тег RSS nogomet] Vrataru Barcelone slomljen je nos, ali neće dugo izbivati s travnjaka",
+        "[URL /sport/] VIDEO Branič Rijeke nakon oproštajne pobjede: “Najbitnija su tri osvojena boda”"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
