@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/ni-diploma-ni-siguran-posao-nisu-dovoljni-u-dubrovniku-je-gotovo-nemoguce-prezivjeti-kao-podstanar-donosimo-racunicu-1596581",
-    "title": "Ni diploma ni siguran posao nisu dovoljni: u Dubrovniku je gotovo nemoguće preživjeti kao podstanar, donosimo računicu",
-    "timestamp": 1797699742.263578,
-    "root_event": "Орендарі — висока вартість житла — Дубровник"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/usvojen-bakarski-proracun-za-2027-uvode-naknadu-od-400e-za-obiteljsko-cuvanje-djece/",
-    "title": "Usvojen bakarski proračun za 2027., uvode naknadu od 400€ za obiteljsko čuvanje djece",
-    "timestamp": 1797699742.263578,
-    "root_event": "Міська рада — бюджет на 2027 рік — Бакар"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/americki-obavjestajci-upiru-prstom-u-rusiju-za-eksploziju-tvornice-u-srbiji/",
     "title": "Američki obavještajci upiru prstom u Rusiju za eksploziju tvornice u Srbiji",
     "timestamp": 1797710538.5013876,
@@ -358,5 +346,11 @@
     "title": "Mažar: DP je podlegao smišljenoj provokaciji ljevice",
     "timestamp": 1797782590.2966921,
     "root_event": "Нікола Мажар — коментар щодо стабільності коаліції HDZ та DP — Загреб"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/sedam-medalja-za-plivace-jadere-na-regionalnom-prvenstvu-hrvatske-dora-babic-osvojila-cetiri-srebra-1596711",
+    "title": "Sedam medalja za plivače Jadere na Regionalnom prvenstvu Hrvatske, Dora Babić osvojila četiri srebra",
+    "timestamp": 1797786186.648816,
+    "root_event": "Plivači PK Jadera (Zadar) — Osvajanje 7 medalja na Regionalnom prvenstvu — Split"
   }
 ]
