@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11 14:01:27",
-    "execution_time": 302.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "nogometnog": 1,
-        "igrača": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Pogledajte jeste među onima koji neće imati struju → Побут інших міст (Відключення світла у Путніковичах) | Сутності: Elektrojug, Putnikovići, Tomislavovac",
-        "• Nije čudno da iz godine u godinu privlači sve više Dubrovčana, pogleda → Побут інших міст (Адвент у Загребі) | Сутності: Dubrovnik, Zagreb, Zagrebački advent",
-        "• Zadrani, stižu božićnice! Grad dijeli gotovo milijun eura, a investito → Вже публікувалось (Різдвяні виплати та фінансування Водоводу у Задарі) | Сутності: Zadar, Šime Erlić, Vodovod, božićnice",
-        "• Odbio primopredaju vlasti pa nasljedniku na stolu ostavio prijeteću po → Геоблок (Політичні події в Ізраїлі) | Сутності: Itamar Ben Gvir, Yair Golan, Izrael"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Вже публікувалось": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
-        "[тег RSS sport] Vikend na Višnjiku: vaterpolski Konferencijski kup, ABA liga i dvadesetak utakmica u tri dana",
-        "[nogometnog] Tko želi crtati novi stadion na Šubićevcu? Nitko iz Šibenika; Neki ponuditelji iznenadili Grad cijen",
-        "[igrača] “Di je to?” Riječki gimnazijalac okupio već 20.000 igrača: “Jako me iznenadio interes!”"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "Zadarski list": 3,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-11 15:01:30",
     "execution_time": 383.1,
     "funnel": {
@@ -11059,6 +10956,120 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.5-flash-lite": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-20 14:01:41",
+    "execution_time": 313.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "URL /sport/": 2,
+        "тег RSS nogomet": 1,
+        "nogometne": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Dubrovnik u 2026.: Pelješki most na remontu, a dok Frankovića čuva pol → Побут інших міст (Локальні проблеми та політика Дубровника) | Сутності: Dubrovnik, Pelješki most, Mato Franković, Marin Getaldić",
+        "• Susjedima je dosta lupanja po odrescima. Restoran zbog bečkih šnicli z → Геоблок (Подія у Німеччині) | Сутності: Waldfee, München, Schwabing, Njemačka",
+        "• Franković o koaliciji između SDP-a i Možemo!: Siniša Hajdaš Dončić nij → Вже публікувалось (Коментар політика до вже опублікованої коаліції) | Сутності: Mato Franković, SDP, Možemo!, Siniša Hajdaš Dončić",
+        "• Dubrovnik u 2026.: Pelješki most na remontu, a dok Frankovića čuva pol → Дубль (Дублікат новини #0) | Сутності: Dubrovnik, Pelješki most, Mato Franković, Marin Getaldić",
+        "• Zbog lošeg vremena otkazani najavljeni Božićni koncerti u dvorištu Lič → Побут інших міст (Скасування локальних концертів у Gospić) | Сутності: Ličko-senjska županija, Ernest Petry, Klapa Bonaca, Lidija Bačić"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Геоблок": 1,
+        "Вже публікувалось": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar večeras dočekuje Cluj, Modrić: “Oni su lagani favoriti”",
+        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
+        "[URL /sport/] Filip Zubčić dobrom drugom vožnjom u Alta Badiji ostvario najbolji rezultat sezone",
+        "[тег RSS nogomet] Riječki stručnjak na klupi prvoligaša dobio otkaz: “Vijest je stigla iznenada, preko mobitela…”",
+        "[URL /sport/] Netsi će uoči utakmice protiv Houstona organizirati večer posvećenu Draženu Petroviću",
+        "[nogometne] Policija na benzinskoj pumpi kod Okučana spriječila veliku tučnjavu navijača Dinama i Hajduka"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.8-flash": 1
     }
   }
 ]
