@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11 20:04:38",
-    "execution_time": 261.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 13,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4,
-        "košarkaškog": 1,
-        "тег RSS nogomet": 1,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Ovo su zahtjevi Crne Gore prema Hrvatskoj: Traže ustupke na kopnu i mo → Вже публікувалось (Подія про суперечку щодо кордону) | Сутності: Crna Gora, Hrvatska, Prevlaka, Jadran",
-        "• Izvanredna sjednica Gradskog vijeća nije danas održana zbog nedostatka → Побут інших міст (Госпич) | Сутності: Gradsko vijeće, Gospić, Darko Milinović",
-        "• U Zagrebu se mladi liječnici bore za svaki bod, u Dubrovniku se vodi s → Побут інших міст (Дубровник та Стон) | Сутності: Zagreb, Dubrovnik, Ston",
-        "• Valamar brine za marende fine u Baški → Побут інших міст (Башка) | Сутності: Valamar, Baška, Krk",
-        "• Božićni ukrasi od keramike: ciklus radionica za mlade u Narodnoj knjiž → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Narodna knjižnica Grad, Gloria Loborec",
-        "• Ovca – glavni motiv malološinjskog adventa → Побут інших міст (Мали-Лошинь) | Сутності: Mali Lošinj, Advent na Lošinju, Društvo Naša djeca",
-        "• Novo lice željezničke stanice u Rogotinu: Uređen okoliš i posađeno med → Побут інших міст (Роготин) | Сутності: Rogotin, Ploče, HŽ",
-        "• Krčki srednjoškolci analizom pogađali koja je sol u vodi → Побут інших міст (Крк) | Сутності: Krk, HDKI, Tomislav Portada",
-        "• Caffe bar Tropicana proslavila trideset godina rada. Vlasnik Željko Ja → Побут інших міст (Плоче) | Сутності: Caffe bar Tropicana, Ploče, Željko Jakovljević",
-        "• Suncokret špilji Vrelo i Jeleni Milošević → Побут інших міст (Фужине) | Сутності: Fužine, špilja Vrelo, Jelena Milošević",
-        "• U restoranu Bruschetta osmislili su jela koja prate vina vinarije Bora → Реклама (Презентація вина в ресторані) | Сутності: Bruschetta, vinarija Bora, Zadar, Ivan Stiblik",
-        "• Crveni križ Delnice izuzetno uspješno proveo program “Čarolija roditel → Побут інших міст (Делниці) | Сутності: Crveni križ, Delnice, Čarolija roditelja III"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 1,
-        "Побут інших міст": 10,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Troje liječnika hitne pomoći otkriva što za blagdane nikad ne rade: od ljestava do ostataka hrane",
-        "[тег RSS lifestyle] Za zdravlje nije potrebno 10.000 koraka dnevno, fizioterapeutkinja kao cilj navodi 7.000",
-        "[тег RSS lifestyle] Grijete samo jednu sobu kao nekad? Ostale je bolje grijati slabije nego nimalo",
-        "[тег RSS lifestyle] Kako zalijevati božićnu pšenicu: svaki dan malo vode, a ne obilno svaka dva dana",
-        "[košarkaškog] Unošenje u lice i kontakt čelom jesu fizički napad! Odbijena tužba bivšeg šefa KK Zadar; ‘Vikao mu j",
-        "[тег RSS nogomet] Dean Bolić je novi trener nogometaša Grobničana",
-        "[тег RSS sport] Primorjaši porazom otvorili nastup na Konferencijskom kupu u Istanbulu"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-12 08:01:47",
     "execution_time": 264.4,
     "funnel": {
@@ -10991,5 +10885,132 @@
     "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-20 20:01:51",
+    "execution_time": 157.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 10,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 2,
+        "turnira": 1,
+        "тег RSS nogomet": 3,
+        "nogometne": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Advent u Parku Nikole Hosta donosi bogat blagdanski program za sve gen → Побут інших міст (Рієка) | Сутності: Park Nikole Hosta, Rijeka, Velvet Art Caffe, MEZZO, Baka i Djed Mraz",
+        "• Jedna riječ u francuskom jeziku je usko vezana za naš Dubrovnik. Kako  → Не за тематикою (Історична замітка) | Сутності: Dubrovnik, Napoleon, Molitor, Boka Kotorska",
+        "• Prva petorka vukla, klupa ostala nijema, a tako se teško može svladati → Спорт (Баскетбольний матч) | Сутності: Zadar, Cluj, Dvorana Krešimir Ćosić, ABA liga",
+        "• FOTO/VIDEO Nepovoljni vremenski uvjeti diljem zemlje: Južina i kiša op → Вже публікувалось (Погода і шторм на Адріатиці) | Сутності: Rijeka, Jadran, Hrvatski autoklub, A7",
+        "• Neviju Krešiću, Marijanu Rodiću i Antoniji Vukić dodijeljeno posebno p → Побут інших міст (Конавле) | Сутності: Konavle, Dom kulture na Grudi, Božo Lasić, Ivan Fiorović",
+        "• “Ludo more” zapljusnulo obalu Rijeke → Побут інших міст (Рієка) | Сутності: Rijeka, Primorje, Novi list",
+        "• Anita Bonačić Obradović: ‘Nakon devet godina gradonačelnikovog upravlj → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Anita Bonačić Obradović, Mato, Siniša Hajdaš Dončić",
+        "• Vesela, šarena i uspjela božićna produkcija Rotonda u dvorani Filodram → Побут інших міст (Рієка) | Сутності: Filodrammatica, Rotondo, Tereza Dubrović, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Не за тематикою": 1,
+        "Спорт": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadrani stigli do 78:78 tri minute prije kraja, Cluj ipak odnio pobjedu s Višnjika",
+        "[тег RSS sport] Zadar večeras dočekuje Cluj, Modrić: “Oni su lagani favoriti”",
+        "[URL /sport/] Helena Vuković i Mikita Sviryd brončani na Mastersu, ispisana povijest hrvatskog juda!",
+        "[URL /sport/] Navijačima putovanje po želji, a za najmlađe stiže Djed Božićnjak!",
+        "[turnira] Zadarnova najuspješniji klub međunarodnog turnira u Hercegovini: mladi Zadrani osvojili zlato, srebr",
+        "[тег RSS nogomet] Dion Drena Beljo i Jasna Đoković pobjednici izbora “Kapetani biraju”. Toni Fruk na drugom mjestu",
+        "[тег RSS nogomet] Arsenal se učvrstio na vrhu, Manchester United na začelju",
+        "[тег RSS nogomet] Hoffenheim promarširao Berlinom, asistencija Kramarića",
+        "[nogometne] Zbog pirotehnike privedeno 13 gostujućih navijača, troje maloljetnih",
+        "[тег RSS sport] Deset odličja karatista iz PGŽ-a na ekipnom prvenstvu Hrvatske u Đakovu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.8-flash": 1
+    }
   }
 ]
