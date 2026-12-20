@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11 09:01:24",
-    "execution_time": 239.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sport": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Dubrovački Filipinci slavili misu u Svetoga Vlaha: ‘Parac nije bio Hrv → Побут інших міст (Дубровник) | Сутності: Filipinska zajednica, Dubrovnik, crkva sv. Vlaha, otac Andrew",
-        "• Ove subote u Kraljevici glazbeno-scenski program u znaku crnogorske ku → Побут інших міст (Кралевиця) | Сутності: Kraljevica, Savez Crnogoraca Hrvatske, Hotel Kraljevica, Teatar 303",
-        "• Kakva pohlepa: na adventskom stolu za ‘grijanje prstiju‘ traže - 200 e → Побут інших міст (Ціни на адвенті в іншому місті) | Сутності: adventski stol, 200 eura, grijanje prstiju",
-        "• Umirovljenici LRH okupili se na tradicionalnom druženju → Побут інших міст (Опатія) | Сутності: Liburnia Riviera Hoteli, Bregi, Opatija, Fernando Kirigin",
-        "• Članovi Zajednice Talijana Lovran obilježili uspješan ovogodišnji rad → Побут інших міст (Ловран) | Сутності: Zajednica Talijana Lovran, Lovran, Dječji vrtić Lovran, Sveti Nikola",
-        "• Maserati u kooperaciji s Huaweijem i JAC-om kao novi dokaz preokreta u → Геоблок (Модена) | Сутності: Maserati, Huawei, JAC Motors, Stellantis"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Fan shop KK Zadar dva dana daje 15% popusta na sve, a u nedjelju Krešin dom dočekuje Viennu",
-        "[sport] Umirovljenici prošetali Loparom, druženje završilo uz frite u centru “Čovik i more”",
-        "[тег RSS košarka] “Double-double” Zupca u tijesnom porazu Pacersa, težak poraz Clevelanda"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 7
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-11 10:01:27",
     "execution_time": 161.6,
     "funnel": {
@@ -10969,6 +10877,128 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-20 09:02:15",
+    "execution_time": 219.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "URL /sport/": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• AI botovi već obavljaju telefonske pozive umjesto ljudi: Kako funkcion → Світовий шум (Технології) | Сутності: AI botovi",
+        "• Četvrtu adventsku svijeću upalio dubrovački biskup Roko Glasnović → Побут інших міст (Дубровник) | Сутності: Roko Glasnović, Knežev dvor, Dubrovnik",
+        "• Žičara Učka ipak ide dalje! Nakon 19 godina dobili građevinsku dozvolu → Побут інших міст (Учка) | Сутності: Žičara Učka, Milorad Stanić, Ingo Kamenar",
+        "• Nakon obrade više od 1.200 primjedbi na GUP i PPU slijedi nova javna r → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, GUP, PPU",
+        "• Brod za Preko ni danas ne plovi, a HPGD Zoranić navečer pjeva na Trgu  → Вже публікувалось (Програма адвентu в Задарі) | Сутності: Kazalište lutaka Zadar, Trg Petra Zoranića, Zadar",
+        "• Prosvjed Netanyahuovih pristaša pretvorio se u kaos: Ozlijeđeno 29 pol → Геоблок (Ізраїль) | Сутності: Benjamin Netanyahu, Tel Aviv, AFP"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Побут інших міст": 3,
+        "Вже публікувалось": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
+        "[тег RSS sport] Livaković čekao mjesecima, a onda u pola sata dvaput zaustavio Sučića",
+        "[URL /sport/] Peta pobjeda u spomen na Mara Peraka: Luka Milidragović slavio gušenjem za nešto više od dvije minut",
+        "[URL /sport/] \"Marine, Marine!\" orilo se Gospinim poljem: Župljanin Ivušić i Đurović bez pobjednika",
+        "[тег RSS košarka] VIDEO Čudesni tinejdžer iz Dallasa ostvario je ono što je do sada uspjelo samo LeBronu Jamesu"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.8-flash": 3
     }
   }
 ]
