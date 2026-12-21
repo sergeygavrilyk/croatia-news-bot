@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/tehnologija/ai-botovi-vec-obavljaju-telefonske-pozive-umjesto-ljudi-kako-funkcioniraju-i-koji-su-rizici/",
-    "title": "AI botovi već obavljaju telefonske pozive umjesto ljudi: Kako funkcioniraju i koji su rizici?",
-    "timestamp": 1797757349.7741818,
-    "root_event": "Umjetna inteligencija — AI botovi obavljaju telefonske pozive — N/A"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/cetvrtu-adventsku-svijecu-upalio-dubrovacki-biskup-roko-glasnovic-1596649",
-    "title": "Četvrtu adventsku svijeću upalio dubrovački biskup Roko Glasnović",
-    "timestamp": 1797757349.7741818,
-    "root_event": "Roko Glasnović — upalio četvrtu adventsku svijeću — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/opatija/zicara-ucka-ipak-ide-dalje-nakon-19-godina-dobili-gradevinsku-dozvolu-sad-traze-investitora/",
-    "title": "Žičara Učka ipak ide dalje! Nakon 19 godina dobili građevinsku dozvolu, sad traže investitora",
-    "timestamp": 1797757349.7741818,
-    "root_event": "Društvo Žičara Učka — dobilo građevinsku dozvolu i traži investitora — Učka"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/nakon-obrade-vise-od-1-200-primjedbi-na-gup-i-ppu-slijedi-nova-javna-rasprava-u-tup-u-je-uredena-nova-knjiznica-porastao-broj-stipendija-1596647",
-    "title": "Nakon obrade više od 1.200 primjedbi na GUP i PPU slijedi nova javna rasprava. U TUP-u je uređena nova knjižnica, porastao broj stipendija",
-    "timestamp": 1797757349.7741818,
-    "root_event": "Mato Franković — predstavio obradu primjedbi na GUP i PPU — Dubrovnik"
-  },
-  {
-    "url": "https://023.hr/2026/12/brod-za-preko-ni-danas-ne-plovi-a-hpgd-zoranic-navecer-pjeva-na-trgu-petra-zoranica/",
-    "title": "Brod za Preko ni danas ne plovi, a HPGD Zoranić navečer pjeva na Trgu Petra Zoranića",
-    "timestamp": 1797757349.7741818,
-    "root_event": "Grad Zadar — događanja i program na četvrtu nedjelju došašća — Zadar"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/prosvjed-netanyahuovih-pristasa-pretvorio-se-u-kaos-ozlijedeno-29-policajaca-vise-od-20-uhicenih/",
-    "title": "Prosvjed Netanyahuovih pristaša pretvorio se u kaos: Ozlijeđeno 29 policajaca, više od 20 uhićenih",
-    "timestamp": 1797757349.7741818,
-    "root_event": "Policija — prosvjed protiv nove vlade i sukobi — Tel Aviv"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/dr-luigi-bio-je-zaluden-balotama-a-dr-nino-zaluden-je-maslinama-i-cvita-kad-mu-kazu-ulje-van-je-likarija-1596665",
     "title": "Dr. Luigi bio je zaluđen balotama, a dr. Nino zaluđen je - maslinama! I cvita kad mu kažu: ‘Ulje van je likarija!‘",
     "timestamp": 1797761019.6666741,
@@ -358,5 +322,41 @@
     "title": "Riječki DP podržao izlazak iz koalicije s HDZ-om: “Nećemo biti smokvin list za povratak Pupovca”",
     "timestamp": 1797840302.082535,
     "root_event": "Domovinski pokret Rijeka — заява про підтримку виходу з коаліції — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dubrovacki-gradski-vijecnici-ne-smije-glasvati-o-planu-koji-nije-prosao-javno-savjetovanje-1596779",
+    "title": "Dubrovački gradski vijećnici ne smijeU glasvati o Planu koji nije prošao javno savjetovanje",
+    "timestamp": 1797843856.8549266,
+    "root_event": "Udruga Spasimo male obiteljske iznajmljivače — protivi se usvajanju Plana upravljanja destinacijom bez javnog savjetovanja — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/uhicen-bivsi-srpski-premijer-i-jedan-od-ljudi-od-najveceg-povjerenja-posrnulog-aleksandra-vucica/",
+    "title": "Uhićen bivši srpski premijer i jedan od ljudi od najvećeg povjerenja posrnulog Aleksandra Vučića",
+    "timestamp": 1797843856.8549266,
+    "root_event": "Više javno tužiteljstvo — uhićenje bivšeg premijera Miloša Vučevića i drugih osumnjičenih za korupciju — Novi Sad"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/srd-je-grad-stambena-politika-ne-moze-se-svesti-na-ogranicavanje-apartmana-1596778",
+    "title": "Srđ je Grad: Stambena politika ne može se svesti na ograničavanje apartmana",
+    "timestamp": 1797843856.8549266,
+    "root_event": "Udruga Srđ je Grad — komentira usvajanje Plana upravljanja destinacijom i prekomjerni turizam — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/medu-privedenima-u-akciji-uskok-a-opet-bivsi-hdz-ov-nacelnik-godinama-je-punio-stupce-crne-kronike/",
+    "title": "Među privedenima u akciji USKOK-a opet bivši HDZ-ov načelnik. Javno je slavio Pavelića",
+    "timestamp": 1797843856.8549266,
+    "root_event": "USKOK i policija — uhićenja zbog gospodarskog kriminaliteta u više županija — Varaždinska, Međimurska i Zagrebačka županija"
+  },
+  {
+    "url": "https://023.hr/2026/12/radeta-na-pocetku-sjednice-osporio-zuvelin-mandat-dobio-opomenu/",
+    "title": "Radeta na početku sjednice osporio Žuvelin mandat, dobio opomenu",
+    "timestamp": 1797843856.8549266,
+    "root_event": "Daniel Radeta i Ivica Žuvela — osporavanje mandata i izricanje opomene na sjednici Gradskog vijeća — Zadar"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/glasat-cemo-protiv-plana-upravljanja-destinacijom-jer-ne-razlikuje-ono-sto-bi-morao-razlikovati-1596776",
+    "title": "Glasat ćemo protiv Plana upravljanja destinacijom jer ne razlikuje ono što bi morao razlikovati",
+    "timestamp": 1797843856.8549266,
+    "root_event": "SDP Dubrovnik — najavljuje glasovanje protiv Plana upravljanja destinacijom — Dubrovnik"
   }
 ]

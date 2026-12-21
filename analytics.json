@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 09:01:45",
-    "execution_time": 183.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "igrača": 1,
-        "тег RSS sport": 1,
-        "тег RSS košarka": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Sam svoj majstor. Spinner koji lovi na varalice iz kućne radinosti → Не за тематикою (хобі рибалки) | Сутності: Alfred Predrijevac, Brodarica, Okuma",
-        "• Više od 700 ozljeđenjih: ovako izgleda mjesto Barič kod Beograda nakon → Геоблок (Сербія) | Сутності: Barič, Obrenovac, Prva iskra, MUP",
-        "• Fomiran drugi saziv Vijeća građana Rijeke: Osmišljavanje projekata za  → Побут інших міст (Рієка) | Сутності: Rijeka, Aleksandar-Saša Milaković, Zaklada Friedrich Ebert",
-        "• Župljani dobili proračun za iduću godinu: evo koliki je i koji su prio → Побут інших міст (Жупа Дубровачка) | Сутності: Župa dubrovačka, Čibača",
-        "• Sveta Luce uranila na Vir: djeca u vrtiću i školi dobila mandarine i s → Не за тематикою (дитячі свята на Вірі) | Сутності: Vir, Sveta Luce, Smješko",
-        "• Udruga „Vila za Liku“ već 15 godina okuplja žene oboljelih od karcinom → Побут інших міст (Госпирич) | Сутності: Vila za Liku, Gospić, Dino Jelić"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Геоблок": 1,
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
-        "[тег RSS sport] Državna prvakinja Ana Rumiha prelazi u Biciklistički klub Posedarje",
-        "[тег RSS košarka] Vodstvo NBA lige razmatra ponude za proširenje lige. Seattle se vjerojatno vraća na košarkašku kartu",
-        "[URL /sport/] Boćarima Rijeke pripao susjedski derbi. Jakovari ostali posljednji sa svega tri boda",
-        "[URL /sport/] Primač-pucač Rijeke najavljuje sudar s Mursom: “Nadam se da će publika doći na svoje”"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 2
-    }
-  },
-  {
     "timestamp": "2026-12-12 10:01:50",
     "execution_time": 205.3,
     "funnel": {
@@ -11018,6 +10916,129 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.8-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-21 09:01:45",
+    "execution_time": 267.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "košarkaškog": 1,
+        "тег RSS sport": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Dubrovački gradski vijećnici ne smijeU glasvati o Planu koji nije proš → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Udruga Spasimo male obiteljske iznajmljivače, Gradsko vijeće",
+        "• Uhićen bivši srpski premijer i jedan od ljudi od najvećeg povjerenja p → Геоблок (Сербія) | Сутності: Novi Sad, Miloš Vučević, Aleksandar Vučić, USKOK",
+        "• Srđ je Grad: Stambena politika ne može se svesti na ograničavanje apar → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Srđ je Grad, Gradsko vijeće, Franković",
+        "• Među privedenima u akciji USKOK-a opet bivši HDZ-ov načelnik. Javno je → Вже публікувалось (Нова акція USKOK-a) | Сутності: USKOK, Varaždinska županija, Međimurska županija, Zagrebačka županija",
+        "• Radeta na početku sjednice osporio Žuvelin mandat, dobio opomenu → Дубль (Задар) | Сутності: Zadar, Gradsko vijeće, Daniel Radeta, Ivica Žuvela",
+        "• Glasat ćemo protiv Plana upravljanja destinacijom jer ne razlikuje ono → Побут інших міст (Дубровник) | Сутності: Dubrovnik, SDP, Turistička zajednica, Mato Franković"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Геоблок": 1,
+        "Вже публікувалось": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
+        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
+        "[тег RSS sport] Plesači SPK Bellus večeras u Jazinama izvode božićnu produkciju “Jedna božićna želja”"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 7,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
     }
   }
 ]
