@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 20:01:42",
-    "execution_time": 107.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 13,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4,
-        "тег RSS sport": 3,
-        "URL /sport/": 3,
-        "тег RSS nogomet": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Grijanje odmah nakon paljenja može usporiti zagrijavanje motora, a ni  → Світовий шум (поради для водіїв) | Сутності: automobil, motor, grijanje, kabina",
-        "• Pravi zimski ugođaj, kaputi i bunde vladaju Stradunom → Побут інших міст (Дубровник) | Сутності: Stradun, Dubrovnik, Torta party, Mihael Barisic",
-        "• Prosvjedi u Njemačkoj protiv AfD-a: “Fašizam ne dolazi u tenkovima neg → Геоблок (Німеччина) | Сутності: AfD, Njemačka, Berlin, Lisa Neubauer, Ulrich Siegmund",
-        "• Mare Mileta brončana na Svjetskoj ligi u Veneciji, u konkurenciji 96 k → Спорт (карате) | Сутності: Mare Mileta, Karate klub Šibenik 1066, Svjetska liga, Venecija",
-        "• Šestorici rapskih obrtnika povelje za dugogodišnji rad i očuvanje otoč → Побут інших міст (острів Раб) | Сутності: Rab, Udruženje obrtnika Rab, Miljenko Precca, Zoran Dumić, Obrtnička komora PGŽ",
-        "• Predsjednik Hrvatskog sabora uputio sućut u povodu eksplozije u Bariču → Геоблок (Сербія) | Сутності: Gordan Jandroković, Hrvatski sabor, Aleksandar Čupić, Barič, Prva iskra",
-        "• Kazneno prijavljen zbog serije provala u vozila na Škurinjama → Побут інших міст (Рієка) | Сутності: Rijeka, Škurinje, PU primorsko-goranska, I. policijska postaja Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Побут інших міст": 3,
-        "Геоблок": 2,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Domaća pogača s hrskavom korom: tijesto se umjesto rukama obrađuje drvenom kuhačom",
-        "[тег RSS lifestyle] Torta šubara: okus ruskih kapa bez punjenja i valjanja svakog kolačića u kokosu",
-        "[тег RSS lifestyle] Kada kupiti avionsku kartu: važnije je koliko unaprijed nego kojeg dana u tjednu",
-        "[тег RSS lifestyle] Čaša vode prije jela tek skromno pomaže u mršavljenju, zaključio je liječnik s Harvarda",
-        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
-        "[URL /sport/] Jugaši srušili Jadran nakon osme serije peteraca: Špilar obranio, a Bušlje pogodio za prvu veliku do",
-        "[URL /sport/] Splitski Hajduk najbolji u Gospinom polju, bronca ostala u Dubrovačko-neretvanskoj županiji",
-        "[тег RSS sport] Zamećanima pripao derbi i vrh ljestvice. Kozala doživjela debakl u Rovinju",
-        "[тег RSS nogomet] Manchester City i Chelsea remizirali u ludoj golijadi",
-        "[тег RSS nogomet] Barcelona “šesticom” u Malagi došla do 11 bodova prednosti pred Realom",
-        "[URL /sport/] Odbojkašice Rijeke porazom u Gradskom vrtu zaključile natjecateljsku godinu",
-        "[тег RSS košarka] Košarkašice FSV-a upisale važnu pobjedu u derbiju začelja",
-        "[тег RSS sport] Drugi poraz Riječana u Konferencijskom kupu vaterpolista: Primorjaši se oprostili od Europe"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-13 08:01:58",
     "execution_time": 251.5,
     "funnel": {
@@ -11201,5 +11106,127 @@
       "gemini-3.5-flash-lite": 3
     },
     "translation_deferred": 4
+  },
+  {
+    "timestamp": "2026-12-21 20:01:50",
+    "execution_time": 166.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "sponzorskog": 1,
+        "prvenstvo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 19,
+      "rejection_reasons_list": [
+        "• Gdje bi ljudi živjeli da mogu birati? Europa uz bok SAD-u i Kanadi → Не за тематикою (Глобальне опитування про бажану країну для міграції) | Сутності: Europa, SAD, Kanada, CReAM, Gallup",
+        "• U Dubrovniku ponuda sve lošija, božićni pokloni se naručuju online → Побут інших міст (Локальна торгівля та онлайн-доставки в Дубровнику) | Сутності: Dubrovnik, Crni petak, Božić",
+        "• Ništa od kandidature Grada Delnice za izgradnju istočnog zida klizališ → Побут інших міст (Місцевий проєкт ковзанки у місті Делніце) | Сутності: Grad Delnice, Park kralja Tomislava, Ivica Knežević, Igor Pleše",
+        "• Krešenti s orasima i čokoladnim nadjevom mogu se ispeći nekoliko dana  → Світовий шум (Рецепт різдвяного печива) | Сутності: Krešenti, Božić, @natalija_mysticcakes",
+        "• Franković čestitao PK Jugu povodom iznimnog uspjeha na Prvenstvu Hrvat → Спорт (Привітання плавального клубу зі спортивними результатами) | Сутності: Mato Franković, PK Jug, Prvenstvo Hrvatske, Rijeka",
+        "• Matulji dobili proračun za 2027., zaredale se reakcije iz vijećničkih  → Побут інших міст (Бюджет і політичні суперечки в громаді Матулі) | Сутності: Općina Matulji, SDP, Dom Hangar, Ingrid Debeuc",
+        "• Ekipa Maritimo Recycling izradila ukrase za djecu na bolničkom liječen → Не за тематикою (Благодійна ініціатива дубровницької асоціації) | Сутності: Maritimo Recycling, Udruga Djeca susreću umjetnost, Dubrovnik, Hrvatska",
+        "• Maslinovo ulje u vodi smeta umaku: devet čestih grešaka pri kuhanju tj → Світовий шум (Кулінарні поради щодо приготування пасти) | Сутності: Taste.com, Maslinovo ulje, Tjestenina",
+        "• Grad kupuje još jednu nekretninu u povijesnoj jezgri u koju će useliti → Побут інших міст (Купівля нерухомості міською владою Дубровника) | Сутності: Dubrovnik, Mato Franković, Viktorija Knežević",
+        "• FOTO OŠ Zamet obilježila 135 godina djelovanja: Škola na kojoj je izra → Побут інших міст (Ювілей початкової школи в Рієці) | Сутності: OŠ Zamet, Rijeka, Ana Matrljan Uljanić",
+        "• Baci di dama: talijanski keksići s bademima i čokoladom traže strpljen → Світовий шум (Рецепт італійського печива) | Сутності: Baci di dama, Italija, Čokolada",
+        "• Rezultati istraživanja otkrivaju golemi utjecaj visokih vodostaja Nere → Не за тематикою (Наукове дослідження перенесення пластику річкою Неретва) | Сутності: Neretva, Institut za oceanografiju i ribarstvo, Split",
+        "• Energetski obnovljena zgrada NK Pomorac u Žuknici → Побут інших міст (Оновлення будівлі футбольного клубу в Кострені) | Сутності: NK Pomorac, Žuknica, Općina Kostrena",
+        "• Evo o čemu su vijećnici raspravljali u vijećničkim pitanjima → Побут інших міст (Засідання міської ради Дубровника) | Сутності: Gradsko vijeće Grada Dubrovnika, Mato Franković, Jasmin Deraković, Uvala Lapad",
+        "• Nizu uspjeha nema kraja: četiri prve nagrade i tri Oskara znanja za ml → Побут інших міст (Успіхи учнів музичної школи Дубровника) | Сутності: Umjetnička škola Luke Sorkočevića, Dubrovnik, Oskar znanja, HDGPP",
+        "• Kod Gospića opet poplave zbog jakih kiša, rijeke se izlile na 5 promet → Побут інших міст (Підтоплення локальних доріг біля Госпича) | Сутності: Gospić, Stožer civilne zaštite, Novi list",
+        "• Starinski salenjaci s pekmezom: svinjsko salo i najmanje tri kruga val → Світовий шум (Рецепт традиційної випічки) | Сутності: Salenjaci, Iz Grgić kuhinje, Ivo Grgić",
+        "• Usvojen Plan upravljanja Dubrovnikom kao turističkom destinacijom! Bil → Побут інших міст (Ухвалення плану управління туризмом у Дубровнику) | Сутності: Dubrovnik, Gradsko vijeće, SDP, Mato Franković",
+        "• FOTO Kajak pronađen, ali i dalje traje potraga za kajakašem u kanjonu  → Побут інших міст (Пошукова операція в каньйоні Рєчини біля Рієки) | Сутності: Rijeka, Rječina, Pašac, HGSS"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Побут інших міст": 11,
+        "Світовий шум": 4,
+        "Спорт": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 0,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Noa Kuman osvojio seniorsko zlato na 400 metara mješovito, PK Zadar deveti klub u Hrvatskoj",
+        "[URL /sport/] Tko je ovo mogao očekivati? ‘Crveno plavi’ na odmor s visokog trećeg mjesta!",
+        "[sponzorskog] Gaši: ‘Hoće li Gotovinina Delta Logistika postati većinski vlasnik KK Zadar, a da građani o tome niš",
+        "[prvenstvo] Dominik Jakovac, kuglač delničkog Goranina osvojio srebro",
+        "[тег RSS sport] Kimi Antonelli poklonio papi Lavu svoju kacigu. Prvaka primila i talijanska premijerka",
+        "[тег RSS sport] Meillard vodi nakon prve vožnje, Kolega 24., Zubčić i Rodeš bez druge vožnje"
+      ]
+    },
+    "backlog": {
+      "total_size": 44,
+      "sources": {
+        "Zadarski list": 27,
+        "023": 7,
+        "Slobodna dalmacija": 10
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
+    }
   }
 ]
