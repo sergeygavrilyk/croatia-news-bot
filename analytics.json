@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 15:01:44",
-    "execution_time": 54.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "URL /sport/": 3,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 2,
-      "rejection_reasons_list": [
-        "• Točno u podne, u Đardinu su zasvirali Mrle, Prlja i ekipa iz Let 3, či → Побут інших міст (Локальний концерт у Шибенику) | Сутності: Let 3, Mrle, Prlja, Šibenik, Đardin",
-        "• U dobi od 118 godina umrla najstarija stanovnica svijeta – Britanka Et → Геоблок (Подія у Великій Британії) | Сутності: Ethel Caterham, LongeviQuest, Surrey, Engleska"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Čaša vode prije jela tek skromno pomaže u mršavljenju, zaključio je liječnik s Harvarda",
-        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
-        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
-        "[тег RSS nogomet] Garcia uoči Rijeke odgovarao na teška pitanja: “Navijači žele da odem, dobro”",
-        "[URL /sport/] VIDEO Matjaž Kek najavio Jadranski derbi: “Prilagodit ćemo igrače koji će igrati u želji da dođemo d",
-        "[тег RSS nogomet] Posuđeni napadač Rijeke s dva pogotka odveo Rudeš do pobjede u Koprivnici",
-        "[URL /sport/] Lucasu Pinheiru Braathenu veleslalom i vodeće mjesto u ukupnom poretku. Povratak Hirschera"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 1
-    }
-  },
-  {
     "timestamp": "2026-12-12 16:01:45",
     "execution_time": 33.2,
     "funnel": {
@@ -11107,5 +11015,123 @@
     "gemini_retries": 4,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-21 15:01:55",
+    "execution_time": 109.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "sponzorskog": 1,
+        "sporta": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Noa Kuman osvojio seniorsko zlato na 400 metara mješovito, PK Zadar deveti klub u Hrvatskoj",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
+        "[sponzorskog] Gaši: ‘Hoće li Gotovinina Delta Logistika postati većinski vlasnik KK Zadra, a da građani o tome niš",
+        "[sporta] Šibenik se nema čime podičiti: sve u znaku HDZ-ovskog kadroviranja, propasti sporta i ‘sanjanju‘ nov"
+      ]
+    },
+    "backlog": {
+      "total_size": 32,
+      "sources": {
+        "Slobodna dalmacija": 8,
+        "023": 12,
+        "Zadarski list": 12
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 11,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_without_filter": 5
   }
 ]
