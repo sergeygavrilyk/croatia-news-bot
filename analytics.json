@@ -1,93 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 16:01:45",
-    "execution_time": 33.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Pala belgijska vlada: Premijer De Wever podnio ostavku zbog spora o pr → Геоблок (Політична криза в Бельгії) | Сутності: Bart De Wever, Belgija, N-VA",
-        "• Dubrovčani po 20. put dijele radost Božića s onima u potrebi → Побут інших міст (Благодійна акція в Дубровнику) | Сутності: Caritas, Dubrovnik, Sisak, Pile",
-        "• Spajić: Domovinski pokret je jedinstven, stojimo uz ministra Vlajčića → Вже публікувалось (Коментарі щодо коаліції без ухваленого рішення) | Сутності: Daniel Spajić, Domovinski pokret, David Vlajčić, HDZ",
-        "• Karte za koncert Nicka Cavea na tvrđavi Svetog Mihovila rasprodane u m → Вже публікувалось (Дрібні деталі про концерт у Шибенику) | Сутності: Nick Cave, Tvrđava Svetog Mihovila, Šibenik, Colin Greenwood",
-        "• Sajam učeničkih rukotvorina održan u Senju → Побут інших міст (Шкільний ярмарок у Сеню) | Сутності: Senj, Sinjal, Frankopanski trg",
-        "• Karte za koncert Nicka Cavea na tvrđavi Svetog Mihovila rasprodane u m → Дубль (Дублікат новини про квитки у Шибенику) | Сутності: Nick Cave, Tvrđava Svetog Mihovila, Šibenik",
-        "• Grupa Pan svira 50 godina: Kad bi se nas pitalo, mi bismo stalno i još → Побут інших міст (Ювілей місцевого гурту з Рієки) | Сутності: Grupa Pan, Darko Tolja, Rijeka",
-        "• Nema hrvatskih državljana među stradalima u eksploziji u Srbiji → Геоблок (Вибух на заводі в Сербії) | Сутності: MVEP, Srbija, Barič, Beograd"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 2,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kada kupiti avionsku kartu: važnije je koliko unaprijed nego kojeg dana u tjednu",
-        "[тег RSS lifestyle] Čaša vode prije jela tek skromno pomaže u mršavljenju, zaključio je liječnik s Harvarda",
-        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
-        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
-        "[тег RSS košarka] Odgođene sve utakmice ABA lige koje su se ovoga vikenda trebale igrati u Srbiji",
-        "[тег RSS nogomet] Alaves s igračem manje od 0:3 stigao do 3:3 na gostovanju kod Levantea",
-        "[тег RSS nogomet] Garcia uoči Rijeke odgovarao na teška pitanja: “Navijači žele da odem, dobro”"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-12 17:01:43",
     "execution_time": 171.6,
     "funnel": {
@@ -11133,5 +11045,126 @@
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "approved_without_filter": 5
+  },
+  {
+    "timestamp": "2026-12-21 16:01:46",
+    "execution_time": 233.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "sponzorskog": 1,
+        "sporta": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 2,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Noa Kuman osvojio seniorsko zlato na 400 metara mješovito, PK Zadar deveti klub u Hrvatskoj",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
+        "[sponzorskog] Gaši: ‘Hoće li Gotovinina Delta Logistika postati većinski vlasnik KK Zadar, a da građani o tome niš",
+        "[sporta] Šibenik se nema čime podičiti: sve u znaku HDZ-ovskog kadroviranja, propasti sporta i ‘sanjanju‘ nov",
+        "[тег RSS nogomet] SAD ima novog izbornika. Imao je dobre rezultate s Portugalom i Belgijom",
+        "[тег RSS nogomet] Dinamo i Hajduk ujedinili se na dan derbija u jednoj stvari"
+      ]
+    },
+    "backlog": {
+      "total_size": 45,
+      "sources": {
+        "Zadarski list": 20,
+        "Slobodna dalmacija": 11,
+        "023": 14
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 11,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "approved_without_filter": 9
   }
 ]
