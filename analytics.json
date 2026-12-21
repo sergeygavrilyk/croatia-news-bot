@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 17:01:43",
-    "execution_time": 171.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Moto Mrazovi darivali najmlađe: Umjesto saonica motocikli, umjesto sob → Побут інших міст (Подія у Рієці) | Сутності: Moto Mrazovi, Rijeka, Udruga Rijeka 21, Centar za autizam",
-        "• Nesuđeni vratar Šibenika oduševio Bruxelles plovilima, ponude stižu sa → Побут інших міст (Подія у Шибенику) | Сутності: Marko Košuljandić, Šibenik, Arsen Dedić, Bruxelles",
-        "• Božićna subota u parku Kuće halubajskega zvončara okupila ljubitelje t → Побут інших міст (Подія у Вішково) | Сутності: Kuća halubajskega zvončara, Viškovo, Dominik Damiš, Kuglofijada",
-        "• Županija traži pročelnika novog odjela, plaća uopće nije sitnica → Побут інших міст (Вакансія у Дубровнику) | Сутності: Dubrovačko-neretvanska županija, Dubrovnik, Nikolina Kraljević",
-        "• Most će inzistirati na ustavnoj zaštiti prava plaćanja gotovinom → Вже публікувалось (Коментар щодо цифрового євро) | Сутності: Zvonimir Troskot, Most, Europski parlament, Vijeće EU",
-        "• Subota je bila kao stvorena za điravanje, Adventura je bila samo dodat → Побут інших міст (Адвент у Шибенику) | Сутності: Adventura, Šibenik, Poljana"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Torta šubara: okus ruskih kapa bez punjenja i valjanja svakog kolačića u kokosu",
-        "[тег RSS lifestyle] Kada kupiti avionsku kartu: važnije je koliko unaprijed nego kojeg dana u tjednu",
-        "[тег RSS lifestyle] Čaša vode prije jela tek skromno pomaže u mršavljenju, zaključio je liječnik s Harvarda",
-        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
-        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
-        "[тег RSS nogomet] Jakov Pranjić donio Gorici tek drugu ovosezonsku pobjedu. Obje je ostvarila protiv Istre",
-        "[тег RSS košarka] Odgođene sve utakmice ABA lige koje su se ovoga vikenda trebale igrati u Srbiji",
-        "[тег RSS nogomet] Alaves s igračem manje od 0:3 stigao do 3:3 na gostovanju kod Levantea"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 1
-    }
-  },
-  {
     "timestamp": "2026-12-12 20:01:42",
     "execution_time": 107.1,
     "funnel": {
@@ -11166,5 +11052,154 @@
     "batch_size": 6,
     "filter_candidates_limit": 40,
     "approved_without_filter": 9
+  },
+  {
+    "timestamp": "2026-12-21 17:01:50",
+    "execution_time": 558.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "КАПС у заголовку": 1,
+        "sponzorskog": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 2,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Noa Kuman osvojio seniorsko zlato na 400 metara mješovito, PK Zadar deveti klub u Hrvatskoj",
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
+        "[sponzorskog] Gaši: ‘Hoće li Gotovinina Delta Logistika postati većinski vlasnik KK Zadar, a da građani o tome niš"
+      ]
+    },
+    "backlog": {
+      "total_size": 53,
+      "sources": {
+        "Zadarski list": 29,
+        "023": 12,
+        "Slobodna dalmacija": 12
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": null,
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 15,
+    "batch_size": 9,
+    "filter_candidates_limit": 40,
+    "approved_without_filter": 7,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
+    },
+    "translation_deferred": 4
   }
 ]
