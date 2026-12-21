@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/ti-si-mi-smjestio-otkaz-otpusteni-policajac-napao-nacelnika-splitske-policije-u-njegovu-stanu/",
-    "title": "“Ti si mi smjestio otkaz”: Otpušteni policajac napao načelnika splitske policije u njegovu stanu",
-    "timestamp": 1797768167.0876815,
-    "root_event": "50-річний чоловік — напав на начальника поліції у стані алкогольного сп'яніння — Спліт"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/izglasan-proracun-od-150-milijuna-eura-gradonacelnik-usvojio-samo-jedan-amandman-vijecnice-iz-zekanoviceve-stranke-1596684",
-    "title": "Izglasan proračun od 150 milijuna eura: Gradonačelnik usvojio samo jedan amandman, vijećnice iz Zekanovićeve stranke",
-    "timestamp": 1797768167.0876815,
-    "root_event": "Міська рада Шибеника — ухвалила бюджет на 2027 рік — Шибеник"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/konavle/najmladi-u-cavtatu-izradili-bozicne-cestitke-i-ubacili-ih-u-sanducic-bas-kao-nekad-1596679",
-    "title": "Najmlađi u Cavtatu izradili božićne čestitke i ubacili ih u sandučić, baš kao nekad...",
-    "timestamp": 1797768167.0876815,
-    "root_event": "Діти та батьки — виготовили різдвяні листівки — Цавтат"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/konavle/dani-konavoske-zelene-menestre-bastine-i-vina-okupili-veliki-broj-posjetitelja-slijede-tri-posebne-predbozicne-veceri-1596693",
     "title": "Dani konavoske zelene menestre, baštine i vina okupili veliki broj posjetitelja, slijede tri posebne predbožićne večeri",
     "timestamp": 1797771909.5269172,
@@ -382,5 +364,35 @@
     "title": "Kod Cekin piletine priča počinje generaciju prije pileta",
     "timestamp": 1797854538.5234032,
     "root_event": "Cekin — objavio priču o porijeklu pilećeg mesa — Zagreb"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/u-opatiji-blagdani-imaju-posebnu-car-od-bozicnih-radosti-do-novogodisnjeg-slavlja/",
+    "title": "U Opatiji blagdani imaju posebnu čar – od božićnih radosti do novogodišnjeg slavlja",
+    "timestamp": 1797858162.1244802,
+    "root_event": "Opatija — святкування Різдва та Нового року — Opatija"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dubrovacko-gradsko-vijece-o-planu-upravlja-destinacijom-frankovic-mi-smo-jedini-jamac-buducnosti-malih-iznajmljivaca-a-evo-sto-potrebica-gradi-u-cavatu-1596839",
+    "title": "Dubrovačko Gradsko vijeće o Planu upravlja destinacijom. Franković: ‘Mi smo jedini jamac budućnosti malih iznajmljivača’. A evo što Potrebica gradi u Cavatu",
+    "timestamp": 1797858162.1244802,
+    "root_event": "Mato Franković — обговорює план управління дестинацією — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/vlada-objavila-nove-cijene-goriva-pojeftinjuju-i-benzin-i-dizel/",
+    "title": "Vlada objavila nove cijene goriva, pojeftinjuju i benzin i dizel",
+    "timestamp": 1797858162.1244802,
+    "root_event": "Vlada Republike Hrvatske — знижує ціни на паливо — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/kronicni-nedostatak-logopeda-u-sibeniku-djeca-cekaju-godinu-dana-a-na-natjecaje-se-nitko-ne-javlja-1596837",
+    "title": "Kronični nedostatak logopeda u Šibeniku: djeca čekaju godinu dana, a na natječaje se nitko ne javlja",
+    "timestamp": 1797858162.1244802,
+    "root_event": "Šibenik — дефіцит логопедів — Šibenik"
+  },
+  {
+    "url": "https://023.hr/2026/12/zadar-u-posljednjem-danu-izbora-za-najljepsi-advent-glasanje-se-zatvara-sutra-u-podne/",
+    "title": "Zadar u posljednjem danu izbora za najljepši advent, glasanje se zatvara sutra u podne",
+    "timestamp": 1797858162.1244802,
+    "root_event": "Zadar — голосування за найкращий Адвент — Задар"
   }
 ]

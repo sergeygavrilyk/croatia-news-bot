@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 13:01:53",
-    "execution_time": 182.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "igrača": 1,
-        "URL /sport/": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• VIDEO Održani prosvjedi mladih u Hrvatskoj, odaziv slab: “Domoljub je  → Вже публікувалось (Про анонс цього простесту вже повідомлялося) | Сутності: Vrijeme za promjene, Zadar, Zagreb, Osijek, Split",
-        "• Više od 200 virskih obitelji uključilo se u humanitarnu akciju za Pučk → Вже публікувалось (Новина про донації з Віра вже є в історії) | Сутності: Pučka kuhinja „Sveti Vinko Paulski”, Vir, Zadar, Goran Vicković",
-        "• Obilježena 30. godišnjica intervencijske kardiologije: među predvodnic → Побут інших міст (Локальний ювілейний симпозіум у Рієці) | Сутності: KBC Rijeka, Rijeka, Klinika za bolesti srca i krvnih žila",
-        "• Napad na tvornicu oružja u Srbiji? Javio se i Vučić: “Mnogo je toga su → Геоблок (Подія в Сербії) | Сутності: Prva iskra – Namjenska, Barič, Aleksandar Vučić, Bratislav Gašić, Beograd",
-        "• Pupić Bakrač traži preispitivanje počasnog zvanja Dijane Vican: „Sveuč → Вже публікувалось (Заява політика щодо фігурантки справи без нового рішення) | Сутності: Marko Pupić Bakrač, Dijana Vican, Josip Faričić, Sveučilište u Zadru",
-        "• Kakve predveze koristite u obalnom ribolovu na teškim terenima? Evo ne → Світовий шум (Поради з риболовлі) | Сутності: rock fishing, fluorokarbon, ferma"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Побут інших міст": 1,
-        "Геоблок": 1,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
-        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
-        "[URL /sport/] Pinheiro Braathen vodeći nakon prve vožnje u Val d’Isereu. Zubčić 20., Hirscher 37.",
-        "[URL /sport/] Odbačena žalba McLarena. Red Bull ostao treći u poretku konstruktora"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-12 14:01:44",
     "execution_time": 220.9,
     "funnel": {
@@ -11091,5 +10992,131 @@
     "published_by_model": {
       "gemini-4-hydrogen": 3
     }
+  },
+  {
+    "timestamp": "2026-12-21 13:01:57",
+    "execution_time": 66.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "sporta": 1,
+        "sponzorima": 1,
+        "košarkaši": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• U Opatiji blagdani imaju posebnu čar – od božićnih radosti do novogodi → Побут інших міст (Опатія) | Сутності: Opatija, park Angiolina",
+        "• Dubrovačko Gradsko vijeće o Planu upravlja destinacijom. Franković: ‘M → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Mato Franković",
+        "• Vlada objavila nove cijene goriva, pojeftinjuju i benzin i dizel → Дубль (Дублює новину про ціни на паливо) | Сутності: Vlada, dizel, benzin",
+        "• Kronični nedostatak logopeda u Šibeniku: djeca čekaju godinu dana, a n → Побут інших міст (Шибеник) | Сутності: Šibenik, logopedi",
+        "• Zadar u posljednjem danu izbora za najljepši advent, glasanje se zatva → Вже публікувалось (Про голосування за Адвент вже було) | Сутності: Zadar, Advent"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Дубль": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
+        "[sporta] Šibenik se nema čime podičiti: sve u znaku HDZ-ovskog kadroviranja, propasti sporta i ‘sanjanju‘ nov",
+        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
+        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve",
+        "[URL /sport/] Legendarni hrvatski rukometaš završava igračku karijeru: “Ova odluka bila je vrlo emotivna”"
+      ]
+    },
+    "backlog": {
+      "total_size": 10,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1,
+        "023": 8
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-26b-a4b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-26b-a4b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 9,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
