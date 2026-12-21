@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 10:01:50",
-    "execution_time": 205.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "igrača": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Hakerski napadi na Ryanair, Wizz Air i Jet2: ukradeni podaci više od 5 → Геоблок (Подія за межами Хорватії та України) | Сутності: Ryanair, Wizz Air, Jet2, APEXX",
-        "• Trodnevna konferencija u Gradu Rijeci  Main Headline: mladi sukreatori → Побут інших міст (Конференція молоді в Рієці) | Сутності: Rijeka, Radovan Fuchs, Asertivni mladi",
-        "• Zašto nema više filmova o Domovinskom ratu? U novoj “Špici s Macanom”  → Не за тематикою (Подкаст про фільми) | Сутності: Dražen Majstrović, Ante Nazor, Špica s Macanom"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 22,
-      "rejected_by_code_examples": [
-        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-12 11:02:18",
     "execution_time": 134.3,
     "funnel": {
@@ -11040,5 +10945,109 @@
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
     }
+  },
+  {
+    "timestamp": "2026-12-21 10:02:21",
+    "execution_time": 87.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "košarkaškog": 1,
+        "тег RSS sport": 1,
+        "sponzorima": 1,
+        "košarkaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Inspektori kontrolirali zabranu pušenja u Rijeci i još pet gradova. Ne → Побут інших міст (Контроль куріння в Рієці та інших містах) | Сутності: DIRH, Rijeka, Varaždin",
+        "• Gradonačelnik Franković: ‘Imamo ljude koji imaju svoju inteligenciju,  → Побут інших міст (Бюджет міста Дубровник) | Сутності: Mato Franković, Dubrovnik",
+        "• The Economist proglasio naše susjede gospodarski najuspješnijom zemljo → Геоблок (Економіка Словенії) | Сутності: The Economist, Slovenija",
+        "• Za vrijeme provođenja edukativne akcije građanin u Korenici predao pli → Побут інших міст (Здача зброї в Корениці) | Сутності: Korenica, Policijska uprava ličko-senjska",
+        "• Umjesto neretvanskih mandarina sadit će se papaja i mango! Podaci s te → Не за тематикою (Кліматичні зміни в дельті Неретви) | Сутності: MoWaCLIM, delta Neretve"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Геоблок": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
+        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
+        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
+        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve"
+      ]
+    },
+    "backlog": {
+      "total_size": 10,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 7,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
