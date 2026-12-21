@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 14:01:44",
-    "execution_time": 220.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 3,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• U eksploziji tvornice u Bariču najmanje 11 poginulih, više od 1600 ozl → Геоблок (Вибух на заводі в Сербії) | Сутності: Prva Iskra, Barič, Obrenovac, Ivan Cvijović",
-        "• Amerikanci tuže Vuka Vukovića zbog navodnog lažiranja prinosa i isplat → Геоблок (Судовий позов регулятора у США) | Сутності: Vuk Vuković, SEC, Orca Bason Fund, New York",
-        "• Vodi crkveni zbor i svira klasiku, a bio je zadnji klavijaturist Dina  → Світовий шум (Спогади та естрадні інтерв'ю про музиканта) | Сутності: Saša Miočić, Dino Dvornik, Koncertni ured Zadar, SAE Institut",
-        "• U Loparu u ponedjeljak vježba civilne zaštite, moguća uporaba sirena i → Побут інших міст (Навчання цивільного захисту на острові Раб) | Сутності: Lopar, Sahara, San Marino, Rab",
-        "• Iva Rinčić o Kelemincu: “Umorni smo od rovova, Rijeka ima preča posla. → Побут інших міст (Локальний політичний коментар у Рієці) | Сутності: Iva Rinčić, Keleminec, Rijeka, Korzo 16"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Світовий шум": 1,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Tri borbe, tri pobjede: mladi taekwondoaš Plovanije sa žutim pojasom svladao i crveni",
-        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
-        "[тег RSS nogomet] Garcia uoči Rijeke odgovarao na teška pitanja: “Navijači žele da odem, dobro”",
-        "[URL /sport/] VIDEO Matjaž Kek najavio Jadranski derbi: “Prilagodit ćemo igrače koji će igrati u želji da dođemo d",
-        "[тег RSS nogomet] Posuđeni napadač Rijeke s dva pogotka odveo Rudeš do pobjede u Koprivnici",
-        "[URL /sport/] Lucasu Pinheiru Braathenu veleslalom i vodeće mjesto u ukupnom poretku. Povratak Hirschera"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 1
-    }
-  },
-  {
     "timestamp": "2026-12-12 15:01:44",
     "execution_time": 54.3,
     "funnel": {
@@ -11118,5 +11015,97 @@
     "gemini_retries": 9,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-21 14:01:49",
+    "execution_time": 139.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "КАПС у заголовку": 1,
+        "sporta": 1,
+        "sponzorima": 1,
+        "košarkaši": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
+        "[sporta] Šibenik se nema čime podičiti: sve u znaku HDZ-ovskog kadroviranja, propasti sporta i ‘sanjanju‘ nov",
+        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
+        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve",
+        "[URL /sport/] Matjaž Kek je gostovao u kultnoj radijskoj emisiji, osvrnuo se i na Fruka: “Jedna stvar je za mene n",
+        "[URL /sport/] Legendarni hrvatski rukometaš završava igračku karijeru: “Ova odluka bila je vrlo emotivna”"
+      ]
+    },
+    "backlog": {
+      "total_size": 19,
+      "sources": {
+        "Zadarski list": 5,
+        "Slobodna dalmacija": 3,
+        "023": 11
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-26b-a4b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-26b-a4b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 4,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
