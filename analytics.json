@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 11:02:18",
-    "execution_time": 134.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 28,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "igrača": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Hajdaš Dončić: “Radikali sjede u HDZ-u. Radikalno su uništili instituc → Не за тематикою (Політична риторика, що не стосується практичних рішень для громадян) | Сутності: Sinisa Hajdas Doncic, SDP, HDZ, Zagreb",
-        "• Keleminec stigao na Korzo: “U Rijeci ima puno onih koji ne vole Hrvats → Побут інших міст (Локальний політичний протест у місті Рієка) | Сутності: Drazen Keleminec, A-HSP, Rijeka, Korzo",
-        "• Udruženje obrtnika Rijeka nagradilo najzaslužnije članove, evo tko su  → Побут інших міст (Локальна подія професійної спілки в Рієці та околицях) | Сутності: Udruzenje obrtnika Rijeka, Ivica Zbasnik, Kraljevica"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 21,
-      "rejected_by_code_examples": [
-        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
-        "[URL /sport/] Pinheiro Braathen vodeći nakon prve vožnje u Val d’Isereu. Zubčić 20., Hirscher 37.",
-        "[URL /sport/] Odbačena žalba McLarena. Red Bull ostao treći u poretku konstruktora"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 1
-    }
-  },
-  {
     "timestamp": "2026-12-12 12:01:31",
     "execution_time": 161.2,
     "funnel": {
@@ -11049,5 +10954,117 @@
     "gemini_retries": 5,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-21 11:01:46",
+    "execution_time": 546.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 29,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "košarkaškog": 1,
+        "тег RSS sport": 1,
+        "sponzorima": 1,
+        "košarkaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
+        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
+        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
+        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 5
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 3,
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemma-4-26b-a4b-it": 1,
+      "gemma-4-31b-it": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-26b-a4b-it",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemma-4-31b-it": 3,
+      "gemini-3.6-flash": 3
+    }
   }
 ]
