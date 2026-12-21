@@ -570,31 +570,32 @@
   }
  },
  "2026-12-21": {
-  "runs": 4,
+  "runs": 5,
   "tasks": {
    "filter": {
     "gemini-3.5-flash-lite": {
-     "calls": 2,
-     "ok": 1,
+     "calls": 3,
+     "ok": 2,
      "unavailable": 1
     },
     "gemini-3.6-flash": {
-     "calls": 3,
+     "calls": 4,
      "ok": 1,
-     "unavailable": 2
+     "unavailable": 3
     },
     "gemini-4-hydrogen": {
-     "calls": 3,
-     "deadline": 3
+     "calls": 4,
+     "deadline": 3,
+     "unavailable": 1
     },
     "gemma-4-26b-a4b-it": {
      "calls": 1,
      "ok": 1
     },
     "gemma-4-31b-it": {
-     "calls": 4,
+     "calls": 5,
      "ok": 1,
-     "unavailable": 3
+     "unavailable": 4
     }
    },
    "translate": {
@@ -605,10 +606,10 @@
      "unavailable": 1
     },
     "gemini-3.6-flash": {
-     "calls": 5,
+     "calls": 6,
      "ok": 1,
      "published": 3,
-     "unavailable": 4
+     "unavailable": 5
     },
     "gemini-3.8-flash": {
      "calls": 3,
@@ -617,14 +618,16 @@
      "unavailable": 2
     },
     "gemini-4-hydrogen": {
-     "calls": 3,
-     "unavailable": 3
-    },
-    "gemma-4-31b-it": {
      "calls": 4,
      "ok": 1,
      "published": 3,
      "unavailable": 3
+    },
+    "gemma-4-31b-it": {
+     "calls": 5,
+     "ok": 1,
+     "published": 3,
+     "unavailable": 4
     }
    }
   }

@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12 12:01:31",
-    "execution_time": 161.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "igrača": 1,
-        "URL /sport/": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Održan redoviti zbor HSP podružnice Gospić → Побут інших міст (Політичні збори в місті Госпич) | Сутності: HSP, Gospić, Ivica Sokolić, Josip Žarak",
-        "• JANAF-u produljena američka licenca za NIS → Не за тематикою (Економічна новина національного рівня, не стосується Задара) | Сутності: JANAF, NIS, OFAC, Zagreb",
-        "• Inicijativa RED organizira prijevoz građana na akciju čišćenja šume iz → Дубль (Повтор новини про прибирання лісу) | Сутності: Inicijativa RED, Diklo, Kožin",
-        "• Slatka subota na Stradunu: Dubrovčani se osladili na Torta partyu pa u → Побут інших міст (Локальна подія в Дубровнику) | Сутності: Dubrovnik, Torta Party, Andrea Šušnjara",
-        "• Peki otvorio Adventuru u Đardinu i svojim hitovima rasplesao Krešimiro → Побут інших міст (Локальний концерт у Шибенику) | Сутності: Sibenik, Josip Pekas Peki, Adventura"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Не за тематикою": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[igrača] Troje igrača osvojilo po 660 tisuća eura, u utorak se igra za 37 milijuna",
-        "[URL /sport/] Dubrovnik advent run: danas se u organizaciji AK Dubrovnik i Škole trčanja Dubrovnik, trčalo po Lapa",
-        "[URL /sport/] Pinheiro Braathen vodeći nakon prve vožnje u Val d’Isereu. Zubčić 20., Hirscher 37.",
-        "[URL /sport/] Odbačena žalba McLarena. Red Bull ostao treći u poretku konstruktora"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-12 13:01:53",
     "execution_time": 182.6,
     "funnel": {
@@ -11065,6 +10967,129 @@
     "published_by_model": {
       "gemma-4-31b-it": 3,
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-21 12:01:45",
+    "execution_time": 386.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "košarkaškog": 1,
+        "sponzorima": 1,
+        "košarkaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Let 333 otkriva svojih pet aduta za Doru 2027. Veliki izazov na vidiku → Спорт | Сутності: Let 333, Dora 2027, Mahir Kapetanović, Rijeka",
+        "• Još dvije godine za Plan upravljanja dubrovačkom povijesnom cjelinom k → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Mihaela Skurić, UNESCO, Zavod za obnovu",
+        "• JGL preuzeo brendove Makulin, Sinusan i Multivitu. Riječki farmaceut š → Не за тематикою | Сутності: JGL, Rijeka, Makulin, PharmaS",
+        "• Šok i konsternacija među kandidatima MasterChefa: “Ovo je stres test k → Світовий шум | Сутності: MasterChef, Miro, Pavla, Filip",
+        "• Četvorica vozača zaustavljena pijana na zadarskim cestama: Jedan proša → Вже публікувалось (Дублює новину про п'яних водіїв) | Сутності: Zadar, Policijska uprava zadarska, Ante Starčević",
+        "• Božićna poruka nadbiskupa Uzinića: Mir nije nemoguć ni kada se čini da → Не за тематикою | Сутності: Mate Uzinić, Rijeka, Božić, Mihej",
+        "• Lažni liječnik prevario 87-godišnjaka: Povjerovao da mu je član obitel → Дубль (Дублює новину ID 10) | Сутності: Biograd, Zadarska policija, 87-godišnjak",
+        "• Ružić o SDSS-u u Vladi: Ne vidim razloga za uključivanje tog partnera → Не за тематикою | Сутності: Alen Ružić, Vlada, SDSS, Zagreb",
+        "• Uzinić nakon što ga je citirao šef SDP-a: Bilo bi mi drago da se nije  → Не за тематикою | Сутності: Mate Uzinić, SDP, Rijeka",
+        "• Najljepši inženjerski projekt Tehničkog fakulteta ovog adventa ima čet → Побут інших міст (Rijeka) | Сутності: Tehnički fakultet, Rijeka, 3D",
+        "• Nekić: Mostarac nudi rješenja stambenog pitanja za cijelu Hrvatsku, a  → Побут інших міст (Kastav) | Сутності: Jurica Nekić, Matej Mostarac, Kastav, HDZ",
+        "• Kod Cekin piletine priča počinje generaciju prije pileta → Реклама | Сутності: Cekin, Zagreb"
+      ],
+      "rejected_by_reason": {
+        "Спорт": 1,
+        "Побут інших міст": 3,
+        "Не за тематикою": 4,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1,
+        "Дубль": 1,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
+        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
+        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "023": 7
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
