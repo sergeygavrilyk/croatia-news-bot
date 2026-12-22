@@ -1,118 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 11:01:44",
-    "execution_time": 479.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 1,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Nova ruska nuklearna raketa ulazi u operativnu službu: Putin objavio d → Геоблок (Ruska nuklearna raketa) | Сутності: Vladimir Putin, Sarmat, TASS, Rusija",
-        "• Dok o dubrovačkom turizmu odlučuju Majka priroda i menadžer Excel, sez → Побут інших міст (Dubrovački turizam) | Сутності: Dubrovnik, Stradun, Poreč, Excel",
-        "• Bronca, rat na crpkama i milijuni za vrtiće: kako je Zadar proživio pr → Вже публікувалось (Pregled vijesti iz prošlosti) | Сутності: Zadar, Osijek, Zagreb, Knin",
-        "• Još nekoliko sati do odluke DP-a o ostanku ili napuštanju koalicije. O → Вже публікувалось (Odluka DP-a o koaliciji) | Сутності: Ivan Penava, Gordan Jandroković, Domovinski pokret, HDZ",
-        "• Amorose u subotu navečer na Forumu izvele program duhovne glazbe, pogl → Вже публікувалось (Nastup grupe Amorose u Zadru) | Сутності: Amorose, Forum, Zagreb, Zadar",
-        "• U Rijeci ukradena Mazda 3, vlasnica uputila apel: Jeste li vidjeli ova → Побут інших міст (Krađa automobila u Rijeci) | Сутності: Rijeka, Cambierijeva ulica, Mazda 3",
-        "• U 80-metara dubokoj jami na Kamešnici nastavljena predbožićna tradicij → Побут інших міст (Speleološka akcija na Kamešnici) | Сутності: Kamešnica, Vranjača, Bitelić, Mosor"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
-        "[košarkaši] Zadrani su pronašli formulu pobjede, a sada imaju priliku za osvetu i skok prema vrhu ABA lige",
-        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
-        "[URL /sport/] HAJDUK – RIJEKA 15 SATI Bijeli traže izlaz iz “crne rupe” i 60. pobjedu u Jadranskim derbijima"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 5,
-      "ukraine_priority": 0,
-      "with_images": 5,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemma-4-31b-it",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-3.6-flash": 3,
-      "gemma-4-31b-it": 2
-    }
-  },
-  {
     "timestamp": "2026-12-13 12:01:40",
     "execution_time": 62.1,
     "funnel": {
@@ -11273,6 +11160,105 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-22 11:01:46",
+    "execution_time": 254.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS košarka": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Više od 3.500 učenika, roditelja i starijih u projektima „Zdrav za 5”, → Побут інших міст (Едукаційні заходи в Дубровнику) | Сутності: Policijska uprava dubrovačko-neretvanska, Dubrovačko-neretvanska županija",
+        "• Načelnica Klane nakon povijesno najvećeg proračuna: Gradimo groblje, v → Побут інших міст (Бюджет та ремонт у Клані) | Сутності: Općina Klana, Primorsko-goranska županija",
+        "• Blagoje Grahovac: ‘Prevlaka je bila imovina u katastru JNA, a ne Hrvat → Геоблок (Суперечка про кордони з Чорногорією) | Сутності: Blagoje Grahovac, Prevlaka, Crna Gora",
+        "• Ove nedjelje božićno-novogodišnji koncert KUD-a dr. Antun Barac Grižan → Побут інших міст (Локальний концерт у Гріжане) | Сутності: KUD dr. Antun Barac Grižane, Grižane",
+        "• Policija potvrdila: 20-godišnjakinja prijavila silovanje u Dubrovniku, → Не за тематикою (Кримінал у Дубровнику (не великий)) | Сутності: Policija, Dubrovnik, Dubrovački dnevnik",
+        "• Kapović zbog presude ostao bez mandata na Viru: “Gdje je tu pravna log → Дубль (Дублікат новини 10) | Сутності: Kristijan Kapović, Općinsko vijeće Vira"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Геоблок": 1,
+        "Не за тематикою": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Jadera s nizom osobnih rekorda zaključili Prvenstvo Hrvatske u Rijeci, štafeta osma",
+        "[тег RSS košarka] HKS objavio domaćina posljednje kvalifikacijske utakmice košarkaške reprezentacije za odlazak na SP",
+        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi"
+      ]
+    },
+    "backlog": {
+      "total_size": 10,
+      "sources": {
+        "023": 9,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
