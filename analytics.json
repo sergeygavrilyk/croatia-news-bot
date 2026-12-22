@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 14:01:42",
-    "execution_time": 134.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "nogometaša": 1,
-        "URL /sport/": 4,
-        "igrača": 1,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 2,
-      "rejection_reasons_list": [
-        "• Vojni analitičar prognozira kako će završiti rat u Ukrajini: ‘Mir će b → Вже публікувалось (Прогноз аналітика без нових фактів чи рішень) | Сутності: Marinko Ogorec, Zelenski, Ukrajina, Veleučilište Velika Gorica",
-        "• FOTO Djevojčica je imala posebnu želju za Belana. Ono što je uslijedil → Побут інших міст (Концерт у Рієці) | Сутності: Neno Belan, HKD na Sušaku, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 1,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
-        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
-        "[URL /sport/] Brazilac Lucas Pinheiro Braathen i drugi put u dva dana slavio u Val d’Isereu",
-        "[igrača] Pikleball Christmas tournament pripao Gospićanima",
-        "[URL /sport/] Veliki udarac uoči Hajduka. Fruk propušta Jadranski derbi, a njegova budućnost na Rujevici visi o ko",
-        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
-        "[тег RSS sport] HAJDUK – RIJEKA 0:0 Krenuo je Jadranski derbi. Fruk na klupi i uskoro se oprašta od Rijeke?"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 2
-    }
-  },
-  {
     "timestamp": "2026-12-13 15:01:44",
     "execution_time": 73.5,
     "funnel": {
@@ -11251,6 +11156,140 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-22 14:01:56",
+    "execution_time": 686.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Umjetna inteligencija predlaže zamjenu do tri sastojka za zdraviji i d → Світовий шум (Абстрактна наука) | Сутності: Trevor Chan, Ilias Tagkopoulos, University of California, PLOS Digital Health",
+        "• Plenković ima novu većinu. Čini ju 77 zastupnika, evo tko mu se sve pr → Вже публікувалось (Нова більшість) | Сутності: Andrej Plenković, Ivica Baksa, Dubravko Bilić, Branko Kolarić",
+        "• Završna faza: počelo je opremanje nove škole, pogledajte kako izgleda  → Побут інших міст (Школа у Дубровнику) | Сутності: Mato Franković, Dubrovnik, Osnovna škola Mokošica",
+        "• Kod Gospića pijan završio automobilom u bari, pomagali mu HGSS i Crven → Побут інших міст (Інцидент біля Ґоспіча) | Сутності: Gospić, HGSS, Crveni križ, Divoselo",
+        "• Pjesmom i plesom u 2027. godinu: Novogodišnja zdravica i doček Nove u  → Побут інших міст (Новий рік на Крку) | Сутності: Krk, Veli park",
+        "• Strancima u Rijeci izdavao lažne potvrde o znanju hrvatskog jezika. Za → Побут інших міст (Кримінал у Рієці) | Сутності: Rijeka, Hrvatska, Policijska uprava primorsko-goranska",
+        "• Počeo koalicijski sastanak, sudjeluju i Baksa, Bilić, Kolarić, Petir,  → Вже публікувалось (Коаліційний саміт) | Сутності: Banski dvori, Andrej Plenković, Branko Kolarić, Ivica Baksa",
+        "• Nastavni zavod PGŽ predstavio novouređenu predavaonicu za buduće gener → Побут інших міст (Завполік у Рієці) | Сутності: Nastavni zavod PGŽ, Rijeka",
+        "• Znate li kako se lovi á volo tehnikom? Za velike brancine koji su post → Спорт (Риболовний спорт) | Сутності: Hrvatska",
+        "• Tiha pomoć bez pohvala i prst spašen u zadnji čas: dobra djela koja su → Не за тематикою (Рекламна вікторина) | Сутності: 023.hr, Biograd, Slatka tajna",
+        "• U MasterChefu posljednji gastroduel sezone: “Mislim da će biti takav t → Світовий шум (Шоу-бізнес) | Сутності: MasterChef, Filip",
+        "• Za koncert Iggyja Popa u pulskoj Areni rasprodan cijeli travnjak i pol → Не за тематикою (Концерт в іншій жупанії) | Сутності: Iggy Pop, Pula, Arena",
+        "• Ministarstvo financija predstavilo izmjene pravilnika koji “prate” por → Вже публікувалось (Зміни податків) | Сутності: Ministarstvo financija, Tereza Rogić Lugarić, Hrvatski sabor",
+        "• Katolička crkva odbila blagoslov vlade AfD-a u Saskoj-Anhaltu: “Nespoj → Геоблок (Політика в Німеччині) | Сутності: Katolička Crkva, Saska-Anhalt, AfD, Njemačka"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 2,
+        "Вже публікувалось": 3,
+        "Побут інших міст": 5,
+        "Спорт": 1,
+        "Не за тематикою": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
+        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala"
+      ]
+    },
+    "backlog": {
+      "total_size": 17,
+      "sources": {
+        "Zadarski list": 10,
+        "Slobodna dalmacija": 1,
+        "023": 6
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 7,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 4,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
     }
   }
 ]
