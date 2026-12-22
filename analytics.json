@@ -1,95 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 09:01:36",
-    "execution_time": 141.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 1,
-        "horoskopski": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• “Nešto će se dogoditi na Kubi”: Trumpova zagonetna poruka usred nagađa → Геоблок (Політична ситуація на Кубі) | Сутності: Donald Trump, Kuba, SAD",
-        "• Zapaljena cigareta na krevetu izazvala požar u Osijeku. Smrtno stradal → Побут інших міст (Побутова пожежа в Осієку) | Сутності: Osijek, Javna vatrogasna postrojba, KBC Osijek",
-        "• Netanyahuovi pristaše divljaju po Tel Avivu, on poručuje: ‘Tek smo poč → Геоблок (Протести в Ізраїлі) | Сутності: Benjamin Netanyahu, Gadi Eisenkot, Tel Aviv, Trg demokracije",
-        "• Anthropic uvodi zaštitu od opasnosti koje donosi AI, Microsoft upozora → Геоблок (Технологічні новини США) | Сутності: Anthropic, Microsoft, Claude, Brad Smith",
-        "• Nova studija otkriva tragove o podrijetlu tajanstvenog kamena u središ → Світовий шум (Археологічне дослідження в Англії) | Сутності: Stonehenge, Altar Stone, Engleska"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 3,
-        "Побут інших міст": 1,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
-        "[košarkaši] Zadrani su pronašli formulu pobjede, a sada imaju priliku za osvetu i skok prema vrhu ABA lige",
-        "[horoskopski] Putovanje, druženje ili Netflix? Zvijezde otkrivaju idealan vikend svakog znaka"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-13 10:01:35",
     "execution_time": 161.5,
     "funnel": {
@@ -11210,5 +11120,131 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-22 09:01:49",
+    "execution_time": 253.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS košarka": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• USKOK-ova akcija zbog odvoza otpada, Uhićen općinski službenik, sumnja → Вже публікувалось (Нова акція USKOK-а вже є в історії) | Сутності: USKOK, Zagreb, Osječko-baranjska županija",
+        "• Knežević poručuju Frankoviću: Gradonačelniče, ako je to vaša ideja, ne → Побут інших міст (Локальна політична суперечка в Дубровнику) | Сутності: Viktorija Knežević, Mato Franković, Dubrovnik",
+        "• Veliko preuzimanje u farmaceutskom sektoru; Riječki JGL kupio tri pozn → Не за тематикою (Бізнес-новина, не є критичною для діаспори) | Сутності: JGL, PharmaS, Rijeka",
+        "• Danas predstavljanje nove saborske većine. Plenković ima 77 ruku, ali  → Вже публікувалось (Політична ситуація з більшістю вже висвітлювалась) | Сутності: Andrej Plenković, HDZ, Sabor",
+        "• Zahvale i sjećanja primamo do sutra u podne → Побут інших міст (Локальне оголошення газети в Дубровнику) | Сутності: Dubrovački vjesnik, Dubrovnik",
+        "• Rum punč s narančom, cimetom i klinčićima: topli napitak za večeri kad → Світовий шум (Кулінарний рецепт) | Сутності: punč, recept",
+        "• Strpljivo kroz Obuljeno, demontiraju dizalicu → Побут інших міст (Локальні дорожні роботи в Дубровнику) | Сутності: Obuljeno, Dubrovnik",
+        "• Kristina i Robert Kolar slave 30 godina umjetničkog rada: Zajedno nast → Побут інших міст (Локальний концерт у Рієці) | Сутності: HNK Ivana pl. Zajca, Rijeka",
+        "• Texo Molior sredstva za poslovne darove usmjerava trima ustanovama i z → Не за тематикою (Локальна благодійність у Дубровнику) | Сутності: Texo Molior, Konavle, Cenacolo",
+        "• Kroštule kao nekad: tijesto s limunovom koricom razvaljano na milimeta → Світовий шум (Кулінарний рецепт) | Сутності: kroštule, recept",
+        "• Vuletić o mogućem povratku Beljaka u Sabor: ‘Mogu samo sanjati o tome. → Вже публікувалось (Політичні спекуляції щодо складу Сабору) | Сутності: Krešo Beljak, Sabor, HSS",
+        "• Fritule s jogurtom, limunom i malo ruma: tijesto se zamijesi u jednoj  → Світовий шум (Кулінарний рецепт) | Сутності: fritule, recept",
+        "• Desetljećima prenosi ljubav prema plesu novim generacijama: Tereza Dub → Побут інших міст (Локальна подія в Рієці) | Сутності: Tereza Dubrović, Rotondo, Rijeka",
+        "• Josip Markota: Oni koji objavljuju na grupama o prometnim kontrolama m → Не за тематикою (Інтерв'ю з поліцейським) | Сутності: Josip Markota, policija, Zagreb",
+        "• Kod Nove Gradiške poginuo biciklist → Побут інших міст (ДТП в іншому місті) | Сутності: Vrbova, Nova Gradiška, policija"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 3,
+        "Побут інших міст": 6,
+        "Не за тематикою": 3,
+        "Світовий шум": 3
+      },
+      "updates_marked": 1,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Jadera s nizom osobnih rekorda zaključili Prvenstvo Hrvatske u Rijeci, štafeta osma",
+        "[тег RSS sport] Rekordan Zadar Christmas Run: prijavljeno više od 660 trkača iz 14 zemalja",
+        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi",
+        "[тег RSS nogomet] Aleksander Čeferin usporedio Rusiju i Izrael. Čelnik UEFA-e udario i na “licemjerne europske politič",
+        "[тег RSS košarka] Luka Dončić zabio 39 poena Ivicu Zupcu i suigračima. Lakersi su upisali petu uzastopnu pobjedu"
+      ]
+    },
+    "backlog": {
+      "total_size": 9,
+      "sources": {
+        "023": 9
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
