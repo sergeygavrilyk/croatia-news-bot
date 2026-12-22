@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 16:01:46",
-    "execution_time": 208.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "nogometaša": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• RK Zamet podržao akciju Udruge Jako srce. Prikupljaju darove za djecu  → Побут інших міст (Рієка) | Сутності: RK Zamet, Udruga Jako srce, KBC Rijeka, Rijeka",
-        "• KUD Lijerica proslavila tri desetljeća čuvanja tradicije: u Slanom se  → Побут інших міст (Слано) | Сутності: KUD Lijerica, Slano, Nikola Dobroslavić, Blaž Pezo",
-        "• Grmoja se pohvalio fotografijom s Meloni, pa zaključio da Europa umire → Геоблок (Рим) | Сутності: Nikola Grmoja, Giorgia Meloni, Rim",
-        "• Ozlijeđeni iz Bariča prvih sati poslije nesreće pristizali svakih 26 s → Геоблок (Сербія) | Сутності: Zlatibor Lončar, Barič, Srbija",
-        "• Mali adventski sajam knjiga održan u Senju → Побут інших міст (Сень) | Сутності: Senj, Pučko otvoreno učilište M. C. Nehajeva, Dom kulture Senj"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
-        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
-        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
-        "[тег RSS nogomet] Valencia osvojila bod u Madridu. Atletico ostao na trećem mjestu",
-        "[URL /sport/] Vaterpolisti Primorja EB doživjeli poraz i u posljednjem nastupu u Istanbulu",
-        "[тег RSS nogomet] Lazio u velikom derbiju pobijedio Romu te zadržao vrh ljestvice"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 2
-    }
-  },
-  {
     "timestamp": "2026-12-13 17:01:52",
     "execution_time": 154.4,
     "funnel": {
@@ -11322,5 +11216,140 @@
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
+  },
+  {
+    "timestamp": "2026-12-22 16:01:58",
+    "execution_time": 188.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Končarova donacija Sestrama milosrdnicama za kožne presadke i CAR-T te → Побут інших міст (Donacija bolnici u Zagrebu) | Сутності: Končar, KBC Sestre milosrdnice, Zagreb",
+        "• Slabljenje mišića u starijoj dobi povezano je s 42 posto većim rizikom → Світовий шум (Medicinska studija iz Australije) | Сутності: Sarkopenija, Demencija, Curtin University",
+        "• Rekord riječkog Županijskog centra 112 – 600 poziva u jednom danu → Побут інших міст (Lokalni rad centra u Rijeci) | Сутності: Centar 112, Rijeka, Primorsko-goranska županija",
+        "• U Državnom arhivu otvorena izložba “Benzoniana, ad usum publicum˝ → Побут інших міст (Lokalna izložba u Rijeci) | Сутності: Državni arhiv, Rijeka, Benzoniana",
+        "• Napušteni konji pronađeni u Krivom Putu, smješteni u sklonište → Побут інших міст (Lokalni komunalni slučaj u Senju) | Сутності: Senj, Krivi Put, Sklonište IZZY",
+        "• U Atelijeru Tomečak otvorena izložba malih i velikih polaznika likovni → Побут інших міст (Lokalna izložba u Kraljevici) | Сутності: Atelijer Tomečak, Kraljevica, Dvorac Frankopan",
+        "• “Senj kroz zagonetke” objedinjuje enigmatske zadatke senjskih učenika → Побут інших міст (Lokalni školski projekt u Senju) | Сутності: Senj, Srednja škola P.R.Vitezovića, Enigmatski maraton",
+        "• Predstavljen projekt energetske obnove Vatrogasnog doma Fužine → Побут інших міст (Lokalna obnova u Fužinama) | Сутності: Fužine, Vatrogasni dom, EU sredstva",
+        "• Puno toga o bliskoj budućnosti Lokava jasno nakon zadnje sjednice Opći → Побут інших міст (Lokalni proračun u Lokvama) | Сутності: Lokve, Općinsko vijeće, Nevio Mihelčić",
+        "• Kako se cijela opatijska škola pretvorila u bajkovitu pozornicu → Побут інших міст (Lokalni školski sajam u Opatiji) | Сутності: Opatija, OŠ Rikard Katalinić Jeretov, Božićni sajam",
+        "• Dodatno porastao broj žrtava eksplozije tvornice u Bariču → Геоблок (Eksplozija u Srbiji) | Сутності: Barič, Ivica Dačić, Prva iskra",
+        "• Za kraj godine u The Beertiji – Justin Case svira Motörhead → Побут інших міст (Lokalni koncert u Rijeci) | Сутності: Rijeka, The Beertija, Justin Case"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 10,
+        "Світовий шум": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 12,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
+        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala",
+        "[тег RSS nogomet] Najbolji sportaš Argentine je nogometaš, ali nije Leo Messi. Nagradu je dobio kapetan Boca Juniorsa",
+        "[тег RSS sport] Filip Zubčić odlučio preskočiti noćni slalom u Madonni di Campiglio"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Slobodna dalmacija": 3,
+        "Zadarski list": 1,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 10,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
