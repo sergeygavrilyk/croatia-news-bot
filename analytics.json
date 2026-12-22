@@ -1,127 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 20:01:36",
-    "execution_time": 52.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 8,
-      "rejected_by_keywords": 11,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 4,
-        "тег RSS sport": 2,
-        "nogometaša": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• Speleolozi okitili bor u 80-metara dubokoj jami na Kamešnici → Побут інших міст (Подія біля Сіня/Спліта) | Сутності: Kamešnica, Sv. Jakov, Bitelić",
-        "• Studeni 2026. prvi je mjesec u kojem je globalna temperatura bila više → Світовий шум (Глобальна кліматична статистика) | Сутності: Copernicus, C3S, ECMWF",
-        "• Iz ruševina u Bariču izvučeno još jedno tijelo, crna bilanca 14 poginu → Геоблок (Подія в Сербії) | Сутності: Barič, Beograd, Prva iskra-Namjenska",
-        "• Franković objavio da je HDZ pobijedio u Lapadu i još u pet gradskih ko → Побут інших міст (Місцеві вибори в Дубровнику) | Сутності: Mato Franković, Dubrovnik, Lapad",
-        "• Penava: Plenković je premijer zahvaljujući meni → Вже публікувалось (Коментарі щодо коаліції без нових рішень) | Сутності: Ivan Penava, Andrej Plenković, Milorad Pupovac",
-        "• Tko je večeras prošetao Stradunom, a tko klizao u Uvali → Побут інших міст (Дозвілля в Дубровнику) | Сутності: Stradun, Uvala, Dubrovnik",
-        "• U Barbatu otkriveni ostaci kasnoantičkog sklopa iz 4. i 5. stoljeća → Побут інших міст (Археологія на острові Раб) | Сутності: Barbat, Rab, Arheo Kvarner",
-        "• U jednom mjesnom odboru glasali baš svi birači, među gradskim kotarima → Побут інших міст (Явка на виборах у Дубровнику) | Сутності: Dubrovnik, GK Grad, GK Gruž",
-        "• Blagdanska čarolija na Cresu: Festival jaslica, koncerti, druženja i b → Побут інших міст (Різдвяна програма на острові Црес) | Сутності: Cres, Festival jaslica",
-        "• Kada posljednja lopta odlučuje o zadarskoj sudbini, onda znamo ishod:  → Спорт (Баскетбольний матч) | Сутності: Zadar, Vienna, ABA liga",
-        "• Završena energetska obnova Doma prosvjete Selce → Побут інших міст (Ремонт будівлі в Сельце) | Сутності: Selce, Crikvenica, Dom prosvjete",
-        "• Trpanj, stina Puntižel, plaža Luka, dućan Razvitka - biser Pelješca na → Побут інших міст (Фотогалерея селища Трпань) | Сутності: Trpanj, Pelješac, Luka",
-        "• Crikvenička škola u blagdanskom ozračju postala pravi mali božićni gra → Побут інших міст (Шкільний ярмарок у Цриквениці) | Сутності: Crikvenica, Zvonka Cara, Dječji božićni sajam",
-        "• Trpanj, stina Puntižel, plaža Luka, dućan Razvitka - biser Pelješca na → Дубль (Дублікат новини ID 12) | Сутності: Trpanj, Pelješac, Puntižel",
-        "• Advent va Vrbniku u znaku pomoći liječenju dvojice otočana → Побут інших міст (Благодійний захід на острові Крк) | Сутності: Vrbnik, Krk, Trg Škujica"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 10,
-        "Світовий шум": 1,
-        "Геоблок": 1,
-        "Вже публікувалось": 1,
-        "Спорт": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako ispeći svinjetinu s hrskavom koricom: suha kožica, ocat i sporo pečenje na 160 stupnjeva",
-        "[тег RSS sport] Šest trica iz 33 pokušaja i promašaj za pobjedu: Zadar izgubio od Vienne za jedan poen",
-        "[тег RSS lifestyle] Domaći nadjev od maka za kolače gotov je za 10 minuta, a trebaju vam samo četiri sastojka",
-        "[тег RSS sport] Posedarski biciklisti okrunili najuspješniju sezonu: klub proglašen najboljim u Hrvatskoj u MTB-u i ",
-        "[тег RSS lifestyle] Prijenosni punjač u avionu: samo u ručnoj prtljazi, najviše dva i bez punjenja tijekom leta",
-        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
-        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
-        "[URL /sport/] Novi mirakul Raguse: Miloglav i ekipa srušila aktualne prvakinje usred Slavonskog Broda!",
-        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
-        "[тег RSS nogomet] Preokret Osijeka za pobjedu protiv Varaždina i treće mjesto ispred Rijeke",
-        "[тег RSS košarka] FOTO Škrljevo slavilo u dramatičnom susjedskom derbiju. Krajnović promašio šut za produžetak"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 1
-    }
-  },
-  {
     "timestamp": "2026-12-14 08:01:39",
     "execution_time": 297.0,
     "funnel": {
@@ -11380,5 +11258,114 @@
     "gemini_retries": 10,
     "batch_size": 6,
     "filter_candidates_limit": 40
+  },
+  {
+    "timestamp": "2026-12-22 20:01:59",
+    "execution_time": 642.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "sportaši": 1,
+        "sporta": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Što znači postotak kiše u vremenskoj prognozi i zašto ne govori koliko → Не за тематикою (Загальне пояснення прогнозу погоди) | Сутності: Nacionalna meteorološka služba, NWS, 0,25 milimetara, 40 posto",
+        "• Jandroković: Mnogi zazivaju izbore, a mole Boga da do njih ne dođe → Вже публікувалось (Коментар щодо нової більшості без рішень) | Сутності: Gordan Jandroković, Sabor, Ivan Šipić, DP, HTV",
+        "• Café Strauss poziva na novogodišnji Warm-Up Party → Реклама (Промо-анонс вечірки кафе в Опатії) | Сутності: Café Strauss, Opatija, Warm-Up Party, 31. prosinca",
+        "• Nagrađeni najljepše uređeni opatijski izlozi ovog Adventa → Побут інших міст (Місцевий конкурс вітрин в Опатії) | Сутності: Opatija, Advent, izlozi",
+        "• Anušić i Butković (HDZ): Mandat Vlade će do parlamentarnih izbora prot → Вже публікувалось (Заяви міністрів щодо нової більшості) | Сутності: Ivan Anušić, Oleg Butković, HDZ, Vlada",
+        "• Most: Plenkovićeva politička preslagivanja s onima koji su mandate dob → Вже публікувалось (Коментар опозиції щодо нової більшості) | Сутності: Most, Nikola Grmoja, Andrej Plenković, HDZ, SDP",
+        "• Predblagdansko druženje riječkoga SDP-a; Toni Štimac: “Nama je najviše → Побут інших міст (Локальна зустріч партії в Рієці) | Сутності: Rijeka, SDP, Toni Štimac, Ivica Lukanović, Circolo"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Вже публікувалось": 3,
+        "Реклама": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
+        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala",
+        "[тег RSS sport] Paraolimpijka zbog pritiska studenata ostala bez počasnog doktorata",
+        "[тег RSS sport] Zrinka Ljutić šesta nakon prve vožnje slaloma u Courchevelu",
+        "[sportaši] Omišalj dodijelio 46 učeničkih i studentskih stipendija, nagrađeni i sportaši",
+        "[sporta] Objavljen natječaj za predlaganje programa manifestacija u Crikvenici"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 7,
+      "ukraine_priority": 1,
+      "with_images": 7,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 3,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 3
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 9,
+    "filter_candidates_limit": 40,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 7
+    }
   }
 ]
