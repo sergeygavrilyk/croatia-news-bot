@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 13:01:54",
-    "execution_time": 84.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "nogometaša": 1,
-        "URL /sport/": 4
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Adventura i lijepo vrijeme ispunili su Poljanu i Đardin, Šibenčani su  → Побут інших міст (Подія у Шибенику) | Сутності: Šibenik, Poljana, Đardin",
-        "• Teška nesreća kod Budaka: 18-godišnjak nepropisno pretjecao, alkotest  → Вже публікувалось (Подія вже є в історії) | Сутності: Budak, Opća bolnica Zadar, 18-godišnjak",
-        "• U krugu tvornice u Bariču još odjekuju eksplozije. Spasitelji pod ruše → Геоблок (Подія в Сербії) | Сутності: Barič, Srbija, eksplozija",
-        "• U Dolini neretve u lov na liske odvijek se išlo s \"Ćukalicom\". Sada je → Не за тематикою (Локальна мисливська тематика) | Сутності: Dolina Neretve, lovci, trska",
-        "• I ove godine Grad Dubrovnik u humanitarnoj akciji Caritasa \"Podijelimo → Побут інших міст (Гуманітарна акція в Дубровнику) | Сутності: Dubrovnik, Caritas, Mato Franković"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Вже публікувалось": 1,
-        "Геоблок": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
-        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
-        "[URL /sport/] Veliki udarac uoči Hajduka. Fruk propušta Jadranski derbi, a njegova budućnost na Rujevici visi o ko",
-        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
-        "[URL /sport/] HAJDUK – RIJEKA 15 SATI Stigli su sastavi za Jadranski derbi. Fruk je ipak u zapisniku utakmice!"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "bad_response"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 1
-    }
-  },
-  {
     "timestamp": "2026-12-13 14:01:42",
     "execution_time": 134.9,
     "funnel": {
@@ -11232,5 +11129,128 @@
     "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-22 13:01:52",
+    "execution_time": 261.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "promo": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 14,
+      "rejection_reasons_list": [
+        "• Što se događa u Srbiji? Ruski obavještajci šire mrežu, a u priči su i  → Геоблок (Події в Сербії не стосуються українців у Хорватії) | Сутності: Srbija, CIA, Rusija",
+        "• U kanjonu Rječine nastavljena potraga za nestalim kajakašem → Побут інших міст (Пошук каякера в Рієці) | Сутності: HGSS, Rječina, Rijeka",
+        "• Djelatnici Policijske postaje Ploče uključili su se u humanitarnu akci → Побут інших міст (Благодійна акція в Плоче) | Сутності: Policija, Ploče, Crveni križ",
+        "• Krešo Beljak: Neću reaktivirati svoj mandat u Saboru. Radim u firmi ko → Вже публікувалось (Політичні заяви без нових рішень) | Сутності: Krešo Beljak, Sabor, HSS",
+        "• Neobična javna dražba; Carina prodaje kamion MAN i prikolicu s čak 26. → Побут інших міст (Аукціон у Рієці) | Сутності: Carina, Rijeka, Ožujsko",
+        "• Sutra bez vode Gradićevo i Mirinovo → Побут інших міст (Відключення води в інших населених пунктах) | Сутності: Vodovod, Gradićevo, Mirinovo",
+        "• Predsjednik Milanović odlikovao Tomislava Zrinskog iz Senja → Побут інших міст (Нагородження в Сені) | Сутності: Zoran Milanović, Senj, Tomislav Zrinski",
+        "• Stijepo Medo imenovan ravnateljem Dubrovačkog simfonijsog orkestra → Побут інших міст (Призначення в Дубровнику) | Сутності: Stijepo Medo, Dubrovnik, Orkestar",
+        "• Marina Parčina sa Sveučilišta u Zadru nova je zamjenica predsjednika H → Вже публікувалось (Дрібна новина про студентське самоврядування) | Сутності: Marina Parčina, Zadar, Zagreb",
+        "• Sanja Udović nakon zahtjeva o smjeni: Viškovo nije pozornica za jeftin → Побут інших міст (Політичні суперечки у Вішково) | Сутності: Sanja Udović, Viškovo, Most",
+        "• Na rasporedu je Božićni koncert mladih glazbenika iz Gospića → Побут інших міст (Локальний концерт у Госпичі) | Сутності: Gospić, Koncert, Glazbena škola",
+        "• Blagdansko druženje Dubrovačke biskupije: Festanjuli 1055. Feste su po → Побут інших міст (Локальна подія в Дубровнику) | Сутності: Dubrovnik, Festanjuli, Sv. Vlaho",
+        "• K-pop Stars stižu u Opatiju, donose čaroliju uz najveće hitove i nezab → Побут інших міст (Концерт в Опатії) | Сутності: Opatija, K-pop, Koncert",
+        "• U nesreći u Vodicama teško ozlijeđena vozačica; napravila kaos na park → Побут інших міст (ДТП у Водицях) | Сутності: Vodice, Prometna nesreća, Vozačica"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 11,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 1,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
+        "[promo] KONČAR božićnom donacijom podržao liječenje teških opeklina i razvoj staničnih imunoterapija tumora ",
+        "[тег RSS nogomet] Meksički nogometni savez brutalno kaznio desetoricu nogometaša zbog namještanja utakmica i klađenja"
+      ]
+    },
+    "backlog": {
+      "total_size": 22,
+      "sources": {
+        "Zadarski list": 10,
+        "Slobodna dalmacija": 3,
+        "023": 9
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
