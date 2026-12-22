@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 17:01:52",
-    "execution_time": 154.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 10,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "nogometaša": 1,
-        "URL /sport/": 4,
-        "тег RSS nogomet": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• U Oklaju održana radionica ‘Čarobna kapljica putuje od Promine do mora → Побут інших міст (Оклай та Проміна) | Сутності: Oklaj, Dom kulture Oklaj, Općina Promina, ANA",
-        "• Iran tvrdi da je u Hormuškom tjesnacu pet tankera naletjelo na pomorsk → Геоблок (Іран та Ормузька протока) | Сутності: Hormuški tjesnac, Revolucionarna garda, Reuters, Ghannam, Musandam",
-        "• Opatijski kukali posjetili krajnji jug Hrvatske, okupali se na Prevlac → Побут інших міст (Опатія і Дубровник) | Сутності: Opatijski kukali, Prevlaka, Dubrovnik, Banje, Srđ",
-        "• DP za izlaz iz koalicije. Šušnjar u dopisu Penavi: “U vlastitoj kući n → Вже публікувалось (Рішення DP щодо коаліції) | Сутності: Domovinski pokret, Šušnjar, Penava, Sljeme"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Геоблок": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Prijenosni punjač u avionu: samo u ručnoj prtljazi, najviše dva i bez punjenja tijekom leta",
-        "[тег RSS lifestyle] Kako očistiti police hladnjaka, a da staklo ne pukne zbog nagle promjene temperature",
-        "[nogometaša] Modrićev privatni kuhar otkrio što hrvatski kapetan jede u Milanu",
-        "[URL /sport/] RK Ardiaei danas igra za pobjedu, ali i za puno važniji cilj: Zajedno do krova za male borce!",
-        "[тег RSS nogomet] Ivor Pandur i Rangers osvojili škotski Liga kup",
-        "[тег RSS nogomet] Pobjeda Brightona, Vušković nastupio. Izbili na treće mjesto",
-        "[URL /sport/] Treneru Rijeke laknulo nakon trijumfa na Poljudu. Evo što je Kek rekao o Frukovu statusu",
-        "[тег RSS nogomet] Napadač Vatrenih nastavlja zabijati. S dva gola je odveo Freiburg do nove pobjede",
-        "[URL /sport/] Hrvatske rukometašice dramatičnim remijem u Katovicama otvorile drugi krug EP-a",
-        "[URL /sport/] Matjaž Kek je ponovo osvojio Poljud! Adu-Adjei i Lasickas donijeli radost Bijelima"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 1,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 1
-    }
-  },
-  {
     "timestamp": "2026-12-13 20:01:36",
     "execution_time": 52.0,
     "funnel": {
@@ -11351,5 +11249,136 @@
     "gemini_retries": 10,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-22 17:01:57",
+    "execution_time": 304.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Stranke talijanskog lijevog centra dogovorile zajednički program za iz → Геоблок (Događaji u Italiji nisu izravno povezani s Hrvatskom ili Ukrajinom) | Сутності: Italija, Giorgia Meloni, Ukrajina",
+        "• SDP i Možemo! mogu pobijediti HDZ, a ipak ostati bez vlasti. Ni 70 man → Вже публікувалось (Koalicija je već spomenuta u povijesti) | Сутності: SDP, Možemo, Hrvatska",
+        "• Maloljetnik koji je bježao policiji prekršajno prijavljen zbog posjedo → Побут інших міст (Lokalni incident u Sesvetama) | Сутності: Sesvete, policija, maloljetnik",
+        "• Što se događa u Orašcu? Tijekom izvođenja radova došlo je do dva ključ → Побут інших міст (Lokalni komunalni projekt u Orašcu) | Сутності: Orašac, Emilio Puljizević, Gradsko vijeće",
+        "• U listopadu obujam građevinskih radova 0,9 posto veći nego lani → Не за тематикою (Statistički podaci o građevinarstvu nisu praktična informacija) | Сутності: DZS, Hrvatska, građevinarstvo",
+        "• U crikveničkoj knjižnici proslavili deseti rođendan mačka Cara Edgara → Побут інших міст (Lokalna vijest iz Crikvenice) | Сутності: Crikvenica, knjižnica, mačak",
+        "• Hajdaš Dončić i Benčić: Plenković danas predstavio novu koruptivno-trg → Вже публікувалось (Političke izjave bez novih odluka) | Сутності: Siniša Hajdaš Dončić, Sandra Benčić, Sabor"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Вже публікувалось": 2,
+        "Побут інших міст": 3,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
+        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala",
+        "[тег RSS nogomet] Najbolji sportaš Argentine je nogometaš, ali nije Leo Messi. Nagradu je dobio kapetan Boca Juniorsa",
+        "[тег RSS sport] Filip Zubčić odlučio preskočiti noćni slalom u Madonni di Campiglio"
+      ]
+    },
+    "backlog": {
+      "total_size": 9,
+      "sources": {
+        "023": 4,
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 10,
+    "batch_size": 6,
+    "filter_candidates_limit": 40
   }
 ]
