@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 08:01:58",
-    "execution_time": 251.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 5,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "horoskopski": 1,
-        "тег RSS košarka": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 16,
-      "rejection_reasons_list": [
-        "• Mišić otkrio kada počinje rušenje Maksimira. Stari stadion odlazi bez  → Побут інших міст (Місцеві питання та stadion у Загребі) | Сутності: Matej Mišić, Maksimir, Zagreb, SDP",
-        "• Tata se iz bolnice vratio na Badnjak, a baba donijela šaku suhih smoka → Реклама (Промо-акція та розіграш подарунків) | Сутності: 023.hr, CAPO'S, Nolte studio Zadar, Nora P.",
-        "• Počeo je advent u Gospiću → Побут інших міст (Адвент у Госпічі) | Сутності: Gospić, Trg Stjepana Radića, Zlatko Pejaković",
-        "• Novi vrtići, Park & Ride na Pobrežju i odvodnja u Gružu među najvećim  → Побут інших міст (Бюджет міста Дубровник) | Сутності: Dubrovnik, Pobrežje, Gruž",
-        "• FOTO U ovoj zgradi vrijednost nije profit, nego kreativnost: Zašto rij → Побут інших міст (Культурний центр у Рієці) | Сутності: Ivex, Rijeka, Kristijan Mamić, Ana Križanec",
-        "• U Srbiji počinje trodnevna žalost, poginulo 11 ljudi, a 1770 je ranjen → Геоблок (Трагедія у Сербії) | Сутності: Srbija, Barič, Obrenovac, Prva iskra",
-        "• FOTO Muzej na Borneu nije samo mjesto čuvanja baštine. On zapravo reži → Геоблок (Музей у Maleziji) | Сутності: Borneo Cultures Museum, Kuching, Sarawak, ICOMOS",
-        "• Jeste li pripremili kolače za blagdane? Neke dubrovačke slastičarnice  → Побут інших міст (Кондитерські у Дубровнику) | Сутності: Dubrovnik, Gruž, Ana Ilić, Piece of cake by Angie",
-        "• FOTO Smeđa je nova crna: Ovo su nijanse koje obilježavaju riječku špic → Побут інших міст (Вулична мода в Рієці) | Сутності: Korzo, Rijeka, Dean Miculinić",
-        "• Birališta su otvorena od 7 do 19 sati: Dubrovčani biraju 207 vijećnika → Побут інших міст (Місцеві вибори в Дубровнику) | Сутності: Dubrovnik, Ploče iza Grada, Lapad, Mokošica",
-        "• Bitka za Zagreb bit će uvod u borbu za vlast 2028., evo što bi moglo b → Побут інших міст (Політика та сміття у Загребі) | Сутності: Zagreb, DORH, Zagrebački holding, Davor Vić",
-        "• Treću adventsku svijeću upalio Velibor Puzović → Побут інших міст (Адвент у Дубровнику) | Сутності: Velibor Puzović, Knežev dvor, Dubrovnik, Frano Kuraja",
-        "• Lukanović o stvaranju nove aviogrupacije: Nema smisla spašavati Croati → Побут інших міст (Аеропорт Рієки та коментар župana) | Сутності: Croatia Airlines, Ivica Lukanović, Primorsko-goranska županija, Osijek",
-        "• Božićna priredba Udruge Dva skalina: „U zajedništvu stvaramo čaroliju! → Побут інших міст (Дитяче свято в Дубровнику) | Сутності: Udruga Dva skalina, Dubrovnik, Maris Sjekavica, STORM",
-        "• Dubrovačka specijalistica oftalmologije upozorava: ‘Događa nam se epid → Побут інших міст (Інтерв’ю лікаря з Дубровника) | Сутності: Jadranka Katušić Bašić, Dubrovnik, sv. Luce",
-        "• Poznati glazbeni dvojac rasplesao publiku na Stradunu: \"Nek te ovaj Bo → Побут інших міст (Концерт у Дубровнику) | Сутності: Dalmatino, Stradun, Dubrovnik, Kino Sloboda"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 13,
-        "Реклама": 1,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
-        "[horoskopski] Putovanje, druženje ili Netflix? Zvijezde otkrivaju idealan vikend svakog znaka",
-        "[тег RSS košarka] Stephen Curry pokrenuo Warriorse i izazvao zvižduke za posrnule Cavse. Novi poraz aktualnih prvaka",
-        "[тег RSS košarka] VIDEO Luka Dončić je ponovo darivao suigrače i sve u klubu. Na 140 vrhunskih aparata za espresso pot"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-13 09:01:36",
     "execution_time": 141.1,
     "funnel": {
@@ -11228,5 +11118,97 @@
     "published_by_model": {
       "gemini-4-hydrogen": 3
     }
+  },
+  {
+    "timestamp": "2026-12-22 08:01:57",
+    "execution_time": 78.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 8,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS košarka": 2,
+        "тег RSS nogomet": 2,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Rekordan Zadar Christmas Run: prijavljeno više od 660 trkača iz 14 zemalja",
+        "[тег RSS sport] Održani Advent Run Vir i 24. Božićna utrka “Pero Mazija”, ovo su pobjednici",
+        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi",
+        "[тег RSS nogomet] Aleksander Čeferin usporedio Rusiju i Izrael. Čelnik UEFA-e udario i na “licemjerne europske politič",
+        "[тег RSS košarka] Luka Dončić zabio 39 poena Ivicu Zupcu i suigračima. Lakersi su upisali petu uzastopnu pobjedu",
+        "[URL /sport/] Futsalska momčad Rijeke saznala suparnika u četvrfinalu Liga kupa",
+        "[тег RSS nogomet] Aston Villa slavljem na Stamford Bridgeu produžila niz na 12 utakmica bez poraza"
+      ]
+    },
+    "backlog": {
+      "total_size": 16,
+      "sources": {
+        "023": 8,
+        "Slobodna dalmacija": 3,
+        "Zadarski list": 5
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-26b-a4b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-26b-a4b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
