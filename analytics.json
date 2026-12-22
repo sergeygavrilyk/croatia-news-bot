@@ -1,98 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13 12:01:40",
-    "execution_time": 62.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 25,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 1,
-        "URL /sport/": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• “Dođite zagrliti Draženku i Klaru”: Ova izložba otkriva lica bolesti k → Побут інших міст (Karlovac) | Сутності: Kino Edison, Karlovac, Sva lica multiple, Draženka, Klara",
-        "• Izlaznost do 11, 30 sati manja nego 2022. godine: evo u kojim se grads → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Grad Dubrovnik",
-        "• Outer Banks odveo Dubrovnik među pet finalista za EUFCN Location Award → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Mato Franković, EUFCN Location Awards, Outer Banks",
-        "• Priča iz Srbije koja kida srce: ‘Tražila sam majku i brata po bolnicam → Геоблок (Srbija) | Сутності: Prva iskra, Barič, Obrenovac, Telegraf"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Nakon Mege na redu je Vienna: Zadar dočekuje momčad koja ga je ove sezone ponizila",
-        "[košarkaši] Zadrani su pronašli formulu pobjede, a sada imaju priliku za osvetu i skok prema vrhu ABA lige",
-        "[URL /sport/] Veliki udarac uoči Hajduka. Fruk propušta Jadranski derbi, a njegova budućnost na Rujevici visi o ko",
-        "[URL /sport/] Samuel Kolega jedini od trojice hrvatskih skijaša izborio drugu vožnju u Val d’Isereu",
-        "[URL /sport/] HAJDUK – RIJEKA 15 SATI Evo kako bi mogla izgledati Kekova jedanaestorka na Poljudu bez Fruka"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 1
-    }
-  },
-  {
     "timestamp": "2026-12-13 13:01:54",
     "execution_time": 84.4,
     "funnel": {
@@ -11260,5 +11167,70 @@
     "published_by_model": {
       "gemini-4-hydrogen": 3
     }
+  },
+  {
+    "timestamp": "2026-12-22 12:01:48",
+    "execution_time": 80.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
+        "[тег RSS nogomet] Kevin De Bruyne ove zime odlazi iz Napolija. Mogao bi postati suigrač jednog člana Vatrenih"
+      ]
+    },
+    "backlog": {
+      "total_size": 23,
+      "sources": {
+        "023": 11,
+        "Zadarski list": 10,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
