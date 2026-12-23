@@ -1,132 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14 16:02:01",
-    "execution_time": 267.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 3,
-        "nogometnim": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Rapskim umirovljenicima božićnice od 60 do 150 eura, isplata počinje u → Побут інших міст (Локальна новина міста Раб) | Сутності: Grad Rab, božićnice, umirovljenici",
-        "• Grlić Radman o Crnoj Gori: Rokovi ne mogu biti ispred ispunjavanja kri → Геоблок (Політична заява щодо іншої країни) | Сутності: Gordan Grlić Radman, Crna Gora, EU",
-        "• Zastupnici podržali obilježavanje 500. obljetnice Sabora u Cetinu → Не за тематикою (Історична подія, не є практичною новиною) | Сутності: Hrvatski sabor, Cetinski sabor, Ferdinand Habsburški",
-        "• U Rabu upaljena treća adventska svijeća → Побут інших міст (Локальна культурна подія міста Раб) | Сутності: Refuli, Rab, adventska svijeća",
-        "• Nova nada za bivše radnice Kamenskog: Radnice će uz vaučere HZZ-a učit → Не за тематикою (Локальна новина про організацію в Загребі) | Сутності: Udruga Kamensko, HZZ, Alen Ružić",
-        "• Prepoznatljivi Stone medaljoni Nenada Sovilja dobili su novo, minijatu → Світовий шум (Новина про моду та дизайн) | Сутності: Nenad Sovilj, Stone medaljoni, dizajn",
-        "• Zbog radova u Loparu devet sati zatvorena cesta prema Perićima i Romot → Побут інших міст (Локальні дорожні роботи в місті Лопар) | Сутності: Općina Lopar, cesta, radovi",
-        "• Kultura svima svugdje i Pariter nastavljaju s inkluziviranjem slikovni → Побут інших міст (Локальна культурна подія в місті Рієка) | Сутності: Kultura svima svugdje, Pariter, Rijeka",
-        "• U Loparu u četvrtak dječja predstava “Šašavo drvce” → Побут інших міст (Локальна дитяча вистава в місті Лопар) | Сутності: Lopar, Šašavo drvce, predstava"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Геоблок": 1,
-        "Не за тематикою": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Rezanci s makom za Badnjak: slavonski obiteljski recept koji se prenosi generacijama",
-        "[тег RSS sport] Emanuela Kurtin s Kantrida kupa u Rijeci donijela srebro i broncu",
-        "[тег RSS sport] Košarkaši i košarkašice u istim ekipama igraju za Zaratiniće",
-        "[тег RSS sport] Kadeti Zadra 1954 prvaci Dalmacije, u Metkoviću pali i Opuzen i domaćin s dvojicom prvoligaša",
-        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "023": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemini-3.6-flash",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    },
-    "translation_deferred": 2
-  },
-  {
     "timestamp": "2026-12-14 17:01:50",
     "execution_time": 114.4,
     "funnel": {
@@ -11373,6 +11246,110 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-23 16:01:50",
+    "execution_time": 230.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "URL /sport/": 1,
+        "utakmici": 1,
+        "тег RSS nogomet": 3,
+        "тег RSS sport": 2,
+        "igrača": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Uhićen još jedan crnogorski ministar, iza rešetaka i čelnik Pljevlja → Геоблок (Події в Чорногорії) | Сутності: Radoš Zečević, Dario Vraneš, Crna Gora",
+        "• Starinske ružice od prhkog tijesta: recept sa svinjskom masti i 15 min → Світовий шум (Рецепт випічки) | Сутності: ružice od tijesta, svinjska mast",
+        "• Sindikati upozoravaju da zabrana otkaza putem algoritma ne štiti od sv → Не за тематикою (Обговорення європейського акту про робочі місця) | Сутності: Matica hrvatskih sindikata, Dijana Šobota, Akt o kvalitetnim radnim mjestima",
+        "• Vlada usvojila Usvojen Akcijski plan za razvoj nuklearne energije u ci → Дубль (Дублікат новини 3) | Сутності: Vlada RH, Ante Šušnjar, nuklearna energija"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Світовий шум": 1,
+        "Не за тематикою": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Pet vježbi za jači trbuh koje se rade stojeći, bez spuštanja na pod",
+        "[URL /sport/] Osmijesi na tatamiju: Vesele se novoj dvorani, a imaju i jednu posebnu želju!",
+        "[utakmici] Božićna poruka pravobraniteljice za djecu: Darujte jedni drugima vrijeme, suosjećanje i prijateljstv",
+        "[тег RSS nogomet] Legendarni poljski vratar napušta Barcelonu na kraju sezone",
+        "[тег RSS nogomet] Jude Bellingham postao počasni građanin općine u kojoj je rođen: “Duboko sam dirnut”",
+        "[тег RSS sport] Dvostruka olimpijska pobjednica završava karijeru na mjestu na kojemu je i osvojila vrijedne medalje",
+        "[тег RSS nogomet] HNS odredio datume odigravanja dviju odgođenih utakmica SHNL-a",
+        "[тег RSS sport] Premijer Plenković na božićnom domjenku HOO-a: “Nastavit ćemo biti potpora i u idućoj godini”",
+        "[igrača] Rukometni klub Senj svečano proslavio 70 godina postojanja"
+      ]
+    },
+    "backlog": {
+      "total_size": 17,
+      "sources": {
+        "Zadarski list": 3,
+        "Slobodna dalmacija": 6,
+        "023": 8
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 2
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 3,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
     }
   }
 ]
