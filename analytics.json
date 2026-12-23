@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14 09:02:30",
-    "execution_time": 247.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Franković o kotarskim izborima: ‘Uz četiri puta manju izlaznost, HDZ j → Побут інших міст (Результати районних виборів у Дубровнику) | Сутності: Mato Franković, HDZ, Dubrovnik",
-        "• Umirovljenicima do 60 eura za dopunsko, roditeljima jeftiniji produžen → Побут інших міст (Бюджетні пропозиції в громаді Матулі) | Сутності: SDP, Matulji, proračun",
-        "• Objava o gašenju interneta za 42 sata proširila se baš kad su zakazali → Світовий шум (Фейкові чутки про відключення інтернету) | Сутності: Skynet, WhatsApp, Instagram",
-        "• Udruga ‘Spasimo male iznajmljivače‘: Dubrovnik značajno mijenja plan n → Побут інших міст (План управління дестинацією в Дубровнику) | Сутності: Dubrovnik, Spasimo male iznajmljivače, Gradsko vijeće",
-        "• Vinska fešta prerasla u aferu; Možemo! sumnja da je Hrvoje Zekanović u → Побут інших міст (Політичні суперечки в Шибенику) | Сутності: Hrvoje Zekanović, Možemo!, Šibenik",
-        "• Duper o Miloslavićevim izjavama: ‘Stječe se dojam da načelniku predsta → Побут інших міст (Критика бюджету в Дубровницькому регіоні) | Сутності: Nikolina Duper, Marko Miloslavić, Župa dubrovačka",
-        "• Dubrovački restauratori približili građanima tajne očuvanja umjetnina → Побут інших міст (Захід реставраторів у Дубровнику) | Сутності: Dubrovnik, Hrvatski restauratorski zavod, Stay"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Світовий шум": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Taekwondo klub Ultima godinu zaključio s dva pehara i nizom medalja na Maksimir Openu",
-        "[тег RSS nogomet] Talijani su pobjedom nad Španjolskom u finalu osvojili naslov svjetskih prvaka do 17 godina",
-        "[тег RSS nogomet] Nove pohvale Modriću nakon derbija: “Mogao bi igrati u papučama, a umjesto toga prvi pomaže u obrani"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "023": 4
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3-flash-preview": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3-flash-preview",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-14 10:01:48",
     "execution_time": 313.5,
     "funnel": {
@@ -11361,6 +11265,125 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-23 09:01:48",
+    "execution_time": 442.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "sport": 1,
+        "тег RSS sport": 1,
+        "igrač": 1,
+        "utakmica": 1,
+        "URL /sport/": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Dočekajte 2027. na Lošinju u Hotelu Bellevue: Novogodišnja večera uz g → Реклама (Пропозиція готельних послуг) | Сутності: Hotel Bellevue, Lošinj, Dina Petrić",
+        "• Biskup Roko Glasnović predslavit će polnoćku u dubrovačkoj katedrali,  → Побут інших міст (Релігійна служба в Дубровнику) | Сутності: Roko Glasnović, Dubrovnik, katedrala Gospe Velike",
+        "• Dina 3: Završetak sage u znaku spektakularne akcije i bledunjavih kara → Світовий шум (Рецензія на фільм) | Сутності: Dina 3, Denis Villeneuve, Paul Atreides",
+        "• Aquapark, novi tobogan i beach barovi. Ovako će izgledati obnovljena G → Побут інших міст (Ремонт пляжу в Кріквениці) | Сутності: Gradska plaža, Crikvenica, Primorsko-goranska županija",
+        "• Bio je simbol američke filmske mačo-kulture, a onda je pokazao da je p → Геоблок (Смерть актора в США) | Сутності: Clint Eastwood, USA, Hollywood",
+        "• Zaštitar na klizalištu u Đurđevcu djeci uzvikivao “Za dom spremni”. Po → Побут інших міст (Інцидент в іншому місті) | Сутності: Đurđevac, PU Koprivničko-križevačka, Za dom spremni",
+        "• Zelena tržnica u Perušiću čeka tehnički prijem → Побут інших міст (Будівництво ринку в Перушичі) | Сутності: Zelena tržnica, Perušić, Ivica Turić-Bećar",
+        "• Plakat za Dan mladosti izazvao je skandal: Nagrađeni rad bio je preuze → Побут інших міст (Виставка в Рієці) | Сутності: Sumrak simbola, Rijeka, Marko Golub",
+        "• Gripa se nezaustavljivo širi. U tjedan dana više od 3.600 novih slučaj → Дубль (Дублікат новини 3) | Сутності: HZJZ, Hrvatska, gripa"
+      ],
+      "rejected_by_reason": {
+        "Реклама": 1,
+        "Побут інших міст": 5,
+        "Світовий шум": 1,
+        "Геоблок": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[sport] Uoči Božića gradonačelnik Šime Erlić posjetio nadbiskupa Zgrablića; Razgovarali o velikoj obljetnici",
+        "[тег RSS sport] VK Jadran zaključio uspješnu 2026. godinu; Dva naslova državnih prvaka i sjajni nastupi na europskoj",
+        "[igrač] Uplatio 12 eura na Eurojackpotu pa osvojio više od 190.000: dobitak ide u Hrvatsku!",
+        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
+        "[URL /sport/] Leonardo Bulić ponovno na čelu kluba, Borni Butijeru priznanje za europsku broncu",
+        "[promo] Lukos Group otvorio Showroom u Rijeci"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "023": 6
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
     }
   }
 ]
