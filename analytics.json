@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14 12:01:50",
-    "execution_time": 213.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 11,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "nogometnim": 1,
-        "turniru": 1,
-        "sportašima": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• U MasterChef stižu braća koja su u samo 12 sati pripremila 8.000 porci → Світовий шум (Шоу-бізнес та телевізійні плітки) | Сутності: MasterChef, Mario Mihelja, Hrvatska",
-        "• Veliki uspjeh BK Grobnik: Najbolji klub u Hrvatskoj u radu s mladima i → Спорт (Біциклісти та клубні успіхи) | Сутності: BK Grobnik, Hrvatska, Antunović",
-        "• ‘Zaljubljenici‘, ‘Ča je život vengo‘ i ‘Orašar‘ ovog tjedna u Kazališt → Побут інших міст (Театральна вистава у Дубровнику) | Сутності: Kazalište Marina Držića, Dubrovnik, Ivan Plazibat",
-        "• Od Kožina, preko Nina i Vrsi, do Ljupča - posljednji Camino Zadar dani → Вже публікувалось (Подія вже є в історії каналу) | Сутності: Camino Zadar, Kožino, Nin, Ljubač",
-        "• KUD “Učka” Matulji daruje publici novi božićni album “Božićni regal” → Побут інших міст (Концерт та альбом у Матульях) | Сутності: KUD Učka Matulji, Matulji, Božićni regal",
-        "• Radovi na Batali: Važna obavijest za vozače → Побут інших міст (Ремонт доріг у Дубровнику) | Сутності: Grad Dubrovnik, Batala, Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Спорт": 1,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Emanuela Kurtin s Kantrida kupa u Rijeci donijela srebro i broncu",
-        "[тег RSS sport] Košarkaši i košarkašice u istim ekipama igraju za Zaratiniće",
-        "[тег RSS sport] Kadeti Zadra 1954 prvaci Dalmacije, u Metkoviću pali i Opuzen i domaćin s dvojicom prvoligaša",
-        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č",
-        "[turniru] Kadeti Rukometnog kluba Zadar 1954 osvojili naslov prvaka Dalmacije",
-        "[sportašima] Dokumentarni film \"55 decibela\" stiže u Metković: Priča o hrvatskim sportašima koji ruše granice",
-        "[тег RSS sport] Ševeljević zatvorio vrata! Jadran potopio Bellevue u završnici",
-        "[URL /sport/] Šef momčadi Ferrarija podnio ostavku. Čini se da mu je presudio sukob Lewisa Hamiltona i Charlesa Le"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "Slobodna dalmacija": 4,
-        "Zadarski list": 3,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "bad_response"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "filter: gemini-3.6-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-14 13:01:49",
     "execution_time": 106.6,
     "funnel": {
@@ -11391,5 +11277,158 @@
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "approved_kept": 2
+  },
+  {
+    "timestamp": "2026-12-23 12:02:06",
+    "execution_time": 467.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "sportaši": 1,
+        "utakmica": 1,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Rusija dronovima sravnila Barič, je li ovo dokaz? Pogledajte navodnu s → Геоблок (Подія в Сербії, не стосується українців у Хорватії) | Сутності: Rusija, Barič, New York Times",
+        "• Habijan: Možemo je glasao protiv nezastarijevanja, odakle sad briga za → Вже публікувалось (Політична дискусія без нових рішень) | Сутності: Damir Habijan, Možemo, Sabor",
+        "• Završeni su Dani konavoske zelene menestre, baštine i vina, ali to nij → Побут інших міст (Локальна подія в Конавле) | Сутності: Konavle, Dani konavoske zelene menestre, Željko Pervan",
+        "• Moje mjesto pod suncem: Deset godina stvaranja sigurnog mjesta za djec → Побут інших міст (Локальна подія в Рієці) | Сутності: Moje mjesto pod suncem, Rijeka, volonteri",
+        "• Recidivist bez vozačke dozvole upravljao vozilom u zabranjenom smjeru  → Побут інших міст (ДТП в іншому місті) | Сутності: A7, Rijeka, prometna nesreća"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Вже публікувалось": 1,
+        "Побут інших міст": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar večeras u Dubravi igra za Final Eight, Modrić: “Ne bježimo od toga da smo favoriti”",
+        "[тег RSS sport] Sjajan kraj godine za mladu zadarsku atletičarku; Erin Matulić osvojila srebro s novim osobnim rekor",
+        "[sportaši] Datum DU24RUN se promijenio, cilj nije: 24 sata trčanja, glazbe, dječjeg programa, druženja i podršk",
+        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
+        "[promo] INA i ove blagdane uz one kojima je najpotrebnije"
+      ]
+    },
+    "backlog": {
+      "total_size": 16,
+      "sources": {
+        "Slobodna dalmacija": 3,
+        "Zadarski list": 2,
+        "023": 11
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 12,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
+    },
+    "translation_deferred": 3
   }
 ]
