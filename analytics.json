@@ -1,115 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14 11:01:48",
-    "execution_time": 271.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "nogometnim": 1,
-        "тег RSS sport": 1,
-        "sportašima": 1,
-        "promo": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Europske burze u plusu na krilima rasta bankarskih dionica → Геоблок (Европейські біржі) | Сутності: Stoxx 600, Europska središnja banka",
-        "• Interaktivna predstava za djecu: Lovrjenac je ovog vikenda bio prepun  → Побут інших міст (Дубровник) | Сутності: Lovrjenac, Grinch, Saša Božić, Dubrovnik",
-        "• Meta svjesna “poteškoća” nakon prijava o padu Facebooka i Instagrama → Вже публікувалось (Збій у роботі соцмереж) | Сутності: Meta, Facebook, Instagram, Downdetector",
-        "• Zadar dobiva klizalište na Forumu! Ovog četvrtka otvara se Ice Wonderl → Дубль (Кінець про відкриття ковзанки) | Сутності: Zadar, Forum, Ice Wonderland",
-        "• Crobexi stagniraju uz negativni predznak → Побут інших міст (Загреб) | Сутності: Zagrebačka burza, Crobex, Auto Hrvatska, Končar",
-        "• “Otok živih priča”: TZ otoka Krka predstavila novi promotivni film → Побут інших міст (Крк) | Сутності: TZ otoka Krka, Level 52, Labin, Krk",
-        "• Nevjerojatan slučaj na graničnom prijelazu Čepikuće: 60-godišnjak se d → Побут інших міст (Дубровник) | Сутності: Čepikuće, Dubrovnik",
-        "• Rapisana četiri javna poziva za financiranje programa, projekata i man → Побут інших міст (Дубровник) | Сутності: Grad Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 5,
-        "Вже публікувалось": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[nogometnim] Grdović na Mulu, sedam ekipa u borbi za najbolje fritule i sveta Luca u gajeti: Preko iza sebe ima č",
-        "[тег RSS sport] Taekwondo klub Ultima godinu zaključio s dva pehara i nizom medalja na Maksimir Openu",
-        "[sportašima] Dokumentarni film \"55 decibela\" stiže u Metković: Priča o hrvatskim sportašima koji ruše granice",
-        "[promo] Razvojni prioriteti Gorskog kotara nadilaze pitanje adrese Ureda",
-        "[URL /sport/] VIDEO Dotukao Hajduk u derbiju pa poručio: “Napravili smo što smo morali”"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-14 12:01:50",
     "execution_time": 213.8,
     "funnel": {
@@ -11380,5 +11270,126 @@
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
+  },
+  {
+    "timestamp": "2026-12-23 11:02:18",
+    "execution_time": 323.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 14,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "utakmica": 1,
+        "URL /sport/": 1,
+        "promo": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Provalio u samoposlužni uređaj u Opatiji → Побут інших міст (Дрібна крадіжка в Опатії) | Сутності: Opatija, Velog Jože, Grad Opatija",
+        "• Državna komisija poništila odabir izvođača, ali klizalište u Zadru ipa → Дубль (Дублікат новини №1 про ковзанку в Задарі) | Сутності: Arctic, Wonderland Factory, Zadar, Forum",
+        "• Muškarac ozlijeđen u eksploziji petarde na Kačjaku; zatražio pomoć u K → Побут інших міст (Травма від петарди в Рієці) | Сутності: KBC Rijeka, Kačjak, Rijeka",
+        "• Djeca mlađa od 14 godina bacala pirotehniku u Zadru: policija podnijel → Вже публікувалось (Подібний випадок з петардами в Задарі вже є в історії) | Сутності: Bili brig, Smiljevac, Zadar",
+        "• Gradonačelnica Iva Rinčić o planovima za 2027.: Godina projektiranja,  → Побут інших міст (Бюджет та плани мерії Рієки) | Сутності: Iva Rinčić, Rijeka",
+        "• Trokut Šibenik osigurao 700 tisuća eura bespovratnih sredstava za dalj → Побут інших міст (Грант для освітнього центру в Шібенику) | Сутності: Trokut Šibenik, Šibenik, RaSTEM"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Дубль": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar večeras u Dubravi igra za Final Eight, Modrić: “Ne bježimo od toga da smo favoriti”",
+        "[тег RSS sport] Sjajan kraj godine za mladu zadarsku atletičarku; Erin Matulić osvojila srebro s novim osobnim rekor",
+        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
+        "[URL /sport/] Leonardo Bulić ponovno na čelu kluba, Borni Butijeru priznanje za europsku broncu",
+        "[promo] INA i ove blagdane uz one kojima je najpotrebnije",
+        "[promo] Gospoja otvorila butigu i kušaonu na Viškovu: žlahtina i autentični okusi otoka Krka na novoj adresi",
+        "[тег RSS sport] Novak Đoković okončao suradnju s trenerom Viktorom Troickim. Surađivali su nešto više od pola godine",
+        "[тег RSS košarka] NBA liga ima novi klub. Vlasnica Walmarta iskeširala 13 milijardi dolara za dodjelu franšize"
+      ]
+    },
+    "backlog": {
+      "total_size": 14,
+      "sources": {
+        "023": 12,
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 7,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 2
   }
 ]
