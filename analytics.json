@@ -1,121 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14 10:01:48",
-    "execution_time": 313.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sportašima": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Otvorena izložba kazališnih plakata ‘Držić & Dizajn‘ u Domu Marina Drž → Побут інших міст (Dubrovnik) | Сутності: Dom Marina Držića, Advent u Gradu, Mihajlo Arsović, Gorki Žuvela",
-        "• Koalicija DP-a i HDZ-a na rubu pucanja. Mlinarić: ‘Nismo na prodaju, s → Вже публікувалось (Penava zatražio odluku o napuštanju koalicije) | Сутності: Stipo Mlinarić, Domovinski pokret, HDZ, Zec",
-        "• Vicko Dragojević i klapa Kaše u Saloči od zrcala približili povijest i → Побут інших міст (Dubrovnik) | Сутності: Vicko Dragojević, klapa Kaše, Narodna knjižnica Grad, Dubrovnik",
-        "• FOTO Božićna bajka na Učki okupila najmlađe i obitelji na prijevoju Po → Побут інших міст (Učka) | Сутності: Park prirode Učka, Poklon, Djed Božićnjak, Istarska županija",
-        "• Na Ošljaku pokušali uzgojiti i ono što na otoku “ne uspijeva” – čatrun → Не за тематикою (Ošljak) | Сутності: Udruga Kreativa-Lazaret, Ošljak, Zeleni otok",
-        "• Održan Božićni sajam u Pločama: Kad kupite poklon od domaćih poduzetni → Побут інших міст (Ploče) | Сутності: Ploče, Udruga Iskra, Advent u Pločama",
-        "• Dvojica maloljetnika napala trojicu vršnjaka u parku u Sesvetama. Dvoj → Побут інших міст (Zagreb) | Сутності: Sesvete, PUZ, zagrebačka policija",
-        "• Plemenita svrha: Linđovci održali svoj tradicionalni humanitarni konce → Побут інших міст (Dubrovnik) | Сутності: Folklorni ansambl Linđo, Kazalište Marina Držića, Dubrovnik",
-        "• Jedna namirnica koju nutricionisti preporučuju za veći unos željeza → Світовий шум | Сутності: Real Simple, goveđa jetra, željezo",
-        "• Pastirska pita omiljeni je zimski klasik. Ovo je jedini recept koji će → Світовий шум | Сутності: Velika Britanija, cottage pie",
-        "• Zašto se u društvu roditelja ponekad ponovno počnemo ponašati kao djec → Світовий шум | Сутності: blagdani, obitelj",
-        "• Zimska kosa bez elektriciteta: što zapravo pomaže, a što samo dodatno  → Світовий шум | Сутності: zimska kosa, elektricitet",
-        "• Komad tjedna: traperice sa šljokicama koje možete nositi od jutra do v → Світовий шум | Сутності: traperice sa šljokicama, komad tjedna"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Вже публікувалось": 1,
-        "Не за тематикою": 1,
-        "Світовий шум": 5
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Taekwondo klub Ultima godinu zaključio s dva pehara i nizom medalja na Maksimir Openu",
-        "[sportašima] Dokumentarni film \"55 decibela\" stiže u Metković: Priča o hrvatskim sportašima koji ruše granice"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-14 11:01:48",
     "execution_time": 271.1,
     "funnel": {
@@ -11384,6 +11268,117 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-23 10:02:06",
+    "execution_time": 228.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 9,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "sport": 1,
+        "utakmica": 1,
+        "URL /sport/": 1,
+        "тег RSS košarka": 2,
+        "promo": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Srpska dvostruka igra razbjesnila Moskvu: Američki obavještajci otkril → Геоблок (Сербія) | Сутності: New York Times, GRU, Moskva",
+        "• Matijevića prije sjednice Vlade pitali hoće li biti novi ministar: ‘Ja → Вже публікувалось (Політичні коментарі та кадрові зміни) | Сутності: Ivan Matijević, Andrej Plenković, Vlada",
+        "• U nedjelju blagoslov početka radova na izgradnji crkve u Novoj Mokošic → Побут інших міст (Дубровник) | Сутності: Nova Mokošica, Roko Glasnović, Dubrovačka biskupija",
+        "• Habijan žestoko odgovorio Hajdašu Dončiću: “Smjena Turudića? To je ska → Вже публікувалось (Політичні суперечки) | Сутності: Damir Habijan, Siniša Hajdaš Dončić, Hrvatski radio"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Вже публікувалось": 2,
+        "Побут інших міст": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Sjajan kraj godine za mladu zadarsku atletičarku; Erin Matulić osvojila srebro s novim osobnim rekor",
+        "[sport] Uoči Božića gradonačelnik Šime Erlić posjetio nadbiskupa Zgrablića; Razgovarali o velikoj obljetnici",
+        "[тег RSS sport] VK Jadran zaključio uspješnu 2026. godinu; Dva naslova državnih prvaka i sjajni nastupi na europskoj",
+        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
+        "[URL /sport/] Leonardo Bulić ponovno na čelu kluba, Borni Butijeru priznanje za europsku broncu",
+        "[тег RSS sport] Novak Đoković okončao suradnju s trenerom Viktorom Troickim. Surađivali su nešto više od pola godine",
+        "[тег RSS košarka] NBA liga ima novi klub. Vlasnica Walmarta iskeširala 13 milijardi dolara za dodjelu franšize",
+        "[тег RSS košarka] Pobjede Wizardsa, Pistonsa i Mavericksa. Warriorsi izgubili bez Curryja, Greena i Horforda",
+        "[promo] Lukos Group otvorio Showroom u Rijeci"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "023": 6,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
