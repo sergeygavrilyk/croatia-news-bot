@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/iva-rincic-na-blagdanskom-druzenju-potvrdila-brod-muzej-galeb-otvara-se-do-kraja-2026-godine/",
-    "title": "Iva Rinčić na blagdanskom druženju potvrdila: Brod muzej Galeb otvara se do kraja 2026. godine",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Iva Rinčić — najavila otvorenje broda Galeb — Rijeka"
-  },
-  {
-    "url": "https://023.hr/2026/12/policija-u-zadru-zatekla-cetvero-djece-mlade-od-14-godina-s-pirotehnikom-oduzeto-gotovo-60-komada-raznih-sredstava-prijavljeni-roditelji/",
-    "title": "Policija u Zadru zatekla četvero djece mlađe od 14 godina s pirotehnikom; Oduzeto gotovo 60 komada raznih sredstava, prijavljeni roditelji",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Policija — oduzela pirotehniku djeci — Zadar"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/iskusni-ugostitelj-otkriva-zasto-je-podbacio-pocetak-adventure-i-nudi-recept-za-spas-moramo-se-vratiti-korijenima-1597198",
-    "title": "Iskusni ugostitelj otkriva zašto je podbacio početak Adventure i nudi recept za spas: ‘Moramo se vratiti korijenima‘",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Tomislav Biluš — komentira Adventuru — Šibenik"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/proglasen-najljepsi-advent-u-hrvatskoj-varazadin-je-odnio-pobjedu-a-gdje-je-dubrovnik-1597197",
-    "title": "Proglašen najljepši advent u Hrvatskoj, Varažadin je odnio pobjedu. Ploče i Korčula slave, a gdje je Dubrovnik?",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Gradonačelnik.hr — proglasio najljepši advent — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/marende-po-sibenski-na-adventuri-pravi-su-hit-pogledajte-sto-mozete-pojesti-za-samo-7-eura-u-ducanu-je-60-eura-1597196",
-    "title": "Marende po šibenski na Adventuri pravi su hit, pogledajte što možete pojesti za samo 7 eura! ‘U dućanu je 60 eura‘",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Organizatori — promoviraju projekt Marenda po šibenski — Šibenik"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/neretva/glasovanje-je-zavrseno-ovo-je-najljepsi-ovogodisnji-advet-u-kategoriji-malih-gradova-1597195",
-    "title": "Glasovanje je završeno, ovo je najljepši ovogodišnji advet u kategoriji malih gradova!",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Pučko učilište Ploče — proslava pobjede na izboru za advent — Ploče"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/zupaniji-zapadnohercegovackoj-800-000-eura-za-postrojenje-pitke-vode-1597187",
-    "title": "Županiji Zapadnohercegovačkoj 800.000 eura za postrojenje pitke vode",
-    "timestamp": 1798031048.0050335,
-    "root_event": "Vlada RH — dodijelila sredstva za vodovod — Posušje"
-  },
-  {
     "url": "https://www.novilist.hr/rijeka-regija/rijeka/nikad-vece-jaslice-u-crkvi-gospe-lurdske-na-zabici/",
     "title": "Nikad veće jaslice u crkvi Gospe Lurdske na Žabici",
     "timestamp": 1798034692.8419037,
@@ -568,5 +526,53 @@
     "title": "Na Kvarneru se za blagdane očekuje 50 tisuća turista, otvoreno 65 hotela",
     "timestamp": 1798117402.114856,
     "root_event": "Туристи — прогноз відвідуваності на свята — Кварнер"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/u-sibeniku-upravo-traje-tradicionalno-rusenje-neobicnog-rekorda-hoce-li-bolesni-veliki-gogo-izdrzati-1597359",
+    "title": "U Šibeniku upravo traje tradicionalno rušenje neobičnog rekorda. Hoće li bolesni Veliki Gogo izdržati?",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Grupa Fenix — Izvođenje maratonskog koncerta na Badnjak — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/u-splitu-trogiru-i-solinu-oduzeto-1799-komada-pirotehnike/",
+    "title": "U Splitu, Trogiru i Solinu oduzeto 1799 komada pirotehnike",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Splitska policija — Oduzimanje pirotehnike od maloljetnika — Split, Trogir i Solin"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/fotogalerija-od-jutarnje-kave-do-kasnog-rucka-jos-jedan-nezaboravan-badnjak-u-zadru-1597352",
+    "title": "FOTOGALERIJA: Od jutarnje „kave” do kasnog ručka, još jedan nezaboravan Badnjak u Zadru",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Građani Zadra — Proslava Badnjaka na ulicama Poluotoka — Zadar"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/buz-svi-ce-umirovljenici-u-2027-godini-nesto-dobiti-samo-je-pitanje-sto/",
+    "title": "BUZ: Svi će umirovljenici u 2027. godini nešto “dobiti”, samo je pitanje što",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Milivoj Špika (BUZ) — Izjave i kritika najavljenih promjena u mirovinskom sustavu — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/auto-moto/groblje-novih-elektricnih-automobila-u-francuskoj-neisporucena-vozila-stoje-na-istom-mjestu-i-jos-dugo-ce-tako/",
+    "title": "Groblje novih električnih automobila u Francuskoj: Neisporučena vozila stoje na istom mjestu i još dugo će tako",
+    "timestamp": 1798120993.1769109,
+    "root_event": "SN Diffusions — Skladištenje neisporučenih električnih automobila na otvorenom — Francuska"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/promet-industrije-u-listopadu-porastao-57-posto-na-godisnjoj-razini/",
+    "title": "Promet industrije u listopadu porastao 5,7 posto na godišnjoj razini",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Državni zavod za statistiku — Objavljivanje podataka o prometu industrije u listopadu — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/ostalo-kultura/umjetnicki-paviljon-u-zagrebu-otvara-se-12-sijecnja-otkriven-razlog-odgode/",
+    "title": "Umjetnički paviljon u Zagrebu otvara se 12. siječnja. Otkriven razlog odgode",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Umjetnički paviljon — Odgoda otvorenja muzeja zbog problema s instalacijama — Zagreb"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/nova-izjava-signalizira-pauzu-u-esb-ovu-podizanju-kamatnih-stopa/",
+    "title": "Nova izjava signalizira pauzu u ESB-ovu podizanju kamatnih stopa",
+    "timestamp": 1798120993.1769109,
+    "root_event": "Yannis Stournaras (ESB) — Izjava o mogućoj pauzi u podizanju kamatnih stopa — EU"
   }
 ]

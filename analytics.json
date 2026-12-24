@@ -1,135 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 14:01:53",
-    "execution_time": 222.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "URL /sport/": 2,
-        "nogometni": 1,
-        "тег RSS nogomet": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Ugovoreno uključivanje željeznice u sustav javnog prijevoza u Rijeci i → Побут інших міст (Локальний транспортний проект у Рієці.) | Сутності: Rijeka, HŽ Putnički prijevoz, Autotrolej",
-        "• U Sponzi se otvara izložba ‘Pozdrav iz Dubrovnika: Ivan Kulišić, nakla → Не за тематикою (Локальна виставка у Дубровнику.) | Сутності: Dubrovnik, Ivan Kulišić, Sponza",
-        "• Legendarni Deep Purple nastupit će 5. lipnja u pulskoj Areni → Не за тематикою (Концерт у Пулі.) | Сутності: Deep Purple, Pula, Arena",
-        "• Klapa Kaše uoči Dore zamijenila mandoline i nošnje kombinezonima i lop → Не за тематикою (Локальна подія у Дубровнику.) | Сутності: Klapa Kaše, Dubrovnik, Dora",
-        "• Viniciju B. Lupisu i Muzejima i galerijama Konavala posebna ICOM-ova p → Не за тематикою (Нагорода у сфері культури.) | Сутності: Vinicije B. Lupis, ICOM, Zagreb",
-        "• dm donirao Centar izvor Selce → Побут інших міст (Благодійна акція у Сельце.) | Сутності: dm, Selce, Izvor Selce",
-        "• Raspisan natječaj za ravnatelja Kuće halubajskega zvončara. Damiš: Jav → Побут інших міст (Кадровий конкурс у Вішково.) | Сутності: Viškovo, Dominik Damiš, Kuća halubajskega zvončara",
-        "• Rijeka Gateway donacijom i angažmanom zaposlenika uljepšao blagdane št → Побут інших міст (Благодійна акція у Рієці.) | Сутності: Rijeka Gateway, Rijeka, Ivana Brlić Mažuranić",
-        "• Klub 100 kapi otoka Krka: I nakon stotinu darivanja nastavljaju pomaga → Побут інших міст (Діяльність клубу на острові Крк.) | Сутності: Klub 100 kapi, Krk, Zabok",
-        "• Crometeo pokrenuo mrežu s više od tisuću meteoroloških postaja → Не за тематикою (Технічний проект метеорологічної мережі.) | Сутності: Crometeo, meteorološke postaje",
-        "• Predstavnici hrvatskih kompanija posjetili brodogradilište Naval Grupe → Геоблок (Візит у Францію.) | Сутності: Naval Grupa, Lorient, Hrvatska ratna mornarica"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Не за тематикою": 5,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
-        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
-        "[URL /sport/] Poznata imena stižu na ovogodišnji Dubrovnik Prestige: ‘Od Bake Sliškovića do Jerka Leka‘",
-        "[URL /sport/] Square večeras protiv Fotexa lovi četvrtfinale Kupa!",
-        "[nogometni] Tamburica, dobra hrana i blagdansko veselje: Slavonija stiže na Šupjacu!",
-        "[тег RSS nogomet] Wayne Rooney o igračima Uniteda: “Ponašaju se kao djeca, ne trče, ne idu agresivno u duele…”",
-        "[promo] Addiko banka osvojila broncu na European Excellence Awards za kampanju „Glasno o novcu”"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "Zadarski list": 4,
-        "Slobodna dalmacija": 3
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 7,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-15 15:01:57",
     "execution_time": 118.1,
     "funnel": {
@@ -11306,6 +11176,105 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 2,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-24 14:01:53",
+    "execution_time": 225.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• U Šibeniku upravo traje tradicionalno rušenje neobičnog rekorda. Hoće  → Побут інших міст (Концерт та місцевий захід у Шибенику) | Сутності: Šibenik, grupa Fenix, Perivoj Roberta Visianija, Badnjak",
+        "• U Splitu, Trogiru i Solinu oduzeto 1799 komada pirotehnike → Побут інших міст (Локальний рейд поліції в Спліті) | Сутності: Split, Trogir, Solin, pirotehnika, policija",
+        "• FOTOGALERIJA: Od jutarnje „kave” do kasnog ručka, još jedan nezaborava → Вже публікувалось (Атмосфера та святкування Badnjak у Задарі вже висвітлювалися) | Сутності: Zadar, Badnjak, Poluotok, Kalelarga",
+        "• BUZ: Svi će umirovljenici u 2027. godini nešto “dobiti”, samo je pitan → Вже публікувалось (Політичні коментарі та оцінки без нових рішень) | Сутності: BUZ, Milivoj Špika, mirovine, Hrvatska",
+        "• Groblje novih električnih automobila u Francuskoj: Neisporučena vozila → Геоблок (Подія у Франції) | Сутності: Francuska, Lescure-d’Albigeois, SN Diffusions, Bild",
+        "• Promet industrije u listopadu porastao 5,7 posto na godišnjoj razini → Не за тематикою (Суха економічна статистика промисловості) | Сутності: Državni zavod za statistiku, DZS, promet industrije, Hrvatska",
+        "• Umjetnički paviljon u Zagrebu otvara se 12. siječnja. Otkriven razlog  → Побут інших міст (Захід та культурний заклад у Загребі) | Сутності: Umjetnički paviljon, Zagreb, Irena Bekić",
+        "• Nova izjava signalizira pauzu u ESB-ovu podizanju kamatnih stopa → Геоблок (Заяви Європейського центрального банку) | Сутності: ESB, Yannis Stournaras, kamatne stope, EU"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Вже публікувалось": 2,
+        "Геоблок": 2,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Veliko srce malih nogometaša; U akciji „Djeca djeci” prikupili darove za zadarsku Pedijatriju",
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "approved_kept": 2,
