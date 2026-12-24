@@ -1,114 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 12:01:53",
-    "execution_time": 246.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "nogometni": 1,
-        "košarkaški": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Benčić: HDZ i DP su dotaknuli novo političko dno → Не за тематикою (Політичні заяви без ухвалених рішень) | Сутності: Sandra Benčić, Možemo!, Sabor, HDZ",
-        "• Pred Božić mnogi vjernici sjedaju sami za stol, a nova katolička platf → Реклама (Промоція платформи для знайомств) | Сутності: Katolička spajalica, Badnja večer, Božić",
-        "• Dođite na tradicionalni Božićni sajam u Lazaretima, evo kad počinje i  → Побут інших міст (Ярмарок у Дубровнику) | Сутності: Lazareti, Dubrovačka baština, Dubrovnik",
-        "• S 98 godina postavio svjetski rekord u sklekovima: “Bilo mi je lako” → Геоблок (Рекорд у Великій Британії) | Сутності: Bill Kober, Guinness World Records, Suffolk",
-        "• Luka Ploče uz 5G tehnologiju ulazi u novu eru digitalizacije: jedan od → Побут інших міст (Проєкт у порту Ploče) | Сутності: Luka Ploče, SmartPortPloče, CEF Digital",
-        "• “Druga zvijezda zdesna”: U Rijeci izložba koja posjetitelje vodi na pu → Побут інших міст (Виставка в Рієці) | Сутності: Filodrammatica, Korzo, Rijeka, INAF",
-        "• Ubio suprugu u Dubrovniku, tijelo bacio na građevinski otpad. Sada je  → Побут інших міст (Судовий процес у Дубровнику) | Сутності: Mustafa Kuralić, Općinski sud u Dubrovniku, Dubrovnik",
-        "• Crna Gora zatvorila još dva poglavlja, pa se oglasila o hrvatskom zaht → Геоблок (Переговори Чорногорії щодо вступу в ЄС) | Сутності: Milojko Spajić, Crna Gora, Bruxelles",
-        "• U Ilindenu tribina o kulturnim vezama i radionica o svadbenim običajim → Побут інших міст (Культурні заходи в Рієці) | Сутності: MKD Ilinden, Rijeka, Gordana Nikčevska",
-        "• VELIKI INTERVJU Alen Vitasović uoči koncerta u Rijeci: “Cijeli sam živ → Побут інших міст (Інтерв’ю та концерт у Рієці) | Сутності: Alen Vitasović, Exportdrvo, Rijeka",
-        "• Prije Božića u gospićkoj katedrali održat će se tradicionalni Božićni  → Побут інших міст (Концерт у Госпичі) | Сутності: Gospić, HKUD Degenija, katedrala Navještenja",
-        "• Turističko vijeće prihvatilo prijedlog Godišnjeg programa rada HTZ-a z → Не за тематикою (Внутрішній план турорганізації) | Сутності: HTZ, Turističko vijeće, Hrvatska"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Реклама": 1,
-        "Побут інших міст": 7,
-        "Геоблок": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
-        "[nogometni] Tamburica, dobra hrana i blagdansko veselje: Slavonija stiže na Šupjacu!",
-        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
-        "[тег RSS nogomet] Navijački poklič s posljednjeg SP-a u nogometu proglašen norveškom riječi godine"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Slobodna dalmacija": 3,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-15 13:01:50",
     "execution_time": 199.6,
     "funnel": {
@@ -11322,6 +11213,114 @@
     "gemini_retries": 1,
     "batch_size": 3,
     "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-24 12:02:59",
+    "execution_time": 157.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 12,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Grad Rijeka u utorak otvara brod Galeb, ulaz slobodan do kraja godine. → Побут інших міст (Rijeka) | Сутності: Grad Rijeka, Galeb, Iva Rinčić, Mladen Urem, Nikolina Jelavić Mitrović",
+        "• Jadranka Ničetić donosi jednu neobičnu priču o bakalaru: ‘Te godine ga → Світовий шум (Gastronomska priča) | Сутності: Jadranka Ničetić, Robert Knjaz, Dubrovački vjesnik",
+        "• Osječanin na kriptotokenima zaradio 3.000.000 dolara, uhićen zbog utaj → Побут інших міст (Osijek) | Сутності: Osijek, Ministarstvo financija, Općinsko državno odvjetništvo",
+        "• Nigdje Badnji dan nije tako poseban kao na jugu: Vrijeme je idealno, k → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Linđo, Roko Glasnović",
+        "• “Vilija Božja na Mrkate” okupila Opatijce na blagdanskom druženju → Побут інших міст (Opatija) | Сутності: Opatija, Fernando Kirigin, Klapa Baladur",
+        "• Riječke tržnice rade u subotu do 12 sati → Побут інших міст (Rijeka) | Сутності: Rijeka plus, Rijeka",
+        "• Salata od hobotnice s mladim krumpirom: meso će biti mekše ako ga dan  → Світовий шум (Recept) | Сутності: Hobotnica, Krumpir",
+        "• Hrvatski glazbenici brojem novih božićnih pjesama ovog prosinca nadmaš → Світовий шум (Glazbene vijesti) | Сутності: Udruga Kreativni Krk, Rijeka",
+        "• Glazbeni vremeplov na Sušaku: Kolege donijeli pjesme Indexa u punoj dv → Побут інших міст (Rijeka) | Сутності: HKD na Sušaku, Indexi, Milan Pavlović",
+        "• Počeli zimski praznici, učenici se vraćaju u školske klupe 7. siječnja → Побут інших міст (Školski praznici) | Сутності: Hrvatska, Ministarstvo znanosti i obrazovanja",
+        "• ​Na Cresu “Grinch” pokušao djeci “ukrasti” Božić, policija ga privela → Побут інших міст (Cres) | Сутності: Cres, DVD Cres, Lučka uprava",
+        "• U tri dana 11 džepnih krađa u riječkim autobusima, policija poziva na  → Побут інших міст (Rijeka) | Сутності: Rijeka, Policijska postaja Rijeka",
+        "• Budući pomorci darivali male pacijente na Sušaku → Побут інших міст (Rijeka) | Сутності: Pomorski fakultet u Rijeci, KBC Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 10,
+        "Світовий шум": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Veliko srce malih nogometaša; U akciji „Djeca djeci” prikupili darove za zadarsku Pedijatriju",
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 3,
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 2,
     "published_by_model": {
       "gemini-3.6-flash": 3
     }

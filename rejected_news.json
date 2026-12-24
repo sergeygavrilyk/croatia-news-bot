@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/provalio-u-samoposluzni-uredaj-u-opatiji/",
-    "title": "Provalio u samoposlužni uređaj u Opatiji",
-    "timestamp": 1798023780.6220465,
-    "root_event": "Чоловік — крадіжка 100 євро з автомата — Опатія"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/drzavna-komisija-ponistila-odabir-izvodaca-ali-klizaliste-u-zadru-ipak-je-postavila-ista-tvrtka-je-li-erlic-pogodovao-1597169",
-    "title": "Državna komisija poništila odabir izvođača, ali klizalište u Zadru ipak je postavila ista tvrtka! Je li Erlić pogodovao?",
-    "timestamp": 1798023780.6220465,
-    "root_event": "Компанія Arctic — звинувачення у сумнівному виборі підрядника ковзанки — Задар"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/muskarac-ozlijeden-u-eksploziji-petarde-na-kacjaku-zatrazio-pomoc-u-kbc-u-rijeka/",
-    "title": "Muškarac ozlijeđen u eksploziji petarde na Kačjaku; zatražio pomoć u KBC-u Rijeka",
-    "timestamp": 1798023780.6220465,
-    "root_event": "Чоловік — травмування від вибуху петарди — Рієка"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/djeca-mlada-od-14-godina-bacala-pirotehniku-u-zadru-policija-podnijela-prijave-protiv-roditelja-1597167",
-    "title": "Djeca mlađa od 14 godina bacala pirotehniku u Zadru: policija podnijela prijave protiv roditelja",
-    "timestamp": 1798023780.6220465,
-    "root_event": "Поліція — вилучення петард у дітей та протоколи на батьків — Задар"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/gradonacelnica-iva-rincic-o-planovima-za-2027-godina-projektiranja-novih-ulaganja-i-poreznih-rasterecenja/",
-    "title": "Gradonačelnica Iva Rinčić o planovima za 2027.: Godina projektiranja, novih ulaganja i poreznih rasterećenja",
-    "timestamp": 1798023780.6220465,
-    "root_event": "Мерія — презентація бюджету та планів на 2027 рік — Рієка"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/trokut-sibenik-osigurao-700-tisuca-eura-bespovratnih-sredstava-za-daljnji-razvoj-regionalnog-znanstvenog-centra-rastem-1597166",
-    "title": "Trokut Šibenik osigurao 700 tisuća eura bespovratnih sredstava za daljnji razvoj Regionalnog znanstvenog centra RaSTEM",
-    "timestamp": 1798023780.6220465,
-    "root_event": "Трокут Шібеник — отримання 700 тисяч євро гранту na RaSTEM — Шібеник"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/video-americki-obavjestajci-tvrde-da-je-rusija-dronovima-sravnila-baric-pogledajte-navodnu-snimku-trenutka-prije-pakla-1597184",
     "title": "Rusija dronovima sravnila Barič, je li ovo dokaz? Pogledajte navodnu snimku trenutka prije pakla",
     "timestamp": 1798027410.3253968,
@@ -484,5 +448,83 @@
     "title": "Ribolov iz snova. U tri dana ribolova skoro doživio havariju i ulovio dva ogromna zubaca",
     "timestamp": 1798110140.3676796,
     "root_event": "Борна Шкорняк — розповів про триденну риболовлю та улов двох зубанів — море"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/grad-rijeka-u-utorak-otvara-brod-galeb-ulaz-slobodan-do-kraja-godine-potrebne-prijave/",
+    "title": "Grad Rijeka u utorak otvara brod Galeb, ulaz slobodan do kraja godine. Potrebne prijave",
+    "timestamp": 1798113801.80499,
+    "root_event": "Grad Rijeka — otvara brod-muzej Galeb — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/jadranka-nicetic-donosi-jednu-neobicnu-pricu-o-bakalaru-te-godine-ga-nije-bilo-ni-za-lijeka-a-onda-se-pojavio-u-teatru-1597334",
+    "title": "Jadranka Ničetić donosi jednu neobičnu priču o bakalaru: ‘Te godine ga nije bilo ni za lijeka. A onda se pojavio u - teatru!‘",
+    "timestamp": 1798113801.80499,
+    "root_event": "Jadranka Ničetić — ispričala priču o nestašici bakalara 1985. godine — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/osjecanin-na-kriptotokenima-zaradio-3-000-000-dolara-uhicen-zbog-utaje-poreza-i-pranja-novca/",
+    "title": "Osječanin na kriptotokenima zaradio 3.000.000 dolara, uhićen zbog utaje poreza i pranja novca",
+    "timestamp": 1798113801.80499,
+    "root_event": "Policija — uhitila 37-godišnjaka zbog utaje poreza i pranja novca — Osijek"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/nigdje-badnji-dan-nije-tako-poseban-kao-na-jugu-vrijeme-je-idealno-kolenda-i-bozicne-pjesme-odzvanjaju-gradom-1597326",
+    "title": "Nigdje Badnji dan nije tako poseban kao na jugu: Vrijeme je idealno, kolenda i božićne pjesme odzvanjaju Gradom",
+    "timestamp": 1798113801.80499,
+    "root_event": "Građani i ansambli — obilježili Badnjak pjesmom ispred Biskupske palače — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/vilija-bozja-na-mrkate-okupila-opatijce-na-blagdanskom-druzenju/",
+    "title": "“Vilija Božja na Mrkate” okupila Opatijce na blagdanskom druženju",
+    "timestamp": 1798113801.80499,
+    "root_event": "Grad Opatija — organizirao tradicionalno druženje građana na Badnjak — Opatija"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/rijecke-trznice-rade-u-subotu-do-12-sati/",
+    "title": "Riječke tržnice rade u subotu do 12 sati",
+    "timestamp": 1798113801.80499,
+    "root_event": "Rijeka plus — objavio radno vrijeme riječkih tržnica za blagdane — Rijeka"
+  },
+  {
+    "url": "https://023.hr/2026/12/salata-od-hobotnice-s-mladim-krumpirom-meso-ce-biti-mekse-ako-ga-dan-ranije-zamrznete/",
+    "title": "Salata od hobotnice s mladim krumpirom: meso će biti mekše ako ga dan ranije zamrznete",
+    "timestamp": 1798113801.80499,
+    "root_event": "Nepoznati autor — objavio recept za salatu od hobotnice — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/glazba/hrvatski-glazbenici-brojem-novih-bozicnih-pjesama-ovog-prosinca-nadmasili-sve-prethodne-godine/",
+    "title": "Hrvatski glazbenici brojem novih božićnih pjesama ovog prosinca nadmašili sve prethodne godine",
+    "timestamp": 1798113801.80499,
+    "root_event": "Hrvatski glazbenici — snimili rekordan broj novih božićnih pjesama — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/glazba/glazbeni-vremeplov-na-susaku-kolege-donijeli-pjesme-indexa-u-punoj-dvorani/",
+    "title": "Glazbeni vremeplov na Sušaku: Kolege donijeli pjesme Indexa u punoj dvorani",
+    "timestamp": 1798113801.80499,
+    "root_event": "HKD na Sušaku — ugostio koncertnu večer posvećenu Indexima — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/poceli-zimski-praznici-ucenici-se-vracaju-u-skolske-klupe-7-sijecnja/",
+    "title": "Počeli zimski praznici, učenici se vraćaju u školske klupe 7. siječnja",
+    "timestamp": 1798113801.80499,
+    "root_event": "Učenici — završili prvo polugodište i otišli na zimski praznici — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/otoci/na-cresu-grinch-pokusao-djeci-ukrasti-bozic-policija-ga-privela/",
+    "title": "​Na Cresu “Grinch” pokušao djeci “ukrasti” Božić, policija ga privela",
+    "timestamp": 1798113801.80499,
+    "root_event": "Vatrogasci i policija — organizirali predstavu spašavanja Djeda Mraza i hvatanja Grincha — Cres"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/u-tri-dana-11-dzepnih-krada-u-rijeckim-autobusima-policija-poziva-na-oprez/",
+    "title": "U tri dana 11 džepnih krađa u riječkim autobusima, policija poziva na oprez",
+    "timestamp": 1798113801.80499,
+    "root_event": "Policija — zaprimila 11 prijava džepnih krađa u gradskim autobusima — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/buduci-pomorci-darivali-male-pacijente-na-susaku/",
+    "title": "Budući pomorci darivali male pacijente na Sušaku",
+    "timestamp": 1798113801.80499,
+    "root_event": "Pomorski fakultet u Rijeci — darivali male pacijente u KBC-u Rijeka — Rijeka"
   }
 ]
