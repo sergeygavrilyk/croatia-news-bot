@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/video-americki-obavjestajci-tvrde-da-je-rusija-dronovima-sravnila-baric-pogledajte-navodnu-snimku-trenutka-prije-pakla-1597184",
-    "title": "Rusija dronovima sravnila Barič, je li ovo dokaz? Pogledajte navodnu snimku trenutka prije pakla",
-    "timestamp": 1798027410.3253968,
-    "root_event": "Rusija — napad dronovima na tvornicu streljiva — Barič"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/habijan-mozemo-je-glasao-protiv-nezastarijevanja-odakle-sad-briga-za-djecu/",
-    "title": "Habijan: Možemo je glasao protiv nezastarijevanja, odakle sad briga za djecu",
-    "timestamp": 1798027410.3253968,
-    "root_event": "Damir Habijan — optužbe protiv stranke Možemo — Zagreb"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/konavle/zavrseni-su-dani-konavoske-zelene-menestre-bastine-i-vina-ali-to-nije-sve-evo-sto-su-nam-konavljani-jos-pripremili-1597182",
-    "title": "Završeni su Dani konavoske zelene menestre, baštine i vina, ali to nije sve! Evo što su nam Konavljani još pripremili",
-    "timestamp": 1798027410.3253968,
-    "root_event": "Konavljani — završetak manifestacije Dani konavoske zelene menestre — Konavle"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/moje-mjesto-pod-suncem-deset-godina-stvaranja-sigurnog-mjesta-za-djecu-kojoj-je-podrska-najpotrebnija/",
-    "title": "Moje mjesto pod suncem: Deset godina stvaranja sigurnog mjesta za djecu kojoj je podrška najpotrebnija",
-    "timestamp": 1798027410.3253968,
-    "root_event": "Udruga Moje mjesto pod suncem — obljetnica rada — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/recidivist-bez-vozacke-dozvole-upravljao-vozilom-u-zabranjenom-smjeru-pa-izazvao-prometnu-nesrecu-na-a7-odvezen-u-bolnicu/",
-    "title": "Recidivist bez vozačke dozvole upravljao vozilom u zabranjenom smjeru pa izazvao prometnu nesreću na A7; odvezen u bolnicu",
-    "timestamp": 1798027410.3253968,
-    "root_event": "32-godišnji vozač — prometna nesreća na A7 — A7"
-  },
-  {
     "url": "https://www.novilist.hr/rijeka-regija/rijeka/iva-rincic-na-blagdanskom-druzenju-potvrdila-brod-muzej-galeb-otvara-se-do-kraja-2026-godine/",
     "title": "Iva Rinčić na blagdanskom druženju potvrdila: Brod muzej Galeb otvara se do kraja 2026. godine",
     "timestamp": 1798031048.0050335,
@@ -526,5 +496,77 @@
     "title": "Budući pomorci darivali male pacijente na Sušaku",
     "timestamp": 1798113801.80499,
     "root_event": "Pomorski fakultet u Rijeci — darivali male pacijente u KBC-u Rijeka — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/europski-celnici-bozicno-primirje-u-ukrajini-prilika-je-za-trajni-mir/",
+    "title": "Europski čelnici: Božićno primirje u Ukrajini prilika je za trajni mir",
+    "timestamp": 1798117402.114856,
+    "root_event": "Європейські лідери — заява про різдвяне перемир'я — Україна"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/cijene-divljaju-a-ruski-prihodi-od-nafte-i-plina-najnizi-u-sest-godina-rafinerije-im-spaljene/",
+    "title": "Cijene divljaju, a ruski prihodi od nafte i plina najniži u šest godina. Rafinerije im spaljene",
+    "timestamp": 1798117402.114856,
+    "root_event": "Росія — падіння доходів від нафти та газу — РФ"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/spica/celjadi-divni-ste-dubrovkinje-i-dubrovcani-u-najblistavijem-izdanju-na-stradunu-1597346",
+    "title": "Čeljadi, divni ste! Dubrovkinje i Dubrovčani u najblistavijem izdanju na Stradunu",
+    "timestamp": 1798117402.114856,
+    "root_event": "Мешканці — святкування Різдва на Страдуні — Дубровник"
+  },
+  {
+    "url": "https://023.hr/2026/12/tradicija-na-viru-upaljen-badnjak-uz-cestitke-nacelnika-marina-radovica-i-blagdanski-domjenak/",
+    "title": "Tradicija na Viru; Upaljen badnjak uz čestitke načelnika Marina Radovića i blagdanski domjenak",
+    "timestamp": 1798117402.114856,
+    "root_event": "Маріно Радович — запалення бадняка — Вір"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/opca-bolnica-gospic-koji-odjel-ima-najljepsu-jelku/",
+    "title": "Opća bolnica Gospić: Koji odjel ima najljepšu jelku?",
+    "timestamp": 1798117402.114856,
+    "root_event": "Лікарня Госпіч — конкурс на найкращу ялинку — Госпіч"
+  },
+  {
+    "url": "https://023.hr/2026/12/alarm-u-trgovinama-uoci-bozica-povlaci-se-poznati-proizvod-zbog-sumnje-na-pticju-gripu-evo-o-cemu-se-radi/",
+    "title": "ALARM U TRGOVINAMA UOČI BOŽIĆA! Povlači se poznati proizvod zbog sumnje na ptičju gripu, evo o čemu se radi",
+    "timestamp": 1798117402.114856,
+    "root_event": "Державний інспектор — відкликання індички Vindon — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/u-jelenju-obiljezena-35-obljetnica-stradanja-pripadnika-128-brigade-u-gospickom-dackom-domu/",
+    "title": "U Jelenju obilježena 35. obljetnica stradanja pripadnika 128. brigade u gospićkom đačkom domu",
+    "timestamp": 1798117402.114856,
+    "root_event": "Мешканці — річниця загибелі солдатів 128-ї бригади — Єленє"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/obrambena-industrija-trazi-prostor-u-njemackim-automobilskim-pogonima-u-igri-fordova-tvornica-u-kolnu/",
+    "title": "Obrambena industrija traži prostor u njemačkim automobilskim pogonima. U igri Fordova tvornica u Kölnu",
+    "timestamp": 1798117402.114856,
+    "root_event": "Lockheed Martin та Rafael — можливі інвестиції в оборонку — Німеччина"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/dom-kantrida-po-drugi-put-stekao-certifikat-kvalitete-prema-modelu-e-qalin/",
+    "title": "Dom Kantrida po drugi put stekao certifikat kvalitete prema modelu E-Qalin",
+    "timestamp": 1798117402.114856,
+    "root_event": "Будинок Kantrida — сертифікат якості E-Qalin — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/marenda-dobrih-okusa-rijecani-se-druzili-uz-pjesme-rispeta-bakalar-i-vino/",
+    "title": "Marenda dobrih okusa: Riječani se družili uz pjesme Rišpeta, bakalar i vino",
+    "timestamp": 1798117402.114856,
+    "root_event": "Мешканці — захід Marenda dobrih okusa — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/autotrolej-objavio-vozni-red-tijekom-skolskih-praznika/",
+    "title": "Autotrolej objavio vozni red tijekom školskih praznika",
+    "timestamp": 1798117402.114856,
+    "root_event": "Autotrolej — розклад руху на канікули — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/na-kvarneru-se-za-blagdane-ocekuje-50-tisuca-turista-otvoreno-65-hotela/",
+    "title": "Na Kvarneru se za blagdane očekuje 50 tisuća turista, otvoreno 65 hotela",
+    "timestamp": 1798117402.114856,
+    "root_event": "Туристи — прогноз відвідуваності на свята — Кварнер"
   }
 ]
