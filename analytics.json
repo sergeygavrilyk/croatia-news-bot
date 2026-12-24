@@ -1,120 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 10:02:00",
-    "execution_time": 245.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "КАПС у заголовку": 1,
-        "sporta": 1,
-        "košarkaški": 1,
-        "тег RSS nogomet": 1,
-        "turniru": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Jazine u nedjelju bez mobitela: KK Diadora i Marionata Zadar zovu na a → Спорт (Баскетбольний турнір у Задарі) | Сутності: KK Diadora, Marionata Zadar, Jazine, Zadar",
-        "• Novi paket mjera u Kostreni: Povećana socijalna prava i prava starijih → Побут інших міст (Соціальні виплати в Кострені) | Сутності: Općina Kostrena, Kostrena, Centar za starije osobe Kostrena",
-        "• Na magistrali u Kuparima sudar dva vozila; ozlijeđeno je više osoba, p → Побут інших міст (ДТП у Купарах біля Дубровника) | Сутності: Kupari, Opća bolnica Dubrovnik, magistrala",
-        "• Vuk Vuković pristao na trajnu zabranu trgovanja vrijednosnim papirima  → Геоблок (Фінансовий скандал у США) | Сутності: Vuk Vuković, SEC, Oraclum Capital LLC, SAD",
-        "• U teškoj prometnoj nesreći u Žaboriću poginuo 43-godišnjak; u okuci iz → Побут інших міст (Смертельне ДТП у Жаборичі) | Сутності: Žaborić, D-8, Šibenik"
-      ],
-      "rejected_by_reason": {
-        "Спорт": 1,
-        "Побут інших міст": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
-        "[sporta] Učenici iz Zadra i Gospića skupljat će bakine recepte i od njih napraviti turistički suvenir",
-        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
-        "[тег RSS nogomet] PSG prijavio prihod od 802 milijuna eura za prošlu sezonu, dva europska velikana uprihodila su više ",
-        "[turniru] Vaterpolo i humanost. Legende ponovno uskaču u bazen, ovoga puta za osmijehe djece"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 4,
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-15 11:02:01",
     "execution_time": 287.7,
     "funnel": {
@@ -11369,6 +11254,101 @@
     "published_by_model": {
       "gemini-3.6-flash": 3,
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-24 10:01:54",
+    "execution_time": 194.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Srednja talijanska škola u Rijeci izgubila radni spor: Otkaz računovot → Побут інших міст (Трудовий спір у школі в Рієці) | Сутності: Srednja talijanska škola, Rijeka, Općinski sud u Rijeci, 1.500 eura",
+        "• Zadar sufinancira ugradnju dizala u 13 zgrada i obnovu pročelja u povi → Дубль (Повтор новини про ліфти та фасади у Задарі) | Сутності: Grad Zadar, Ministarstvo prostornoga uređenja, Šime Erlić, Tomislav Jukić",
+        "• Milanović uputio božićnu čestitku: Hrvatska ima i domaćih problema koj → Не за тематикою (Церемоніальне різдвяне привітання без рішень) | Сутності: Zoran Milanović, Hrvatska, Bosna i Hercegovina, Božić",
+        "• Premijer čestitao Božić zagrebačkom nadbiskupu → Не за тематикою (Протокольне різдвяне привітання прем'єра) | Сутності: Andrej Plenković, Dražen Kutleša, Hrvatska biskupska konferencija, Katolička Crkva",
+        "• Krk priprema bogat novogodišnji doček: U 2027. ulaze uz 12 glazbenika → Побут інших міст (Локальна новорічна програма на острові Крк) | Сутності: Grad Krk, Turistička zajednica Grada Krka, Veli park, DJ Danko, L’amour Band",
+        "• VIDEO Tek pedesetak ljudi još govori ovim jezikom, a Žejanci su na nje → Не за тематикою (Лінгвістична історія з іншого регіону) | Сутності: Žejanci, Općina Matulji, Tiha noć, UNESCO",
+        "• TZ Opatije dijeli 40.000€ potpora za turistička događanja → Побут інших міст (Локальні гранти туристичної спільноти Опатії) | Сутності: Turistička zajednica grada Opatije, Opatija, 40.000 eura, 2027",
+        "• Delnički vatrogasci dobili spor zbog plaća, JVP mora isplatiti oko 36. → Побут інших міст (Судовий спір пожежників у Делніце) | Сутності: JVP Delnice, Delnice, Općinski sud u Rijeci, 36.000 eura, Boris Lozer"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Дубль": 1,
+        "Не за тематикою": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka",
+        "[тег RSS nogomet] Pochettino se zalaže za dolazak urugvajskog napadača u Man United",
+        "[тег RSS nogomet] Livakoviću se otvara prilika u Barceloni? Odluka će pasti nakon Božića"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
