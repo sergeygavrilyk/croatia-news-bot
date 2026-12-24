@@ -1,175 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 20:02:04",
-    "execution_time": 816.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "URL /sport/": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 22,
-      "rejection_reasons_list": [
-        "• Evo tko je sve u srijedu bez vode → Побут інших міст (відключення води у Дубровнику) | Сутності: Vladka Mačeka, Dubrovnik, Župa dubrovačka, Vodovod",
-        "• Formirana nova vlada Republike Srpske, predvodi je sin Milorada Dodika → Геоблок (політика Боснії і Герцеговини) | Сутності: Republika Srpska, Igor Dodik, Milorad Dodik, SNSD",
-        "• Udruga „Slatki\" Ploče prigodnim ručkom obilježila završetak uspješne g → Побут інших міст (захід асоціації в Ploče) | Сутності: Udruga Slatki, Ploče, Pero Džeko",
-        "• “Gospić je naš dom” objavio ugovor o prodaji zemljišta za tvornicu lit → Побут інших міст (локальні суперечки в Gospić) | Сутності: Gospić, Karlo Starčević, Darko Milinović, Jedro DS Innovation",
-        "• Marija Vezilić: Dobre prehrambene navike stječemo cijelog života, a ne → Світовий шум (поради нутриціолога) | Сутності: Marija Vezilić, Dubrovnik, Zavod za javno zdravstvo",
-        "• Prijelomna vijest iz vrha HDZ-a: Plenković dobio potporu za smjenu Vla → Дубль (дублює новину про smjenu ministra) | Сутності: HDZ, Andrej Plenković, David Vlajčić, Domovinski pokret",
-        "• Jandroković: Predsjedništvo HDZ-a podržalo Plenkovića da Vlajčića razr → Дубль (коментар Яндроковича про smjenu) | Сутності: Gordan Jandroković, Andrej Plenković, David Vlajčić, HDZ",
-        "• Ako igdje u Dubrovniku, onda unutar zidina, gradska vlast doista \"Resp → Побут інших міст (вибори у Дубровнику) | Сутності: Dubrovnik, HDZ, Mato Franković, Marin Krstulović",
-        "• Raspad vladajuće koalicije: Plenković smjenjuje Vlajčića, slaže se nov → Дубль (дублює новину про smjenu ministra) | Сутності: HDZ, Andrej Plenković, David Vlajčić, Sabor",
-        "• Studenti od srca: pridružite se humanitarnoj akciji za Jelu Bender → Побут інших міст (благодійний захід у Дубровнику) | Сутності: Sveučilište u Dubrovniku, Jela Bender, Dubrovnik",
-        "• Božićnice za umirovljenike, korisnike nacionalne naknade za starije, n → Побут інших міст (виплати у Винодольській громаді) | Сутності: Vinodolska općina, Bribir, Drivenik, Tommy",
-        "• Dubrovniku nedostaje ogroman broj liječnika: troškovi gostujućih su mi → Побут інших міст (дефіцит лікарів у Дубровнику) | Сутності: Opća bolnica Dubrovnik, Dubrovnik",
-        "• Ritam Afrike ponovno stiže u Rijeku: Afro ples u novom susretu s Mamad → Побут інших міст (майстер-клас у Рієці) | Сутності: Afro Badinya, Mamadou Abi Seydi, Rijeka",
-        "• EU se nada novom početku u odnosima s Izraelom pod novim premijerom → Геоблок (дипломатія ЄС та Ізраїлю) | Сутності: Kaja Kallas, EU, Izrael, Yair Lapid",
-        "• Evo prilika za posao u državnoj službi; otvoreno pet natječaja u Šiben → Побут інших міст (вакансії у Шибенику та Книні) | Сутності: Šibenik, Knin, Porezna uprava, Carinska uprava",
-        "• Franković podijelio dokument i poručio Milatoviću: Ovo je dokaz da je  → Дубль (реакція на заяву Мілатовича) | Сутності: Mato Franković, Jakov Milatović, Prevlaka, Dubrovnik",
-        "• Predstavljena knjiga dr. Marije Ivaniš i Borne Božidara Piljeka: Preob → Світовий шум (презентація книги про капіталізм) | Сутності: Marija Ivaniš, Borna Božidar Piljek",
-        "• Javier Bardem u obiteljskoj drami zametenoj saharskim pijeskom → Світовий шум (огляд фільму) | Сутності: Javier Bardem, Rodrigo Sorogoyen, Ceuta",
-        "• Mlinarić o Plenkoviću: Ja na prijetnje nikad nisam ustuknuo, kao ni DP → Дубль (коментар Млінарича про smjenu) | Сутності: Stipo Mlinarić, Domovinski pokret, Andrej Plenković",
-        "• Plenković: Ponijeli su se kao nelojalan partner i to će imati svoje ko → Дубль (заява Пленковича про DP) | Сутності: Andrej Plenković, Domovinski pokret, Zec",
-        "• Sveučilište ponosno na znanstvenike i studente, uručene su im zahvalni → Побут інших міст (нагородження в Університеті Рієки) | Сутності: Sveučilište u Rijeci, Goran Hauser, Rijeka",
-        "• “Zajedno za toplije blagdane”: Nastavni zavod PGŽ donirao Kuću utočišt → Побут інших міст (благодійна акція у Рієці) | Сутності: NZZJZ PGŽ, Udruga Depaul, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 11,
-        "Геоблок": 2,
-        "Світовий шум": 3,
-        "Дубль": 6
-      },
-      "updates_marked": 0,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Stručnjaci sa Stanforda objašnjavaju koliko proteina zapravo trebamo i koje su zablude najčešće",
-        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
-        "[URL /sport/] Težak udarac za hrvatski sport. Vaterpolo nije na inicijalnom popisu sportova za OI 2032. u Brisbane",
-        "[URL /sport/] Lider Knicksa Jalen Brunson i klizačica Alysa Liu sportaši godine u izboru agencije AP"
-      ]
-    },
-    "backlog": {
-      "total_size": 27,
-      "sources": {
-        "Zadarski list": 19,
-        "Slobodna dalmacija": 7,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 7,
-      "ukraine_priority": 2,
-      "with_images": 7,
-      "text_only": 0,
-      "og_images_found": 5,
-      "sources": {
-        "Zadarski list": 3,
-        "023": 4
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 2,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash",
-      "gemini-4-hydrogen"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 9,
-    "batch_size": 12,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 6,
-      "gemini-3.8-flash": 1
-    },
-    "time_budget_deferred": 5
-  },
-  {
     "timestamp": "2026-12-16 08:01:59",
     "execution_time": 235.5,
     "funnel": {
@@ -11307,5 +11137,88 @@
     "published_by_model": {
       "gemini-3.6-flash": 2
     }
+  },
+  {
+    "timestamp": "2026-12-24 20:01:55",
+    "execution_time": 49.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Koliko dugo odmrzavati puricu i koja blagdanska jela idu ravno iz zamr → Світовий шум (Кулінарні поради щодо розморожування) | Сутності: BBC Food, purica, hladnjak",
+        "• Jole zatvara Advent na Vojnoviću velikim glazbenim slavljem → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Jole, Advent na Vojnoviću, Dubrovnik",
+        "• Betlehem dočekao kardinala na početku božićnih svečanosti u Svetoj zem → Геоблок (Події в Палестині та Ізраїлі) | Сутності: Pierbattista Pizzaballa, Betlehem, Jeruzalem, Trg jaslica",
+        "• Maslac za prhko tijesto naribajte na krupni ribež umjesto da ga sjecka → Світовий шум (Поради з випічки) | Сутності: Sarah Jampel, King Arthur Baking, maslac",
+        "• Olga Muratti: ‘Neka vrtići rade svoj posao, škole svoj, a roditelji sv → Побут інших міст (Локальне рішення міста Бакар) | Сутності: Olga Muratti, Grad Bakar, Bakar",
+        "• Južnu Ameriku i dalje pogađaju obilne kiše i poplave povezane s El Niñ → Геоблок (Повені в Південній Америці) | Сутності: Južna Amerika, El Niño, Paragvaj",
+        "• Kosor čestitala Mesiću 92. rođendan: “Bilo je uspona i padova, ali kad → Світовий шум (Вітання політика в соцмережах) | Сутності: Jadranka Kosor, Stjepan Mesić, Badnjak",
+        "• Božićni koncert Riječkog komornog zbora “Val” zaključen malom čarolijo → Побут інших міст (Локальний концерт у Рієці) | Сутності: Riječki komorni zbor Val, Rijeka, Doris Kovačić",
+        "• Meloni u Sarajevu: nastavak suradnje na potpori miru, stabilnosti i si → Геоблок (Візит прем'єрки Італії до Боснії) | Сутності: Giorgia Meloni, Sarajevo, EUFOR, BiH"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 3,
+        "Побут інших міст": 3,
+        "Геоблок": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Modrić bi mogao ostati u Milanu i u 43. godini života, a navodno je već nazvao Kovačića"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]

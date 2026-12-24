@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/rijeka-regija/odrzane-edukativne-radionice-za-djecu-mreze-skola-parka-prirode-ucka/",
-    "title": "Održane edukativne radionice za djecu „Mreže škola“ Parka prirode Učka",
-    "timestamp": 1798045356.4005675,
-    "root_event": "Udruga Bioteka — održala edukativne radionice za djecu — Park prirode Učka"
-  },
-  {
-    "url": "https://023.hr/2026/12/whatsapp-u-hrvatskoj-uveo-grupne-razgovore-s-korisnicima-drugih-aplikacija-ali-zasad-samo-jedne/",
-    "title": "WhatsApp u Hrvatskoj uveo grupne razgovore s korisnicima drugih aplikacija, ali zasad samo jedne",
-    "timestamp": 1798045356.4005675,
-    "root_event": "WhatsApp — uveo grupne razgovore s drugim aplikacijama — Hrvatska"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/u-pozadini-sukoba-koncara-i-hep-a-politika/",
-    "title": "U pozadini sukoba Končara i HEP-a – politika",
-    "timestamp": 1798045356.4005675,
-    "root_event": "Končar i HEP — polemika oko natječaja za HE Kosinj — Hrvatska"
-  },
-  {
-    "url": "https://023.hr/2026/12/kera-term-zahvaljuje-kupcima-na-povjerenju-i-svima-zeli-miran-bozic-i-sretnu-2027-godinu/",
-    "title": "KERA TERM zahvaljuje kupcima na povjerenju i svima želi miran Božić i sretnu 2027. godinu",
-    "timestamp": 1798045356.4005675,
-    "root_event": "KERA TERM — blagdanska čestitka kupcima — Zadar"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/nema-ga-na-kugli-zemaljskoj-poznati-zadrani-otkrivaju-zasto-je-badnjak-u-njihovu-gradu-poseban-1597178",
-    "title": "„Nema ga na kugli zemaljskoj“: Poznati Zadrani otkrivaju zašto je Badnjak u njihovu gradu poseban",
-    "timestamp": 1798045356.4005675,
-    "root_event": "Zadrani — proslava Badnjaka u gradu — Zadar"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/plenkovic-vlada-je-stabilna-o-bivsim-partnerima-necu-lose-govoriti-a-mozemo-nam-podmece-problem-pedofilije/",
     "title": "Plenković: Vlada je stabilna. O bivšim partnerima neću loše govoriti, a Možemo nam podmeće problem pedofilije”",
     "timestamp": 1798056226.9633617,
@@ -568,5 +538,59 @@
     "title": "Mate Uzinić: “Podjele, svađe, mržnja i korupcija ne stvaraju društvo u kojem mladi žele ostati”",
     "timestamp": 1798131739.7076683,
     "root_event": "Nadbiskup Mate Uzinić — božićni intervju o društvu i miru — Rijeka"
+  },
+  {
+    "url": "https://023.hr/2026/12/koliko-dugo-odmrzavati-puricu-i-koja-blagdanska-jela-idu-ravno-iz-zamrzivaca/",
+    "title": "Koliko dugo odmrzavati puricu i koja blagdanska jela idu ravno iz zamrzivača",
+    "timestamp": 1798142564.5983574,
+    "root_event": "BBC Food — Рекомендації з розморожування індички та страв — Лондон"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/jole-zatvara-advent-na-vojnovicu-velikim-glazbenim-slavljem-1597389",
+    "title": "Jole zatvara Advent na Vojnoviću velikim glazbenim slavljem",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Jole — Концерт на закритті Адвенту — Дубровник"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/betlehem-docekao-kardinala-na-pocetku-bozicnih-svecanosti-u-svetoj-zemlji/",
+    "title": "Betlehem dočekao kardinala na početku božićnih svečanosti u Svetoj zemlji",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Pierbattista Pizzaballa — Різдвяна процесія та урочистості — Вифлеєм"
+  },
+  {
+    "url": "https://023.hr/2026/12/maslac-za-prhko-tijesto-naribajte-na-krupni-ribez-umjesto-da-ga-sjeckate-nozem/",
+    "title": "Maslac za prhko tijesto naribajte na krupni ribež umjesto da ga sjeckate nožem",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Sarah Jampel — Кулінарна порада щодо натірання масла для тіста — США"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zivot/olga-muratti-neka-vrtici-rade-svoj-posao-skole-svoj-a-roditelji-svoj-bake-i-djedove-treba-pustiti-da-sretno-dozive-starost-1597386",
+    "title": "Olga Muratti: ‘Neka vrtići rade svoj posao, škole svoj, a roditelji svoj. Bake i djedove treba pustiti da sretno dožive starost",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Grad Bakar — Запровадження виплат бабусям і дідусям за догляд за онуками — Бакар"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/juznu-ameriku-i-dalje-pogadaju-obilne-kise-i-poplave-povezane-s-el-ninom/",
+    "title": "Južnu Ameriku i dalje pogađaju obilne kiše i poplave povezane s El Niñom",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Уряд Парагваю — Оголошення надзвичайного стану через повіні та зливи — Парагвай"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/kosor-cestitala-mesicu-92-rodendan-bilo-je-uspona-i-padova-ali-kad-sve-prode/",
+    "title": "Kosor čestitala Mesiću 92. rođendan: “Bilo je uspona i padova, ali kad sve prođe…”",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Jadranka Kosor — Привітання Стипе Месича з 92-річчям — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/bozicni-koncert-rijeckog-komornog-zbora-val-zakljucen-malom-carolijom/",
+    "title": "Božićni koncert Riječkog komornog zbora “Val” zaključen malom čarolijom",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Riječki komorni zbor Val — Різдвяний концерт у каплиці — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/meloni-u-sarajevu-nastavak-suradnje-na-potpori-miru-stabilnosti-i-sigurnosti-u-bih-i-siroj-regiji/",
+    "title": "Meloni u Sarajevu: nastavak suradnje na potpori miru, stabilnosti i sigurnosti u BiH i široj regiji",
+    "timestamp": 1798142564.5983574,
+    "root_event": "Giorgia Meloni — Візит до миротворців EUFOR та Президії BiH — Сараєво"
   }
 ]
