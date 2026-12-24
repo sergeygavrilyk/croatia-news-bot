@@ -1,118 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 09:02:02",
-    "execution_time": 243.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "КАПС у заголовку": 1,
-        "sporta": 1,
-        "košarkaški": 1,
-        "turniru": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Glumi Djeda Mraza drugoj djeci, a za vlastitu kćer već 12 godina čuva  → Не за тематикою (Соціальна проблематика) | Сутності: Hrvatska udruga za ravnopravno roditeljstvo, pravobraniteljica za djecu",
-        "• Penava udario po Plenkoviću: ‘Našao se u ofsajdu. Prije dvije godine n → Вже публікувалось (Політичний конфлікт у коаліції) | Сутності: Ivan Penava, Andrej Plenković, SDSS, Domovinski pokret",
-        "• Ovakvo što rijetko se viđa: kilogram ovog mesa jeftinije od glavice sa → Світовий шум (Ціни на продукти) | Сутності: svinjetina, zelena salata",
-        "• Sukob još od lanjskog listopada. Otkrivamo detalje sastanka na kojem s → Вже публікувалось (Політичний конфлікт у коаліції) | Сутності: Andrej Plenković, Banski dvori, David Vlajčić, Milorad Pupovac",
-        "• Idealno za provod na kućicama: od utorka do četvrtka na Jadranu pretež → Вже публікувалось (Прогноз погоди) | Сутності: DHMZ, Jadran",
-        "• Akcija Uskoka u Brodsko-posavskoj županiji. Među uhićenima zbog korupc → Побут інших міст (Криминал у Славонії) | Сутності: Uskok, Pnuskok, Brodsko-posavska županija",
-        "• Velike mašne, šljokice i boje: zašto se vraća maksimalističko božićno  → Світовий шум (Різдвяні тренди) | Сутності: merrymaxxing",
-        "• Ove sastojke uvijek vrijedi imati u kuhinji za pripremu brzih zimskih  → Світовий шум (Поради з кулінарії) | Сутності: smočnica",
-        "• Gripa se širi, cjepiva nema barem do siječnja. U PGŽ-u broj oboljelih  → Побут інших міст (Ситуація з грипом у Рієці) | Сутності: NZJZ PGŽ, Rijeka, Primorsko-goranska županija"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Вже публікувалось": 3,
-        "Світовий шум": 3,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
-        "[sporta] Učenici iz Zadra i Gospića skupljat će bakine recepte i od njih napraviti turistički suvenir",
-        "[košarkaški] Veliko pojačanje za KK Zadar: Gotovina i Delta Logistika podigli suradnju na novu razinu",
-        "[turniru] Vaterpolo i humanost. Legende ponovno uskaču u bazen, ovoga puta za osmijehe djece",
-        "[тег RSS nogomet] Ivan Jurić glavna je priča u Serie A. Prvi put u karijeri nadmudrio je Spallettija kojemu se sprema ",
-        "[тег RSS nogomet] Englezi slave taktičko remek-djelo hrvatskog stručnjaka, Tottenham na stupu srama"
-      ]
-    },
-    "backlog": {
-      "total_size": 2,
-      "sources": {
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3-flash-preview"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-15 10:02:00",
     "execution_time": 245.4,
     "funnel": {
@@ -11352,5 +11239,136 @@
     "gemini_retries": 6,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-24 09:01:52",
+    "execution_time": 519.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "тег RSS košarka": 2,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 19,
+      "rejection_reasons_list": [
+        "• Rusko veleposlanstvo oštro napalo hrvatske medije zbog pisanja o ekspl → Геоблок (Заяви щодо події в Сербії) | Сутності: Rusko veleposlanstvo, Zagreb, Prva iskra, Srbija",
+        "• Rekordni proračun i nastavak projekata za razvoj županije → Побут інших міст (Бюджет Дубровацько-Неретванської жупанії) | Сутності: Dubrovačko-neretvanska županija, Blaž Pezo, Dubrovnik",
+        "• Advent u Crikvenici i Novom Vinodolskom ulazi u završnicu, evo što nas → Побут інших міст (Адвент у Цриквениці) | Сутності: Crikvenica, Novi Vinodolski, Trg Stjepana Radića",
+        "• Evo što možete pročitati u novom broju Dubrovačkog vjesnika → Побут інших міст (Анонс преси Дубровника) | Сутності: Dubrovački vjesnik, Moskar, Dubrovnik",
+        "• Pavlova s voćem i šlagom: kako ispeći koru koja ne puca ni po vrućem i → Світовий шум (Рецепт десерту) | Сутності: Pavlova, recept, bjelanjci",
+        "• Pet izvedbi Novogodišnjeg koncerta u “Zajcu” uz glazbu koja nas povezu → Побут інших міст (Концерти в Рієці) | Сутності: HNK Ivana pl. Zajca, Riječki simfonijski orkestar, Rijeka",
+        "• Učenici Obrtničke i tehničke škole smislili su način kako roditeljima  → Побут інших міст (Шкільний проект у Дубровнику) | Сутності: Obrtnička i tehnička škola, Dubrovnik, Marijana Milošević",
+        "• Adventska radost u Gospiću → Побут інших міст (Адвент у Госпичі) | Сутності: Pickleball klub Nikola Tesla Croatia, Gospić, Marko Kutlić",
+        "• Jedni su poželjeli bicikl, drugi koturaljke, a netko je od Djeda Božić → Побут інших міст (Дитячий захід у Госпичі) | Сутності: Pickleball klub Nikola Tesla Croatia, Gospić, Marko Kutlić",
+        "• Zarazna bolest zatvorila 73 osobe u kuće pred Božić, među njima i deve → Геоблок (Спалах спалаху кору в Швейцарії) | Сутності: Basel-Stadt, Basel-Landschaft, Švicarska, ospice",
+        "• Zašto je teže spavati kad ste izvan svog doma (i sedam načina za bolji → Світовий шум (Поради щодо сну) | Сутності: spavanje, istraživanje, mozak",
+        "• Borići od lisnatog tijesta postat će vaši omiljeni blagdanski zalogaji → Світовий шум (Кулінарний рецепт) | Сутності: lisnato tijesto, pesto genovese, parmezan",
+        "• U malom creskom selu se božićna koledva ne prekida: Dječaci i muškarci → Побут інших міст (Свято на острові Црес) | Сутності: Loznati, Otok Cres, božićna koledva",
+        "• Kupnja od 200 eura u mömaxu čeka iza zadnjeg prozorčića našeg Advensts → Реклама (Розіграш подарункових сертифікатів) | Сутності: mömax, Cromaris, 023.hr",
+        "• Braća optužena za brutalan napad na maloljetnika na Školjiću puštena n → Побут інших міст (Судовий процес у Рієці) | Сутності: Josip Vinković, Tihomir Vinković, Županijski sud u Rijeci",
+        "• Potraga za nestalim kajakašem ušla u četvrti dan, spasioci analiziraju → Побут інших міст (Пошукова операція в Рієці) | Сутності: HGSS Stanica Rijeka, Rječina, Diego Košta",
+        "• Odlazak posljednjeg holivudskog klasika. Clint Eastwood utjelovio je A → Геоблок (Смерть американського актора) | Сутності: Clint Eastwood, Carmel-by-the-Sea, Susie Arons",
+        "• Zoran Ferić napisao je roman o djevojci koju su skrivali od svijeta i  → Не за тематикою (Огляд художньої книги) | Сутності: Zoran Ferić, Balada o sretnoj osobi, Rab",
+        "• “Kopije su uvijek bezvrijedne”: Saša Šekoranja otkriva što misli o Ins → Світовий шум (Інтерв'ю про дизайн) | Сутності: Saša Šekoranja, Akademija likovnih umjetnosti, Zagreb"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 10,
+        "Світовий шум": 4,
+        "Реклама": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 3,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka",
+        "[тег RSS košarka] Poznato tko čeka Cibonu ako dobije Francuze u Ligi prvaka",
+        "[тег RSS košarka] Zubac jedini od hrvatskih igrača zaigrao uoči Božića, Dončić se ozlijedio u porazu Lakersa protiv De",
+        "[тег RSS nogomet] Cristiano Ronaldo sve bliže brojci od tisuću golova! Bio je jedan od junaka pobjede protiv ekipe hrv"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 6,
+      "text_only": 0,
+      "og_images_found": 5,
+      "sources": {
+        "023": 5,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 3,
+      "gemini-4-hydrogen": 3
+    }
   }
 ]
