@@ -1,99 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 17:02:20",
-    "execution_time": 10.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Stručnjaci sa Stanforda objašnjavaju koliko proteina zapravo trebamo i koje su zablude najčešće",
-        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
-        "[URL /sport/] Poznata imena stižu na ovogodišnji Dubrovnik Prestige: ‘Od Bake Sliškovića do Jerka Leka‘",
-        "[тег RSS nogomet] Lionel Messi je opet dobio nagradu za najkorisnijeg igrača MLS lige: “Ove godine nismo ostvarili cil"
-      ]
-    },
-    "backlog": {
-      "total_size": 42,
-      "sources": {
-        "Zadarski list": 26,
-        "Slobodna dalmacija": 11,
-        "023": 5
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 12,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-15 20:02:04",
     "execution_time": 816.6,
     "funnel": {
@@ -11302,6 +11208,104 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-24 17:01:43",
+    "execution_time": 122.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Video: dok drugi bor kite u svojim domovima, udruga iz Ploča dosjetila → Побут інших міст (Локальна подія в місті Плоче) | Сутності: Udruga Periska, Gradska plaža, Ploče",
+        "• Nadbiskup Kutleša uputio božićnu čestitku: “Hrvatsku gradimo kao dom u → Не за тематикою (Різдвяне привітання загребського архиєпископа) | Сутності: Dražen Kutleša, Zagrebački nadbiskup, Zagreb, Hrvatska",
+        "• EKSPLOZIVAN INTERVJU Kapović teško optužuje zadarski MUP, DORH i sud,  → Вже публікувалось (Заяви та коментарі Каповича щодо його відсторонення) | Сутності: Kristijan Kapović, MUP, DORH, Vir, Zadar",
+        "• Slika Senja na Badnjak: Druženje u blagdanskoj atmosferi uz dobru glaz → Побут інших міст (Локальний захід у місті Сень) | Сутності: Grad Senj, Frankopanski trg, Allegro band, Senj",
+        "• Pločanski branitelji na Badnji dan razveselili sugrađane mirisnim baka → Побут інших міст (Частування бакаларом у місті Плоче) | Сутності: Udruga branitelja Grada Ploča, Grad Ploče, Ploče",
+        "• Mate Uzinić: “Podjele, svađe, mržnja i korupcija ne stvaraju društvo u → Не за тематикою (Інтерв'ю архиєпископа Рієки) | Сутності: Mate Uzinić, Riječki nadbiskup, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Не за тематикою": 2,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Modrić bi mogao ostati u Milanu i u 43. godini života, a navodno je već nazvao Kovačića",
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka",
+        "[тег RSS nogomet] Ivan Jurić ostaje bez Varele. Portugalac je tražena roba ove zime",
+        "[тег RSS sport] Utrke skijaškog Svjetskog kupa uskoro i u Azerbajdžanu?",
+        "[тег RSS nogomet] Richarlison iz Tottenhama seli u Tursku, ondje ga čekaju dva stara rivala",
+        "[тег RSS nogomet] EA Sports: Modrić, Budimir i Vušković nominirani za momčad svijeta u 2026. godini"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 1,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
