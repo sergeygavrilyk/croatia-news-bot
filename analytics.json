@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 08:01:48",
-    "execution_time": 310.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 10,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "КАПС у заголовку": 1,
-        "sporta": 1,
-        "тег RSS nogomet": 2,
-        "тег RSS košarka": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• U prometnoj nesreći u Kuparima ozlijeđeno više osoba → Побут інших міст (ДТП у Kupari біля Дубровника) | Сутності: Kupari, Opća bolnica Dubrovnik, magistrala",
-        "• Željko Raguž o Radničkom domu u Gružu: ‘Nismo htjeli kratkoročni najam → Побут інших міст (Ремонт будівлі у Дубровнику) | Сутності: Željko Raguž, Radnički dom, Gruž, Libertas, Luka Dubrovnik",
-        "• Kiša, dekica i još jedan komad kolača: Valerija i Lucija iz Zadra osvo → Реклама (Промо-розіграш подарунків порталу) | Сутності: 023.hr, Capo Grill, Hara centar Zadar, OPG Matulić, Slatka tajna",
-        "• “Štefica Cvek” i “Na čijoj strani”: Dvije predstave, dva različita odg → Побут інших міст (Театральні вистави у Загребі) | Сутності: HNK2, Štefica Cvek, Na čijoj strani, Lenka Udovički, Zagreb",
-        "• Opatijski Kukali nisu kukali zbog hladnog mora: ‘ Oduvijek nam je bila → Побут інших міст (Локальна подія купальників у Дубровнику) | Сутності: Opatijski kukali, Banje, Prevlaca, Dubrovnik, Konavle",
-        "• FOTO Riječki mališani zaplesali “Orašara” uz profesionalne baletne sol → Побут інших міст (Дитячий балет у Рієці) | Сутності: HKD na Sušaku, Plesna radionica M, Rijeka, HNK Split, Orašar",
-        "• Ivan Babić dobitnik Književne nagrade Stipana Bilića-Prcića → Не за тематикою (Вручення літературної премії у Загребі) | Сутності: Ivan Babić, Književna nagrada Stipana Bilića-Prcića, HAZU, Zagreb, Zvonko Kusić"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Реклама": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Klub star manje od četiri godine osvojio županijsko prvenstvo u karateu",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “GODINA NULTA ” u Cinestaru Zadar",
-        "[sporta] Učenici iz Zadra i Gospića skupljat će bakine recepte i od njih napraviti turistički suvenir",
-        "[тег RSS nogomet] Ivan Jurić glavna je priča u Serie A. Prvi put u karijeri nadmudrio je Spallettija kojemu se sprema ",
-        "[тег RSS nogomet] Englezi slave taktičko remek-djelo hrvatskog stručnjaka, Tottenham na stupu srama",
-        "[тег RSS košarka] Lakersi slomili Pelicanse i bez Luke Dončića. Warriorsi doživjeli prvi poraz po povratku Curryja",
-        "[тег RSS košarka] Susjedski košarkaški derbi opravdao je očekivanja. Kvarneru je opet presudila jedna lopta…"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 4,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3-flash-preview",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-15 09:02:02",
     "execution_time": 243.0,
     "funnel": {
@@ -11368,5 +11264,93 @@
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
+  },
+  {
+    "timestamp": "2026-12-24 08:01:46",
+    "execution_time": 121.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 9,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar serijom 15:0 slomio Dubravu za četvrtfinale Kupa, Mirčeta zabio šest trica",
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka"
+      ]
+    },
+    "backlog": {
+      "total_size": 21,
+      "sources": {
+        "023": 7,
+        "Slobodna dalmacija": 5,
+        "Zadarski list": 9
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "deadline"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
