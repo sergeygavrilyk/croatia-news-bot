@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/srpska-dvostruka-igra-razbjesnila-moskvu-americki-obavjestajci-otkrili-nove-detalje-evo-kako-su-rusi-raznijeli-tvornicu-streljiva-1597157",
-    "title": "Srpska dvostruka igra razbjesnila Moskvu: Američki obavještajci otkrili nove detalje: evo kako su Rusi raznijeli tvornicu streljiva",
-    "timestamp": 1798020230.7873478,
-    "root_event": "New York Times — Напад дронами на сербський завод боєприпасів — Сербія"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/matijevica-prije-sjednice-vlade-pitali-hoce-li-biti-novi-ministar-ja-sam-vojnik-stranke-tu-sam-da-pomognem/",
-    "title": "Matijevića prije sjednice Vlade pitali hoće li biti novi ministar: ‘Ja sam vojnik stranke, tu sam da pomognem’",
-    "timestamp": 1798020230.7873478,
-    "root_event": "Ivan Matijević — Коментар про посаду міністра — Загреб"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/u-nedjelju-blagoslov-pocetka-radova-na-izgradnji-crkve-u-novoj-mokosici-1597161",
-    "title": "U nedjelju blagoslov početka radova na izgradnji crkve u Novoj Mokošici",
-    "timestamp": 1798020230.7873478,
-    "root_event": "Dubrovačka biskupija — Благословення початку будівництва церкви — Нова Мокошиця"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/habijan-zestoko-odgovorio-hajdasu-doncicu-smjena-turudica-to-je-skandalozno/",
-    "title": "Habijan žestoko odgovorio Hajdašu Dončiću: “Smjena Turudića? To je skandalozno”",
-    "timestamp": 1798020230.7873478,
-    "root_event": "Damir Habijan — Коментар щодо заяви про звільнення Турудича — Загреб"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/crna-kronika/provalio-u-samoposluzni-uredaj-u-opatiji/",
     "title": "Provalio u samoposlužni uređaj u Opatiji",
     "timestamp": 1798023780.6220465,
@@ -484,5 +460,29 @@
     "title": "Delnički vatrogasci dobili spor zbog plaća, JVP mora isplatiti oko 36.000€",
     "timestamp": 1798106574.4227564,
     "root_event": "Пожежники JVP Delnice — виграли суд щодо зарплат на 36 000 євро — Делніце"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/otoci/otok-krk-nudi-super-druzenja-treba-samo-doci-i-uzivati/",
+    "title": "Otok Krk nudi super druženja, treba samo doći i uživati",
+    "timestamp": 1798110140.3676796,
+    "root_event": "Острів Крк — проходять різдвяні адвентні заходи — острів Крк"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/rif/fit-napunio-pogon-kulture-publika-pjevala-uglas-s-bendom/",
+    "title": "FIT napunio Pogon kulture, publika pjevala uglas s bendom",
+    "timestamp": 1798110140.3676796,
+    "root_event": "Гурт FIT — дав передсвятковий концерт у клубі Pogon kulture — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/more/premda-se-mislilo-da-ih-nema-pronadene-su-tri-zutoperajne-tune-u-jadranu/",
+    "title": "Premda se mislilo da ih nema, pronađene su tri žutoperajne tune u Jadranu!",
+    "timestamp": 1798110140.3676796,
+    "root_event": "Перо Угаркович та рибалки — зафіксували трьох жовтоперих тунців — Адріатичне море"
+  },
+  {
+    "url": "https://www.novilist.hr/more/ribolov-iz-snova-u-tri-dana-ribolova-skoro-dozivio-havariju-i-ulovio-dva-ogromna-zubaca/",
+    "title": "Ribolov iz snova. U tri dana ribolova skoro doživio havariju i ulovio dva ogromna zubaca",
+    "timestamp": 1798110140.3676796,
+    "root_event": "Борна Шкорняк — розповів про триденну риболовлю та улов двох зубанів — море"
   }
 ]
