@@ -1,99 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15 15:01:57",
-    "execution_time": 118.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Koje brašno odabrati za blagdanske kekse i kako udio bjelančevina mijenja njihovu teksturu",
-        "[URL /sport/] Poznata imena stižu na ovogodišnji Dubrovnik Prestige: ‘Od Bake Sliškovića do Jerka Leka‘",
-        "[URL /sport/] Square večeras protiv Fotexa lovi četvrtfinale Kupa!",
-        "[тег RSS nogomet] Wayne Rooney o igračima Uniteda: “Ponašaju se kao djeca, ne trče, ne idu agresivno u duele…”",
-        "[promo] Addiko banka osvojila broncu na European Excellence Awards za kampanju „Glasno o novcu”"
-      ]
-    },
-    "backlog": {
-      "total_size": 18,
-      "sources": {
-        "Zadarski list": 7,
-        "Slobodna dalmacija": 7,
-        "023": 4
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemini-3.5-flash-lite",
-      "translate: gemma-4-31b-it",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-15 16:02:19",
     "execution_time": 102.1,
     "funnel": {
@@ -11280,6 +11186,125 @@
     "approved_kept": 2,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-24 15:02:18",
+    "execution_time": 238.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• VIDEO Želimir Puljić: ‘Bojim se da se ponovno javljaju zlodusi prošlos → Не за тематикою (Абстрактні роздуми в подкасті) | Сутності: Želimir Puljić, Crkva, Zadarski list, Toni Perinić",
+        "• Noćna kontrola u Zadru: Zaustavili 44-godišnjakinju s 1,85 promila i b → Вже публікувалось (Подія вже є в історії) | Сутності: Ulica 159. brigade HV-a, Policijska postaja Zadar, Zadar, 1,85 promila",
+        "• Na A7 vozio pijan, napuhao 2,15 promila. Srbin u Dramlju uhvaćen bez v → Побут інших міст (ДТП та алкоголь у Рієці та Драмлі) | Сутності: A7, Rijeka, Crikvenica, Dramalj",
+        "• Zadarska policija u samo 25 minuta oduzela 30 komada pirotehnike od ma → Вже публікувалось (Подія вже є в історії) | Сутності: Novi Bokanjac, Policijska postaja Zadar, Mir i dobro, Zadar",
+        "• Jandroković: Božićna poruka mira ima posebno značenje u vrijeme sukoba → Не за тематикою (Стандартне святкове привітання політика) | Сутності: Gordan Jandroković, Hrvatski sabor, Božić"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Вже публікувалось": 2,
+        "Побут інших міст": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 2,
+    "translation_rejected_by_model": {
+      "gemini-3.5-flash-lite": {
+        "сувора перевірка": 1
+      }
+    },
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 2
     }
   }
 ]
