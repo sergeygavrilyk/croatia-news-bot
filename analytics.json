@@ -1,188 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 17:01:58",
-    "execution_time": 824.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "turniru": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 25,
-      "rejection_reasons_list": [
-        "• Preokret na suđenju braći Vinković, vještak danas ustvrdio: Ozljede ma → Побут інших міст (Судовий процес у Рієці) | Сутності: Županijski sud u Rijeci, braća Vinković, Školjić",
-        "• Automobil najmanje goriva troši pri brzini između 65 i 80 km/h, pokaza → Світовий шум | Сутності: Oak Ridge, SAD, Ministarstvo energetike",
-        "• Posljednje izdanje Konovizije planirano u ožujku 2027. godine → Побут інших міст (Захід у Цавтаті) | Сутності: Konovizija, Hotel Croatia, Cavtat",
-        "• Čistoća za blagdane pomiče odvoz otpada, provjerite kad kamion dolazi  → Вже публікувалось (Розклад вивозу сміття в Задарі) | Сутності: Čistoća d.o.o., Zadar, Pašman, Poličnik",
-        "• Diže li se i vama kosa na glavi od ‘bombanja‘? Krenula prodaja piroteh → Побут інших міст (Скарги на піротехніку в Дубровнику) | Сутності: Dubrovnik, Zakon o pirotehnici",
-        "• Stigle grede za obnovu kule Drezvenik → Побут інших міст (Реставрація вежі в Дубровнику) | Сутності: Društvo prijatelja dubrovačke starine, Kula Drezvenik, Dubrovnik",
-        "• Održana sjednica Upravnog odbora Zaklade Otac Ivan Fiorović → Побут інших міст (Засідання в Конавле) | Сутності: Zaklada Otac Ivan Fiorović, Konavle, Cavtat",
-        "• Zadar se oprašta od svog umjetnika: otišao je Nilo Karuc, a s njim i d → Вже публікувалось (Некролог Ніло Каруца) | Сутності: Nilo Karuc, Zadar, Ana Kanjer",
-        "• HUP želi okupiti glazbenu industriju, no ostaje pitanje tko će financi → Не за тематикою (Презентація стратегії музичної індустрії) | Сутності: HUP, Hrvatska glazbena industrija, Zagreb",
-        "• Sunčana srijeda zadnji je predah prije juga, a od vikenda Zadru stiže  → Вже публікувалось (Прогноз погоди для Задара) | Сутності: Zadar, Benkovac, Gračac",
-        "• “Božesačuvaj nas devedesetih”: Monografija o ključnim godinama stvaran → Побут інших міст (Презентація книги в Рієці) | Сутності: Gradska knjižnica Rijeka, Albino Uršić, Boris Kuk",
-        "• Rapski predškolci i njihovi gosti priređuju “Božić s Pahuljicama” → Побут інших міст (Захід на острові Раб) | Сутності: DV Pahuljica, Rab, Božić s Pahuljicama",
-        "• Večeras se u Galeriji Otok otvara izložba Katarine Alamat Kusijanović → Побут інших міст (Виставка в Дубровнику) | Сутності: Galerija Otok, Katarina Alamat Kusijanović, Dubrovnik",
-        "• Mladi rapski glazbenici u petak priređuju tradicionalni božićni koncer → Побут інших міст (Концерт на острові Раб) | Сутності: Zimsko kino Rab, Rab, Glazbena škola Ivana Matetića Ronjgova",
-        "• Most tražio besplatan vrtić, veće naknade za bebe, pomoć za starije... → Побут інших міст (Сесія міськради Метковича) | Сутності: Most Metković, Metković, Gradsko vijeće",
-        "• Održava predavanja mađarskih arhivista i povjesničara u Državnom arhiv → Побут інших міст (Лекція в Рієці) | Сутності: Državni arhiv u Rijeci, Csaba T. Reisz, Ágnes Ordasi",
-        "• U subotu uz Slobodnu Dalmaciju na dar godišnji poslovni magazin Premiu → Реклама (Промо видання газети) | Сутності: Slobodna Dalmacija, Premium, Paško Burnać",
-        "• Subota za večernji izlazak, a nedjelja za brunch: Đir na placi vraća s → Побут інших міст (Ярмарок у Дубровнику) | Сутності: Gruž, Dubrovnik, Sanitat Dubrovnik",
-        "• Što ćemo peći za Božić? Dobar komad biramo prema tome kako ga želimo p → Світовий шум | Сутності: Božić, mesnica",
-        "• VMO Školjić – Stari grad: Prošlo pola roka za sanaciju garaže, radovi  → Побут інших міст (Ремонт гаража в Рієці) | Сутності: MO Školjić - Stari grad, Rijeka, Best In Parking",
-        "• Metkovski mostovci nezadovoljni: ‘Za veće plaće uprave ima novca, za n → Дубль (Дублікат новини про Меткович) | Сутності: Most Metković, Metković, Gradsko vijeće",
-        "• Koncert “Božić je judi 2026” u nedjelju u senjskoj katedrali → Побут інших міст (Концерт у Сені) | Сутності: Senj, Katedrala Uznesenja BDM, Radio Rijeka",
-        "• Župan Blaž Pezo i pročelnica Đurđica Popović obišli domove za starije, → Побут інших міст (Візит губернатора в Дубровнику) | Сутності: Blaž Pezo, Dubrovačko-neretvanska županija, Dom Maslina",
-        "• Dubrovački branitelj Đuro Kovačević: ‘Gostovanje u Nu2 mi je 500% prom → Побут інших міст (Інтерв'ю ветерана з Дубровника) | Сутності: Đuro Kovačević, Nedjeljom u 2, Dubrovnik",
-        "• Franković: ‘Kad o nekoj temi ne znate ništa, šutnja je ipak bolja opci → Побут інших міст (Політична суперечка в Дубровнику) | Сутності: Mato Franković, Anita Bonačić Obradović, Dubrovnik"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 17,
-        "Світовий шум": 2,
-        "Вже публікувалось": 3,
-        "Не за тематикою": 1,
-        "Реклама": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Povratni poziv i riječ dogovorena s obitelji pomažu protiv prevaranata koji umjetnom inteligencijom ",
-        "[тег RSS lifestyle] Kako zamotati poklon kad nedostaje nekoliko centimetara papira: okrenite kutiju dijagonalno",
-        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
-        "[sporta] Glasajte za Dubrovnik u izboru za Najljepši advent u Hrvatskoj",
-        "[turniru] Mlada Zadranka Anđela Gambiraža tri dana zaredom na pobjedničkom postolju u Slovačkoj, odličan i Bep",
-        "[URL /sport/] Hrvatske rukometašice doživjele očekivani poraz od Francuske na oproštaju od EP-a",
-        "[тег RSS nogomet] Layec zaključio da je Pajač dobro odradio posao u Jadranskom derbiju. Rijekin pogodak uopće nije spo",
-        "[URL /sport/] World Aquatics najavio borbu za ostanak vaterpola i daljinskog plivanja na OI"
-      ]
-    },
-    "backlog": {
-      "total_size": 20,
-      "sources": {
-        "Zadarski list": 13,
-        "Slobodna dalmacija": 7
-      }
-    },
-    "published": {
-      "total": 10,
-      "ukraine_priority": 0,
-      "with_images": 9,
-      "text_only": 1,
-      "og_images_found": 3,
-      "sources": {
-        "Zadarski list": 5,
-        "023": 3,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 3,
-      "gemma-4-31b-it": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.8-flash",
-      "gemini-4-hydrogen"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 7,
-    "batch_size": 12,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemma-4-31b-it": 6,
-      "gemini-3.6-flash": 4
-    },
-    "time_budget_deferred": 2
-  },
-  {
     "timestamp": "2026-12-16 20:01:56",
     "execution_time": 206.3,
     "funnel": {
@@ -11137,6 +10954,104 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-25 17:02:12",
+    "execution_time": 201.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 27,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "nogometa": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• EUCOM kaže da se božićno primirje u Ukrajini poštuje → Вже публікувалось (Заява щодо перемир'я без нових рішень) | Сутності: EUCOM, David Arahamija, Ukrajina, Rusija",
+        "• Kralj Charles na božićnoj misi bez Camille → Геоблок (Подія у Великій Британії) | Сутності: Kralj Charles, princ William, princeza Kate, Camilla, Sandringham",
+        "• Podijeljene reakcije na dugoiščekivanu novu seriju o Harryju Potteru:  → Світовий шум (Реакції на телесеріал) | Сутності: Harry Potter, HBO, HBO Max, J. K. Rowling"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Геоблок": 1,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 19,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Povišen krvni tlak: koliko se kretati i koje vježbe bolje izbjegavati",
+        "[тег RSS lifestyle] Ivana Perić, čija je nevjerojatna transformacija inspirirala mnoge, podijelila praktične savjete kak",
+        "[nogometa] U noćnom hororu uz još dvije osobe, poginuo je prvi čovjek sarajevskog nogometa. Scene su zastrašuju",
+        "[тег RSS nogomet] Opatija angažirala starijeg brata bivšeg napadača Rijeke i aktualnog napadača Torina"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 1
     }
   }
 ]
