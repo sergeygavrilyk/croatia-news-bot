@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 14:01:52",
-    "execution_time": 172.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "promo": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
-        "[sporta] Zadarski Advent u utrci za najljepši u Hrvatskoj, glasati se može do utorka",
-        "[promo] Čajanka s Bakom i Djedom Božićnjakom u Toweru ove subote 19.12. u 10 sati",
-        "[URL /sport/] Olimpijska pobjednica iz Pariza pozvala vaterpolsku zajednicu na akciju kako bi se spriječilo izbaci"
-      ]
-    },
-    "backlog": {
-      "total_size": 30,
-      "sources": {
-        "023": 4,
-        "Slobodna dalmacija": 14,
-        "Zadarski list": 12
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash",
-      "translate: gemma-4-31b-it"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-16 15:02:24",
     "execution_time": 198.6,
     "funnel": {
@@ -11150,5 +11055,99 @@
     "gemini_retries": 1,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-25 14:01:45",
+    "execution_time": 128.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 27,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "nogometa": 1,
+        "тег RSS nogomet": 1,
+        "nogometom": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Nadbiskup Mate Uzinić: Božić je obećanje da tama nema posljednju riječ → Світовий шум (релігійна проповідь) | Сутності: Nadbiskup Mate Uzinić, Božić",
+        "• Prekrasno sunčano vrijeme izmamilo Dubrovčane u Grad: kamenom ljepotic → Побут інших міст (прогулянка політиків у Дубровнику) | Сутності: Dubrovčane, Dubravka Šuica, Nina Obuljen Koržinek, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Побут інших міст": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 19,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Ivana Perić, čija je nevjerojatna transformacija inspirirala mnoge, podijelila praktične savjete kak",
+        "[nogometa] U noćnom hororu uz još dvije osobe, poginuo je prvi čovjek sarajevskog nogometa. Scene su zastrašuju",
+        "[тег RSS nogomet] Donedavni talijanski nogometni reprezentativac blizu je preuzimanja klupe kluba iz Serie A",
+        "[nogometom] Tragični požar u Sarajevu možda podmetnut, veze s nogometom u fokusu",
+        "[URL /sport/] VIDEO HNK Rijeka je objavila Božićnu čestitku i poručila navijačima: “Vi ste snaga koja nas prati…”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 1
+    }
   }
 ]
