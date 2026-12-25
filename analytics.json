@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 08:01:59",
-    "execution_time": 235.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 9,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "promo": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Eksplozije u Srbiji zadale novi udarac Europi. Sve je veći problem s o → Геоблок (Подія в Сербії) | Сутності: Srbija, TNT, Ukrajina",
-        "• Baćinci poručuju: Odbijamo da se projekt zaštite od poplava koristi ka → Побут інших міст (Локальний протест у Плочі) | Сутності: Grad Ploča, Baćinska jezera, Ustav RH",
-        "• Ićo u petak pjeva u Privlaci, a u subotu Djed Mraz dijeli darove svoj  → Не за тематикою (Локальний концерт у Привлаці) | Сутності: Ivica Sikirić Ićo, Privlaca, Bibinje",
-        "• U cijeloj Hrvatskoj samo jedan razred: ‘Imali smo slučajeve da netko z → Не за тематикою (Загальна стаття про освіту) | Сутності: Hrvatski zavod za zapošljavanje, osmaši, maturanti",
-        "• Kod Trumpa se na summitu G20 plaća čak i voda. Bočica s njegovim imeno → Геоблок (Подія в США) | Сутності: Trump, G20, Miami",
-        "• Dirljiv apel iz dubrovačkog azila: ‘Svi su drugi otišli kući, samo nji → Побут інших міст (Притулок для тварин у Дубровнику) | Сутності: dubrovački azil, Dina, Lea",
-        "• Kućica u cvijeću kao mučilište. Potresna priča o djevojčici koja nikad → Світовий шум (Огляд книги) | Сутності: Gabriela Rukelj Kraškovič, roman",
-        "• “Snaga tišine” u fokusu lošinjskih fotografa: Jedanaest autora predsta → Побут інших міст (Виставка у Лошині) | Сутності: Foto-klub Lošinj, galerija Fritzi, Lošinjski muzej",
-        "• Iza jedne od najpoznatijih riječkih palača stoji mađarski arhitekt: Ot → Побут інших міст (Виставка в Рієці) | Сутності: Palača šećera, Gyózó Czigler, Rijeka",
-        "• Kreće istraga koja predstavlja noćnu moru za Netanyahua. Nova vlada ot → Геоблок (Подія в Ізраїлі) | Сутності: Gadija Eisenkota, Benjamin Netanyahu, Izrael"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 3,
-        "Побут інших міст": 4,
-        "Не за тематикою": 2,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Višnje pod snijegom: kolač s višnjama i parfe kremom za koji se biskvit peče 20 minuta",
-        "[promo] Po stoti put pod dekicom uz isti film: blagdanske preporuke čitateljica donijele su darove 15. dana ",
-        "[URL /sport/] Igor Računica sudjelovao na humanitarnom turniru ‘Četiri tvrđave – četiri kapetana. Jedan Šibenik‘",
-        "[тег RSS košarka] VIDEO Victor Wembanyama je ponovo briljirao u pobjedi Spursa. Hezonja je to promatrao s klupe"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 6,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 2
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-16 09:01:56",
     "execution_time": 195.1,
     "funnel": {
@@ -11220,5 +11122,117 @@
     "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-25 08:01:56",
+    "execution_time": 184.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 11,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS nogomet": 1,
+        "тег RSS košarka": 2,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Polnoćka napunila gospićku katedralu, na Trgu Stjepana Radića uprizore → Побут інших міст (Госпич) | Сутності: Gospić, Marko Medo, Trg Stjepana Radića",
+        "• Dubrovačko-neretvanski župan Blaž Pezo: Neka nas duh Božića potakne na → Побут інших міст (Дубровник) | Сутності: Blaž Pezo, Dubrovačko-neretvanska županija",
+        "• Velike promjene u sustavu obrazovanja: Apel za knjigu mijenja i državn → Не за тематикою | Сутності: Zagreb, Ministarstvo obrazovanja",
+        "• Dubrovački gradonačelnik Mato Franković: Božić nas iznova podsjeća na  → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik",
+        "• Pun stol ne znači da nitko nije usamljen: Psihologinja otkriva što nam → Світовий шум | Сутності: Božić, Psihologinja",
+        "• Ovo se ne viđa svaki dan! Božićno drvce zaplivаlo pod morem - pogledaj → Побут інших міст (Плоче) | Сутності: Ploče, Periska",
+        "• U Srbiji traje predizborna šutnja, Vučić poziva na bojkot predsjedničk → Геоблок (Сербія) | Сутності: Beograd, Aleksandar Vučić, Radomir Saičić",
+        "• Dubrovački biskup Roko Glasnović: Božja blizina nas obvezuje da učinim → Побут інших міст (Дубровник) | Сутності: Roko Glasnović, Dubrovnik",
+        "• FOTO/VIDEO Ronioci u dva urona u Njivicama izvadili gotovo dva kubika  → Побут інших міст (Ньївіце) | Сутності: Njivice, DeepCleanup, Aminess, Pelagos",
+        "• Blagdan je Božića; Nadbiskup Milan Zgrablić  u 11 sati predvodi misu u → Вже публікувалось (Задар) | Сутності: Milan Zgrablić, Zadar, katedrala sv. Stošije",
+        "• Bogata baština Božića; Zašto se nekad na taj dan slavila Nova godina i → Світовий шум | Сутності: Božić, Nova godina",
+        "• Predsjednik Milanović uputio božićnu čestitku građanima: „Najveća mi j → Не за тематикою | Сутності: Zoran Milanović, Hrvatska, Bosna i Hercegovina"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Не за тематикою": 2,
+        "Світовий шум": 2,
+        "Геоблок": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS nogomet] HNS se pohvalio s fotkama iz Velike Gorice. Evo kako trenutno izgleda kamp",
+        "[тег RSS košarka] Karl-Anthony Towns produžio ugovor s aktualnim NBA prvacima. Zaradit će 220 milijuna dolara",
+        "[URL /sport/] Američki tabloidi tvrde da se romansa Carlosa Alcaraza i atraktivne manekenke „zahuktava“",
+        "[тег RSS košarka] Večeras se sprema NBA spektakl: Repriza finala u New Yorku, te emotivni povratak LeBrona u LA",
+        "[URL /sport/] VIDEO Cedric Doumbe uspavao Jakea Paula u Dubaiju, večer završila kaosom u ringu"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
