@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 15:02:24",
-    "execution_time": 198.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "turniru": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 3,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako zamotati poklon kad nedostaje nekoliko centimetara papira: okrenite kutiju dijagonalno",
-        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
-        "[turniru] Mlada Zadranka Anđela Gambiraža tri dana zaredom na pobjedničkom postolju u Slovačkoj, odličan i Bep",
-        "[promo] Čajanka s Bakom i Djedom Božićnjakom u Toweru ove subote 19.12. u 10 sati"
-      ]
-    },
-    "backlog": {
-      "total_size": 42,
-      "sources": {
-        "023": 5,
-        "Slobodna dalmacija": 19,
-        "Zadarski list": 18
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 9,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-16 16:01:45",
     "execution_time": 190.1,
     "funnel": {
@@ -11149,5 +11054,90 @@
     "published_by_model": {
       "gemini-4-hydrogen": 1
     }
+  },
+  {
+    "timestamp": "2026-12-25 15:02:18",
+    "execution_time": 104.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "nogometa": 1,
+        "тег RSS nogomet": 2,
+        "nogometom": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Zgrablić: U očima Božjim nijedan čovjek nije bezvrijedan ili nedostoja → Вже публікувалось (Подія та різдвяне послання архієпископа вже були в історії) | Сутності: Milan Zgrablić, katedrala sv. Stošije, Zadar",
+        "• Uhićen načelnik Novog Virja koji je pijan napao policajca → Побут інших міст (Локальний інцидент у муніципалітеті Ново Вірє) | Сутності: Mirko Remetović, Novo Virje, policija",
+        "• Lovran u blagdanskom ozračju: Od božićnih melodija do vatrenih latinoa → Побут інших міст (Локальний концерт у Ловрані) | Сутності: Lovran, KUD Lovor, Puhački orkestar Lovran",
+        "• Štacion slavio u blagdanskom ozračju: Gustafi i Belfast Food zaokružil → Побут інших міст (Локальний концерт у Матулях) | Сутності: Matulji, Gustafi, Belfast Food, Štacion"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 17,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Povišen krvni tlak: koliko se kretati i koje vježbe bolje izbjegavati",
+        "[тег RSS lifestyle] Ivana Perić, čija je nevjerojatna transformacija inspirirala mnoge, podijelila praktične savjete kak",
+        "[nogometa] U noćnom hororu uz još dvije osobe, poginuo je prvi čovjek sarajevskog nogometa. Scene su zastrašuju",
+        "[тег RSS nogomet] Opatija angažirala starijeg brata bivšeg napadača Rijeke i aktualnog napadača Torina",
+        "[тег RSS nogomet] Donedavni talijanski nogometni reprezentativac blizu je preuzimanja klupe kluba iz Serie A",
+        "[nogometom] Tragični požar u Sarajevu možda podmetnut, veze s nogometom u fokusu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
