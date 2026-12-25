@@ -1,114 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 10:01:50",
-    "execution_time": 179.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 14,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "sportaši": 1,
-        "promo": 1,
-        "URL /sport/": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• U Zaton Dolima: Pjan k‘o zemlja nije se zaustavio na znak policije, a  → Побут інших міст (Порушення правил руху біля Стона в Дубровницькій жупанії) | Сутності: Zaton Doli, Policijska postaja Ston, D-237, Bosna i Hercegovina",
-        "• Hrskave kuglice od sira koje se prže samo dvije minute i ne treba ih v → Світовий шум (Кулінарний рецепт сирних кульок) | Сутності: kuglice od sira, glatko brašno, jaje, ulje za prženje",
-        "• Vozač koji je prevozio drogu i pokušao pregaziti policajca otpušten iz → Вже публікувалось (Затримання підозрюваного з Полічника вже є в історії) | Сутності: Policijska uprava zadarska, Poličnik, DC-08, Sisačko-moslavačka",
-        "• Cijeli file lososa s medom, kremom od kopra i posipom od brusnica za b → Світовий шум (Кулінарний рецепт святкового лосося) | Сутності: losos, med, brusnice, bademi",
-        "• Blagdani su danas drukčiji, ali neke se stvari nikada ne mijenjaju → Світовий шум (Загальна ностальгічна стаття про свята без події) | Сутності: Božić, ISTOCK, sarma, medenjaci",
-        "• Stigla dizalica, u tijeku radovi na kuli Drezvenik → Побут інших міст (Ремонтні роботи та обмеження паркування у Дубровнику) | Сутності: Dubrovnik, kula Drezvenik, Ulica Iza Grada, Vrata od Buže",
-        "• Grmoja traži izvanrednu sjednicu Hrvatskog sabora: ‘Ako Plenković još  → Вже публікувалось (Політична заява опозиції щодо урядової кризи без рішень) | Сутності: Nikola Grmoja, Most, Hrvatski sabor, Andrej Plenković, David Vlajčić",
-        "• Preminula velika hrvatska operna umjetnica Dunja Vejzović. Nastupala j → Не за тематикою (Некролог оперної співачки не належить до ключових тем) | Сутності: Dunja Vejzović, Hrvatsko narodno kazalište, Zagreb, La Scala, Metropolitan Opera",
-        "• Višnje pod snijegom: kolač s višnjama i parfe kremom za koji se biskvi → Світовий шум (Кулінарний рецепт вишневого торта) | Сутності: Višnje pod snijegom, obitelj Vidić, parfe krema, vanilija",
-        "• Velika obnova Goranke. Na proljeće počinju radovi na 40 kilometara aut → Побут інших міст (Тендер на ремонт ділянки траси поза Задарською жупанією) | Сутності: Hrvatske autoceste, A6, Oštrovica, Vrbovsko, Rijeka – Zagreb",
-        "• Zastupnik DP-a kritizirao kolege zbog obitelji Zec: ‘Ta obitelj nakon  → Не за тематикою (Коментар депутата у соцмережах без практичних рішень) | Сутності: Ivica Mesić, Domovinski pokret, obitelj Zec, Sljeme, SDSS",
-        "• FOTO Emotivni trenutak. Severina u Areni objavila vijest o sinu koju j → Світовий шум (Світська хроніка про концерт, вбрання та сина співачки) | Сутності: Severina, Arena Zagreb, Juraj Zigman, Hrvatski sabor"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Світовий шум": 5,
-        "Вже публікувалось": 2,
-        "Не за тематикою": 2
-      },
-      "updates_marked": 1,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[sportaši] U spomenar je napisao da će biti turistički vodič, danas je najbolji vodič u Zadru",
-        "[promo] Po stoti put pod dekicom uz isti film: blagdanske preporuke čitateljica donijele su darove 15. dana ",
-        "[URL /sport/] Na krilima mladih snaga: Square osigurao četvrtfinale Kupa!",
-        "[URL /sport/] Hrvatske rukometašice danas protiv Francuske igraju oproštaju utakmicu na EP-u",
-        "[тег RSS košarka] VIDEO Kakav kaos na utakmici NBA lige! Pogledajte obračun zvijezde Blazersa i Nikole Jokića"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-16 11:01:55",
     "execution_time": 226.4,
     "funnel": {
@@ -11242,6 +11133,91 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-25 10:01:47",
+    "execution_time": 168.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 29,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Uzinić: “Događaje našeg vremena gledajmo očima onih koji u njima strad → Не за тематикою (Загальна релігійна проповідь поза Задаром) | Сутності: Uzinić, Isus, Marija, Josip, Betlehem",
+        "• Poznati sarajevski restoran uništen u požaru, poginuo i vlasnik spašav → Геоблок (Пожежа в Боснії і Герцеговині) | Сутності: Sarajevo, Bazeni, Bentbaša, Miljacka",
+        "• Rapski studenti gimnazijalcima približili odgovorno korištenje umjetne → Не за тематикою (Локальний шкільний захід на острові Раб) | Сутності: Rab, Leon Beg, Josip Sović-Padovan, Veleučilište u Rijeci, SŠ Markantuna de Dominisa"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 22,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Ivana Perić, čija je nevjerojatna transformacija inspirirala mnoge, podijelila praktične savjete kak",
+        "[тег RSS nogomet] HNS se pohvalio s fotkama iz Velike Gorice. Evo kako trenutno izgleda kamp"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
