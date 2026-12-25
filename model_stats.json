@@ -843,7 +843,7 @@
   }
  },
  "2026-12-25": {
-  "runs": 5,
+  "runs": 6,
   "tasks": {
    "filter": {
     "gemini-3.5-flash-lite": {
@@ -855,14 +855,14 @@
      "unavailable": 1
     },
     "gemini-4-hydrogen": {
-     "calls": 4,
-     "ok": 3,
+     "calls": 5,
+     "ok": 4,
      "unavailable": 1
     },
     "gemma-4-31b-it": {
-     "calls": 5,
+     "calls": 6,
      "ok": 1,
-     "unavailable": 4
+     "unavailable": 5
     }
    },
    "translate": {
