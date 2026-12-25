@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 20:01:56",
-    "execution_time": 206.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 1,
-        "URL /sport/": 2,
-        "sporta": 1,
-        "turniru": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Povratni poziv i riječ dogovorena s obitelji pomažu protiv prevaranata koji umjetnom inteligencijom ",
-        "[тег RSS lifestyle] Kako zamotati poklon kad nedostaje nekoliko centimetara papira: okrenite kutiju dijagonalno",
-        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
-        "[URL /sport/] Memorijal Maro Perak pod pokroviteljstvom Dubrovačkog vjesnika: u subotu će gorjeti Gospino polje, g",
-        "[sporta] Glasajte za Dubrovnik u izboru za Najljepši advent u Hrvatskoj",
-        "[turniru] Mlada Zadranka Anđela Gambiraža tri dana zaredom na pobjedničkom postolju u Slovačkoj, odličan i Bep",
-        "[URL /sport/] Odbojkaši Rijeke režirali malo sportsko čudo i velikim preokretom izborili polufinale Kupa",
-        "[тег RSS nogomet] Najveći europski klubovi sve više novaca troše na saniranje ozljeda igrača"
-      ]
-    },
-    "backlog": {
-      "total_size": 30,
-      "sources": {
-        "Zadarski list": 21,
-        "Slobodna dalmacija": 8,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-17 08:02:13",
     "execution_time": 487.5,
     "funnel": {
@@ -11053,5 +10958,88 @@
     "published_by_model": {
       "gemma-4-31b-it": 1
     }
+  },
+  {
+    "timestamp": "2026-12-25 20:01:56",
+    "execution_time": 64.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "nogometa": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Pobunjenici u sudanskom građanskom ratu pokrenuli napad iz Etiopije. Š → Геоблок (Війна в Судані) | Сутності: Sudan, Etiopija, RSF",
+        "• Most dr. Franja Tuđmana u duhu blagdana. Pogledajte rasvjetu → Побут інших міст (Ілюмінація в Загребі) | Сутності: Most dr. Franja Tuđmana, Zagreb",
+        "• Astronauti šest sati u svemiru popravljali sustav hlađenja ISS-a → Світовий шум (Ремонт на МКС) | Сутності: ISS, NASA, Anil Menon",
+        "• Predsjednik Uprave Vodovoda Dubrovnik, Lukša Matušić o ključnim invest → Побут інших міст (Водопровід у Дубровнику) | Сутності: Vodovod Dubrovnik, Lukša Matušić, Dubrovnik",
+        "• Odjeća koju više ne nosimo može mijenjati živote. Riječki studenti pok → Побут інших міст (Студентський проект у Рієці) | Сутності: Ormar ljubavi, Rijeka, FOSS",
+        "• Novi iskorak Texo Moliora u hotelijerstvo! Mjera luksuza: Kako Hotel V → Побут інших міст (Відкриття готелю в Кавтаті) | Сутності: Hotel Vallum, Cavtat, Texo Molior",
+        "• HKS i Gospićko-senjska biskupija dodijelili nove stipendije učenicima  → Не за тематикою (Стипендії для студентів) | Сутності: HKS, Gospićko-senjska biskupija, stipendije",
+        "• Video koji je rasplakao regiju: otac bolesnog sina nosi na Brdo ukazan → Світовий шум (Емоційне відео з Меджугорья) | Сутності: Međugorje, Brdo ukazanja",
+        "• Sydney doživio najhladniji Božić u gotovo 20 godina → Геоблок (Погода в Сіднеї) | Сутності: Sydney, Australija, ABC",
+        "• Križić na božićnoj misi u Splitu pozvao na mir u svijetu i obiteljima → Не за тематикою (Різдвяна проповідь у Спліті) | Сутності: Zdenko Križić, Split, katedrala sv. Dujma",
+        "• Rapski sedmaši i osmaši učili o zdravim navikama u programu “Zdrav za  → Побут інших міст (Лекція в школі на острові Раб) | Сутності: Osnovna škola Ivana Rabljanina, Rab, Zdrav za pet",
+        "• Za obnovu travnjaka i praćenje ptica u Odranskom polju 825.000 eura → Не за тематикою (Екологічний проект у Сісак-Мославині) | Сутності: Sisačko-moslavačka županija, Odransko polje, Natura 2000",
+        "• Hrvatska ponoćka u bečkoj crkvi Am Hof uz poruku mira u obitelji → Геоблок (Меса у Відні) | Сутності: Fra Darko Grmača, Beč, Am Hof"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 5,
+        "Світовий шум": 2,
+        "Не за тематикою": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Povišen krvni tlak: koliko se kretati i koje vježbe bolje izbjegavati",
+        "[тег RSS lifestyle] Ivana Perić, čija je nevjerojatna transformacija inspirirala mnoge, podijelila praktične savjete kak",
+        "[nogometa] U noćnom hororu uz još dvije osobe, poginuo je prvi čovjek sarajevskog nogometa. Scene su zastrašuju",
+        "[URL /sport/] FIS dala odobrenje za održavanje utrka Svjetskog kupa za skijaše u veleslalomu i slalomu u Kranjskoj"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
