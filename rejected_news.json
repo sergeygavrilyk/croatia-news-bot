@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/znanost/sud-zabranio-prodaju-metinih-pametnih-naocala-u-nizozemskoj/",
-    "title": "Sud zabranio prodaju Metinih pametnih naočala u Nizozemskoj",
-    "timestamp": 1798128126.9082768,
-    "root_event": "Sud u Amsterdamu — zabranio prodaju Metinih pametnih naočala — Nizozemska"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/javnozdravstvena-akcija-kod-vise-od-trecine-pregledanih-zabiljezen-povisen-tlak/",
-    "title": "Javnozdravstvena akcija: Kod više od trećine pregledanih zabilježen povišen tlak",
-    "timestamp": 1798128126.9082768,
-    "root_event": "Mjesni odbor Školjić-Stari grad i Medicinski fakultet — proveli javnozdravstvenu akciju mjerenja tlaka — Rijeka"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/neretva/video-dok-drugi-bor-kite-u-svojim-domovima-udruga-iz-ploca-dosjetila-se-druge-ideje-evo-kako-su-sve-izveli-1597373",
     "title": "Video: dok drugi bor kite u svojim domovima, udruga iz Ploča dosjetila se druge ideje. Evo kako su sve izveli",
     "timestamp": 1798131739.7076683,
@@ -346,5 +334,35 @@
     "title": "Štacion slavio u blagdanskom ozračju: Gustafi i Belfast Food zaokružili program koncertima na matuljskom kolodvoru",
     "timestamp": 1798211043.017635,
     "root_event": "Gustafi i Belfast Food — Božićni koncerti — Matulji"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/eu-i-nato-osudili-provokaciju-rusije-u-finskoj/",
+    "title": "Finsko zrakoplovstvo srušilo objekt: EU i NATO osudili ‘provokaciju’ Rusije u Finskoj",
+    "timestamp": 1798214657.263187,
+    "root_event": "Finsko zrakoplovstvo — srušilo ruski objekt — Finska"
+  },
+  {
+    "url": "https://023.hr/2026/12/znanstvenici-sa-sveucilista-monash-otkrili-kako-prehrambena-vlakna-preko-crijeva-utjecu-na-krvni-tlak/",
+    "title": "Znanstvenici sa Sveučilišta Monash otkrili kako prehrambena vlakna preko crijeva utječu na krvni tlak",
+    "timestamp": 1798214657.263187,
+    "root_event": "Znanstvenici Sveučilišta Monash — otkrili utjecaj vlakana na krvni tlak — Australija"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/dubrovnik/prekrasno-suncano-vrijeme-izmamilo-dubrovcane-u-grad-kamenom-ljepoticom-prosetala-i-europska-sefica-mediterana-ministrica-kulture-1597475",
+    "title": "FOTO Sunce izmamilo Dubrovčane u Grad: evo koga smo sve zatekli u šetnji Stradunom, bilo je tu i poznatih faca",
+    "timestamp": 1798214657.263187,
+    "root_event": "Dubrovčani — prošetali Stradunom za Božić — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/povucen-prijedlog-senjskog-proracuna-za-2027-i-svi-programi-vezani-za-njega/",
+    "title": "Povučen prijedlog senjskog proračuna za 2027. i svi programi vezani za njega",
+    "timestamp": 1798214657.263187,
+    "root_event": "Gradsko vijeće Senja — povuklo prijedlog proračuna — Senj"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/dubrovnik/prekrasno-suncano-vrijeme-izmamilo-dubrovcane-u-grad-kamenom-ljepoticom-prosetala-i-europska-sefica-za-mediteran-ministrica-kulture-1597459",
+    "title": "Prekrasno vrijeme izmamilo Dubrovčane u Grad: Stradunom prošetala i europska ‘šefica‘ Mediterana, ministrica kulture...",
+    "timestamp": 1798214657.263187,
+    "root_event": "Dubrovčani — prošetali Stradunom za Božić — Dubrovnik"
   }
 ]

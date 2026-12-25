@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16 16:01:45",
-    "execution_time": 190.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "тег RSS sport": 1,
-        "sporta": 1,
-        "turniru": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kako zamotati poklon kad nedostaje nekoliko centimetara papira: okrenite kutiju dijagonalno",
-        "[тег RSS sport] Iz zadarskog sportskog razreda u Ameriku: Mikula Miočić skakat će za Kentucky Wildcats",
-        "[sporta] Glasajte za Dubrovnik u izboru za Najljepši advent u Hrvatskoj",
-        "[turniru] Mlada Zadranka Anđela Gambiraža tri dana zaredom na pobjedničkom postolju u Slovačkoj, odličan i Bep",
-        "[URL /sport/] World Aquatics najavio borbu za ostanak vaterpola i daljinskog plivanja na OI",
-        "[тег RSS nogomet] FIFA odbacila zahtjeve za neovisnom istragom o investicijskom planu vezanom uz SP"
-      ]
-    },
-    "backlog": {
-      "total_size": 50,
-      "sources": {
-        "023": 6,
-        "Slobodna dalmacija": 20,
-        "Zadarski list": 24
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 12,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-16 17:01:58",
     "execution_time": 824.8,
     "funnel": {
@@ -11139,5 +11040,103 @@
     "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-25 16:03:49",
+    "execution_time": 64.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 2,
+        "nogometa": 1,
+        "тег RSS nogomet": 2,
+        "nogometom": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Finsko zrakoplovstvo srušilo objekt: EU i NATO osudili ‘provokaciju’ R → Геоблок (Подія у Фінляндії) | Сутності: Finska, NATO, Mark Rutte, Kaja Kallas, Rusija",
+        "• Znanstvenici sa Sveučilišta Monash otkrili kako prehrambena vlakna pre → Світовий шум (Дослідження про харчові волокна) | Сутності: Sveučilište Monash, Nature Cardiovascular Research, Francine Marques",
+        "• FOTO Sunce izmamilo Dubrovčane u Grad: evo koga smo sve zatekli u šetn → Побут інших міст (Місцеві події Дубровника) | Сутності: Dubrovnik, Stradun, Dubravka Šuica, Nina Obuljen Koržinek",
+        "• Povučen prijedlog senjskog proračuna za 2027. i svi programi vezani za → Побут інших міст (Місцевий бюджет та рішення Сеня) | Сутності: Senj, Gradsko vijeće Senja, Grad Senj",
+        "• Prekrasno vrijeme izmamilo Dubrovčane u Grad: Stradunom prošetala i eu → Дубль (Дублікат кандидата 3) | Сутності: Dubrovnik, Stradun, Dubravka Šuica, Nina Obuljen Koržinek"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Світовий шум": 1,
+        "Побут інших міст": 2,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Povišen krvni tlak: koliko se kretati i koje vježbe bolje izbjegavati",
+        "[тег RSS lifestyle] Ivana Perić, čija je nevjerojatna transformacija inspirirala mnoge, podijelila praktične savjete kak",
+        "[nogometa] U noćnom hororu uz još dvije osobe, poginuo je prvi čovjek sarajevskog nogometa. Scene su zastrašuju",
+        "[тег RSS nogomet] Opatija angažirala starijeg brata bivšeg napadača Rijeke i aktualnog napadača Torina",
+        "[тег RSS nogomet] Donedavni talijanski nogometni reprezentativac blizu je preuzimanja klupe kluba iz Serie A",
+        "[nogometom] Tragični požar u Sarajevu možda podmetnut, veze s nogometom u fokusu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
+    }
   }
 ]
