@@ -1,101 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/eucom-kaze-da-se-bozicno-primirje-u-ukrajini-postuje/",
-    "title": "EUCOM kaže da se božićno primirje u Ukrajini poštuje",
-    "timestamp": 1798218178.5323968,
-    "root_event": "EUCOM — Заява про дотримання різдвяного перемир'я — Україна"
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/showbiz/kralj-charles-na-bozicnoj-misi-bez-camille/",
-    "title": "Kralj Charles na božićnoj misi bez Camille",
-    "timestamp": 1798218178.5323968,
-    "root_event": "Король Чарльз — Відвідування різдвяної служби без Камілли — Велика Британія"
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/tv/podijeljene-reakcije-na-dugoiscekivanu-novu-seriju-o-harryju-potteru-nedostaje-wow-efekt/",
-    "title": "Podijeljene reakcije na dugoiščekivanu novu seriju o Harryju Potteru: “Nedostaje wow efekt”",
-    "timestamp": 1798218178.5323968,
-    "root_event": "HBO — Прем'єра та відгуки на серіал про Гаррі Поттера — США"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/pobunjenici-u-sudanskom-gradanskom-ratu-pokrenuli-napad-iz-etiopije-siri-se-sukob-u-africkom-rogu/",
-    "title": "Pobunjenici u sudanskom građanskom ratu pokrenuli napad iz Etiopije. Širi se sukob u Afričkom rogu",
-    "timestamp": 1798228980.731168,
-    "root_event": "Повстанці — напад з території Ефіопії — Судан"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/most-dr-franja-tudmana-u-duhu-blagdana-pogledajte-rasvjetu-1597498",
-    "title": "Most dr. Franja Tuđmana u duhu blagdana. Pogledajte rasvjetu",
-    "timestamp": 1798228980.731168,
-    "root_event": "Міст доктора Франьо Тудмана — святкова ілюмінація — Загреб"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/znanost/astronauti-sest-sati-u-svemiru-popravljali-sustav-hladenja-iss-a/",
-    "title": "Astronauti šest sati u svemiru popravljali sustav hlađenja ISS-a",
-    "timestamp": 1798228980.731168,
-    "root_event": "Астронавти — ремонт системи охолодження — МКС"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/predsjednik-uprave-vodovoda-dubrovnik-luksa-matusic-o-kljucnim-investicijama-u-2026-i-2027-godini-1597494",
-    "title": "Predsjednik Uprave Vodovoda Dubrovnik, Lukša Matušić o ključnim investicijama u 2026. i 2027. godini",
-    "timestamp": 1798228980.731168,
-    "root_event": "Лукша Матушич — інвестиції у водопостачання — Дубровник"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/odjeca-koju-vise-ne-nosimo-moze-mijenjati-zivote-rijecki-studenti-pokazali-kako/",
-    "title": "Odjeća koju više ne nosimo može mijenjati živote. Riječki studenti pokazali kako",
-    "timestamp": 1798228980.731168,
-    "root_event": "Студенти-медики — гуманітарний проект «Ormar ljubavi» — Рієка"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/novi-iskorak-texo-moliora-u-hotelijerstvo-mjera-luksuza-kako-hotel-vallum-oblikuje-novo-poglavlje-gostoprimstva-u-cavtatu-1597485",
-    "title": "Novi iskorak Texo Moliora u hotelijerstvo! Mjera luksuza: Kako Hotel Vallum oblikuje novo poglavlje gostoprimstva u Cavtatu",
-    "timestamp": 1798228980.731168,
-    "root_event": "Texo Molior — відкриття готелю Vallum — Кавтат"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/hks-i-gospicko-senjska-biskupija-dodijelili-nove-stipendije-ucenicima-i-studentima/",
-    "title": "HKS i Gospićko-senjska biskupija dodijelili nove stipendije učenicima i studentima",
-    "timestamp": 1798228980.731168,
-    "root_event": "HKS та єпархія Госпіч-Сень — виділення стипендій — Хорватія"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/video-koji-je-rasplakao-regiju-otac-bolesnog-sina-nosi-na-brdo-ukazanja-u-medugorju-pogledajte-dirljiv-prizor-1597486",
-    "title": "Video koji je rasplakao regiju: otac bolesnog sina nosi na Brdo ukazanja u Međugorju – pogledajte dirljiv prizor!",
-    "timestamp": 1798228980.731168,
-    "root_event": "Батько — перенесення хворого сина — Меджугорьє"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/sydney-dozivio-najhladniji-bozic-u-gotovo-20-godina/",
-    "title": "Sydney doživio najhladniji Božić u gotovo 20 godina",
-    "timestamp": 1798228980.731168,
-    "root_event": "Погода — найхолодніше Різдво за 20 років — Сідней"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/krizic-na-bozicnoj-misi-u-splitu-pozvao-na-mir-u-svijetu-i-obiteljima/",
-    "title": "Križić na božićnoj misi u Splitu pozvao na mir u svijetu i obiteljima",
-    "timestamp": 1798228980.731168,
-    "root_event": "Зденко Кріжич — різдвяна меса — Спліт"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/otoci/rapski-sedmasi-i-osmasi-ucili-o-zdravim-navikama-u-programu-zdrav-za-pet/",
-    "title": "Rapski sedmaši i osmaši učili o zdravim navikama u programu “Zdrav za pet”",
-    "timestamp": 1798228980.731168,
-    "root_event": "Поліція — лекція про здорові звички «Zdrav za pet» — Раб"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/za-obnovu-travnjaka-i-pracenje-ptica-u-odranskom-polju-825-000-eura/",
-    "title": "Za obnovu travnjaka i praćenje ptica u Odranskom polju 825.000 eura",
-    "timestamp": 1798228980.731168,
-    "root_event": "ЖУ зашищених територій — проект відновлення луків — Одранське поле"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/hrvatska-ponocka-u-beckoj-crkvi-am-hof-uz-poruku-mira-u-obitelji/",
-    "title": "Hrvatska ponoćka u bečkoj crkvi Am Hof uz poruku mira u obitelji",
-    "timestamp": 1798228980.731168,
-    "root_event": "Фра Дарко Грмача — різдвяна меса — Відень"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/gospodarstvo/europa-se-priprema-za-energetsku-neizvjesnost-struja-bi-2027-mogla-dodatno-poskupjeti/",
     "title": "“Europa se priprema za energetsku neizvjesnost. Struja bi 2027. mogla dodatno poskupjeti”",
     "timestamp": 1798272211.3275523,
@@ -364,5 +268,47 @@
     "title": "Jemenska vlada: Sedmero poginulih i 60 ranjenih u hutističkom napadu na školu",
     "timestamp": 1798304577.4104168,
     "root_event": "Хусити — удар безпілотником по школі, 7 загиблих і 60 поранених — Таїз, Ємен"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/zelenskij-putinova-mrznja-prema-ukrajini-nadvladava-sve-ostalo/",
+    "title": "Zelenskij: Putinova mržnja prema Ukrajini nadvladava sve ostalo",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Volodimir Zelenskij — opisao najnovije ruske napade nakon primirja — Ukrajina"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/uzivo-poceo-koncert-bozic-je-judi-u-katedrali-sv-vida/",
+    "title": "UŽIVO Počeo koncert “Božić je judi” u katedrali sv. Vida",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Izvođači i zborovi — održali božićni koncert “Božić je judi” — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/kazaliste/rijecki-operni-zbor-nastupio-u-hnk-ivana-pl-zajca-napredak-vidljiv-no-kazalisnoj-najavi-bozica-nedostaje-spektakla/",
+    "title": "Riječki operni zbor nastupio u HNK Ivana pl. Zajca: Napredak vidljiv, no kazališnoj najavi Božića nedostaje spektakla",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Riječki operni zbor — nastupio na božićnom koncertu — Rijeka"
+  },
+  {
+    "url": "https://023.hr/2026/12/spageti-carbonara-bez-vrhnja-kremast-umak-nastaje-od-jaja-sira-i-vode-od-kuhanja/",
+    "title": "Špageti carbonara bez vrhnja: kremast umak nastaje od jaja, sira i vode od kuhanja",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Recept — priprema špageta carbonara bez vrhnja — Italija"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zivot/za-blagdane-sam-englez-u-engleskoj-i-mogu-vam-reci-da-i-britanci-i-hrvati-isto-kukaju-zbog-skupoce-1597625",
+    "title": "Za blagdane sam Englez u Engleskoj. I mogu vam reći da i Britanci i Hrvati isto kukaju zbog skupoće",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Autor — uspoređuje ceste i troškove u Britaniji i Hrvatskoj — Velika Britanija"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/u-opatiji-podijeljene-kazne-kako-potjerati-turiste-bez-suvisnih-zasto/",
+    "title": "U Opatiji podijeljene kazne: Kako potjerati turiste bez suvišnih zašto?!",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Komunalni redari — kažnjavali nepropisno parkiranje — Opatija"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/u-izraelskim-napadima-u-gazi-ubijeno-osam-ljudi-medu-kojima-jedno-dijete/",
+    "title": "U izraelskim napadima u Gazi ubijeno osam ljudi, među kojima jedno dijete",
+    "timestamp": 1798315389.4752352,
+    "root_event": "Izraelska vojska — izvela napade u kojima je poginulo osam ljudi — Gaza"
   }
 ]

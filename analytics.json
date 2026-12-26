@@ -1,123 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 20:01:56",
-    "execution_time": 190.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "URL /sport/": 4,
-        "utakmica": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 11,
-      "rejection_reasons_list": [
-        "• Ustavna praznina o kojoj se godinama šuti. Plenković može smijeniti mi → Геоблок (Політична ситуація загальнодержавного рівня) | Сутності: Plenković, Zagrebu, Vlada, Ustav",
-        "• U Biogradu pripremaju posebne žive jaslice: bivši ovisnici postali anđ → Побут інших міст (Біоград на Мору) | Сутності: Cenacolo, Biograd na Moru, Ivan",
-        "• Što je s idejom izgradnje POS-ovih stanova u Delnicama? → Побут інших міст (Делниці) | Сутності: Delnicama, Davor Hilak, Igor Pleše",
-        "• Tradicionalno blagdansko druženje Turističke zajednice okupilo dubrova → Побут інших міст (Дубровник) | Сутності: Dubrovnika, Miro Drašković, Aida Čakić, Kate Lujo",
-        "• Vukušić: Mufić svu odgovornost za probleme u gradu pokušava prebaciti  → Побут інших міст (Врбовсько) | Сутності: Vrbovsko, Arsen Vukušić, Mufić",
-        "• Ni diploma ni siguran posao nisu dovoljni: u Dubrovniku je gotovo nemo → Побут інших міст (Дубровник) | Сутності: Dubrovnik",
-        "• Nova generacija prvostupnika i magistara PAR-a → Побут інших міст (Рієка) | Сутності: Rijeka, Gordana Nikolić",
-        "• Rapski policajac upozorio osnovnoškolce na opasnosti pirotehnike, rodi → Побут інших міст (Раб) | Сутності: Rab, Josip Perkić",
-        "• Laura Prtorić ostvarila najbolji rezultat na međunarodnom seminaru iz  → Побут інших міст (Рієка) | Сутності: Rijeka, Laura Prtorić, Salzburg",
-        "• Općina Jelenje dodijelit će 15 stipendija za deficitarna zanimanja → Побут інших міст (Єленє) | Сутності: Jelenje",
-        "• Nesvakidašnji prizor: Dva mlada medvjeda spustila se u naselje Bregi → Побут інших міст (Бреги) | Сутності: Bregi, Matulji, Učku"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 10
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Zašto nam je s godinama sve hladnije i što preporučuju liječnica, nutricionistica i fizioterapeutkin",
-        "[тег RSS lifestyle] Rok od 14 dana za odustajanje ne vrijedi za ulaznice: kad ipak imate pravo na povrat",
-        "[URL /sport/] \"Šest od šest\", Drobac i Lončar euro debi okrunili pogocima. Završni račun: Nema nove ‘kante‘ u vitr",
-        "[utakmica] Zadar u Samoboru odradio lakši trening: utakmica je praktički bila riješena već nakon osam minuta!",
-        "[URL /sport/] Najtrofejniji već na praznicima, ali i bez njih želja je sa ‘šest od šest’ zaključiti 2026. godinu!",
-        "[URL /sport/] Jug AO natjecanje u skupini okončao sa stopostotnim učinkom",
-        "[URL /sport/] Bivši svjetski prvak Oscar Freire priveden zbog napada na bivšu suprugu"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [
-      "gemini-3.6-flash",
-      "gemini-3.8-flash",
-      "gemini-4-hydrogen"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 1
-    }
-  },
-  {
     "timestamp": "2026-12-18 08:01:46",
     "execution_time": 607.1,
     "funnel": {
@@ -10704,5 +10586,98 @@
     "published_by_model": {
       "gemini-4-hydrogen": 3
     }
+  },
+  {
+    "timestamp": "2026-12-26 20:01:55",
+    "execution_time": 74.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "тег RSS lifestyle": 1,
+        "URL /sport/": 1,
+        "sporta": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Zelenskij: Putinova mržnja prema Ukrajini nadvladava sve ostalo → Вже публікувалось (Коментар Зеленського про обстріли після перемир'я) | Сутності: Volodimir Zelenskij, Ukrajina, Rusija, Vladimir Putin",
+        "• UŽIVO Počeo koncert “Božić je judi” u katedrali sv. Vida → Побут інших міст (Локальний різдвяний концерт у Рієці) | Сутності: Rijeka, katedrala sv. Vida, Božić je judi",
+        "• Riječki operni zbor nastupio u HNK Ivana pl. Zajca: Napredak vidljiv,  → Побут інших міст (Виступ оперного хору в Рієці) | Сутності: Riječki operni zbor, HNK Ivana pl. Zajca, Rijeka",
+        "• Špageti carbonara bez vrhnja: kremast umak nastaje od jaja, sira i vod → Світовий шум (Кулінарний рецепт) | Сутності: Špageti carbonara, guanciale, parmigiano",
+        "• Za blagdane sam Englez u Engleskoj. I mogu vam reći da i Britanci i Hr → Світовий шум (Авторська колонка про ціни у Британії) | Сутності: Devon, Velika Britanija, Hrvatska, Dubrovnik",
+        "• U Opatiji podijeljene kazne: Kako potjerati turiste bez suvišnih zašto → Побут інших міст (Штрафи за паркування в Опатії) | Сутності: Opatija, parkirno mjesto, komunalci",
+        "• U izraelskim napadima u Gazi ubijeno osam ljudi, među kojima jedno dij → Геоблок (Події в Секторі Газа) | Сутності: Gaza, Izrael, Hamas, Donald Trump"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 3,
+        "Світовий шум": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski gimnazijalci u ponedjeljak na Višnjiku igraju futsal za Caritas",
+        "[тег RSS sport] Livaković bi na ljeto u Barceloni mogao dobiti još jednog suparnika",
+        "[тег RSS sport] Plovanija i korčulanska Forteca tri dana zajedno trenirale na taekwondo kampu u Zadru i okolici",
+        "[тег RSS lifestyle] Veliki godišnji horoskop za 2027.: Djevicu i Ribe ljubav čeka u drugoj polovici godine",
+        "[URL /sport/] Finale Malonogometnog turnira Dubrovnik Prestige: CC Revelin - CB What‘s Up",
+        "[sporta] Taekwondo kamp u Zadru: Tri dana sporta, druženja, novih prijateljstava i zajedničkog napretka",
+        "[тег RSS nogomet] I protiv Liverpoola se nastavila bajka momčadi hrvatskog stručnjaka. Jakiroviću u jednom trenutku po",
+        "[тег RSS nogomet] Luka Vušković i njegov Brighton zabili četiri gola Fulhamu u gostima i skočili na drugo mjesto"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
