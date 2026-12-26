@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/uzinic-dogadaje-naseg-vremena-gledajmo-ocima-onih-koji-u-njima-stradavaju-a-ne-onih-koji-vode-ratove/",
-    "title": "Uzinić: “Događaje našeg vremena gledajmo očima onih koji u njima stradavaju, a ne onih koji vode ratove”",
-    "timestamp": 1798192941.015289,
-    "root_event": "Архієпископ Узініч — виголосив різдвяну проповідь про співчуття постраждалим — Хорватія"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/poznati-sarajevski-restoran-unisten-u-pozaru-poginuo-i-vlasnik-spasavajuci-goste/",
-    "title": "Poznati sarajevski restoran uništen u požaru, poginuo i vlasnik spašavajući goste",
-    "timestamp": 1798192941.015289,
-    "root_event": "Ресторан «Bazeni» — згорів у пожежі, загинув власник — Сараєво"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rapski-studenti-gimnazijalcima-priblizili-odgovorno-koristenje-umjetne-inteligencije/",
-    "title": "Rapski studenti gimnazijalcima približili odgovorno korištenje umjetne inteligencije",
-    "timestamp": 1798192941.015289,
-    "root_event": "Студенти з Рієки — провели воркшоп зі штучного інтелекту для гімназистів — острів Раб"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/kina-prijeti-odmazdom-zbog-americkog-zakona-o-izvozu-ai-cipova/",
     "title": "Kina prijeti odmazdom zbog američkog zakona o izvozu AI čipova",
     "timestamp": 1798196542.7062023,
@@ -340,5 +322,29 @@
     "title": "Danas slavimo blagdan svetog Stjepana",
     "timestamp": 1798275867.9148467,
     "root_event": "Християни — святкування дня Святого Стефана — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/policija-postupala-prema-maloljetnim-osobama-i-oduzela-ukupno-373-komada-nedozvoljenih-pirotehnickih-sredstava-1597541",
+    "title": "Policija postupala prema maloljetnim osobama i oduzela ukupno 373 komada nedozvoljenih pirotehničkih sredstava",
+    "timestamp": 1798279471.6855035,
+    "root_event": "Policija — oduzimanje pirotehnike od maloljetnika — Vodice"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/za-vikend-ostaje-suho-i-prohladno-a-novogodisnji-tjedan-donosi-promjenu-1597539",
+    "title": "Za vikend ostaje suho i prohladno, a novogodišnji tjedan donosi promjenu",
+    "timestamp": 1798279471.6855035,
+    "root_event": "DHMZ — vremenska prognoza za vikend i Novu godinu — Dubrovnik i Jadran"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/video-turisti-na-kruzeru-snimili-americki-ratni-brod-uz-kubu-sprema-li-se-trump-doista-za-invaziju/",
+    "title": "VIDEO Turisti na kruzeru snimili američki ratni brod uz Kubu. Sprema li se Trump doista za invaziju?",
+    "timestamp": 1798279471.6855035,
+    "root_event": "Vojska SAD — ratni brod uočen u blizini obale — Kuba"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/belan-ce-uveti-sibencane-u-novu-no-program-ispred-katedrale-traje-tri-dana-provjerite-sto-se-sve-sprema-1597537",
+    "title": "Belan će uveti Šibenčane u Novu, no program ispred katedrale traje tri dana. Provjerite što se sve sprema...",
+    "timestamp": 1798279471.6855035,
+    "root_event": "Grad Šibenik — trodnevni novogodišnji glazbeni program — Šibenik"
   }
 ]
