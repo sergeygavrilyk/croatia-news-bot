@@ -1,135 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 08:02:13",
-    "execution_time": 487.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 6,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "promo": 1,
-        "тег RSS sport": 4
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 17,
-      "rejection_reasons_list": [
-        "• Vedran Tomić: Frankoviću, iznosite tvrdnje i optužbe, ali gdje je zape → Побут інших міст (Dubrovnik) | Сутності: Vedran Tomić, Mato Franković, SMOi, Dubrovnik",
-        "• Jaja koja se kuhaju izravno u gustom umaku od rajčice, zelene paprike  → Світовий шум (Рецепт шакšuke) | Сутності: Tunis, Magreb",
-        "• Otvoren gruški ogranak Narodne knjižnice: ‘Ovo je investicija u budućn → Побут інших міст (Dubrovnik) | Сутності: Narodna knjižnica, Gruž, Dubrovnik, Lucija Bjelokosić",
-        "• Stiže veliki europski novac za hrvatske kuće i stanove: Evo što se sve → Вже публікувалось (Соціальний план для кліматичної політики) | Сутності: Europska komisija, Hrvatska",
-        "• Koliko se plaćaju zaručnički tečaj i vjenčanje? Zbog trendova, Crkva p → Побут інших міст (Dubrovnik) | Сутності: Dubrovačka biskupija, Dubrovnik",
-        "• Samo 20 minuta prije isteka roka. Trump stavio veto na zakon o Epstein → Геоблок (США) | Сутності: Donald Trump, Jeffrey Epstein, BBC",
-        "• Gotovo 70% čitatelja želi vatromet za doček, u komentarima svađa oko p → Вже публікувалось (Анкета про новорічний феєрверк у Задарі) | Сутності: Zadar, 023.hr",
-        "• Povijesni trenutak na zadarskom Forumu: lokalni poduzetnici spasili kl → Дубль (Збігається з новиною id 5) | Сутності: Zadar, Forum, Ice Wonderland",
-        "• Može li čovjek nakon smrti postati – plodna zemlja? Švicarci provode e → Світовий шум (Експеримент у Швейцарії) | Сутності: Vincent Varlet, SHIFT, Švicarska",
-        "• Kominjanin Ivica Oršulić Kairo obrijao bradu za plemeniti cilj: Na spl → Побут інших міст (Split) | Сутності: Ivica Oršulić Kairo, Split, Komin",
-        "• AfD je krenuo u veliki eksperiment. Istočna Njemačka postaje laborator → Геоблок (Німеччина) | Сутності: AfD, Ulrich Siegmund, Magdeburg, Njemačka",
-        "• Advent na Vojnoviću uz hitove Miše Kovača u izvedbi Big Box Musica → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Mišo Kovač, Big Box Music",
-        "• Ostavila je neizbrisiv trag na svjetskim pozornicama, a posljednju ope → Не за тематикою (Некролог) | Сутності: Dunja Vejzović, Zagreb, Rijeka",
-        "• Dvije prijave, glasanje 2:1 i neodgovorena pitanja: Tko je nova ravnat → Побут інших міст (Rijeka) | Сутності: Iva Rinčić, Jelena Tondini, HKD na Sušaku, Rijeka",
-        "• Ovaj projekt predstavljat će Hrvatsku na Venecijanskom bijenalu arhite → Не за тематикою (Архітектурна виставка) | Сутності: Venecijanski bijenale, Iva Letilović, Igor Pedišić, Hrvatska",
-        "• Poznati ovogodišnji laureati Istria Nobilissime: Nagrađeni i riječki a → Побут інших міст (Istra) | Сутності: Istria Nobilissima, Istra, Rijeka",
-        "• Hrvatski film među 15 odabranih za Oscara: “Planina” ušla u uži izbor  → Не за тематикою (Кінопремія) | Сутності: Planina, Biljana Tutorov, Petar Glomazić, Oscar"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Світовий шум": 2,
-        "Вже публікувалось": 2,
-        "Геоблок": 2,
-        "Дубль": 1,
-        "Не за тематикою": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[promo] Grad koji se rušio, a dušu nije izgubio: zadarske priče za cijeli svijet donijele su darove 16. dana",
-        "[тег RSS sport] Rukometaš iz Sikova David Zupčić dobio poziv u reprezentaciju, u siječnju igra protiv Austrije",
-        "[тег RSS sport] Lea Šimurina prva zadarska badmintonašica s kategorizacijom HOO-a, a klub je krenuo s dva treninga t",
-        "[тег RSS sport] Zadar bez poraza otvara drugi krug u Samoboru, Mirčeta: “Vraćam se u Samobor u drugom dresu”",
-        "[тег RSS sport] Gregov slavio u Zagrebu, mladi plivači Jadere u Rijeci popravili osobne rekorde"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 4,
-      "ukraine_priority": 0,
-      "with_images": 4,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemma-4-31b-it": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemma-4-31b-it": 3,
-      "gemini-4-hydrogen": 1
-    }
-  },
-  {
     "timestamp": "2026-12-17 09:01:53",
     "execution_time": 289.6,
     "funnel": {
@@ -11041,5 +10911,99 @@
     "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-26 08:02:17",
+    "execution_time": 216.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 15,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "horoskopskom": 1,
+        "тег RSS košarka": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• “Europa se priprema za energetsku neizvjesnost. Struja bi 2027. mogla  → Геоблок (Прогноз цін на електрику в Європі) | Сутності: Reuters, Gavin Maguire, Europa",
+        "• Prekinuli Maja Šuput i Emil Tedeschi Jr.?!: Prijatelji kažu kako pjeva → Світовий шум (Плітки про розрив співачки) | Сутності: Maja Šuput, Emil Tedeschi Jr., Zagreb",
+        "• Gotovo svi nosimo ovaj virus, ali kod nekih bi mogao pokrenuti ozbiljn → Світовий шум (Дослідження вірусу в США) | Сутності: Epstein-Barrovim virusom, Sveučilišta Yale, SAD",
+        "• Preminuo je župnik Osojnika don Stipo Miloš, svećenik, misionar i omil → Побут інших міст (Смерть священника в Дубровнику) | Сутності: don Stipo Miloš, Dubrovačka biskupija, Dubrovnik",
+        "• Bakalar od Badnjaka pojedite danas, puricu do nedjelje: što s ostacima → Світовий шум (Поради щодо зберігання їжі) | Сутності: Bakalar, Purica, Hladnjak",
+        "• Najbolji antidepresivi prema novom istraživanju: Izdvojena tri lijeka  → Світовий шум (Дослідження антидепресантів у Нідерландах) | Сутності: Antidepresivi, Nizozemski znanstvenici",
+        "• Sanitat Dubrovnik unaprijedio je svakodnevnicu građana: Više parking m → Побут інших міст (Комунальні послуги в Дубровнику) | Сутності: Sanitat Dubrovnik, Gruž, Dubrovnik",
+        "• Zašto nam vrijeme ponekad leti, a ponekad stoji? Znanstvenici otkrili  → Світовий шум (Дослідження сприйняття часу) | Сутності: Dopamin, Brain, Znanstvenici",
+        "• Župan Blaž Pezo: Pred Dubrovačko-neretvanskom županijom je investicijs → Побут інших міст (Інвестиції в Дубровничко-Неретванській жупанії) | Сутності: Blaž Pezo, Dubrovačko-neretvanska županija, Polačište",
+        "• Na Kvarneru sunčano, ali ugođaj će kvariti jaka bura. Meteorolozi iduć → Дубль (Загальний прогноз погоди, детальніший у 13) | Сутності: HRT, Jadran, Istra",
+        "• Kraj ljubavi Maje Šuput i Emila Tedeschija Jr.? Zagrebačkim kuloarima  → Дубль (Дублікат новини 1) | Сутності: Maja Šuput, Emil Tedeschi Jr., Slobodna Dalmacija",
+        "• Severina objavila božićnu fotografiju sa sinom. U oči upada koliko je  → Світовий шум (Фото співачки з сином) | Сутності: Severina, Aleksandar, Instagram"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Світовий шум": 6,
+        "Побут інших міст": 3,
+        "Дубль": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[horoskopskom] Od gemišta do rakije: Koje alkoholno piće najbolje odgovara vašem horoskopskom znaku?",
+        "[тег RSS košarka] VIDEO Celticsi upisali najveću božićnu pobjedu u NBA ligi u posljednjih 66 godina",
+        "[тег RSS nogomet] Bivšeg trenera Rijeke danas čeka sudar s velikanom: “Liverpool je ogroman klub, ali sposobni smo kaz"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]

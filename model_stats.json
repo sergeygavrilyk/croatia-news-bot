@@ -897,5 +897,23 @@
     }
    }
   }
+ },
+ "2026-12-26": {
+  "runs": 1,
+  "tasks": {
+   "filter": {
+    "gemma-4-31b-it": {
+     "calls": 1,
+     "ok": 1
+    }
+   },
+   "translate": {
+    "gemini-3.6-flash": {
+     "calls": 1,
+     "ok": 1,
+     "published": 3
+    }
+   }
+  }
  }
 }
