@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 11:02:35",
-    "execution_time": 278.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "igračaka": 1,
-        "promo": 2,
-        "oglas": 1,
-        "URL /sport/": 1,
-        "košarkaši": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
-        "[promo] Grad koji se rušio, a dušu nije izgubio: zadarske priče za cijeli svijet donijele su darove 16. dana",
-        "[oglas] Muškarac (74) u Dubrovniku postao žrtva prevare: htio brzu zaradu a onda ostao bez golemog iznosa no",
-        "[URL /sport/] Od najnižeg ranga hrvatskog rukometa do velikog Zagreba - kruna povijesne godine Ardiaeija!",
-        "[košarkaši] Mirčeta se vraća na poznati parket, a Zadar u Samoboru želi nastaviti pobjednički niz u domaćem prve",
-        "[тег RSS košarka] Nuggetsi šalju Aarona Gordona u Clipperse u razmjeni petorice igrača",
-        "[promo] Zajedno do života bez cigareta uz Školu nepušenja Nastavnog zavoda  za javno zdravstvo Primorsko-gor"
-      ]
-    },
-    "backlog": {
-      "total_size": 16,
-      "sources": {
-        "Slobodna dalmacija": 6,
-        "023": 4,
-        "Zadarski list": 6
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.6-flash",
-      "translate: gemma-4-31b-it",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-17 12:02:03",
     "execution_time": 494.5,
     "funnel": {
@@ -10953,6 +10851,111 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-26 11:01:58",
+    "execution_time": 128.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 27,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "turnir": 1,
+        "horoskopskom": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Ministarstvo podijelilo 2,77 milijuna eura za glazbu: Evo koliko je do → Не за тематикою (Рутинний розподіл культурних грантів на 2027 рік) | Сутності: Ministarstvo kulture i medija, 2.773.300 eura, 316 programa, 2027. godina",
+        "• Sudski nalog otkrio cjenik prostitucije: Jedna cijena za četiri susret → Не за тематикою (Дрібний адміністративний суд у Госпичі та Удбині) | Сутності: Općinski sud u Gospiću, Udbina, 50 eura, 66,36 eura",
+        "• Još jedan Božić, a pravde nema! Sve ih je manje, a ono što im država d → Не за тематикою (Локальний трудовий спір у Плоче без нових рішень) | Сутності: Plobest, Ploče, Andrej Plenković, Hrvatski sabor"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Veliki godišnji horoskop za 2027.: Djevicu i Ribe ljubav čeka u drugoj polovici godine",
+        "[turnir] Na blagdan svetog Stjepana u Dvorani Krešimira Ćosića započinje malonogometni spektakl!",
+        "[horoskopskom] Od gemišta do rakije: Koje alkoholno piće najbolje odgovara vašem horoskopskom znaku?"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 1,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 1
     }
   }
 ]

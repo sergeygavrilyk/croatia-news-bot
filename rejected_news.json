@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/kina-prijeti-odmazdom-zbog-americkog-zakona-o-izvozu-ai-cipova/",
-    "title": "Kina prijeti odmazdom zbog američkog zakona o izvozu AI čipova",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Китай — погрожує контрзаходами через закон США про AI-чипи — Пекін/Вашингтон"
-  },
-  {
-    "url": "https://023.hr/2026/12/bozicna-poruka-nadbiskupa-zgrablica-s-polnocke-moja-molitva-osobito-ide-onima-koji-ove-noci-za-stolom-osjecaju-prazninu/",
-    "title": "Božićna poruka nadbiskupa Zgrablića s polnoćke: „Moja molitva osobito ide onima koji ove noći za stolom osjećaju prazninu“",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Архієпископ Зграбліч — виголосив різдвяну проповідь на опівнічній месі — Задар"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dubrovacki-gradonacelnik-mato-frankovic-o-kljucnim-projektima-stanovanju-i-buducnosti-dubrovackog-turizma-1597443",
-    "title": "Dubrovački gradonačelnik Mato Franković o ključnim projektima, stanovanju i budućnosti dubrovačkog turizma",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Мер Дубровника Мато Франкович — розповів про бюджет та проєкти міста — Дубровник"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/betlehemsko-svjetlo-mira-obislo-rijecku-nadbiskupiju-od-beca-preko-drivenika-do-najudaljenijih-zupa/",
-    "title": "Betlehemsko svjetlo mira obišlo Riječku nadbiskupiju: od Beča, preko Drivenika, do najudaljenijih župa",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Католицькі скаути — рознесли Вифлеємський вогонь миру — Рієцька архідієцезія"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/zupanija-sufinancirala-obnovu-i-uredenje-djecjeg-igralista-podvornica-u-drnisu-1597441",
-    "title": "Županija sufinancirala obnovu i uređenje dječjeg igrališta Podvornica u Drnišu",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Шибеницько-Кнінська жупанія — профінансувала оновлення дитячого майданчика — Дрниш"
-  },
-  {
-    "url": "https://www.novilist.hr/more/pokusaj-krade-lignje-je-za-lampugu-lose-zavrsio-nakon-dvadeset-minuta-borbe-kukom-je-ubacena-u-brod/",
-    "title": "Pokušaj krađe lignje je za lampugu loše završio. Nakon dvadeset minuta borbe kukom je ubačena u brod",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Рибалка Горан Гал — спіймав велику лампугу під час лову кальмарів — Ластово"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/trokut-sibenik-osigurao-700-tisuca-eura-za-daljnji-razvoj-regionalnog-znanstvenog-centra-rastem-1597437",
-    "title": "Trokut Šibenik osigurao 700 tisuća eura za daljnji razvoj Regionalnog znanstvenog centra RaSTEM",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Trokut Šibenik — отримав 700 тисяч євро на розвиток STEM-центру — Шибеник"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/promocija-monografije-brinjski-kraj-u-domovinskom-ratu-odrzava-se-29-prosinca/",
-    "title": "Promocija monografije “Brinjski kraj u Domovinskom ratu” održava se 29. prosinca",
-    "timestamp": 1798196542.7062023,
-    "root_event": "Громада Бріньє — анонсувала презентацію монографії про війну — Бріньє"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/papa-u-bozicnoj-poruci-pozvao-na-budenje-savjesti-zbog-ai-ja-i-ratova/",
     "title": "Papa u božićnoj poruci pozvao na buđenje savjesti zbog AI-ja i ratova",
     "timestamp": 1798203742.618933,
@@ -346,5 +298,23 @@
     "title": "Belan će uveti Šibenčane u Novu, no program ispred katedrale traje tri dana. Provjerite što se sve sprema...",
     "timestamp": 1798279471.6855035,
     "root_event": "Grad Šibenik — trodnevni novogodišnji glazbeni program — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/ostalo-kultura/ministarstvo-podijelilo-277-milijuna-eura-za-glazbu-evo-koliko-je-dobila-rock-scena/",
+    "title": "Ministarstvo podijelilo 2,77 milijuna eura za glazbu: Evo koliko je dobila rock-scena",
+    "timestamp": 1798282956.487948,
+    "root_event": "Міністерство культури і медіа — виділило 2,77 млн євро на музичні програми на 2027 рік — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/sudski-nalog-otkrio-cjenik-prostitucije-jedna-cijena-za-cetiri-susreta-druga-za-pojedinacne-odnose-1597553",
+    "title": "Sudski nalog otkrio cjenik prostitucije: Jedna cijena za četiri susreta, druga za pojedinačne odnose",
+    "timestamp": 1798282956.487948,
+    "root_event": "Муніципальний суд у Госпичі — оштрафував жінку на 50 євро за проституцію — Удбина"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/jos-jedan-bozic-a-pravde-nema-sve-ih-je-manje-a-ono-sto-im-drzava-duguje-cekaju-gotovo-30-godina-1597549",
+    "title": "Još jedan Božić, a pravde nema! Sve ih je manje, a ono što im država duguje čekaju gotovo 30 godina",
+    "timestamp": 1798282956.487948,
+    "root_event": "Колишні працівники Plobest — вимагають зустрічі з урядом через невиплачені зарплати — Плоче"
   }
 ]
