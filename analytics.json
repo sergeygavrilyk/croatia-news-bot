@@ -1,116 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 13:01:56",
-    "execution_time": 248.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "igračaka": 1,
-        "URL /sport/": 2,
-        "sport": 1,
-        "oglas": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Rekordan odaziv na poziv za ugradnju fotonaponskih elektrana na obitel → Побут інших міст (Dubrovnik) | Сутності: Mato Franković, Dubrovnik, fotonaponske elektrane",
-        "• INWENTURA 2026. Fotoklub Rijeka u humanitarnoj akciji: “Pomažemo – pom → Побут інших міст (Rijeka) | Сутності: Fotoklub Rijeka, Borislav Božić, Rijeka",
-        "• Milaković poduzetnicima: EU fondovi mogu biti vrlo korisni, ali mogu p → Побут інших міст (Rijeka) | Сутності: Aleksandar Milaković, Rijeka, Hartera Days",
-        "• Palačinka mog života – božićno izdanje ide dalje → Побут інших міст (Rijeka) | Сутності: Gradsko kazalište lutaka Rijeka, Palačinka mog života, Rijeka",
-        "• Šibenik najviše sluša svoj radio, a sada ga nosi i u džepu → Побут інших міст (Šibenik) | Сутності: Radio Šibenik, Šibenik, Ipsos",
-        "• Dragica Rogić: “Ljubav prema folkloru se ne može kubiti ili tek tako d → Побут інших міст (Gospić) | Сутності: Folklorni ansambl Dr. Ante Starčević, Gospić, Dragica Rogić"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
-        "[URL /sport/] Arena Golden Fight 15 - Memorijal Maro Perak: Dvanaest borbi, pet dubrovačkih gladijatora i jedna po",
-        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
-        "[oglas] Muškarac (74) u Dubrovniku postao žrtva prevare: htio brzu zaradu a onda ostao bez golemog iznosa no",
-        "[URL /sport/] Od najnižeg ranga hrvatskog rukometa do velikog Zagreba - kruna povijesne godine Ardiaeija!"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-17 14:01:50",
     "execution_time": 563.3,
     "funnel": {
@@ -10901,6 +10790,106 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-26 13:01:53",
+    "execution_time": 128.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS lifestyle": 1,
+        "turnir": 1,
+        "URL /sport/": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Najslađa podnevna grmljavina: Moto Mrazovi osvojili Stradun i srca naj → Побут інших міст (Dubrovnik) | Сутності: Moto Mrazovi, Libertas Ridersi, Stradun, Dubrovnik",
+        "• Tajni život Jeffreyja Epsteina. Kako je siromašni nastavnik osvojio mi → Геоблок (SAD) | Сутності: Jeffrey Epstein, Kongres, Trump, SAD"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Livaković bi na ljeto u Barceloni mogao dobiti još jednog suparnika",
+        "[тег RSS sport] Plovanija i korčulanska Forteca tri dana zajedno trenirale na taekwondo kampu u Zadru i okolici",
+        "[тег RSS lifestyle] Veliki godišnji horoskop za 2027.: Djevicu i Ribe ljubav čeka u drugoj polovici godine",
+        "[turnir] Na blagdan svetog Stjepana u Dvorani Krešimira Ćosića započinje malonogometni spektakl!",
+        "[URL /sport/] Boksač Filip Hrgović i atletičarka Sara Kolak najbolji hrvatski sportaši u 2026. godini",
+        "[URL /sport/] Tadej Pogačar proglašen najboljim sportašem Europe. Prošlogodišnji pobjednik tek četvrti",
+        "[URL /sport/] Počelo je 81. izdanje kultne regate. Na 630 milja dugi put prema Tasmaniji krenula je 91 jedrilica"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
     }
   }
 ]
