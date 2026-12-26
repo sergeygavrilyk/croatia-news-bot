@@ -1,173 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 14:01:50",
-    "execution_time": 563.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "igračaka": 1,
-        "URL /sport/": 2,
-        "oglas": 1,
-        "sport": 1,
-        "igrač": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 10,
-      "rejection_reasons_list": [
-        "• Prvi binski majstor u Hrvata slavi pola stoljeća rada: ‘Na koncertu Se → Не за тематикою (Ювілей сценічного техніка і спогади про концерти) | Сутності: Zdenko Nikolić Šajo, Severina, Parni Valjak, Prljavo kazalište, Zagreb",
-        "• Opatija željno iščekuje nadograđeni Dom zdravlja, na gradilištu se rad → Побут інших міст (Реконструкція поліклініки в Опатії) | Сутності: Opatija, Dom zdravlja PGŽ, Nikola Osojnak, Robert Matić, Nova cesta",
-        "• Program “Živi muzej – putnici kroz vrijeme” u petak u Kući Nugent → Побут інших міст (Локальний музейний захід у Рієці) | Сутності: Kuća Nugent, Trsat, Rijeka, Guvernerova palača, Alajos Hauszmann",
-        "• Dugoročne prognoze pokazuju slabljenje polarnog vrtloga i moguće naglo → Світовий шум (Довгостроковий науковий прогноз на 2027 рік) | Сутності: ECMWF AIFS-SUBS, Sudden Stratospheric Warming, SSW, polarni vrtlog",
-        "• Tradicionalni Dubrovački božićni koncert u ponedjeljak u Valamar Lacro → Побут інших міст (Локальний різдвяний концерт у Дубровнику) | Сутності: Dubrovački simfonijski orkestar, Valamar Lacroma, Dubrovnik, Jacques Houdek, Renata Sabljak",
-        "• Veliko srce opatijskih Lionsa za najmlađe pacijente KBC-a Rijeka → Побут інших міст (Благодійна передача обладнання лікарні в Рієці) | Сутності: Lions klub Opatija, KBC Rijeka, Milena Peršić, Gordana Grgurina, Gervais",
-        "• Koliko se plaćaju zaručnički tečaj i vjenčanje? Iz nekih dubrovačkih ž → Побут інших міст (Правила та тарифи для наречених у парафіях Дубровника) | Сутності: Dubrovačka biskupija, Dubrovnik, zaručnički tečaj, 40 eura",
-        "• Požar im je uništio sve! Obrtnici pokrenuli veliku akciju za pet koleg → Не за тематикою (Благодійна допомога ремісникам в Оміші) | Сутності: Omiš, Obrtnik nikad ne zaboravlja obrtnika, 108.525,79 eura",
-        "• Izložba Tomislava Hršaka “NEBO+” u petak u Galeriji suvremene umjetnos → Побут інших міст (Локальна художня виставка у Гробніку) | Сутності: Tomislav Hršak, Galerija suvremene umjetnosti Grobnik, NEBO+",
-        "• Dodjeljene godišnje nagrade za udomiteljstvo, zahvalilo im se na preda → Не за тематикою (Церемонія вручення нагород прийомним батькам) | Сутності: Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike, Mara Anđelić, Brodsko-posavska županija, Ramona Antić"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 3,
-        "Побут інших міст": 6,
-        "Світовий шум": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
-        "[URL /sport/] Predstavnici Karate kluba ‘Kakato‘ ostvarili zapažene rezultate u 4. kolu Dalmatinske lige, trener Ž",
-        "[oglas] Dubrovčanin ostao bez životne ušteđevine! Pogledajte kako su ga namamili i koliko je izgubio: od izn",
-        "[URL /sport/] Arena Golden Fight 15 - Memorijal Maro Perak: Dvanaest borbi, pet dubrovačkih gladijatora i jedna po",
-        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
-        "[igrač] Lukavi Lasickas: Junak Rijekine pobjede nad Hajdukom položio vozački ispit"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "translate: gemma-4-31b-it",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [
-      "gemini-3.8-flash",
-      "gemini-4-hydrogen"
-    ],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 11,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    },
-    "translation_deferred": 3
-  },
-  {
     "timestamp": "2026-12-17 15:01:56",
     "execution_time": 174.9,
     "funnel": {
@@ -10891,5 +10723,90 @@
     "published_by_model": {
       "gemini-3.6-flash": 1
     }
+  },
+  {
+    "timestamp": "2026-12-26 14:01:51",
+    "execution_time": 108.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS lifestyle": 1,
+        "sporta": 1,
+        "turnir": 1,
+        "URL /sport/": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Mandatar vlade Srbije o granicama, Kosovu i ratnim zločincima: ‘Članst → Геоблок (Внутрішня політика Сербії) | Сутності: Dejan Šoškić, Srbija, Deutsche Welle, Europska unija, Barič",
+        "• Vlasnik za Božić ukrasio barku i poslao čestitku sugrađanima → Не за тематикою (Святковий сюжет із порту Батала в Дубровнику) | Сутності: Batala, Božić, barka, božićno drvce",
+        "• Od skromnih do raskošnih: čitatelji 023.hr pokazali svoje okićene boro → Не за тематикою (Розважальна фотогалерея ялинок читачів без новинного приводу) | Сутності: 023.hr, čitatelji, borovi, Božić",
+        "• Tragedija na A3 kod Babine Grede: Jedna osoba poginula nakon slijetanj → Побут інших міст (ДТП на трасі A3 у Вуковарсько-Сремській жупанії) | Сутності: A3, Babina Greda, Sava – Sjever, vukovarsko-srijemska policija",
+        "• Kod Grawea postavljen neobičan kiosk: Nije riječ o klasičnoj trafici,  → Не за тематикою (Локальна мінівиставка в Дубровнику) | Сутності: Muzej crvene povijesti, Saša J. Mächtig, Grawe, MoMA"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Не за тематикою": 3,
+        "Побут інших міст": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Livaković bi na ljeto u Barceloni mogao dobiti još jednog suparnika",
+        "[тег RSS sport] Plovanija i korčulanska Forteca tri dana zajedno trenirale na taekwondo kampu u Zadru i okolici",
+        "[тег RSS lifestyle] Veliki godišnji horoskop za 2027.: Djevicu i Ribe ljubav čeka u drugoj polovici godine",
+        "[sporta] Taekwondo kamp u Zadru: Tri dana sporta, druženja, novih prijateljstava i zajedničkog napretka",
+        "[turnir] Na blagdan svetog Stjepana u Dvorani Krešimira Ćosića započinje malonogometni spektakl!",
+        "[URL /sport/] Boksač Filip Hrgović i atletičarka Sara Kolak najbolji hrvatski sportaši u 2026. godini",
+        "[URL /sport/] Tadej Pogačar proglašen najboljim sportašem Europe. Prošlogodišnji pobjednik tek četvrti",
+        "[URL /sport/] Počelo je 81. izdanje kultne regate. Na 630 milja dugi put prema Tasmaniji krenula je 91 jedrilica"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
