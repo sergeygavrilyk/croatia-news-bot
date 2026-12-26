@@ -899,27 +899,28 @@
   }
  },
  "2026-12-26": {
-  "runs": 8,
+  "runs": 9,
   "tasks": {
    "filter": {
     "gemini-3.5-flash-lite": {
-     "calls": 2,
-     "ok": 2
+     "calls": 3,
+     "ok": 3
     },
     "gemini-3.6-flash": {
-     "calls": 4,
+     "calls": 5,
+     "deadline": 1,
      "ok": 2,
      "unavailable": 2
     },
     "gemini-4-hydrogen": {
-     "calls": 7,
-     "deadline": 4,
+     "calls": 8,
+     "deadline": 5,
      "ok": 3
     },
     "gemma-4-31b-it": {
-     "calls": 8,
+     "calls": 9,
      "ok": 1,
-     "unavailable": 7
+     "unavailable": 8
     }
    },
    "translate": {

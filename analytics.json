@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 16:01:56",
-    "execution_time": 276.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "igračaka": 1,
-        "URL /sport/": 2,
-        "oglas": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 5,
-      "rejected_by_code_examples": [
-        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
-        "[URL /sport/] Najtrofejniji već na praznicima, ali i bez njih želja je sa ‘šest od šest’ zaključiti 2026. godinu!",
-        "[URL /sport/] Predstavnici Karate kluba ‘Kakato‘ ostvarili zapažene rezultate u 4. kolu Dalmatinske lige, trener Ž",
-        "[oglas] Dubrovčanin ostao bez životne ušteđevine! Pogledajte kako su ga namamili i koliko je izgubio: od izn"
-      ]
-    },
-    "backlog": {
-      "total_size": 27,
-      "sources": {
-        "Zadarski list": 16,
-        "Slobodna dalmacija": 9,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash",
-      "translate: gemma-4-31b-it",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.5-flash-lite"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-17 17:02:26",
     "execution_time": 531.4,
     "funnel": {
@@ -10783,6 +10686,100 @@
         "task": "filter",
         "model": "gemini-3.6-flash",
         "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-26 16:01:56",
+    "execution_time": 199.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "тег RSS lifestyle": 1,
+        "sporta": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1,
+        "turnirom": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Od tisuća stripova do Marvela: Renky iz Gradca živi život kao nacrtan  → Світовий шум (Історія про колекціонера коміксів) | Сутності: Renato Vladimir, Gradac, Marvel, Zagor",
+        "• Odbijen joj ulazak u Hrvatsku zbog vrijeđanja putem društvenih mreža → Побут інших міст (Інцидент у Brodsko-posavska županija) | Сутності: Bosna i Hercegovina, Policijska uprava brodsko-posavska",
+        "• Teta Nada - 42 godine ljubavi servirane na dječjim tanjurima: \"Sretne  → Побут інших міст (Історія про кухарку в Опузені) | Сутності: Nada Babić Petković, Opuzen, Metković",
+        "• Kraj idile? Planirate doček na otvorenom? Prve prognoze razočarale, ov → Вже публікувалось (Прогноз погоди вже є в історії) | Сутності: Crometeo.hr, Biokovo, Makarska"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Livaković bi na ljeto u Barceloni mogao dobiti još jednog suparnika",
+        "[тег RSS sport] Plovanija i korčulanska Forteca tri dana zajedno trenirale na taekwondo kampu u Zadru i okolici",
+        "[тег RSS lifestyle] Veliki godišnji horoskop za 2027.: Djevicu i Ribe ljubav čeka u drugoj polovici godine",
+        "[sporta] Taekwondo kamp u Zadru: Tri dana sporta, druženja, novih prijateljstava i zajedničkog napretka",
+        "[URL /sport/] Hrvatska rukometna reprezentacija okupila se na pripremama uoči nastupa na SP-u",
+        "[тег RSS nogomet] Aston Villa na svojem travnjaku svladala Leeds u prvoj utakmici na Boxing Day",
+        "[turnirom] Riječki Akademski šahovski klub Junior slavio Božićnim turnirom"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
       },
       {
         "task": "filter",
