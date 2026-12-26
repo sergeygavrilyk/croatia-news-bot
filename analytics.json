@@ -1,156 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17 12:02:03",
-    "execution_time": 494.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "igračaka": 1,
-        "sport": 1,
-        "oglas": 1,
-        "URL /sport/": 1,
-        "košarkaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 19,
-      "rejection_reasons_list": [
-        "• Milanović odlikovao i jako nahvalio Radimira Čačića: “Izgradili ste sa → Геоблок (Нагородження у Загребі) | Сутності: Milanović, Čačić, Kovač, Zagreb",
-        "• Otvoren Božićni sajam u Lazaretima: Bogata ponuda domaćih izlagača uz  → Побут інших міст (Ярмарок у Дубровнику) | Сутності: Lazareti, Dubrovnik, Advent",
-        "• Josip Dabro: Ni ja ni Ivica Mesić nismo izašli iz Kluba zastupnika DP- → Вже публікувалось (Події в партії DP) | Сутності: Josip Dabro, Ivica Mesić, DP, Zagreb",
-        "• Strateški projekt ili mazanje očiju? Što se događa s aerodromom kod Dr → Побут інших міст (Бюджет аеродрому біля Дрніша) | Сутності: Pokrovnik, Drniš, Šibenik",
-        "• Vlada kupuje dodatnih 10,96 posto Vjesnika za 1,67 milijuna eura → Геоблок (Купівля комплексу в Загребі) | Сутності: Vlada, Vjesnik, Zagreb",
-        "• Veliki keksi s bijelom čokoladom koji u sredini skrivaju rastopljeni n → Світовий шум (Рецепт печива) | Сутності: Biscoff, Recept",
-        "• Neretvanin oduševio sve na splitskoj Bradatoj aukciji! Nije samo obrij → Побут інших міст (Акція у Спліті) | Сутності: Bradata aukcija, Split, Oršulić",
-        "• Pijani vozač u Dramlju vrijeđao policajce: napuhao 1,41 promila bez vo → Побут інших міст (Інцидент у Драмлі) | Сутності: Dramalj, Policija",
-        "• Ako namjeravate putovati, obratite pažnju: posebno u ovom razdoblju oč → Дубль (Дублює новину 14) | Сутності: Dubrovnik, Karasovići",
-        "• Čovjek lajao na psa, psovao ga i gađao kamenjem. Evo kakvu je kaznu do → Побут інших міст (Суд у Делницях) | Сутності: Delnice, Rijeka",
-        "• Kreće blagdanski prometni val, očekuju se gužve na cestama i graničnim → Вже публікувалось (Чергові затори на півдні) | Сутності: Dubrovnik, Karasovići",
-        "• Plenković na Vladi bez komentara o razlazu s DP-om → Вже публікувалось (Виплата пенсіонерам) | Сутності: Plenković, Zagreb, Zakon o mirovinskom osiguranju",
-        "• Usvojen Nacionalni plan za razvoj umjetne inteligencije do 2032. godin → Геоблок (План штучного інтелекту) | Сутності: Vlada, Zagreb, AI",
-        "• Uskok i Europol razbili tri zločinačke skupine, sumnjiče se za krijumč → Геоблок (Операція мігрантів) | Сутності: USKOK, Europol, Zagreb, Split",
-        "• Bakarski Kaštel ovoga vikenda postaje mjesto susreta blagdanske čaroli → Побут інших міст (Подія у Бакарі) | Сутності: Bakar, Kaštel",
-        "• Ministar Šušnjar stigao na sjednicu Vlade, Šipić se ipak nije pojavio: → Вже публікувалось (Урядова криза з DP) | Сутності: Ante Šušnjar, Ivan Šipić, Zagreb",
-        "• Ministarstvo nabavlja satelitske snimke Hrvatske za otkrivanje ilegaln → Геоблок (Спутникове зйомкування) | Сутності: Ministarstvo, Zagreb",
-        "• Koncert Gustafa na matuljskom Štacionu seli sa subote, 19. prosinca na → Побут інших міст (Концерт у Матулях) | Сутності: Matulji, Gustafi",
-        "• Njujorški post-punk velikani Interpol nastupaju na INmusicu → Спорт (Фестиваль і музика) | Сутності: Interpol, INmusic, Zagreb"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 5,
-        "Побут інших міст": 7,
-        "Вже публікувалось": 4,
-        "Світовий шум": 1,
-        "Дубль": 1,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[igračaka] Djed Božićnjak u Viru pokušao srediti “Zbrku u tvornici igračaka”, a napravio još veću",
-        "[sport] Više od milijun eura za sport u Crnom: uz obnovu igrališta i nove nogometne terene stiže i zaletište",
-        "[oglas] Muškarac (74) u Dubrovniku postao žrtva prevare: htio brzu zaradu a onda ostao bez golemog iznosa no",
-        "[URL /sport/] Od najnižeg ranga hrvatskog rukometa do velikog Zagreba - kruna povijesne godine Ardiaeija!",
-        "[košarkaši] Mirčeta se vraća na poznati parket, a Zadar u Samoboru želi nastaviti pobjednički niz u domaćem prve"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 7,
-      "ukraine_priority": 0,
-      "with_images": 7,
-      "text_only": 0,
-      "og_images_found": 5,
-      "sources": {
-        "023": 5,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 4
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash",
-      "translate: gemma-4-31b-it",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.8-flash",
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 3,
-    "batch_size": 9,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 7
-    },
-    "translation_rejected_by_model": {
-      "gemini-3.5-flash-lite": {
-        "чужий алфавіт": 1
-      }
-    },
-    "translation_rejected": [
-      "чужий алфавіт: акоυσтичною — Pipsi na Božićnom gramofonu, Ragazzi i Miach na Trgu: glazbeni petak n"
-    ]
-  },
-  {
     "timestamp": "2026-12-17 13:01:56",
     "execution_time": 248.1,
     "funnel": {
@@ -10956,6 +10805,102 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-26 12:02:02",
+    "execution_time": 163.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "тег RSS lifestyle": 1,
+        "turnir": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Putinov odlazak, nova bolest i veliki rat. Što čeka svijet u 2027. pre → Світовий шум (Пророцтва та містика) | Сутності: Baba Vanga, Vladimir Putin, Daily Star, 2027",
+        "• VIDEO Počeo očevid na zgarištu izgorjelog restorana u Sarajevu. Brat v → Геоблок (Пожежа в Сараєві, Боснія і Герцеговина) | Сутності: Sarajevo, Bazeni, Fuad Čolpa, Tužiteljstvo Kantona Sarajevo",
+        "• Na stadionu u Lapadu cijeli dan i noć trči se i hoda za plemeniti cilj → Не за тематикою (Локальний благодійний захід у Дубровнику) | Сутності: Lapad, DU24RUN, Hybrid Team Dubrovnik, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 1,
+        "Геоблок": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Plovanija i korčulanska Forteca tri dana zajedno trenirale na taekwondo kampu u Zadru i okolici",
+        "[тег RSS lifestyle] Veliki godišnji horoskop za 2027.: Djevicu i Ribe ljubav čeka u drugoj polovici godine",
+        "[turnir] Na blagdan svetog Stjepana u Dvorani Krešimira Ćosića započinje malonogometni spektakl!",
+        "[URL /sport/] Tadej Pogačar proglašen najboljim sportašem Europe. Prošlogodišnji pobjednik tek četvrti",
+        "[URL /sport/] Počelo je 81. izdanje kultne regate. Na 630 milja dugi put prema Tasmaniji krenula je 91 jedrilica"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 2
     }
   }
 ]
