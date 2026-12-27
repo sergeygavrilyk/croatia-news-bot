@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/zelenskij-putinova-mrznja-prema-ukrajini-nadvladava-sve-ostalo/",
-    "title": "Zelenskij: Putinova mržnja prema Ukrajini nadvladava sve ostalo",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Volodimir Zelenskij — opisao najnovije ruske napade nakon primirja — Ukrajina"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/uzivo-poceo-koncert-bozic-je-judi-u-katedrali-sv-vida/",
-    "title": "UŽIVO Počeo koncert “Božić je judi” u katedrali sv. Vida",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Izvođači i zborovi — održali božićni koncert “Božić je judi” — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/kazaliste/rijecki-operni-zbor-nastupio-u-hnk-ivana-pl-zajca-napredak-vidljiv-no-kazalisnoj-najavi-bozica-nedostaje-spektakla/",
-    "title": "Riječki operni zbor nastupio u HNK Ivana pl. Zajca: Napredak vidljiv, no kazališnoj najavi Božića nedostaje spektakla",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Riječki operni zbor — nastupio na božićnom koncertu — Rijeka"
-  },
-  {
-    "url": "https://023.hr/2026/12/spageti-carbonara-bez-vrhnja-kremast-umak-nastaje-od-jaja-sira-i-vode-od-kuhanja/",
-    "title": "Špageti carbonara bez vrhnja: kremast umak nastaje od jaja, sira i vode od kuhanja",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Recept — priprema špageta carbonara bez vrhnja — Italija"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zivot/za-blagdane-sam-englez-u-engleskoj-i-mogu-vam-reci-da-i-britanci-i-hrvati-isto-kukaju-zbog-skupoce-1597625",
-    "title": "Za blagdane sam Englez u Engleskoj. I mogu vam reći da i Britanci i Hrvati isto kukaju zbog skupoće",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Autor — uspoređuje ceste i troškove u Britaniji i Hrvatskoj — Velika Britanija"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/opatija/u-opatiji-podijeljene-kazne-kako-potjerati-turiste-bez-suvisnih-zasto/",
-    "title": "U Opatiji podijeljene kazne: Kako potjerati turiste bez suvišnih zašto?!",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Komunalni redari — kažnjavali nepropisno parkiranje — Opatija"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/u-izraelskim-napadima-u-gazi-ubijeno-osam-ljudi-medu-kojima-jedno-dijete/",
-    "title": "U izraelskim napadima u Gazi ubijeno osam ljudi, među kojima jedno dijete",
-    "timestamp": 1798315389.4752352,
-    "root_event": "Izraelska vojska — izvela napade u kojima je poginulo osam ljudi — Gaza"
-  },
-  {
     "url": "https://023.hr/2026/12/rekordan-proracun-veci-porez-na-nekretnine-i-jesen-oprostaja/",
     "title": "Rekordan proračun, veći porez na nekretnine i jesen oproštaja",
     "timestamp": 1798358638.070995,
@@ -358,5 +316,53 @@
     "title": "KUU Sklad na Stipanju oživio stari običaj: Pejmo, pejmo – opet na bakarskim ulicama",
     "timestamp": 1798391094.7072177,
     "root_event": "KUU Sklad Bakar — oživio tradicionalni božićni običaj pejmanja — Bakar"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/u-ponedjeljak-blagdanski-koncert-glazbene-skole-ilkiv-iz-gospica/",
+    "title": "U ponedjeljak blagdanski koncert glazbene škole Ilkiv iz Gospića",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Glazbena škola Ilkiv — Božićni koncert — Gospić"
+  },
+  {
+    "url": "https://023.hr/2026/12/cetiri-nacina-kako-osloboditi-memoriju-android-mobitela-bez-brisanja-ijedne-fotografije/",
+    "title": "Četiri načina kako osloboditi memoriju Android mobitela bez brisanja ijedne fotografije",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Android — Очищення пам'яті смартфона — N/A"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/turizam-i-gospodarstvo/airbnb-i-anti-party-tehnologija-domacini-pozvani-prijaviti-goste-koji-krse-pravila-1597762",
+    "title": "Airbnb i anti-party tehnologija - domaćini pozvani prijaviti goste koji krše pravila",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Airbnb — Технологія блокування вечірок у житлі — США, Канада, ЄС"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/dp-grad-rijeka-posadu-galeba-placa-tvrtki-ciji-je-prokurist-osuden-u-aferi-matrikula/",
+    "title": "DP: Grad Rijeka posadu Galeba plaća tvrtki čiji je prokurist osuđen u “aferi matrikula”",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Domovinski pokret — Вимога ревізії проєкту «Galeb» — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/auto-moto/kineski-byd-opet-baca-rukavicu-tesli-nudi-naprednu-asistenciju-u-voznji-besplatno-na-cak-26-modela/",
+    "title": "Kineski BYD opet baca rukavicu Tesli: nudi naprednu asistenciju u vožnji besplatno na čak 26 modela",
+    "timestamp": 1798401881.7365353,
+    "root_event": "BYD — Безкоштовна автопілот-асистенція God’s Eye C — Kina"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/gorski-kotar/puhacki-orkestar-fuzine-iznova-priredio-odlican-bozicni-koncert/",
+    "title": "Puhački orkestar Fužine iznova priredio odličan božićni koncert",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Puhački orkestar Fužine — Різдвяний концерт — Fužine"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/galapagos-zacarani-otoci-na-kojima-divovske-kornjace-pasu-zajedno-s-kravama-i-konjima/",
+    "title": "Galápagos: Začarani otoci na kojima divovske kornjače pasu zajedno s kravama i konjima",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Туристичний нарис — Опис природи островів Галапагос — Galápagos, Ekvador"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/otoci/predstavljena-fotomonografija-o-prvih-dvadeset-godina-opcine-lopar/",
+    "title": "Predstavljena fotomonografija o prvih dvadeset godina Općine Lopar",
+    "timestamp": 1798401881.7365353,
+    "root_event": "Općina Lopar — Презентація фотомонографії до 20-річчя — Lopar"
   }
 ]
