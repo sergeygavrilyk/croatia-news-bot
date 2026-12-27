@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 11:02:19",
-    "execution_time": 192.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Uzvrat u Gružu: Jug izvukao najjeftinije, ali i najteže gostovanje, stiže veliki rival,\nCavtaćani ra"
-      ]
-    },
-    "backlog": {
-      "total_size": 12,
-      "sources": {
-        "Slobodna dalmacija": 4,
-        "023": 2,
-        "Zadarski list": 6
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "translate: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-18 12:02:19",
     "execution_time": 191.5,
     "funnel": {
@@ -10674,6 +10589,105 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-27 11:02:18",
+    "execution_time": 172.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "utakmica": 1,
+        "nogometaš": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Policija zaplijenila više od 172 kilograma marihuane, dvojica uhićena → Побут інших міст (Vrbovec) | Сутності: Vrbovec, zagrebačka policija, 172 kilograma marihuane",
+        "• Radio je s Bowiejem i Azrom preživio strujne udare i oluje: Šajo je čo → Не за тематикою (Біографія музичного техніка) | Сутності: Zdenko Nikolić Šajo, Parni Valjak, Azra, Zagreb",
+        "• Teška prometna nesreća na Krku: Četvero mladih teško ozlijeđeno u suda → Побут інших міст (Оток Крк) | Сутності: Krk, Malinska",
+        "• Opušak ili žar iz peći prouzročili požar u kući u Sovlju, nije bilo oz → Побут інших міст (Sovlje) | Сутності: Sovlje, Vodice, JVP Vodice"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 3,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar još nije slavio u Morači, Modrić: “Trudit ćemo se odigrati jednu mušku utakmicu”",
+        "[тег RSS sport] Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne sv",
+        "[utakmica] Alen Veselić razveselio Kolan, a trostruki strijelac Roko Nakić podario Kaneli Raštane prvi trofej S",
+        "[nogometaš] Lijepa Dubrovkinja s obitelji proslavila Božić i podijelila djelić blagdanskog ugođaja iz Cannesa"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
