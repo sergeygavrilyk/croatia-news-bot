@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 13:01:45",
-    "execution_time": 197.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "sporta": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 4,
-      "rejected_by_code_examples": [
-        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
-        "[URL /sport/] Uzvrat u Gružu: Jug izvukao najjeftinije, ali i najteže gostovanje, stiže veliki rival,\nCavtaćani ra"
-      ]
-    },
-    "backlog": {
-      "total_size": 39,
-      "sources": {
-        "Slobodna dalmacija": 13,
-        "023": 4,
-        "Zadarski list": 22
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 9,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-18 14:02:00",
     "execution_time": 189.3,
     "funnel": {
@@ -10712,5 +10621,96 @@
     "published_by_model": {
       "gemini-3.6-flash": 1
     }
+  },
+  {
+    "timestamp": "2026-12-27 13:01:56",
+    "execution_time": 121.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 7,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "košarkaši": 1,
+        "utakmica": 1,
+        "nogometaš": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 3,
+      "rejection_reasons_list": [
+        "• Izlaznost u Srbiji prepolovljena, očekuje se da će sve biti riješeno u → Геоблок (Сербія) | Сутності: Beograd, Srpska napredna stranka, Branko Josipović, Republički zavod za statistiku",
+        "• Pijani vozač u Golfu jurio autocestom u suprotnom smjeru: sudario se,  → Побут інших міст (Загреб) | Сутності: Zagreb, Golf, Mercedes, VW Multivan",
+        "• Rijeka idućeg ljeta gubi 60 posto letova prema Munchenu: to je težak u → Побут інших міст (Рієка) | Сутності: Rijeka, Munchen, Croatian Aviation, Lufthansa"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Božićna dječja MTB utrka u ponedjeljak u Pakoštanima, voze i najmlađi na guralicama",
+        "[тег RSS sport] Zadar još nije slavio u Morači, Modrić: “Trudit ćemo se odigrati jednu mušku utakmicu”",
+        "[тег RSS sport] Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne sv",
+        "[URL /sport/] MNK Square večeras igra za dubrovačku pedijatriju, stižu i dvojica debitanata",
+        "[košarkaši] Zadrani se na posljednjem gostovanju u godini žele vratiti pobjedama u regionalnoj ligi",
+        "[utakmica] Alen Veselić razveselio Kolan, a trostruki strijelac Roko Nakić podario Kaneli Raštane prvi trofej S",
+        "[nogometaš] Lijepa Dubrovkinja s obitelji proslavila Božić i podijelila djelić blagdanskog ugođaja iz Cannesa"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
