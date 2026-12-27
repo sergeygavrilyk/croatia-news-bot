@@ -1,102 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 14:02:00",
-    "execution_time": 189.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "sporta": 1,
-        "тег RSS sport": 3,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
-        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
-        "[тег RSS sport] Dagur Sigurdsson objavio popis igrača za drugi dio priprema za SP. Na popisu i trojica Riječana",
-        "[тег RSS sport] Otkazan muški superveleslalom u Val Gardeni zbog magle i snježnih padalina",
-        "[тег RSS sport] Amerikanka Lauren Macuga stigla do druge pobjede u karijeri. Slavila je u superveleslalomu",
-        "[тег RSS nogomet] Kovačić seli kod Modrića? Britanski mediji pišu da Talijani nude Cityju tri milijuna eura"
-      ]
-    },
-    "backlog": {
-      "total_size": 48,
-      "sources": {
-        "Slobodna dalmacija": 16,
-        "023": 4,
-        "Zadarski list": 28
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "filter: gemini-3.5-flash-lite",
-      "filter: gemini-3.6-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 12,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-18 15:02:23",
     "execution_time": 825.6,
     "funnel": {
@@ -10710,6 +10613,95 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-27 14:01:48",
+    "execution_time": 134.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "košarkaši": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Šibenčanke iskoristile sunčanu nedjelju da se pokažu o svom najboljem  → Побут інших міст (Прогулянка вулицями Шибеника) | Сутності: Šibenik, Poljana, riva, Niksa Stipanicev",
+        "• Otvoreno vino može dočekati sljedeći dan, ali zrak ne podnose sve sort → Світовий шум (Поради щодо зберігання вина) | Сутності: Tynan Pierce, Yes Society, Abby Ramos, Pour Favor Wines",
+        "• Dijete teško ozlijeđeno pri aktiviranju pirotehničkog sredstva → Побут інших міст (Травмування дитини піротехнікою у Слатіні) | Сутності: Slatina, Virovitičko-podravska policija, pirotehničko sredstvo",
+        "• Šetači se oporavljaju od božićnih blagdana, a novogodišnji već kucaju  → Побут інших міст (Прогулянка Страдуном у Дубровнику) | Сутності: Stradun, Dubrovnik, Božić, Doček",
+        "• Autom izletjeli s ceste: dvoje završilo u bolnici, traga se za dvoje m → Побут інших міст (ДТП та пошук пасажирів у Загребі) | Сутності: Zagreb, Grančarska ulica, zagrebački vatrogasci",
+        "• Mjera Luksuza: Hotel Vallum oblikuje novo poglavlje gostoprimstva u Ca → Реклама (Промоція готелю у Цавтаті) | Сутності: Hotel Vallum, Cavtat, Dubrovnik, Epidaurum",
+        "• Ako je murina živa, a vi nemate bogato iskustvo, najbolje je da joj ni → Світовий шум (Поради при укусі мурени) | Сутності: Muraenidae, Muraena helena, Gymnothorax unicolor"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Світовий шум": 2,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Božićna dječja MTB utrka u ponedjeljak u Pakoštanima, voze i najmlađi na guralicama",
+        "[тег RSS sport] Zadar još nije slavio u Morači, Modrić: “Trudit ćemo se odigrati jednu mušku utakmicu”",
+        "[тег RSS sport] Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne sv",
+        "[URL /sport/] MNK Square večeras igra za dubrovačku pedijatriju, stižu i dvojica debitanata",
+        "[košarkaši] Zadrani se na posljednjem gostovanju u godini žele vratiti pobjedama u regionalnoj ligi",
+        "[тег RSS nogomet] Vodeća portugalska momčad posudila hrvatskog braniča u klub koji se bori za ostanak u Španjolskoj"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }

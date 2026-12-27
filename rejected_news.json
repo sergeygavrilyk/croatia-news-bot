@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/novi-mandatar-srbije-o-granicama-kosovu-i-ratnim-zlocincima-clanstvo-u-eu-nam-nije-prioritet/",
-    "title": "Mandatar vlade Srbije o granicama, Kosovu i ratnim zločincima: ‘Članstvo u EU nam nije prioritet’",
-    "timestamp": 1798293819.8503196,
-    "root_event": "Деян Шошкич — дав інтерв'ю про політику майбутнього уряду та ЄС — Сербія"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/vlasnik-za-bozic-ukrasio-barku-i-poslao-cestitku-sugradanima-1597583",
-    "title": "Vlasnik za Božić ukrasio barku i poslao čestitku sugrađanima",
-    "timestamp": 1798293819.8503196,
-    "root_event": "Власник човна — прикрасив човен різдвяною ялинкою — порт Батала (Дубровник)"
-  },
-  {
-    "url": "https://023.hr/2026/12/od-skromnih-do-raskosnih-citatelji-023-hr-pokazali-svoje-okicene-borove/",
-    "title": "Od skromnih do raskošnih: čitatelji 023.hr pokazali svoje okićene borove",
-    "timestamp": 1798293819.8503196,
-    "root_event": "Читачі порталу 023.hr — надіслали фото своїх різдвяних ялинок для галереї — Задар"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/tragedija-na-a3-kod-babine-grede-jedna-osoba-poginula-nakon-slijetanja-automobila/",
-    "title": "Tragedija na A3 kod Babine Grede: Jedna osoba poginula nakon slijetanja automobila",
-    "timestamp": 1798293819.8503196,
-    "root_event": "Водій легкового автомобіля — загинув у ДТП після з'їзду з дороги — траса A3 біля Бабиної Греди"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/kod-grawea-postavljen-neobican-kiosk-nije-rijec-o-klasicnoj-trafici-prica-je-puno-zanimljivija-1597577",
-    "title": "Kod Grawea postavljen neobičan kiosk: Nije riječ o klasičnoj trafici, priča je puno zanimljivija...",
-    "timestamp": 1798293819.8503196,
-    "root_event": "Музей червоної історії — встановив червоний кіоск як мінігалерею біля будівлі Grawe — Дубровник"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/majka-i-cetverogodisnja-kci-nakon-tjedana-provedenih-na-minhenskom-aerodromu-protjerane-u-siriju/",
     "title": "Majka i četverogodišnja kći nakon tjedana provedenih na minhenskom aerodromu protjerane u Siriju",
     "timestamp": 1798297423.2232456,
@@ -334,5 +304,47 @@
     "title": "Rijeka idućeg ljeta gubi 60 posto letova prema Munchenu: to je težak udarac za povezanost Kvarnera sa svijetom",
     "timestamp": 1798376638.3516405,
     "root_event": "Зрачна лука Рієка — Зменшення кількості авіарейсів до Мюнхена — Рієка"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/sibencanke-iskoristile-suncanu-nedjelju-da-se-pokazu-o-svom-najboljem-izdanju-1597723",
+    "title": "Šibenčanke iskoristile sunčanu nedjelju da se pokažu o svom najboljem izdanju!",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Жителі та гості Шибеника — Недільна прогулянка містом — Шибеник"
+  },
+  {
+    "url": "https://023.hr/2026/12/otvoreno-vino-moze-docekati-sljedeci-dan-ali-zrak-ne-podnose-sve-sorte-jednako/",
+    "title": "Otvoreno vino može dočekati sljedeći dan, ali zrak ne podnose sve sorte jednako",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Експерти з вина — Поради щодо зберігання відкритого вина — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/dijete-tesko-ozlijedeno-pri-aktiviranju-pirotehnickog-sredstva/",
+    "title": "Dijete teško ozlijeđeno pri aktiviranju pirotehničkog sredstva",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Дитина — Важке поранення від вибуху піротехніки — Слатіна"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/spica/setaci-se-oporavljaju-od-bozicnih-blagdana-a-novogodisnji-vec-kucaju-na-vrata-1597722",
+    "title": "Šetači se oporavljaju od božićnih blagdana, a novogodišnji već kucaju na vrata...",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Перехожі — Прогулянка Страдуном перед Новим роком — Дубровник"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/autom-izletjeli-s-ceste-dvoje-zavrsilo-u-bolnici-a-dvoje-otislo-s-mjesta-nesrece/",
+    "title": "Autom izletjeli s ceste: dvoje završilo u bolnici, traga se za dvoje mladih koji su bili u vozilu",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Водій та пасажири — ДТП із пошуком зниклих пасажирів — Загреб"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/konavle/mjera-luksuza-hotel-vallum-oblikuje-novo-poglavlje-gostoprimstva-u-cavtatu-1597719",
+    "title": "Mjera Luksuza: Hotel Vallum oblikuje novo poglavlje gostoprimstva u Cavtatu",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Готель Vallum — Презентація нового розкішного готелю — Цавтат"
+  },
+  {
+    "url": "https://www.novilist.hr/more/ako-je-murina-ziva-a-vi-nemate-bogato-iskustvo-najbolje-je-da-joj-ni-ne-prilazite-evo-sto-napraviti-ako-vas-ugrize/",
+    "title": "Ako je murina živa, a vi nemate bogato iskustvo, najbolje je da joj ni ne prilazite. Evo što napraviti ako vas ugrize",
+    "timestamp": 1798380242.5423467,
+    "root_event": "Експерти — Поради при укусі мурени — Хорватія"
   }
 ]
