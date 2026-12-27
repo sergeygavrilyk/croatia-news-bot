@@ -1,110 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 09:01:44",
-    "execution_time": 132.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sportašima": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Ukrajina napala Krimski most, promet obustavljen → Геоблок (Krim) | Сутності: Ukrajina, Krimski most, Sergej Aksjonov, Krasnodar",
-        "• Postavljene nove klupe za čekanje na Pošti Lapad → Побут інших міст (Dubrovnik) | Сутності: Pošta Lapad, Lapad",
-        "• Izrada web stranice i fotografije dronom prije sezone: dvije godine be → Реклама (Izrada web stranica) | Сутності: zadarsko područje",
-        "• Ostrogović obrazložio svoj glas za amandman Ive Rinčić: “Bio sam svjes → Побут інших міст (Rijeka) | Сутності: Josip Ostrogović, Iva Rinčić, Grad Rijeka",
-        "• Motociklist nakon pada odletio desetke metara, stanovnici traže usporn → Побут інших міст (Nepoznata lokacija) | Сутності: Policija",
-        "• Piše Kim Cuculić: Bijenale u Veneciji → Не за тематикою (Venecijanski bijenale) | Сутності: Kim Cuculić, Ministarstvo kulture i medija, Venecijanski bijenale",
-        "• Spretan spoj dviju kultura uz poruke o važnosti zajedništva: Savez Crn → Побут інших міст (Kraljevica) | Сутності: Savez Crnogoraca Hrvatske, Hotel Kraljevica, Kraljevica",
-        "• Zašto kuhano vino kod kuće nema okus kao ono na adventskim kućicama? → Світовий шум (Recept za kuhano vino) | Сутності: Advent",
-        "• Povratak SDSS-a u vladajuću većinu više nije politički tabu. Hoće li H → Вже публікувалось (Sastavljanje parlamentarne većine) | Сутності: SDSS, HDZ, Andrej Plenković, Milorad Pupovac"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 4,
-        "Реклама": 1,
-        "Не за тематикою": 1,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 16,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Pavić nakon jeseni bez poraza: “HNK Zadar spreman je za viši rang”",
-        "[тег RSS sport] Zadar stotkom u Samoboru ostao jedini neporažen, Vučiću 19 poena i 10 skokova",
-        "[sportašima] Dodijeljene stipendije sportašima i sredstva za nabavu sportske opreme"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "demoted_models": [
-      "filter: gemma-4-31b-it",
-      "filter: gemini-4-hydrogen",
-      "filter: gemini-3.8-flash",
-      "translate: gemma-4-31b-it",
-      "translate: gemini-4-hydrogen",
-      "translate: gemini-3.8-flash"
-    ],
-    "translate_budget_deferred": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-18 10:01:50",
     "execution_time": 132.2,
     "funnel": {
@@ -10673,6 +10568,112 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-27 09:01:56",
+    "execution_time": 388.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "nogometaš": 1,
+        "тег RSS nogomet": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Požar u poznatom sarajevskom restoranu u kojemu su poginule tri osobe  → Геоблок (Подія в Боснії і Герцеговині) | Сутності: Sarajevo, MUP Sarajevske županije, Bazeni, A.B.",
+        "• Nadživjelo koaliciju. Ministarstvo koje Plenković nije želio sada – ne → Не за тематикою (Політична аналітика без конкретних урядових рішень) | Сутності: Andrej Plenković, Ivan Šipić, Hrvatski sabor, Ministarstvo demografije"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne sv",
+        "[nogometaš] Lijepa Dubrovkinja s obitelji proslavila Božić i podijelila djelić blagdanskog ugođaja iz Cannesa",
+        "[тег RSS nogomet] Sergej Jakirović se nije pojavio na presici nakon Liverpoola, ali kasnije se oglasio: “Dobro sam!”",
+        "[URL /sport/] Trenerica i igračica HAOK Rijeke istekom prvog dijela sezone: “Cilj je ostati u zoni doigravanja”",
+        "[URL /sport/] Futsalska momčad Rijeke se nada iznenađenju pod Tornjem u četvrtfinalu Liga kupa"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
