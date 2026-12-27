@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 16:01:45",
-    "execution_time": 252.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "sporta": 1,
-        "URL /sport/": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
-        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
-        "[URL /sport/] Dubrovnik domaćin 9. Međunarodnog otvorenog božićnog turnira u stolnom tenisu: Sport, natjecateljski",
-        "[promo] Hrvatska se vraća zlatu: HNB nakon više od dva desetljeća ponovno gradi zlatne pričuve"
-      ]
-    },
-    "backlog": {
-      "total_size": 38,
-      "sources": {
-        "Slobodna dalmacija": 11,
-        "Zadarski list": 26,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-18 17:02:01",
     "execution_time": 187.0,
     "funnel": {
@@ -10596,5 +10514,126 @@
     "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-27 16:01:49",
+    "execution_time": 560.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "košarkaši": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• “Spinčićeva muzika” oduševila ispunjeni Boćarski dom “Slavko Stanić” → Побут інших міст (Локальний концерт у Каству) | Сутності: Kastav, Boćarski dom Slavko Stanić, Puhački orkestar Glazbenog društva Spinčići, Darko Čargonja",
+        "• Ono što su pokrenuli u dubrovačkoj bolnici nema nitko drugi u Hrvatsko → Побут інших міст (Медична послуга в лікарні Дубровника) | Сутності: Opća bolnica Dubrovnik, Dubrovnik, Hrvatska",
+        "• Mala izlaznost na predsjedničke izbore u Srbiji, vučićevci ih bojkotir → Геоблок (Президентські вибори в Сербії) | Сутності: Srbija, RIK, Radomir Saičić, Ivica Dačić, Bogoljub Karić",
+        "• U utorak besplatna radionica oživljavanja uz AVD → Побут інших міст (Локальний тренінг у Рієці) | Сутності: Rijeka, Crveni križ Rijeka, AVD, Trg Republike Hrvatske",
+        "• Chris Potter koncertom u Rijeci obilježio jazz događanja u Hrvatskoj → Побут інших міст (Джазовий концерт у Рієці) | Сутності: Chris Potter, Rijeka, Gregory Porter, Dianne Reeves",
+        "• Riječki vatrogasci osvojili društvene mreže: Kako smo “zapalili” Insta → Побут інших міст (Пожежна служба та соцмережі Рієки) | Сутності: riječki vatrogasci, Rijeka, Instagram, TikTok"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Božićna dječja MTB utrka u ponedjeljak u Pakoštanima, voze i najmlađi na guralicama",
+        "[тег RSS sport] Zadar još nije slavio u Morači, Modrić: “Trudit ćemo se odigrati jednu mušku utakmicu”",
+        "[тег RSS sport] Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne sv",
+        "[URL /sport/] MNK Square večeras igra za dubrovačku pedijatriju, stižu i dvojica debitanata",
+        "[košarkaši] Zadrani se na posljednjem gostovanju u godini žele vratiti pobjedama u regionalnoj ligi",
+        "[тег RSS nogomet] Bivši napadač Dinama bi mogao doći u Rijeku? Navodno je zasad zapelo kod financijskih uvjeta",
+        "[тег RSS košarka] Mazalin predvodio Cibonu do pobjede protiv Krke",
+        "[тег RSS nogomet] Najbolji nogometni sudac na svijetu je – Slovenac"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 1,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 1
+    }
   }
 ]
