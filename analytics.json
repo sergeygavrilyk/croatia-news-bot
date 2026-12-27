@@ -1,86 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 17:02:01",
-    "execution_time": 187.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "sporta": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Srčani udar i srčani zastoj nisu isto: po čemu se razlikuju i kako pomoći",
-        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
-        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
-        "[URL /sport/] Dubrovnik domaćin 9. Međunarodnog otvorenog božićnog turnira u stolnom tenisu: Sport, natjecateljski"
-      ]
-    },
-    "backlog": {
-      "total_size": 48,
-      "sources": {
-        "Slobodna dalmacija": 11,
-        "Zadarski list": 36,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-18 17:28:17",
     "execution_time": 783.7,
     "funnel": {
@@ -10634,6 +10553,104 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-27 17:01:51",
+    "execution_time": 241.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 8,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "košarkaši": 1,
+        "тег RSS nogomet": 3
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Pod utjecajem alkohola na motociklu bježao policiji, dvaput udario u n → Побут інших міст (ДТП та втеча від поліції у Шибенику) | Сутності: Šibenik, Vodice, Postaja prometne policije Šibenik, 27-godišnji vozač",
+        "• Emisija “Startaj Hrvatska” donijela novi hit proizvod: Temeljac Buja o → Реклама (Промо-матеріал продукту з телешоу) | Сутності: Startaj Hrvatska, Matija Jagić, Tea Kocman, Buja Bujon, Rijeka",
+        "• Martina Majerle nova kuma Opatijskih kukala → Побут інших міст (Локальний захід у місті Опатія) | Сутності: Opatija, Martina Majerle, Opatijski kukali, Stevo Karapandža, hotel Miramar",
+        "• DND Mali Lošinj sakupio 19.000€ za pomoć zdravstvu → Побут інших міст (Благодійна акція в Малому Лошині) | Сутності: Mali Lošinj, Društvo Naša djeca, Advent na Lošinju, Marsel Matulina",
+        "• KUU Sklad na Stipanju oživio stari običaj: Pejmo, pejmo – opet na baka → Побут інших міст (Локальний фольклорний захід у Бакарі) | Сутності: Bakar, KUU Sklad Bakar, sv. Stjepan, bakarsko pejmanje"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Реклама": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Božićna dječja MTB utrka u ponedjeljak u Pakoštanima, voze i najmlađi na guralicama",
+        "[тег RSS sport] Zadar još nije slavio u Morači, Modrić: “Trudit ćemo se odigrati jednu mušku utakmicu”",
+        "[тег RSS sport] Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne sv",
+        "[URL /sport/] MNK Square večeras igra za dubrovačku pedijatriju, stižu i dvojica debitanata",
+        "[košarkaši] Zadrani se na posljednjem gostovanju u godini žele vratiti pobjedama u regionalnoj ligi",
+        "[тег RSS nogomet] Chelsea slavio u gostima i probio se na osmo mjesto ljestvice",
+        "[тег RSS nogomet] Zlatko Dalić dogovorio Varaždinu pripremnu utakmicu protiv svoje reprezentacije",
+        "[тег RSS nogomet] Bivši napadač Dinama bi mogao doći u Rijeku? Navodno je zasad zapelo kod financijskih uvjeta"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
     }
   }
 ]
