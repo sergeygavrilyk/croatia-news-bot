@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dalmacija/dubrovnik/na-badnji-dan-preminuo-je-don-stipo-milos-vodio-je-brojne-zupe-od-konavala-do-lastova-bio-misionar-u-africi-1597534",
-    "title": "Na Badnji dan preminuo je don Stipo Miloš; vodio je brojne župe od Konavala do Lastova, bio misionar u Africi...",
-    "timestamp": 1798275867.9148467,
-    "root_event": "Священник Стіпо Мілош — помер у віці 73 років — Дубровник"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/svi-traze-domace-tuke-ante-s-miljevaca-jedini-ih-u-dalmaciji-uzgaja-proizvede-ih-800-na-godinu-a-rezervacije-1597527",
-    "title": "Svi traže domaće tuke! Ante s Miljevaca jedini ih u Dalmaciji uzgaja: proizvede ih 800 na godinu, a rezervacije...",
-    "timestamp": 1798275867.9148467,
-    "root_event": "Анте Галіч — вирощування індиків — Мільєвці"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/danas-slavimo-blagdan-svetog-stjepana-1597522",
-    "title": "Danas slavimo blagdan svetog Stjepana",
-    "timestamp": 1798275867.9148467,
-    "root_event": "Християни — святкування дня Святого Стефана — Хорватія"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/policija-postupala-prema-maloljetnim-osobama-i-oduzela-ukupno-373-komada-nedozvoljenih-pirotehnickih-sredstava-1597541",
     "title": "Policija postupala prema maloljetnim osobama i oduzela ukupno 373 komada nedozvoljenih pirotehničkih sredstava",
     "timestamp": 1798279471.6855035,
@@ -310,5 +292,47 @@
     "title": "Nadživjelo koaliciju. Ministarstvo koje Plenković nije želio sada – ne smije ukinuti",
     "timestamp": 1798362245.6468425,
     "root_event": "Andrej Plenković — razmatra opstanak Ministarstva demografije — Zagreb"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/policija-o-sukobu-navijaca-na-sibenskoj-rivi-policija-izazivanje-nereda-i-teska-tjelesna-ozljeda-u-pokusaju-1597693",
+    "title": "Policija o sukobu navijača na šibenskoj rivi policija: izazivanje nereda i teška tjelesna ozljeda u pokušaju",
+    "timestamp": 1798365818.7898233,
+    "root_event": "Policija — istražuje sukob navijača — Šibenik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/cetvero-poginulih-u-padu-helikoptera-u-nepalu-u-regiji-planinskih-vodica-serpa/",
+    "title": "Četvero poginulih u padu helikoptera u Nepalu u regiji planinskih vodiča šerpa",
+    "timestamp": 1798365818.7898233,
+    "root_event": "Helikopter — srušio se s četvero poginulih — Nepal"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/turizam-i-gospodarstvo/jadrolinija-odabrala-graditelja-nove-postire-objavljena-i-vizualizacija-broda-za-elafite-1597690",
+    "title": "Jadrolinija odabrala graditelja ‘Nove Postire‘, objavljena i vizualizacija broda za Elafite",
+    "timestamp": 1798365818.7898233,
+    "root_event": "Jadrolinija — odabrala graditelja novog broda — Dubrovnik i Kraljevica"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/auto-moto/popravci-su-jako-skupi-znate-li-koliko-dugo-traju-led-svjetla-na-automobilima/",
+    "title": "Popravci su jako skupi: Znate li koliko dugo traju LED svjetla na automobilima?",
+    "timestamp": 1798365818.7898233,
+    "root_event": "ADAC — istraživanje o trajnosti LED svjetala — Njemačka"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/rijedak-primjerak-hobita-prodan-na-drazbi-za-vise-od-5000-funti/",
+    "title": "Rijedak primjerak “Hobita” prodan na dražbi za više od 5000 funti",
+    "timestamp": 1798365818.7898233,
+    "root_event": "Bonhams i Oxfam — prodali rijedak primjerak Hobita — London"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/dodijeljene-spomenice-domovinske-zahvalnosti-djelatnicima-policijske-uprave-sibensko-kninske-1597683",
+    "title": "Dodijeljene Spomenice domovinske zahvalnosti djelatnicima Policijske uprave šibensko-kninske",
+    "timestamp": 1798365818.7898233,
+    "root_event": "PU šibensko-kninska — dodijelila Spomenice djelatnicima — Šibenik"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/vodicki-vespasi-kuhaju-pasovinu-za-davida-petrova-kjua-poziv-na-humanitarno-druzenje-i-pomoc-stradalom-sugradaninu-1597682",
+    "title": "Vodički vespaši kuhaju pasovinu za Davida Petrova Kjua: Poziv na humanitarno druženje i pomoć stradalom sugrađaninu",
+    "timestamp": 1798365818.7898233,
+    "root_event": "Vespa klub Vodice — organizira humanitarnu akciju — Vodice"
   }
 ]
