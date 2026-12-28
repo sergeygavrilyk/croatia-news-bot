@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 17:01:39",
-    "execution_time": 91.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 2,
-      "rejection_reasons_list": [
-        "• Ni diploma ni siguran posao nisu dovoljni: u Dubrovniku je gotovo nemo → Побут інших міст (Проблема оренди в Дубровнику) | Сутності: Dubrovnik, podstanar",
-        "• Usvojen bakarski proračun za 2027., uvode naknadu od 400€ za obiteljsk → Побут інших міст (Бюджет міста Бакар) | Сутності: Bakar, Tomislav Klarić, proračun"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Rekordno polaganje u Taekwondo klubu Plovanija: viši pojas zaslužilo 117 članova",
-        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
-        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
-        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
-        "[тег RSS sport] RIJEKA – S. BELUPO 0:0 Bijeli krenuli u posljednju utakmicu ove godine",
-        "[тег RSS nogomet] Newcastle uvjerljiv u gostima kod Brentforda"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 3
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-19 20:01:56",
     "execution_time": 258.3,
     "funnel": {
@@ -10713,6 +10615,112 @@
     "filter_candidates_limit": 40,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-28 20:01:48",
+    "execution_time": 179.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS sport": 1,
+        "тег RSS košarka": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Sjajna unutarnja linija predvođena Vranešom i Ogdenom režirala prvu go → Спорт (Баскетбольний матч клубу Задар у Подгориці) | Сутності: KK Zadar, Studentski centar, Podgorica, ABA liga",
+        "• Što su Amerikanci gađali na Kubi? Za Trumpovu tvrdnju o dronovima nema → Дубль (Деталі удару США по Кубі) | Сутності: Donald Trump, Miguel Díaz-Canel, Havana, SAD, Kuba",
+        "• Sanja Sentić, direktorica Domouprave Dubrovnik: Zgrade kojima upravlja → Побут інших міст (Управління житловим фондом у Дубровнику) | Сутності: Domouprava Dubrovnik, Sanja Sentić, Dubrovnik, Grad Dubrovnik",
+        "• “Napad ne može rezultirati promjenom režima na Kubi, iako se Trump nad → Дубль (Коментар аналітика щодо удару США по Кубі) | Сутності: Robert Barić, Donald Trump, RTL Danas, Havana, Kuba",
+        "• Trump: “Naš napad bio je potpuno uspješan, uništeni su vojni ciljevi n → Геоблок (Військова операція США на Кубі) | Сутності: Donald Trump, SAD, Kuba, Havana, Truth Social",
+        "• RK Gospić dobio vozilo za prijevoz na brojna natjecanja → Не за тематикою (Місцева подія в Госпичі для гандбольного клубу) | Сутності: RK Gospić, Javna vatrogasna postrojba Gospić, Gospić, Darko Milinović",
+        "• Četiri koncesije na pomorskom dobru: Parkirališta u Klimnu i Puntu na  → Побут інших міст (Концесії на паркінги та порти на Крку) | Сутності: Županijska lučka uprava Krk, Klimno, Punat, Valbiska",
+        "• Von der Leyen: “Pozivamo na maksimalnu suzdržanost, brzu deeskalaciju  → Дубль (Реакція ЄС на атаку США на Кубу) | Сутності: Ursula von der Leyen, Antonio Costa, Bruxelles, Kuba, SAD",
+        "• Raspisan natječaj za obnovu travnjaka na 30 hektara kod Baške → Не за тематикою (Локальний екологічний тендер біля Башки на Крку) | Сутності: Javna ustanova Priroda, Rijeka, Baška, Draga Bašćanska, Natura 2000"
+      ],
+      "rejected_by_reason": {
+        "Спорт": 1,
+        "Дубль": 3,
+        "Побут інших міст": 2,
+        "Геоблок": 1,
+        "Не за тематикою": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Hrana i mentalno zdravlje: riba se povezuje s manjim rizikom od depresije",
+        "[тег RSS sport] Zadar nakon 20 godina pobijedio u Morači, Ogden i Mihailović ubacili po 20 poena",
+        "[тег RSS košarka] Košarkaši Kvarnera režirali božićno iznenađenje. Na Zametu je pao – Split!",
+        "[URL /sport/] Futsalska momčad Rijeke saznala suparnika u polufinalu Liga kupa. Prva utakmica u subotu na Zametu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 1
     }
   }
 ]
