@@ -1,96 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 13:02:12",
-    "execution_time": 148.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 24,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Život legendarnog Šibenčanina na velikom platnu: ‘Mišo, pjesma moje du → Не за тематикою (Кінопроєкт) | Сутності: Hrvatsko audiovizualno vijeće, Vinko Brešan, Mišo, pjesma moje duše",
-        "• Alen Vitasović i Šajeta napunili Export Drvo: “Ona je sama” podsjetila → Побут інших міст (Концерт у Рієці) | Сутності: Alen Vitasović, Šajeta, Export Drvo, Rijeka",
-        "• Analiza popularnosti AI-ja: Šibensko-kninska pretposljednja po zaniman → Не за тематикою (Аналіз штучного інтелекту) | Сутності: Google, ByteInk, Šibensko-kninska županija, ChatGPT",
-        "• Grad i Peter North Pole napunili Palach: “Postajemo jedna ekipa, kao d → Побут інших міст (Концерт у Рієці) | Сутності: Grad, Peter North Pole, Palach, Rijeka",
-        "• DP o “svojim” ministrima i zastupnicima: “Radi se o klasičnom foteljaš → Вже публікувалось (Політичні заяви ДП) | Сутності: Domovinski pokret, Šušnjar, Šipić, Zagreb",
-        "• FOTO Prosvjed protiv gradnje ceste na Grpcima i Srdočima: Uništit će š → Побут інших міст (Протест у Рієці) | Сутності: Srdoči, Rijeka, Ulica Tina Ujevića",
-        "• Šipić: “Podnosim ostavku na ministarsku dužnost, odluku sam donio sam, → Вже публікувалось (Відставка міністра) | Сутності: Ivan Šipić, Ante Šušnjar, Banski dvori, Zagreb"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
-        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
-        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
-        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
-        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-19 14:02:16",
     "execution_time": 209.5,
     "funnel": {
@@ -10689,6 +10598,124 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-28 14:01:54",
+    "execution_time": 350.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "nogometaš": 1,
+        "turnir": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Zadrani primaju stravične pozive; ženski glas je vrištao ‘Boli me, mam → Вже публікувалось (Лажні лікарі в Задарі вже публікувалися раніше) | Сутності: Zadar, zadarska policija",
+        "• Sveučilište u Rijeci upisuje studijske programe na engleskom. Školarin → Побут інших міст (Рієка) | Сутності: Sveučilište u Rijeci",
+        "• Dubrovačka zračna luka na meti hakerskog napada, srušena im je web str → Побут інших міст (Дубровник) | Сутності: Zračna luka Ruđer Bošković, Dubrovnik",
+        "• Novogodišnjim koncertom Tamburaški orkestar GPOU oduševio otočku publi → Побут інших міст (Оточац) | Сутності: GPOU Otočac, Zvonimir Tonković",
+        "• Premijera pjesama za Doru 2027. zakazana 7. siječnja na HR2 → Не за тематикою (Презентація пісень на конкурсі) | Сутності: HRT, Dora 2027, Zlatko Turkalj Turki",
+        "• Kao rani mraz opet u Pogonu, slave lik i djelo Đorđa Balaševića → Побут інших міст (Рієка) | Сутності: Kao rani mraz, Pogon, Rijeka",
+        "• The Black Wizards 21. siječnja u The Beertiji: Povratak portugalskih č → Побут інших міст (Рієка) | Сутності: The Black Wizards, The Beertija, Rijeka",
+        "• Pas Loka nanjušio pet kila kokaina u automobilu, 28-godišnjak završio  → Побут інших міст (Меджимур'є) | Сутності: Sveti Martin na Muri, Loka",
+        "• Rinčić nije uljepšavala stvari na otvorenju Galeba: “Jasno sam se prot → Побут інших міст (Рієка) | Сутності: Iva Rinčić, Galeb, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 1,
+        "Побут інших міст": 7,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KK Zadar se oprostio od Bože Miličevića: “Svojim je radom ostavio neizbrisiv trag u povijesti zadars",
+        "[nogometaš] Bivši hajdukovac u Dubrovniku zaprosio djevojku; objavio fotografije i uputio joj emotivnu poruku: ‘",
+        "[turnir] Bivši hajdukovac u Dubrovniku došao na turnir te zaprosio djevojku na Srđu",
+        "[URL /sport/] Zrinka Ljutić je do sada bila 11 puta na postolju u Svjetskom kupu, četiri puta je slavila",
+        "[URL /sport/] Zrinka Ljutić u austrijskom Gosau stigla do prve veleslalomske pobjede u karijeri"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 2,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
