@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 14:02:16",
-    "execution_time": 209.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Trump je prošao put od svjetskog vođe do dvorske lude: vrijede li išta → Геоблок (Події в США) | Сутності: Trump, Obama, Kennedy, Eisenhower, Bijela kuća",
-        "• Do Božića je šest dana, hoće li napokon biti ‘bijel‘? Šolić otkriva če → Не за тематикою (Загальна метеорологічна колонка) | Сутності: Šolić, Sveti Rok, Dalmacija",
-        "• Šušnjar: “Plenković će predstaviti novu vladajuću većinu u utorak, bit → Вже публікувалось (Повторення заяви про більшість у Владі) | Сутності: Šušnjar, Plenković, Ante Šušnjar, Ivan Šipić, Domovinski pokret",
-        "• Nacionalni sindikat policije donirao vrijednu opremu riječkoj pedijatr → Побут інших міст (Благодійна акція в Рієці) | Сутності: Nacionalni sindikat policije, KBC Rijeka, Dubrovnik, Vukovar"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 1,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
-        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
-        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
-        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
-        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
-        "[тег RSS nogomet] Bivši junior Rijeke odveo Goricu do važne pobjede u borbi za ostanak u HNL-u",
-        "[URL /sport/] Zbog loših vremenskih uvjeta otkazan superveleslalom u St. Moritzu i spust u Val Gardeni"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 1
-    }
-  },
-  {
     "timestamp": "2026-12-19 15:01:40",
     "execution_time": 252.8,
     "funnel": {
@@ -10716,6 +10613,105 @@
     "approved_kept": 2,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-28 15:01:55",
+    "execution_time": 180.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "nogometaš": 1,
+        "turnir": 1,
+        "тег RSS nogomet": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Božićnim koncertom Gradska glazba Trsat zaokružila godinu slavlja 120. → Побут інших міст (Локальний концерт у Рієці) | Сутності: Gradska glazba Trsat, Rijeka, Hrvatska čitaonica na Trsatu",
+        "• Dok su se drugi izležavali u toplom, dvije poznate Dubrovkinje ovako s → Побут інших міст (Локальні новини Дубровника) | Сутності: Jelica Kmetović Hercigonja, Branka Hajdić, plaža Banje, Dubrovnik",
+        "• Na Učki uklanjaju invazivne ribe iz lokve Rovozna. Koriste se metodom  → Побут інших міст (Екологічні роботи в парку Учка) | Сутності: JU Park prirode Učka, lokva Rovozna, Učka",
+        "• Avengers: Doomsday: Velika gužva i još veća zbrka u multiverzumu → Світовий шум (Рецензія на голлівудський фільм) | Сутності: Avengers: Doomsday, Marvel, Anthony i Joe Russo",
+        "• Gripa se proširila šibenskim domom za starije; 50-ak je zaraženih, hos → Побут інших міст (Спалах грипу в будинку престарілих у Шибенику) | Сутності: Cvjetni dom, Šibenik, Željan Antulov, Luka Kovač",
+        "• Iza nas je miran vikend s zanemarivim uživanjem alkohola kod vozača → Побут інших міст (Звіт поліції Ліцько-Сенської жупанії) | Сутності: PU ličko-senjska, Gospić, Otočac",
+        "• Pastoralni centar stiže u Novu Mokošicu. Grad podupire izgradnju s sed → Побут інших міст (Міський проект у Дубровнику) | Сутності: Grad Dubrovnik, Mato Franković, Nova Mokošica, don Marinko Šljivić"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KK Zadar se oprostio od Bože Miličevića: “Svojim je radom ostavio neizbrisiv trag u povijesti zadars",
+        "[nogometaš] Bivši hajdukovac u Dubrovniku zaprosio djevojku; objavio fotografije i uputio joj emotivnu poruku: ‘",
+        "[turnir] Bivši hajdukovac u Dubrovniku došao na turnir te zaprosio djevojku na Srđu",
+        "[тег RSS nogomet] Trener Cityja se oglasio nakon još jednog Donnarumminog kiksa: “Možda mu treba odmor…”",
+        "[URL /sport/] Zrinka Ljutić je do sada bila 11 puta na postolju u Svjetskom kupu, četiri puta je slavila",
+        "[URL /sport/] Zrinka Ljutić u austrijskom Gosau stigla do prve veleslalomske pobjede u karijeri"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
