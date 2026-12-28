@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/ostalo/kultura/knjizevnost/procitali-smo-crni-rujan-sandra-veronesija-mocna-prica-o-odrastanju/",
-    "title": "Pročitali smo “Crni rujan” Sandra Veronesija: Moćna priča o odrastanju",
-    "timestamp": 1798383873.263346,
-    "root_event": "Sandro Veronesi — Recenzija knjige Crni rujan — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/gipsy-kings-i-tonino-baliardo-pozivaju-na-spektakl-na-stradunu-1597733",
-    "title": "Gipsy Kings i Tonino Baliardo pozivaju na spektakl na Stradunu: ¡Hola, amigo!",
-    "timestamp": 1798383873.263346,
-    "root_event": "Gipsy Kings i Tonino Baliardo — Najava koncerta na Stradunu — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/knjizevnost/zasto-se-toliko-bojimo-smrti-ana-brnardic-otvoreno-govori-o-temi-koju-mnogi-izbjegavaju/",
-    "title": "Zašto se toliko bojimo smrti? Ana Brnardić otvoreno govori o temi koju mnogi izbjegavaju",
-    "timestamp": 1798383873.263346,
-    "root_event": "Ana Brnardić — Predstavljanje romana Jezero na Sajmu knjiga — Pula"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/izlozbe/umjetnost-migracija-u-berlinskom-kreuzbergu/",
-    "title": "Umjetnost migracija u berlinskom Kreuzbergu",
-    "timestamp": 1798383873.263346,
-    "root_event": "Muzej Gropius Bau — Izložba o migracijama u Kreuzbergu — Berlin"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/spinciceva-muzika-odusevila-ispunjeni-bocarski-dom-slavko-stanic/",
-    "title": "“Spinčićeva muzika” oduševila ispunjeni Boćarski dom “Slavko Stanić”",
-    "timestamp": 1798387494.1729565,
-    "root_event": "Puhački orkestar Glazbenog društva Spinčići — новорічний концерт у Boćarski dom Slavko Stanić — Кастав"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/ono-sto-su-pokrenuli-u-dubrovackoj-bolnici-nema-nitko-drugi-u-hrvatskoj-iza-ovoga-se-krije-prica-koja-dira-u-srce-1597736",
-    "title": "Ono što su pokrenuli u dubrovačkoj bolnici nema nitko drugi u Hrvatskoj! Iza ovoga se krije priča koja dira u srce",
-    "timestamp": 1798387494.1729565,
-    "root_event": "Opća bolnica Dubrovnik — впровадження медичного татуювання ареоли після раку грудей — Дубровник"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/mala-izlaznost-na-predsjednicke-izbore-u-srbiji-vucicevci-ih-bojkotiraju/",
-    "title": "Mala izlaznost na predsjedničke izbore u Srbiji, vučićevci ih bojkotiraju",
-    "timestamp": 1798387494.1729565,
-    "root_event": "Громадяни Сербії — участь у дострокових президентських виборах — Сербія"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/u-utorak-besplatna-radionica-ozivljavanja-uz-avd/",
-    "title": "U utorak besplatna radionica oživljavanja uz AVD",
-    "timestamp": 1798387494.1729565,
-    "root_event": "Crveni križ Rijeka — проведення безкоштовного майстер-класу з реанімації та AVD — Рієка"
-  },
-  {
-    "url": "https://www.novilist.hr/mozaik/glazba/chris-potter-koncertom-u-rijeci-obiljezio-jazz-dogadanja-u-hrvatskoj/",
-    "title": "Chris Potter koncertom u Rijeci obilježio jazz događanja u Hrvatskoj",
-    "timestamp": 1798387494.1729565,
-    "root_event": "Chris Potter — джазовий концерт — Рієка"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/rijecki-vatrogasci-osvojili-drustvene-mreze-kako-smo-zapalili-instagram/",
-    "title": "Riječki vatrogasci osvojili društvene mreže: Kako smo “zapalili” Instagram",
-    "timestamp": 1798387494.1729565,
-    "root_event": "Riječki vatrogasci — ведення соцмереж Instagram та TikTok — Рієка"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/pod-utjecajem-alkohola-na-motociklu-bjezao-policiji-dvaput-udario-u-njihov-auto-u-zatvoru-je-1597745",
     "title": "Pod utjecajem alkohola na motociklu bježao policiji, dvaput udario u njihovo vozilo. U zatvoru je",
     "timestamp": 1798391094.7072177,
@@ -598,5 +538,95 @@
     "title": "Pastoralni centar stiže u Novu Mokošicu. Grad podupire izgradnju s sedamsto tisuća eura",
     "timestamp": 1798470209.1601295,
     "root_event": "Grad Dubrovnik — financiranje izgradnje crkve u Novoj Mokošici — Dubrovnik"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zavrseni-radovi-na-uredenju-autobusne-stanice-i-parkiralista-trsteno-istok-1597926",
+    "title": "Završeni radovi na uređenju autobusne stanice i parkirališta Trsteno istok",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Місцева влада — завершила ремонт автобусної зупинки та парковки Trsteno istok — Трстено"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/obrtnicima-ce-ostati-27-milijuna-eura-vise-ali-predsjednik-hok-a-upozorava-broj-radnika-stagnira/",
+    "title": "Obrtnicima će ostati 27 milijuna eura više, ali predsjednik HOK-a upozorava: “Broj radnika stagnira”",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Голова HOK — прокоментував зміни оподаткування та eRačuni для ремісників — Хорватія"
+  },
+  {
+    "url": "https://023.hr/2026/12/sarma-od-kiselog-kupusa-sa-suhim-rebrima-i-zaprskom-koja-se-na-laganoj-vatri-kuha-do-tri-sata/",
+    "title": "Sarma od kiselog kupusa sa suhim rebrima i zaprškom koja se na laganoj vatri kuha do tri sata",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Кулінарний матеріал — рецепт приготування домашньої сарми з кислої капусти — без локації"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/od-balona-i-parnog-valjka-u-crikvenici-do-zdravice-novoj-u-novom/",
+    "title": "Od balona i Parnog valjka u Crikvenici do Zdravice Novoj u Novom",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Організатори Адвенту — анонсували святкування і концерт Parni Valjak — Цріквеніца та Нові Вінодольскі"
+  },
+  {
+    "url": "https://023.hr/2026/12/strudla-od-kiselog-kupusa-i-vucenog-tijesta-starinsko-posno-jelo-za-zimski-rucak/",
+    "title": "Štrudla od kiselog kupusa i vučenog tijesta: starinsko posno jelo za zimski ručak",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Кулінарний матеріал — рецепт пісного штруделя з кислої капусти — без локації"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/korcula/smrtni-slucaj-tijekom-plovidbe-trajekt-promijenio-rutu-prema-starom-gradu-1597921",
+    "title": "Smrtni slučaj tijekom plovidbe na trajektu prema Veloj Luci",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Поліція та Jadrolinija — повідомили про природну смерть пасажира на поромі Oliver — Спліт – Вела Лука"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/opatijski-djecji-vijecnici-na-medunarodnoj-mirovnoj-konferenciji-na-malti-2/",
+    "title": "Opatijski dječji vijećnici na međunarodnoj Mirovnoj konferenciji na Malti",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Дитяча міська рада Опатії — взяла участь у міжнародній мирній конференції — Мальта"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/opatija/s-matuljskog-staciona-na-ispracaju-2026-startalo-jos-jedno-izdanje-nordijskog-hodanja/",
+    "title": "S matuljskog Štaciona na ispraćaju 2026. startalo još jedno izdanje nordijskog hodanja",
+    "timestamp": 1798477357.7947273,
+    "root_event": "MO Trtni-Osojnaki та KŠR Gorovo — провели скандинавську ходьбу — Матулі – Кастав"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/knjizevnost/miri-gavranu-objavljene-knjige-na-albanskom-jeziku/",
+    "title": "Miri Gavranu objavljene knjige na albanskom jeziku",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Письменник Міро Гавран — видав дві книги албанською мовою — Приштина та Скоп'є"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/trump-drzi-da-bi-kuba-bila-glupa-da-uzvrati-na-napad-moje-strpljenje-nije-neograniceno/",
+    "title": "Trump drži da bi Kuba bila “glupa” da uzvrati na napad: “Moje strpljenje nije neograničeno”",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Дональд Трамп — пригрозив Кубі після нічної атаки США — США та Куба"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/za-produzeni-vikend-policija-evidentirala-129-prekrsaja-u-prometu/",
+    "title": "​Za produženi vikend policija evidentirala 129 prekršaja u prometu",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Поліція Приморсько-Горанської жупанії — зафіксувала 129 порушень ПДР за вихідні — Приморсько-Горанська жупанія"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/uzinic-o-trumpovom-napadu-na-kubu-ne-zelim-da-i-moja-sutnja-pridonese-prihvacanju-rata/",
+    "title": "Uzinić o Trumpovom napadu na Kubu: Ne želim da i moja šutnja pridonese prihvaćanju rata",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Архієпископ Рієки Мате Узініч — розкритикував військовий напад США на Кубу — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/polozen-vijenac-u-spomen-na-23-nestala-clana-posade-broda-dunav/",
+    "title": "Položen vijenac u spomen na 23 nestala člana posade broda “Dunav”",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Учасники церемонії — поклали вінок на воду в пам'ять про екіпаж судна Dunav — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/crna-kronika/u-gasenju-pozara-na-drenovi-ozlijeden-vatrogasac-doslo-je-do-urusavanja-zadobio-je-opekline/",
+    "title": "U gašenju požara na Drenovi ozlijeđen vatrogasac. Došlo je do urušavanja, zadobio je opekline",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Пожежники JVP Rijeka — вогнеборець отримав опіки під час гасіння пожежі — Дренова (Рієка)"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/edukacija-o-postupanju-u-slucaju-srcanog-zastoja-odrzana-u-bakru/",
+    "title": "Edukacija o postupanju u slučaju srčanog zastoja održana u Bakru",
+    "timestamp": 1798477357.7947273,
+    "root_event": "Університет у Рієці та місто Бакар — провели тренінг із першої допомоги при зупинці серця — Бакар"
   }
 ]

@@ -1,94 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 16:02:12",
-    "execution_time": 219.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Beljak ne demantira lukavi plan kojim SDP želi HDZ dovesti u probleme  → Не за тематикою (Політичні інтриги партій Хорватії) | Сутності: HSS, SDP, HDZ, Sabor",
-        "• Moj Devon i Dubrovnik dijele isti problem: Ljeti su krcati, a zimi ods → Світовий шум (Особиста колонка/роздуми автора) | Сутності: Devon, Dubrovnik, Chris Rea",
-        "• Domaći prešani čvarci: od pet kilograma sala do zlatno smeđih zalogaja → Світовий шум (Рецепт приготування їжі) | Сутності: čvarci, salo",
-        "• Volonteri podijelili pakete pomoći romskoj zajednici → Побут інших міст (Локальна благодійна акція в Рієці) | Сутності: Crveni križ, Rijeka, Udruga RoMorčić",
-        "• Završio još jedan ciklus Dub Pub kviza: Nikad više objekata, nikad viš → Побут інших міст (Локальний квіз у Дубровнику) | Сутності: Dub Pub kviz, Dubrovnik, Stradun",
-        "• Predškolci u RiHubu dočekali Djeda Božićnjaka → Побут інших міст (Свято для дітей у Рієці) | Сутності: RiHub, Rijeka, Djeda Božićnjaka",
-        "• Vozač (22) uletio u dućan na benzinskoj postaji, prošao samo s novčano → Побут інших міст (ДТП у Скрадині) | Сутності: A1, Skradin, Albanija"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Світовий шум": 2,
-        "Побут інших міст": 4
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Rekordno polaganje u Taekwondo klubu Plovanija: viši pojas zaslužilo 117 članova",
-        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
-        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
-        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
-        "[тег RSS sport] RIJEKA – S. BELUPO 18 SATI Posljednja utakmica Bijelih u 2026. godini",
-        "[тег RSS nogomet] Newcastle uvjerljiv u gostima kod Brentforda"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 1,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 1
-    }
-  },
-  {
     "timestamp": "2026-12-19 17:01:39",
     "execution_time": 91.3,
     "funnel": {
@@ -10703,5 +10614,105 @@
     "gemini_retries": 6,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-28 17:01:53",
+    "execution_time": 214.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Završeni radovi na uređenju autobusne stanice i parkirališta Trsteno i → Побут інших міст (Ремонт зупинки та парковки у Трстено) | Сутності: Trsteno istok, II. faza, autobusna stanica, parkiralište",
+        "• Obrtnicima će ostati 27 milijuna eura više, ali predsjednik HOK-a upoz → Вже публікувалось (Коментар HOK щодо змін, які вже були в HISTORY) | Сутності: HOK, eRačuni, PDV, 1. siječnja, obrtnici paušalisti",
+        "• Sarma od kiselog kupusa sa suhim rebrima i zaprškom koja se na laganoj → Світовий шум (Кулінарний рецепт приготування сарми) | Сутності: sarma, kiseli kupus, suha rebra, Božić, Nova godina",
+        "• Od balona i Parnog valjka u Crikvenici do Zdravice Novoj u Novom → Не за тематикою (Локальні святкові заходи в Цріквеніці та Нові Вінодольскі) | Сутності: Crikvenica, Novi Vinodolski, Parni valjak, Trio Marinero, Trg Stjepana Radića",
+        "• Štrudla od kiselog kupusa i vučenog tijesta: starinsko posno jelo za z → Світовий шум (Кулінарний рецепт пісного штруделя) | Сутності: štrudla, kiseli kupus, vučeno tijesto, pšenično brašno",
+        "• Smrtni slučaj tijekom plovidbe na trajektu prema Veloj Luci → Побут інших міст (Інцидент на поромі між Сплітом, Хваром і Велою Лукою) | Сутності: Oliver, Jadrolinija, Split, Vela Luka, Stari Grad",
+        "• Opatijski dječji vijećnici na međunarodnoj Mirovnoj konferenciji na Ma → Не за тематикою (Участь делегації з Опатії у конференції на Мальті) | Сутності: Opatija, Malta, Sanja Škorić, Društvo Naša djeca, Mirovna konferencija",
+        "• S matuljskog Štaciona na ispraćaju 2026. startalo još jedno izdanje no → Не за тематикою (Локальний захід скандинавської ходьби в Матулях) | Сутності: Matulji, Kastav, MO Trtni-Osojnaki, KŠR Gorovo, Morena Sušanj",
+        "• Miri Gavranu objavljene knjige na albanskom jeziku → Не за тематикою (Переклад книг хорватського письменника за кордоном) | Сутності: Miro Gavran, Bard Books, Shkupi, Priština, Skoplje",
+        "• Trump drži da bi Kuba bila “glupa” da uzvrati na napad: “Moje strpljen → Геоблок (Заява Трампа щодо конфлікту США з Кубою) | Сутності: Donald Trump, Kuba, Washington, Havana",
+        "• ​Za produženi vikend policija evidentirala 129 prekršaja u prometu → Побут інших міст (Статистика порушень ПДР у Приморсько-Горанській жупанії) | Сутності: Policijska uprava primorsko-goranska, 129 prekršaja, 97 km/h, 27. prosinca",
+        "• Uzinić o Trumpovom napadu na Kubu: Ne želim da i moja šutnja pridonese → Не за тематикою (Релігійний коментар архієпископа Рієки щодо подій на Кубі) | Сутності: Mate Uzinić, Rijeka, Donald Trump, Kuba, SAD",
+        "• Položen vijenac u spomen na 23 nestala člana posade broda “Dunav” → Не за тематикою (Локальний меморіальний захід у Рієці) | Сутності: Rijeka, Podurinj, Dunav, Jugolinija, Tsingtao",
+        "• U gašenju požara na Drenovi ozlijeđen vatrogasac. Došlo je do urušavan → Побут інших міст (Локальна пожежа та травмування пожежника в Рієці) | Сутності: Drenova, JVP Rijeka, Rijeka, plinska boca",
+        "• Edukacija o postupanju u slučaju srčanog zastoja održana u Bakru → Не за тематикою (Локальне навчання з першої допомоги в місті Бакар) | Сутності: Bakar, Sveučilište u Rijeci, Pokreni srce - spasi život, AVD"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Вже публікувалось": 1,
+        "Світовий шум": 2,
+        "Не за тематикою": 7,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KK Zadar se oprostio od Bože Miličevića: “Svojim je radom ostavio neizbrisiv trag u povijesti zadars",
+        "[тег RSS sport] Ljutić nakon svoje prve veleslalomske pobjede: “Ponosna sam na cijeli tim i sebe”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 1,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
