@@ -1,59 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/pozar-u-poznatom-sarajevskom-restoranu-u-kojemu-su-poginule-tri-osobe-je-podmetnut-uhicen-osumnjiceni/",
-    "title": "Požar u poznatom sarajevskom restoranu u kojemu su poginule tri osobe je podmetnut; uhićen osumnjičeni",
-    "timestamp": 1798362245.6468425,
-    "root_event": "Sarajevska policija — uhitila osumnjičenog za podmetanje požara — Sarajevo"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/nadzivjelo-koaliciju-ministarstvo-koje-plenkovic-nije-zelio-sada-ne-smije-ukinuti/",
-    "title": "Nadživjelo koaliciju. Ministarstvo koje Plenković nije želio sada – ne smije ukinuti",
-    "timestamp": 1798362245.6468425,
-    "root_event": "Andrej Plenković — razmatra opstanak Ministarstva demografije — Zagreb"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/policija-o-sukobu-navijaca-na-sibenskoj-rivi-policija-izazivanje-nereda-i-teska-tjelesna-ozljeda-u-pokusaju-1597693",
-    "title": "Policija o sukobu navijača na šibenskoj rivi policija: izazivanje nereda i teška tjelesna ozljeda u pokušaju",
-    "timestamp": 1798365818.7898233,
-    "root_event": "Policija — istražuje sukob navijača — Šibenik"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/cetvero-poginulih-u-padu-helikoptera-u-nepalu-u-regiji-planinskih-vodica-serpa/",
-    "title": "Četvero poginulih u padu helikoptera u Nepalu u regiji planinskih vodiča šerpa",
-    "timestamp": 1798365818.7898233,
-    "root_event": "Helikopter — srušio se s četvero poginulih — Nepal"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/turizam-i-gospodarstvo/jadrolinija-odabrala-graditelja-nove-postire-objavljena-i-vizualizacija-broda-za-elafite-1597690",
-    "title": "Jadrolinija odabrala graditelja ‘Nove Postire‘, objavljena i vizualizacija broda za Elafite",
-    "timestamp": 1798365818.7898233,
-    "root_event": "Jadrolinija — odabrala graditelja novog broda — Dubrovnik i Kraljevica"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/auto-moto/popravci-su-jako-skupi-znate-li-koliko-dugo-traju-led-svjetla-na-automobilima/",
-    "title": "Popravci su jako skupi: Znate li koliko dugo traju LED svjetla na automobilima?",
-    "timestamp": 1798365818.7898233,
-    "root_event": "ADAC — istraživanje o trajnosti LED svjetala — Njemačka"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/rijedak-primjerak-hobita-prodan-na-drazbi-za-vise-od-5000-funti/",
-    "title": "Rijedak primjerak “Hobita” prodan na dražbi za više od 5000 funti",
-    "timestamp": 1798365818.7898233,
-    "root_event": "Bonhams i Oxfam — prodali rijedak primjerak Hobita — London"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/dodijeljene-spomenice-domovinske-zahvalnosti-djelatnicima-policijske-uprave-sibensko-kninske-1597683",
-    "title": "Dodijeljene Spomenice domovinske zahvalnosti djelatnicima Policijske uprave šibensko-kninske",
-    "timestamp": 1798365818.7898233,
-    "root_event": "PU šibensko-kninska — dodijelila Spomenice djelatnicima — Šibenik"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/vodicki-vespasi-kuhaju-pasovinu-za-davida-petrova-kjua-poziv-na-humanitarno-druzenje-i-pomoc-stradalom-sugradaninu-1597682",
-    "title": "Vodički vespaši kuhaju pasovinu za Davida Petrova Kjua: Poziv na humanitarno druženje i pomoć stradalom sugrađaninu",
-    "timestamp": 1798365818.7898233,
-    "root_event": "Vespa klub Vodice — organizira humanitarnu akciju — Vodice"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/policija-zaplijenila-vise-od-172-kilograma-marihuane-dvojica-uhicena/",
     "title": "Policija zaplijenila više od 172 kilograma marihuane, dvojica uhićena",
     "timestamp": 1798369402.5725331,
@@ -466,5 +412,59 @@
     "title": "Biskup Glasnović blagoslovio početak gradnje crkve Svete Obitelji s pastoralnim centrom u Novoj Mokošici",
     "timestamp": 1798448560.37474,
     "root_event": "Biskup Glasnović — blagoslovio početak gradnje crkve — Nova Mokošica"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/punat-u-novu-godinu-s-planom-za-devet-stanova-za-priustivi-najam-i-centar-za-starije/",
+    "title": "Punat u novu godinu s planom za devet stanova za priuštivi najam i centar za starije",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Općina Punat — planovi za stanove za najam i centar za starije — Punat"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/miljenik-dubrovacke-publike-veceras-ce-zapjevati-na-vonkiju-uputio-je-i-prigodnu-poruku-preko-drustvenih-mreza-1597835",
+    "title": "Miljenik dubrovačke publike večeras će zapjevati na Vonkiju, uputio je i prigodnu poruku preko društvenih mreža",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Jole — najava koncerta na Vojnoviću — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/bijela-kuca-tvrdi-da-zasad-ne-planira-daljnje-napade-strucnjak-kubancima-slijede-opasni-tjedni/",
+    "title": "Bijela kuća tvrdi da zasad ne planira daljnje napade. Stručnjak: ‘Kubancima slijede opasni tjedni’",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Bijela kuća — američki napad na ciljeve u Kubi — SAD / Kuba"
+  },
+  {
+    "url": "https://023.hr/2026/12/pokusaj-ubojstva-na-boriku-nakon-svade-i-tucnjave-41-godisnjak-aktiviranom-bakljom-tesko-ozlijedio-48-godisnjaka/",
+    "title": "Pokušaj ubojstva na Boriku; Nakon svađe i tučnjave 41-godišnjak aktiviranom bakljom teško ozlijedio 48-godišnjaka",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Policija Zadar — dovršeno istraživanje napada bakljom na Boriku — Zadar"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/sibenske-uspomene-u-zagrebackoj-ciboni-emotivan-je-bio-susret-biserke-petrovic-i-klape-zirje-a-pala-je-i-pisma-1597832",
+    "title": "Šibenske uspomene u zagrebačkoj Ciboni: emotivan je bio susret Biserke Petrović i klape Žirje, a pala je i pisma...",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Klapa Žirje i Biserka Petrović — susret nakon koncerta u Ciboni — Zagreb"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/od-zaljeva-svinja-do-trumpa-kako-je-uopce-doslo-do-toga-da-kuba-i-sad-postanu-neprijatelji/",
+    "title": "Od Zaljeva svinja do Trumpa. Kako je uopće došlo do toga da Kuba i SAD postanu neprijatelji?",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Sky News — pregled povijesti odnosa Kube i SAD-a — SAD / Kuba"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/na-a1-kod-skradina-izletjeli-s-kolnika-udarili-u-prikolicu-pa-u-ogradu-teze-ozlijedena-zena-lakse-vozac-i-dvoje-djece-1597830",
+    "title": "Na A1 kod Skradina izletjeli s kolnika, udarili u prikolicu pa u ogradu; teže ozlijeđena žena, lakše vozač i dvoje djece",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Policija — prometna nesreća na A1 kod Skradina — Skradin"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/obje-bibinjske-ekipe-uvjerljivim-pobjedama-izborile-prolaz-u-drugo-kolo-1597828",
+    "title": "Obje bibinjske ekipe uvjerljivim pobjedama izborile prolaz u drugo kolo",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Bibinjske ekipe — pobjede na malonogometnom turniru Winter — Zadar"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/gradane-i-zivotinje-ceka-sest-dana-straha-i-panike-nevjerojatno-sto-je-drzava-ponovno-dopustila-1597816",
+    "title": "Građane i životinje čeka šest dana straha i panike - nevjerojatno što je država ponovno dopustila",
+    "timestamp": 1798452274.5173502,
+    "root_event": "Prijatelji životinja — reakcija na početak razdoblja uporabe pirotehnike — Hrvatska"
   }
 ]

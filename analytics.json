@@ -1,118 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 09:01:50",
-    "execution_time": 196.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 4,
-        "URL /sport/": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Večeras paljenje četvrte adventske svijeće → Побут інших міст (Запалення адвент-свічки у Дубровнику) | Сутності: mons. Roko Glasnović, Knežev dvor, don Marin Lučić, Dubrovnik",
-        "• Stanislavu Mihelčiću drugi mandat na čelu Općinskog suda → Побут інших міст (Призначення голови суду в Рієці) | Сутності: Stanislav Mihelčić, Općinski sud u Rijeci, Državno sudbeno vijeće, Velimir Radošević",
-        "• Olujno jugo i obilna kiša pred blagdane, Badnjak i Božić donose sunce  → Вже публікувалось (Прогноз погоди в Задарі вже повідомлявся) | Сутності: Zadar, Benkovac, Gračac, Badnjak, Božić",
-        "• Talentirana Kastavka sutra u finalu »Supertalenta« Nove TV: “Bit će ma → Світовий шум (ТВ-шоу Supertalent) | Сутності: Supertalent, Nova TV, Arena Zagreb, Elizabeth Zacero, Kastav",
-        "• Danas novi prosvjedi protiv “visokih troškova života” u Francuskoj, vl → Геоблок (Протести у Франції) | Сутності: Pariz, Francuska, prosvjedi"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 2,
-        "Вже публікувалось": 1,
-        "Світовий шум": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
-        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
-        "[тег RSS sport] Predbožićno druženje okupilo generacije zadarske košarke, Jurlina: “KK Zadar je puno više od samog k",
-        "[URL /sport/] Jugaš Vlaho Nenadić među laureatima Hrvatskog olimpijskog odbora!",
-        "[тег RSS sport] Dan kad je Kek stigao na Kantridu: Matjaž, velike čestitke i – idemo po pobjede",
-        "[тег RSS košarka] VIDEO Luka Dončić i Austin Reaves ponovo zajedno ubacili 77 poena Wolvesima"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.8-flash": 1
-    }
-  },
-  {
     "timestamp": "2026-12-19 10:01:39",
     "execution_time": 411.7,
     "funnel": {
@@ -10619,5 +10506,134 @@
     "gemini_retries": 7,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-28 10:01:49",
+    "execution_time": 581.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "košarkaškog": 1,
+        "URL /sport/": 1,
+        "promo": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Punat u novu godinu s planom za devet stanova za priuštivi najam i cen → Побут інших міст (Містечко Пунат на острові Крк) | Сутності: Općina Punat, Daniel Strčić, Punat, Krk",
+        "• Miljenik dubrovačke publike večeras će zapjevati na Vonkiju, uputio je → Побут інших міст (Концерт у Дубровнику) | Сутності: Jole, Advent na Vojnoviću, Studentski centar, Dubrovnik",
+        "• Bijela kuća tvrdi da zasad ne planira daljnje napade. Stručnjak: ‘Kuba → Геоблок (Події в США та Кубі) | Сутності: Bijela kuća, F-35, Kuba, Fawaz Gerges, Donald Trump",
+        "• Pokušaj ubojstva na Boriku; Nakon svađe i tučnjave 41-godišnjak aktivi → Вже публікувалось (Подія на Боріку вже висвітлювалася) | Сутності: Policijska postaja Zadar, Borik, Zadar, baklja",
+        "• Šibenske uspomene u zagrebačkoj Ciboni: emotivan je bio susret Biserke → Побут інших міст (Концерт та подія у Загребі) | Сутності: Klapa Žirje, Biserka Petrović, Cibona, Zagreb",
+        "• Od Zaljeva svinja do Trumpa. Kako je uopće došlo do toga da Kuba i SAD → Геоблок (Історія відносин США та Куби) | Сутності: Kuba, SAD, Fidel Castro, Donald Trump, Sky News",
+        "• Na A1 kod Skradina izletjeli s kolnika, udarili u prikolicu pa u ograd → Побут інших міст (ДТП біля Скрадина) | Сутності: autocesta A1, Skradin, Albanija, Italija",
+        "• Obje bibinjske ekipe uvjerljivim pobjedama izborile prolaz u drugo kol → Спорт (Малонвобольний турнір) | Сутності: Bibinje, Winter, Futsal akademija Zadar, MNK Nevera",
+        "• Građane i životinje čeka šest dana straha i panike - nevjerojatno što  → Вже публікувалось (Тема дозволу та використання піротехніки вже публікувалася) | Сутності: Prijatelji životinja, F2, F3, Hrvatska"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Геоблок": 2,
+        "Вже публікувалось": 2,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KK Zadar se oprostio od Bože Miličevića: “Svojim je radom ostavio neizbrisiv trag u povijesti zadars",
+        "[košarkaškog] Kabić nastavlja udarati po vodstvu HKS-a: „Podnijet ću zahtjev za razrješenje glavnog tajnika”",
+        "[URL /sport/] Slovak Martin Jablonický osvojio rekordno izdanje Dubrovnik Advent Opena uz 131 sudionika iz 18 zema",
+        "[promo] Razmišljate o promjeni mirovinskog fonda? Evo što treba znati prije odluke",
+        "[promo] KRENULA SU ZIMSKA SNIŽENJA U TOWERU"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 5,
+      "og_images_found": 0,
+      "sources": {
+        "023": 5,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 3,
+      "gemini-3.5-flash-lite": 3
+    }
   }
 ]
