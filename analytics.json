@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 11:01:42",
-    "execution_time": 217.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "тег RSS nogomet": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Andrej Plenković za Novi list: “Hrvatska međunarodno snažna, a na unut → Не за тематикою (Загальне підсумкове інтерв'ю без конкретних рішень) | Сутності: Andrej Plenković, Novi list, Hrvatska, 2027",
-        "• Saborska zastupnica digla glas: \"Ti ljudi nisu branili Hrvatsku da bi  → Побут інших міст (Локальна проблема кар'єру в місті Скрадин) | Сутності: Mirela Ahmetović, SDP, Velika Kremenica, Skradin",
-        "• DP pomeo pod sa svojim bivšim ministrom: “Šipić je u gazdinom preslagi → Вже публікувалось (Емоційна реакція партії на розкол без нових рішень) | Сутності: Domovinski pokret, Ivan Šipić, HDZ, Sabor",
-        "• Adventi po mjeri turista, a sve manje građana: Mnogo je prigovora na g → Побут інших міст (Локальні скарги мешканців щодо Адвенту в Спліті) | Сутності: Split, Mertojak, Trstenik, Đardin, Advent",
-        "• Kakvu ješku koristite u lovu škrpine kančenicom? Donosimo nekoliko sav → Не за тематикою (Поради щодо снастей для морської риболовлі) | Сутності: škrpina, kančenica, predvez, ješka"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 2,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 3,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Dvije božićne utrke ovog vikenda: Trči se na Viru i u Zadru, prijavljeno više od 330 sudionika",
-        "[тег RSS sport] Veliko srce zadarskog sporta dvanaesti put zaredom napunilo police Socijalne samoposluge",
-        "[тег RSS nogomet] Vancouver Whitecapsi pobjedom nad New England Revolutionom osvojili MLS naslov",
-        "[URL /sport/] Riječki plivači drugog dana PH na Kantridi postavili tri nova državna rekorda"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-19 12:02:08",
     "execution_time": 238.0,
     "funnel": {
@@ -10617,5 +10514,140 @@
     "gemini_retries": 4,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-28 12:01:50",
+    "execution_time": 372.4,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "nogometaš": 1,
+        "košarkaškog": 1,
+        "URL /sport/": 2,
+        "polufinale": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• Istraživanje Europske komisije: Građani Hrvatske više vjeruju instituc → Не за тематикою (Соціологічне опитування про довіру до інституцій) | Сутності: Europska komisija, Eurobarometar, Hrvatska, Sabor",
+        "• Od utorka skuplje sve vrste goriva, evo koliko ćete plaćati benzin i d → Вже публікувалось (Подорожчання пального вже є в історії) | Сутності: Vlada RH, benzin, dizel, Hrvatska",
+        "• Stranica Zračne luke Ruđer Bošković postala žrtvom kibernetičkog napad → Побут інших міст (Локальний інцидент аеропорту Дубровника) | Сутності: Zračna luka Ruđer Bošković, Dubrovnik, kibernetički napad",
+        "• Galeb skromno otvorio vrata posjetiteljima: Vrijedi li ulaznica od 15€ → Побут інших міст (Відкриття музею в Рієці) | Сутності: Brod muzej Galeb, Rijeka, Josip Broz Tito, Danijela Pintur",
+        "• Teška nesreća s pirotehnikom na Bokanjcu; Mladić (22) aktivirao „rimsk → Вже публікувалось (Травмування молодика піротехнікою вже є в історії) | Сутності: Bokanjac, Zadar, rimska svijeća, Opća bolnica Zadar",
+        "• Žive jaslice u Čavoglavama okupile tisuću posjetitelja: ljudi su dolaz → Побут інших міст (Різдвяний захід у Чавоглаве) | Сутності: Čavoglave, Marko Perković Thompson, Rade Goreta, Dalmacija",
+        "• Moguće nevrijeme otkazalo doček Nove godine u podne na Baškim Oštarija → Побут інших міст (Скасування заходу на Башких Оштаріях) | Сутності: Baške Oštarije, Mirakul, doček Nove godine",
+        "• Ovo su nove cijene goriva koje stupaju na snagu u ponoć i vrijedit će  → Вже публікувалось (Ціни на пальне вже опубліковані) | Сутності: Vlada RH, gorivo, benzin, dizel",
+        "• U Čavlima zaustavljen s ukradenim vozilom, drogom i ukinutom vozačkom  → Побут інших міст (Затримання з викраденим авто у Чавле) | Сутності: Čavle, Duga Resa, Karlovac, Vojnić",
+        "• Dvostruko slavlje u Metkoviću: Kršten Bepo Gabriel, sedmo dijete u obi → Побут інших міст (Хрещення дітей у Метковичі) | Сутності: Metković, Zdenko Križić, Bepo Gabriel Ilić, Noa Roguljić",
+        "• Do daljnjega zabranjene posjete u OB Gospić zbog gripe → Побут інших міст (Карантин у лікарні Госпича) | Сутності: OB Gospić, Sandra Čubelić, Ličko-senjska županija, gripa",
+        "• U Gospiću djed Božićnjak četiri puta dijelio darove → Побут інших міст (Дитяче свято в Госпичі) | Сутності: Gospić, hotel Ana, djed Božićnjak",
+        "• Blagdanski koncert Riječkog opernog zbora u utorak u katedrali sv. Vid → Побут інших міст (Локальний концерт у Рієці) | Сутності: Riječki operni zbor, katedrala sv. Vida, Rijeka, Matteo Salvemini",
+        "• Vlada objavila nove cijene goriva, skuplji benzin i dizel → Вже публікувалось (Оновлення цін на пальне вже публікувалось) | Сутності: Vlada RH, gorivo, benzin, dizel",
+        "• Uz solidan promet, Crobexi blago porasli → Не за тематикою (Біржовий звіт Загребської біржі) | Сутності: Zagrebačka burza, Crobex, Končar grupa",
+        "• Dopisnik The Guardiana iz Havane: “Ako su ovo bili precizni udari, bil → Геоблок (Військова операція США на Кубі) | Сутності: Havana, Kuba, SAD, Donald Trump, The Guardian",
+        "• Kuba nakon napada na Havanu: “Domovina ili smrt, pobijedit ćemo!” → Геоблок (Заяви посадовців щодо подій на Кубі) | Сутності: Marco Rubio, Havana, Kuba, SAD, Donald Trump"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Вже публікувалось": 4,
+        "Побут інших міст": 9,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 9,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] KK Zadar se oprostio od Bože Miličevića: “Svojim je radom ostavio neizbrisiv trag u povijesti zadars",
+        "[nogometaš] Bivši hajdukovac u Dubrovniku zaprosio djevojku; objavio fotografije i uputio joj emotivnu poruku: ‘",
+        "[košarkaškog] Kabić nastavlja udarati po vodstvu HKS-a: „Podnijet ću zahtjev za razrješenje glavnog tajnika”",
+        "[URL /sport/] Slovak Martin Jablonický osvojio rekordno izdanje Dubrovnik Advent Opena uz 131 sudionika iz 18 zema",
+        "[polufinale] Zadnji dvoboj za polufinale MasterChefa donosi izazov inspiriran bakom slovenskog chefa",
+        "[URL /sport/] Najbolja hrvatska skijašica s prvog mjesta kreće u drugu vožnju veleslaloma u Austriji"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
+    }
   }
 ]
