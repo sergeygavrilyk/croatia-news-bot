@@ -1,120 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18 20:02:08",
-    "execution_time": 208.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 3,
-        "sporta": 1,
-        "URL /sport/": 2,
-        "košarka": 1,
-        "košarkaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 18,
-      "rejection_reasons_list": [
-        "• Nagrada ‘Marco Polo‘ kao vjetar u leđa jubilarnom 30. Festivalu dalmat → Не за тематикою (Культурна нагорода фестивалю в Шибенику) | Сутності: FIJET Croatia, Festival dalmatinske šansone, Šibenik, Tommi Mischell, Esplanade",
-        "• Kostrenski poduzetnici na druženju posvećenom razvoju poslovanja → Не за тематикою (Локальна зустріч підприємців у Кострені) | Сутності: Općina Kostrena, Alen Marot, Optimum, Kostrena",
-        "• Pogledajte koliko novca će dobivati članovi Mjesnih odbora u Šibeniku. → Побут інших міст (Місцеві виплати комітетам у Шибенику) | Сутності: Šibenik, Mjesni odbori, Grad Šibenik",
-        "• Linzer kiflice s marmeladom od marelica oblikuju se slastičarskom vreć → Світовий шум (Кулінарний рецепт печива) | Сутності: Linzer kiflice, Linzer Kipferl, marmelada od marelica",
-        "• Ličko-senjska županija donijela proračun za 2027. godinu → Побут інших міст (Локальний бюджет іншої жупанії) | Сутності: Ličko-senjska županija, Gospić, Ernest Petry",
-        "• U loparskom hotelu Sahara uvježbavali evakuaciju i spašavanje u slučaj → Побут інших міст (Пожежні навчання в готелі в Лопарі) | Сутності: Lopar, Hotel Sahara, DVD Lopar, Rab",
-        "• Gradu Rijeci gotovo 50 tisuća eura za kvalitetniju suradnju s mladima → Побут інших міст (Локальний молодіжний проєкт у Рієці) | Сутності: Grad Rijeka, Erasmus+, Grad po MjeRI mladih 3",
-        "• Otočac i dalje vodi po broju nezaposlenih i novčanih naknada nezaposle → Не за тематикою (Локальна статистика безробіття в Оточці) | Сутності: Otočac, Gospić, Hrvatski zavod za zapošljavanje",
-        "• Nagrada Zaklade “Dr. Viktor Ružić” Dorotei Žuteg → Не за тематикою (Локальна студентська нагорода в Рієці) | Сутності: Zaklada dr. Viktor Ružić, Dorotea Žuteg, Sveučilište u Rijeci, Tomislav Sabljar",
-        "• Gradonačelnica Malog Lošinja otkrila novost o vrtiću “Cvrčak”, pa izaz → Побут інших міст (Бюджет і новини Малого Лошиня) | Сутності: Mali Lošinj, Cvrčak, Akcija mladih, Mario Okmažić",
-        "• Novi službeni podaci o žrtvama eksplozija u Bariču: Poginulo 16 ljudi → Геоблок (Вибухи на заводі в Сербії) | Сутності: Barič, Srbija, Luka Čaušić, MUP Srbije",
-        "• Jednoglasno usvojen lovranski proračun → Побут інших міст (Бюджет громади Ловран) | Сутності: Općina Lovran, Bojan Simonič, Lovran",
-        "• Advent u Rijeci donosi bogat program: Svaka lokacija ima svoju priču → Побут інших міст (Святкова програма в Рієці) | Сутності: Advent u Rijeci, Korzo, Rijeka",
-        "• Božićna pjesma Krka za Leonarda: Večer glazbe, zajedništva i humanosti → Не за тематикою (Шкільний різдвяний концерт на острові Крк) | Сутності: Krk, PŠ Baška, Srednja škola Hrvatski kralj Zvonimir, OŠ Fran Krsto Frankopan",
-        "• Penava otkrio pravi uzrok raskida s HDZ-om: “Ovo se svaki Hrvat danas  → Вже публікувалось (Коментар про розпад коаліції без нових рішень) | Сутності: Ivan Penava, Domovinski pokret, HDZ, David Vlajčić, Sljeme",
-        "• Nova medicinska oprema stiže i na otok Krk → Побут інших міст (Регіональна закупівля медобладнання для Крку) | Сутності: Primorsko-goranska županija, Krk, Rijeka",
-        "• Hrvatska, BiH i indijska tvrtka gradit će 20 kilometara autoceste do D → Вже публікувалось (Вибір підрядників для траси вже в історії) | Сутності: HAC, Texo Molior, Euro Asfalt, Afcons Infrastructure Limited, Dubrovnik",
-        "• Vrbnik jednoglasno usvojio proračun od 5,34 milijuna eura: Najviše nov → Побут інших міст (Місцевий бюджет громади Врбник) | Сутності: Vrbnik, Dragan Zahija, Vitezićev dom"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 5,
-        "Побут інших міст": 9,
-        "Світовий шум": 1,
-        "Геоблок": 1,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Ulja od sjemenki nisu otrov: dijetetičarka objašnjava gdje je stvarni problem",
-        "[тег RSS lifestyle] Srčani udar i srčani zastoj nisu isto: po čemu se razlikuju i kako pomoći",
-        "[тег RSS lifestyle] Prehladu uzrokuju virusi pa antibiotici ne pomažu, a infektologinja objašnjava kada se javiti liječn",
-        "[sporta] Ministarstvo turizma odobrilo projekt zadarske ugostiteljske škole o okusima dugovječnosti",
-        "[URL /sport/] Libertas ima najbolju juniorku Hrvatske, a već stiže nova nada dubrovačkog tenisa. Marla Bender pobj",
-        "[košarka] Božićni domjenak okupio generacije koje veže isto – zadarska košarka! Pogledajte tko je sve bio u VI",
-        "[URL /sport/] Dubrovnik domaćin 9. Međunarodnog otvorenog božićnog turnira u stolnom tenisu: Sport, natjecateljski",
-        "[košarkaši] Košarkaši Kvarnera posjetili male pacijente na Sušaku"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "Zadarski list": 8
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 2
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 3,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-19 08:02:15",
     "execution_time": 498.7,
     "funnel": {
@@ -10610,6 +10495,138 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-28 08:01:57",
+    "execution_time": 544.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 5,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igrač": 1,
+        "košarkaškog": 1,
+        "URL /sport/": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 20,
+      "rejection_reasons_list": [
+        "• VIDEO Amerika napala Kubu, oglasio se Trump: ‘Uništili smo im ofenzivn → Геоблок (Військовий удар США по Кубі) | Сутності: Donald Trump, Kuba, Havana, Reuters",
+        "• Plaćate li preglede kod privatnika zbog dugog čekanja? Nakon intervenc → Вже публікувалось (Новина про повернення коштів HZZO вже є в історії) | Сутності: HZZO, Tena Šimonović Einwalter, Hina",
+        "• Gotovo 100 kilograma hrane godišnje završi u smeću u jednoj četveročla → Світовий шум (Загальна статистика щодо побутових відходів їжі) | Сутності: Hrvatska, 221.808 tona, 57,3 kilograma",
+        "• Nadbiskup Križić krstio Bepa Gabriela - sedmo dijete u obitelji Ilić.  → Побут інших міст (Хрещення дитини у Метковичі) | Сутності: Zdenko Križić, Metković, Bepo Gabriel Ilić",
+        "• Trump poručio da SAD ima priliku “osloboditi Kubu”: Tvrdi da otok rasp → Геоблок (Політичні заяви США щодо Куби) | Сутності: Donald Trump, Kuba, Fox News, dpa",
+        "• Američka vojska napala Kubu po Trumpovu nalogu: “Svo ofenzivno oružje  → Дубль (Дублікат новини про удар по Кубі) | Сутності: Donald Trump, Kuba, Havana, Dnevnik.hr",
+        "• FOTO Šest mjeseci tražili su mramor za najraskošniju riječku dvoranu.  → Побут інших міст (Ремонт палацу у Рієці) | Сутності: Guvernerova palača, Rijeka, 2027. godine",
+        "• Vremenska prognoza: Na Jadranu djelomice sunčano, temperature i do 15  → Дубль (Точний дублікат прогнозу погоди ID 7) | Сутності: DHMZ, Jadran, Dalmacija",
+        "• Hakeri udarili na hrvatske banke? Evo što je s novcem građana, oglasio → Вже публікувалось (Тема збою в HPB вже публікувалася в історії) | Сутності: HPB, Erste banka, HNB, e-Građani",
+        "• “Glad za svetošću, a ne za pravdom”: Što je Matija Ferlin napravio od  → Побут інших міст (Театральна рецензія на виставу в Загребі) | Сутності: Matija Ferlin, Pier Paolo Pasolini, Zagreb",
+        "• U istražnom zatvoru proveo godinu, u božićno vrijeme ostao bez smješta → Побут інших міст (Локальна пригода з іноземцем у Дубровнику) | Сутності: Cristian N., Dubrovnik, PU dubrovačko-neretvanska",
+        "• Dok se čekaju nove cijene goriva: dizel u Hrvatskoj za godinu dana pos → Вже публікувалось (Про очікуване poskupijenje goriva вже було в історії) | Сутності: Vlada RH, Eurodizel, Hrvatska",
+        "• Knjiga koja čuva jezik, ali i jedan cijeli svijet. Grobničani su napis → Побут інших міст (Презентація книги у Гробнику) | Сутності: Grobnik, Grobničani, čakavština",
+        "• Gipsy Kings featuring Tonino Baliardo – recept za ultimativnu zabavu! → Побут інших міст (Концерт у Дубровнику) | Сутності: Gipsy Kings, Tonino Baliardo, Stradun, Dubrovnik",
+        "• Pitali smo čitatelje što rade s poklonom koji im se ne sviđa: više od  → Світовий шум (Розважальне опитування про непотрібні дарунки) | Сутності: 023.hr, 115 sudionika, 52%",
+        "• Kostrena dobiva veliki dom za starije. Mještani će imati prednost, Opć → Побут інших міст (Будівництво будинку престарілих у Кострені) | Сутності: Kostrena, Paveki, Općina Kostrena",
+        "• Desetljećima na istom mjestu: Božićni koncert Dubrovačkog simfonijskog → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Dubrovački simfonijski orkestar, Dubrovnik, Slobodan Begić",
+        "• Novi kompleks na Krnjevu za gotovo 300 učenika Centra za odgoj i obraz → Побут інших міст (Міські інвестиції в освіту у Рієці) | Сутності: Grad Rijeka, Krnjevo, Centar za autizam",
+        "• Srbija ima novog predsjednika! Oglasio se i Aleksandar Vučić: ‘Ovo je  → Геоблок (Вибори в Сербії) | Сутності: Radomir Saičić, Aleksandar Vučić, CRTA, Srbija",
+        "• Povijesno ulaganje na Drenovi: Rijeka dobiva prvu novu osnovnu školu n → Побут інших міст (Будівництво школи у Рієці) | Сутності: Grad Rijeka, Drenova, Fran Franković"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Вже публікувалось": 3,
+        "Світовий шум": 2,
+        "Побут інших міст": 10,
+        "Дубль": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Taekwondo klub Ultima u prvoj godini okupio više od 100 članova i osvojio sedam državnih medalja",
+        "[igrač] Listićem od 1,50 eura osvojio 150.000 eura na Lotu 6",
+        "[košarkaškog] Kabić nastavlja udarati po vodstvu HKS-a: „Podnijet ću zahtjev za razrješenje glavnog tajnika”",
+        "[URL /sport/] Slovak Martin Jablonický osvojio rekordno izdanje Dubrovnik Advent Opena uz 131 sudionika iz 18 zema",
+        "[URL /sport/] VIDEO S Rujevice su podsjetili navijače na sve što se događalo u 2026. godini"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.8-flash": 3
     }
   }
 ]
