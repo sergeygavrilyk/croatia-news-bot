@@ -1,129 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19 20:01:56",
-    "execution_time": 258.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 12,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 2,
-        "тег RSS sport": 4,
-        "URL /sport/": 4,
-        "тег RSS nogomet": 1,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Američki obavještajci upiru prstom u Rusiju za eksploziju tvornice u S → Геоблок (Подія у Сербії) | Сутності: The New York Times, Moskva, GRU, Barič",
-        "• Rumunjska oborila dron nad Crnim morem usred eskalacije napada na brod → Геоблок (Інцидент у Румунії) | Сутності: F-16, Nicusor Dan, Crno more, NATO",
-        "• Od osam maloljetnika oduzete 3.452 petarde, jedan maloljetnik lakše oz → Побут інших міст (Подія у Спліті та на Hvari) | Сутності: Split, Kaštela, Hvar, Mir i dobro",
-        "• Novi grad pristupačnosti GKR-a okupio 185 polaznika. Otvorene prijave  → Побут інших міст (Подія в Рієці) | Сутності: Gradska knjižnica Rijeka, Dječja kuća, Rijeka",
-        "• Umro novinar i urednik na HRT-u Marijan Nejašmić → Не за тематикою (Некролог журналісту) | Сутності: Marijan Nejašmić, HRT, Zagreb, Zadvarje",
-        "• Glazbeni genij koji je tonove vidio: 200. godišnjica Ludwiga van Beeth → Світовий шум (Річниця композитора) | Сутності: Ludwig van Beethoven, Miroslav Krleža, Beč"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 2,
-        "Не за тематикою": 1,
-        "Світовий шум": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Kava iz džezve i francuske preše može povisiti LDL kolesterol, papirnati filtar zadržava većinu štet",
-        "[тег RSS lifestyle] Prirodno ili umjetno božićno drvce: računica pokazuje kad se umjetno počinje isplaćivati",
-        "[тег RSS sport] Rekordno polaganje u Taekwondo klubu Plovanija: viši pojas zaslužilo 117 članova",
-        "[тег RSS sport] Problemi s leđima udaljili Zadranina Luku Lovru Klaricu od Svjetskog prvenstva",
-        "[тег RSS sport] Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
-        "[URL /sport/] Treća - sreća za Gladiator. Župljanin Ivan Sambrailo razveselio prepuno Gospino polje!",
-        "[URL /sport/] Otvoren Arena Golden Fight 15 - Memorijal Maro Perak: Nitko nije štedio dlanove, fali legenda Gladia",
-        "[URL /sport/] Šurković za povijest, Pavić za povijest, novih pet zlata za Jug!",
-        "[URL /sport/] Već šesnaest puta na postolju: Mario Šurković seniorski prvak Hrvatske na 100 mješovito",
-        "[тег RSS nogomet] Remi Milana i Coma. Modrić odigrao cijelu utakmicu, Smolčić ušao u 78. minuti, a Baturina ostao na k",
-        "[тег RSS sport] FOTO Vignato i Živković potpisali pobjedu u 300. Kekovoj utakmici na klupi Rijeke",
-        "[тег RSS košarka] Crikveničani u posljednjoj četvrtini slomili otpor Gorice i uzeli nova dva boda"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 4,
-      "ukraine_priority": 0,
-      "with_images": 4,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 4
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1,
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-3.6-flash": 3,
-      "gemma-4-31b-it": 1
-    }
-  },
-  {
     "timestamp": "2026-12-20 08:02:22",
     "execution_time": 183.1,
     "funnel": {
@@ -10722,5 +10598,91 @@
     "published_by_model": {
       "gemini-4-hydrogen": 1
     }
+  },
+  {
+    "timestamp": "2026-12-29 08:02:01",
+    "execution_time": 193.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 5,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 0,
+      "rejection_reasons_list": [],
+      "rejected_by_reason": {},
+      "updates_marked": 0,
+      "already_rejected": 4,
+      "rejected_by_code_examples": [
+        "[тег RSS košarka] Pelicansi zabilježili osmi uzastopni poraz, Matković se vratio na teren nakon četiri tjedna “bolovan"
+      ]
+    },
+    "backlog": {
+      "total_size": 27,
+      "sources": {
+        "023": 9,
+        "Slobodna dalmacija": 9,
+        "Zadarski list": 9
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {},
+    "models_by_task": {
+      "filter": null,
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
