@@ -1,127 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 09:02:15",
-    "execution_time": 219.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "URL /sport/": 2,
-        "тег RSS košarka": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• AI botovi već obavljaju telefonske pozive umjesto ljudi: Kako funkcion → Світовий шум (Технології) | Сутності: AI botovi",
-        "• Četvrtu adventsku svijeću upalio dubrovački biskup Roko Glasnović → Побут інших міст (Дубровник) | Сутності: Roko Glasnović, Knežev dvor, Dubrovnik",
-        "• Žičara Učka ipak ide dalje! Nakon 19 godina dobili građevinsku dozvolu → Побут інших міст (Учка) | Сутності: Žičara Učka, Milorad Stanić, Ingo Kamenar",
-        "• Nakon obrade više od 1.200 primjedbi na GUP i PPU slijedi nova javna r → Побут інших міст (Дубровник) | Сутності: Mato Franković, Dubrovnik, GUP, PPU",
-        "• Brod za Preko ni danas ne plovi, a HPGD Zoranić navečer pjeva na Trgu  → Вже публікувалось (Програма адвентu в Задарі) | Сутності: Kazalište lutaka Zadar, Trg Petra Zoranića, Zadar",
-        "• Prosvjed Netanyahuovih pristaša pretvorio se u kaos: Ozlijeđeno 29 pol → Геоблок (Ізраїль) | Сутності: Benjamin Netanyahu, Tel Aviv, AFP"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Побут інших міст": 3,
-        "Вже публікувалось": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 11,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
-        "[тег RSS sport] Livaković čekao mjesecima, a onda u pola sata dvaput zaustavio Sučića",
-        "[URL /sport/] Peta pobjeda u spomen na Mara Peraka: Luka Milidragović slavio gušenjem za nešto više od dvije minut",
-        "[URL /sport/] \"Marine, Marine!\" orilo se Gospinim poljem: Župljanin Ivušić i Đurović bez pobjednika",
-        "[тег RSS košarka] VIDEO Čudesni tinejdžer iz Dallasa ostvario je ono što je do sada uspjelo samo LeBronu Jamesu"
-      ]
-    },
-    "backlog": {
-      "total_size": 3,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 6,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.8-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-20 10:01:42",
     "execution_time": 281.1,
     "funnel": {
@@ -10693,6 +10571,112 @@
     "filter_candidates_limit": 40,
     "published_by_model": {
       "gemma-4-31b-it": 3,
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-29 10:01:51",
+    "execution_time": 267.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 16,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "derbiju": 1,
+        "тег RSS nogomet": 2,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Mladi Hrvati, izgleda, prkose svim trendovima. Među najreligioznijima  → Не за тематикою (Соціологічне дослідження релігійності молоді) | Сутності: Mladi Hrvati, Generacija Z, Sociologija.hr, Europa",
+        "• Ovi ljudi stvaraju pravu vrijednost dalmatinske poljoprivrede: od jeft → Не за тематикою (Загальна стаття про сільське господарство) | Сутності: dalmatinske poljoprivrede, brendovi, prerada, gastronomija",
+        "• Počela su zimska sniženja, a u Tower Centeru Rijeka izdvojile smo koma → Побут інших міст (Шопінг у Рієці) | Сутності: Tower Center Rijeka, Rijeka, zimska sniženja",
+        "• Tiramisu na talijanski način: sa sirovim jajima, bez slatkog vrhnja i  → Світовий шум (Кулінарний рецепт) | Сутності: Tiramisu, mascarpone, recept",
+        "• Iz Grada Dubrovnika otkrili koliko će koštati izvođači na dočeku Nove  → Побут інших міст (Концертні витрати у Дубровнику) | Сутності: Grad Dubrovnika, Stradun, Plavi orkestar, Crvena jabuka, Adi Šoše",
+        "• Policija otkrila uzrok teške nesreće na Delti. Skrivio ju je vozač aut → Побут інших міст (ДТП у Рієці) | Сутності: Delta, Rijeka, Autotrolej, DC 404",
+        "• Pristigli prvi pacijenti nakon glamuroznog otvorenja: otkrivamo što sv → Побут інших міст (Відкриття клініки у Спліті) | Сутності: Poliklinika dr. Krnić, Split, Marina Držića",
+        "• Petarda eksplodirala četrnaestogodišnjaku u ruci: Ozlijedila mu šaku,  → Побут інших міст (Інцидент у Вараждинській жупанії) | Сутності: Kućan Ludbreški, PU varaždinska, Opća bolnica Koprivnica",
+        "• Na Brodarici u Zadru 59-godišnjak fizički napao 34-godišnjaka i teško  → Вже публікувалось (Подія вже є в історії) | Сутності: Brodarica, Zadar, Opća bolnica Zadar",
+        "• Harry Potter srušio rekord HBO-a: Novu seriju u tri dana pogledalo got → Геоблок (Світові новини кіно) | Сутності: Harry Potter, HBO, HBO Max, J. K. Rowling"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Побут інших міст": 5,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1,
+        "Геоблок": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Drama na zadarskom “Winteru”: Kadulja iz Slivnice golom 21 sekundu prije kraja do povijesne pobjede,",
+        "[derbiju] Šibenčanke stigle do ‘jesenske titule‘ bez poraza, ali trener upozorava: ‘Imamo niz problema...‘",
+        "[тег RSS nogomet] Marko Rog završio igračku karijeru u 31. godini života",
+        "[тег RSS nogomet] Vignato već odlazi iz Rijeke? Talijani pišu da ga želi njegov bivši klub koji vodi Ivan Jurić",
+        "[тег RSS košarka] Boston nastavio pobjednički niz, Minnesota zaustavila Jokićev Denver, a Hezonja još jednom ostao na "
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 5
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
       "gemini-3.6-flash": 3
     }
   }
