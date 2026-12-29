@@ -1,132 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 11:01:49",
-    "execution_time": 200.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 1,
-        "тег RSS nogomet": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• SDP i Možemo formalizirali koaliciju, Hajdaš Dončić kandidat za premij → Вже публікувалось (Анонс коаліційної угоди вже був у історії) | Сутності: SDP, Možemo, Siniša Hajdaš Dončić, Sandra Benčić",
-        "• Nakon 58 godina braka Ivo i Ljubica Gravić imaju jednu želju – da im m → Дубль (Дублікат новини №6) | Сутності: Ivo Gravić, Ljubica Gravić, Sveučilište u Zadru, Grad Zadar",
-        "• Skraćeno razdoblje u kojem su zabranjeni građevinski radovi: evo što s → Побут інших міст (Місцеве рішення ради міста Шибеник) | Сутності: Gradsko vijeće, Šibenik, Zakon o gradnji",
-        "• VIDEO “Klinci se mole da se tata vrati kući”: Vlajčić se snimio kako p → Світовий шум (Особисте відео екс-міністра в соцмережах) | Сутності: David Vlajčić, Ministarstvo poljoprivrede, Vukovar",
-        "• Pipsi na Božićnom gramofonu: bend s više od tri desetljeća staža odsvi → Вже публікувалось (Концерт уже згадувався в історії) | Сутності: Pips, Chips & Videoclips, Božićni gramofon, Gradska tržnica, Dubravko Ivaniš Ripper",
-        "• Ragazzi otvorili, Miach preuzela pozornicu: urbani petak na Trgu Petra → Вже публікувалось (Концерт уже згадувався в історії) | Сутності: Ragazzi, Miach, Trg Petra Zoranića, Zadar",
-        "• Ispunjena sva očekivanja, adventska utrka iz prve osvojila Vir! Evo ka → Спорт (Легкоатлетичний забіг на острові Вір) | Сутності: Advent Run Vir, Vir, Alojzije Stepinac, Slobodan Mijolović",
-        "• Luky nastupio na zadarskom Adventu, evo fotografija sa sinoćnjeg konce → Вже публікувалось (Концерт уже публікувався та висвітлювався в історії) | Сутності: Luky, Advent u Zadru, Zadar"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 4,
-        "Дубль": 1,
-        "Побут інших міст": 1,
-        "Світовий шум": 1,
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
-        "[košarkaši] Modrić uoči Cluja: „Moramo zaustaviti skok, pogotovo Plavšića, i, naravno, imati bolji šuterski dan ",
-        "[тег RSS nogomet] Vrataru Barcelone slomljen je nos, ali neće dugo izbivati s travnjaka",
-        "[URL /sport/] VIDEO Branič Rijeke nakon oproštajne pobjede: “Najbitnija su tri osvojena boda”"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 6,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-20 12:01:47",
     "execution_time": 216.1,
     "funnel": {
@@ -10698,5 +10571,129 @@
     "gemini_retries": 10,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2026-12-29 12:01:52",
+    "execution_time": 580.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "nogometni": 1,
+        "тег RSS sport": 2,
+        "derbiju": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Sukob interesa u gradskoj upravi: šibenski SDP-ovci traže od Burića da → Побут інших міст (Скандал міської ради Шибеника) | Сутності: SDP Šibenik, Željko Burić, Vesna Jurišić Ćervar, Šibenik",
+        "• Art-kino lansiranjem novog weba Kvarnerske filmske komisije zaključuje → Побут інших міст (Презентація сайту в Рієці) | Сутності: Art-kino, Kvarnerska filmska komisija, Rijeka, REEL",
+        "• U Gospinom polju: Trećeg dana nove godine donacijski koncert duhovne g → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Et Ješua, Gospino polje, Dubrovnik, Albina Grčić",
+        "• Juan, Ena i Nensi morat će replicirati tri zahtjevna jela svojih mento → Світовий шум (Телешоу MasterChef) | Сутності: MasterChef, Ena Kokanović Nagy, Juan Jose Nunez Andrade, Nensi Dujić",
+        "• Tradicionalni novogodišnji koncert uz kamenice i pjenušac na Stradunu → Побут інших міст (Новорічний концерт у Дубровнику) | Сутності: Marija Vidović, Stradun, Dubrovnik, Dubrovnik Salon ansambl",
+        "• Plenkovića pitali je li pravedna nagodba s tvrtkom CE-ZA-R: “Pitajte D → Вже публікувалось (Коментар прем'єра щодо справи про сміття) | Сутності: Andrej Plenković, CE-ZA-R, DORH, USKOK, Gospić",
+        "• Tradicionalni doček Nove godine u Brinju u podne → Побут інших міст (Святкування в муніципалітеті Бріньє) | Сутності: Brinje, TZ Općine Brinje, Tržnica Brinje, Slobodno vrijeme",
+        "• Hrvatski specijalci pokazali vrhunske sposobnosti na obuci za borbene  → Не за тематикою (Планові військові навчання спецпризначенців) | Сутності: Zapovjedništvo specijalnih snaga, HRZ, HRM, Split"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 19,
+      "rejected_by_code_examples": [
+        "[nogometni] Zadar dobiva moderan nogometni teren na Bagatu; Počeli betonski radovi, stižu umjetni travnjak i 48 ",
+        "[тег RSS sport] Drama na zadarskom “Winteru”: Kadulja iz Slivnice golom 21 sekundu prije kraja do povijesne pobjede,",
+        "[derbiju] Šibenčanke stigle do ‘jesenske titule‘ bez poraza, ali trener upozorava: ‘Imamo niz problema...‘",
+        "[тег RSS sport] Zrinka Ljutić odlična peta u prvoj vožnji slaloma u Gosauu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 6,
+      "og_images_found": 0,
+      "sources": {
+        "023": 6
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-4-hydrogen": 6
+    }
   }
 ]
