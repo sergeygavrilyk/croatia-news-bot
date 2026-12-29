@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 17:02:24",
-    "execution_time": 41.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 8,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "turnira": 1,
-        "тег RSS nogomet": 5
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 1,
-      "rejection_reasons_list": [
-        "• Sedam medalja za plivače Jadere na Regionalnom prvenstvu Hrvatske, Dor → Спорт (Змагання з плавання) | Сутності: Jadera, Dora Babić, Split, Marijan Čulina, Regionalno prvenstvo Hrvatske"
-      ],
-      "rejected_by_reason": {
-        "Спорт": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 20,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar večeras dočekuje Cluj, Modrić: “Oni su lagani favoriti”",
-        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
-        "[turnira] Zadarnova najuspješniji klub međunarodnog turnira u Hercegovini: mladi Zadrani osvojili zlato, srebr",
-        "[тег RSS nogomet] Treća uzastopna pobjeda Jurićeve Monze",
-        "[тег RSS nogomet] Brighton se pobjedom protiv Ipswicha vratio na treće mjesto",
-        "[тег RSS nogomet] Freiburg stigao do pobjede u 94. minuti, Matanović ušao u nastavku",
-        "[тег RSS nogomet] Dva crvena kartona, autogol i poništen pogodak… Dinamo na kraju izvukao pobjedu u derbiju s Hajdukom",
-        "[тег RSS nogomet] Twente uvjerljiv protiv Feyenoorda, Pjaca ostao na klupi"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-20 20:01:51",
     "execution_time": 157.5,
     "funnel": {
@@ -10743,6 +10661,104 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-29 20:02:38",
+    "execution_time": 187.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "тег RSS lifestyle": 1,
+        "teniski": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Luka Ploče, glavna pomorska poveznica s gospodarskim zaleđem: drugom s → Не за тематикою (Регіональна іміджева стаття про порт у Плоче) | Сутності: Luka Ploče, Ploče, Jadran, Mediteran",
+        "• Osam postavki na Android mobitelu koje štite podatke kad vam ga netko  → Не за тематикою (Загальні поради щодо налаштування смартфонів) | Сутності: Android, Samsung Galaxy, Google Pixel, Find My Phone",
+        "• Bing Crosby ponovno zasjeo na prvo mjesto Billboard liste nakon nevjer → Світовий шум (Музичні чарти та рекорди шоубізнесу) | Сутності: Bing Crosby, Billboard 200, Ultimate Christmas, Merry Christmas",
+        "• Biciklist poginuo u sudaru s automobilom u Međimurju → Побут інших міст (ДТП у Меджимур'ї поза Задаром) | Сутності: Međimurje, Totovec, Vularija, Čakovec",
+        "• Sjedinjene Države našle se izolirane pred Vijećem sigurnosti UN-a zbog → Геоблок (Міжнародна політика щодо США та Куби) | Сутності: SAD, Kuba, Vijeće sigurnosti UN-a, Donald Trump, Waltz",
+        "• Dočeci 2027. u Gospiću uz pjevačke zvijezde, zagrijani šator i dobru u → Побут інших міст (Локальні новорічні заходи в Госпичі) | Сутності: Gospić, Trg Stjepana Radića, Mia Dimšić, Zlatko Pejaković",
+        "• Natjecanje za stanovnike i goste otoka: Oko Suska ulovljeno 63 kg liga → Побут інших міст (Місцеві змагання на острові Сусак) | Сутності: Susak, Lignjada, Dominik Malović, Tomislav Malović",
+        "• Odaslan poziv na “Tiranje latin” u Loparu → Побут інших міст (Локальне святкування у Лопарі на Рабі) | Сутності: Lopar, KUD San Marino, Moto klub Rab, Tiranje latin"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 2,
+        "Світовий шум": 1,
+        "Побут інших міст": 4,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Boksači Aresa Diabolik u 2026. osvojili 40 medalja i sedam naslova prvaka Hrvatske",
+        "[тег RSS lifestyle] Digitalna analiza za 2026.; Zadarska županija po pretragama Instagrama i Reddita prednjači pred kont",
+        "[teniski] Prekrasna blagdanska priča u Poljica Brigu; Obitelj otvorila vrata svoga doma za Zaratiniće, prikupl",
+        "[тег RSS sport] Hrvatski vaterpolisti ponovo bolji od Mađarske. Loren Fatović prvi strijelac",
+        "[тег RSS nogomet] Prpićev debi za Levante upitan zbog administracije",
+        "[тег RSS sport] Ljutić: “Drago mi je što sam se uspjela resetirati nakon veleslaloma”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "published_by_model": {
