@@ -1,108 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 12:01:47",
-    "execution_time": 216.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 27,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 1,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• “Ti si mi smjestio otkaz”: Otpušteni policajac napao načelnika splitsk → Побут інших міст (Напад на поліцейського у Спліті) | Сутності: Marko Srdarević, PU splitsko-dalmatinska, Split",
-        "• Izglasan proračun od 150 milijuna eura: Gradonačelnik usvojio samo jed → Побут інших міст (Бюджет Шибеника) | Сутності: Šibenik, Željko Burić, Daniela Ručević",
-        "• Najmlađi u Cavtatu izradili božićne čestitke i ubacili ih u sandučić,  → Побут інших міст (Дитячий майстерклас у Цавтаті) | Сутності: Cavtat, Kuća Bukovac, Šarena školica"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
-        "[košarkaši] Modrić uoči Cluja: „Moramo zaustaviti skok, pogotovo Plavšića, i, naravno, imati bolji šuterski dan ",
-        "[URL /sport/] Filip Zubčić 20. nakon prve vožnje veleslalom u Alta Badiji. U vodstvu Pinheiro Braathen",
-        "[тег RSS nogomet] Vrataru Barcelone slomljen je nos, ali neće dugo izbivati s travnjaka",
-        "[URL /sport/] VIDEO Branič Rijeke nakon oproštajne pobjede: “Najbitnija su tri osvojena boda”"
-      ]
-    },
-    "backlog": {
-      "total_size": 1,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 1,
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-20 13:03:21",
     "execution_time": 420.0,
     "funnel": {
@@ -10694,6 +10591,116 @@
     "filter_candidates_limit": 40,
     "published_by_model": {
       "gemini-4-hydrogen": 6
+    }
+  },
+  {
+    "timestamp": "2026-12-29 13:06:23",
+    "execution_time": 272.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 17,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "teniski": 1,
+        "nogometni": 1,
+        "тег RSS sport": 1,
+        "derbiju": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Vjera u Hrvatskoj pada brže nego u ostatku EU-a, ali jedna generacija  → Не за тематикою (Релігійність молоді не є важливою практичною новиною) | Сутності: Sociologija.hr, Hrvatska, Generacija Z",
+        "• Milanović posjetio obnovljenu palaču Hrvatske akademije znanosti i umj → Не за тематикою (Візит президента на відкриття культурного об'єкта) | Сутності: Zoran Milanović, HAZU, Zagreb",
+        "• Novi ciklusi radionica u Gradskoj knjižnici Rijeka – od mindfulnessa d → Побут інших міст (Події в бібліотеці Рієки) | Сутності: Gradska knjižnica Rijeka, Rijeka, Knjiga u krugu",
+        "• Održana ‘Brkata lignjada‘ u čast Miše Kovača: od djece do starijih, sv → Побут інших міст (Локальна подія в Пакоштанах) | Сутності: Brkata lignjada, Pakoštane, Mišo Kovač",
+        "• Od dječjeg dočeka uz Mineu do najluđe noći u godini uz Crvenu Jabuku,  → Побут інших міст (Святкування Нового року в Дубровнику) | Сутності: Stradun, Dubrovnik, Crvena Jabuka",
+        "• Autotrolej predstavio nove električne buseve iz Kine, u prometu su sre → Побут інших міст (Громадський транспорт у Рієці) | Сутності: Autotrolej, Rijeka, Higer Azure",
+        "• Novogodišnji koncert Dubrovačkog simfonijskog orkestra uz maestra Ivan → Побут інших міст (Концерт у Дубровнику) | Сутності: Dubrovački simfonijski orkestar, Dubrovnik, Kazalište Marina Držića",
+        "• Prodajno mjesto Rijeka plusa na Staru godinu radit će do 14 sati → Побут інших міст (Графік роботи служби у Рієці) | Сутності: Rijeka plus, Jelačićev trg, Rijeka",
+        "• Objavljeno veliko upozorenje: AI ubrzava napade na hrvatske institucij → Вже публікувалось (Дублює попередню новину про кібератаки з ІІ) | Сутності: NCSC-HR, SOA, Hrvatska",
+        "• Može li češnjak zapamtiti sušu i prenijeti otpornost na svoje potomstv → Не за тематикою (Науковий сільськогосподарський проєкт) | Сутності: Institut za poljoprivredu i turizam, Poreč, TAMAGOTCHI"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Побут інших міст": 6,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[teniski] Prekrasna blagdanska priča u Poljica Brigu; Obitelj otvorila vrata svoga doma za Zaratiniće, prikupl",
+        "[nogometni] Zadar dobiva moderan nogometni teren na Bagatu; Počeli betonski radovi, stižu umjetni travnjak i 48 ",
+        "[тег RSS sport] Drama na zadarskom “Winteru”: Kadulja iz Slivnice golom 21 sekundu prije kraja do povijesne pobjede,",
+        "[derbiju] Šibenčanke stigle do ‘jesenske titule‘ bez poraza, ali trener upozorava: ‘Imamo niz problema...‘"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]

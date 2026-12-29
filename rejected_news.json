@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://023.hr/2026/12/drzavna-tvrtka-postala-suvlasnik-pevexa-hz-putnicki-prijevoz-preuzeo-242-posto-dionica-trgovackog-lanca/",
-    "title": "Državna tvrtka postala suvlasnik Pevexa; HŽ Putnički prijevoz preuzeo 2,42 posto dionica trgovačkog lanca",
-    "timestamp": 1798463202.7583141,
-    "root_event": "HŽ Putnički prijevoz — postao suvlasnik trgovačkog lanca Pevex — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/sandra-loncaric-s-nove-godine-pridruzit-ce-se-ansamblu-kazalistu-marina-drzica-1597883",
-    "title": "Sandra Lončarić s Nove godine pridružit će se ansamblu Kazalištu Marina Držića",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Sandra Lončarić — pridružuje se ansamblu Kazališta Marina Držića — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/opatija/na-novogodisnjem-koncertu-puhackog-orkestra-lovran-opet-se-trazilo-mjesto-vise/",
-    "title": "Na Novogodišnjem koncertu Puhačkog orkestra Lovran opet se tražilo mjesto više",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Puhački orkestar Lovran — održao tradicionalni Novogodišnji koncert — Lovran"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/boras-mandic-se-pohvalio-zupanijska-skupstina-pgz-a-medu-najaktivnijima-u-hrvatskoj/",
-    "title": "Boras Mandić se pohvalio: Županijska skupština PGŽ-a među najaktivnijima u Hrvatskoj",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Marko Boras Mandić — iznio podatke o radu Županijske skupštine — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/gorski-kotar/zbog-najavljene-kise-docek-nove-godine-u-podne-u-delnicama-seli-u-radnicki-dom/",
-    "title": "Zbog najavljene kiše doček Nove godine u podne u Delnicama seli u Radnički dom",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Organizatori — premjestili doček Nove godine u podne zbog kiše — Delnice"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/dubrovnik/zbog-krada-po-dubrovniku-proveo-godinu-u-zatvoru-sada-je-ostao-na-ulici-ne-moze-se-vratiti-doma-ne-zna-sto-ce-1597867",
-    "title": "Zbog krađa po Dubrovniku proveo godinu u zatvoru, sada je ostao na ulici. Ne može se vratiti doma, ne zna što će...",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Policija i sud — rumunjski državljanin ostao bez smještaja nakon mjera — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/kekin-vise-od-34-000-gradana-trazi-ukidanje-zastare-za-pedofile-hdz-vise-nema-izgovora/",
-    "title": "Kekin: Više od 34.000 građana traži ukidanje zastare za pedofile, HDZ više nema izgovora",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Ivana Kekin — predstavila peticiju stranke Možemo za ukidanje zastare za pedofile — Zagreb"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/zaustavili-ga-drogiranog-u-malinskoj-oduzeli-mu-marihuanu-kaznjen-s-gotovo-2-000e/",
-    "title": "Zaustavili ga drogiranog u Malinskoj, oduzeli mu marihuanu. Kažnjen s gotovo 2.000€",
-    "timestamp": 1798463202.7583141,
-    "root_event": "Policija — zaustavila drogiranog vozača s konopljom — Malinska"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/zadar/zadrani-primaju-stravicne-pozive-zenski-glas-je-vristao-boli-me-mama-a-onda-joj-je-kci-slucajno-banula-na-vrata-1597894",
     "title": "Zadrani primaju stravične pozive; ženski glas je vrištao ‘Boli me, mama!‘, a onda joj je kći slučajno banula na vrata...",
     "timestamp": 1798466619.7297993,
@@ -562,5 +514,65 @@
     "title": "Hrvatski specijalci pokazali vrhunske sposobnosti na obuci za borbene ronioce",
     "timestamp": 1798545866.1232443,
     "root_event": "Zapovjedništvo specijalnih snaga — навчання водолазів — Спліт"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zivot/vjera-u-hrvatskoj-pada-brze-nego-u-ostatku-eu-a-ali-jedna-generacija-prkosi-svim-pravilima-evo-tko-su-najveci-vjernici-1598034",
+    "title": "Vjera u Hrvatskoj pada brže nego u ostatku EU-a, ali jedna generacija prkosi svim pravilima, evo tko su najveći vjernici",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Sociologija.hr — Istraživanje o religioznosti mladih i muškaraca — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/milanovic-posjetio-obnovljenu-palacu-hrvatske-akademije-znanosti-i-umjetnosti/",
+    "title": "Milanović posjetio obnovljenu palaču Hrvatske akademije znanosti i umjetnosti",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Zoran Milanović — Posjet obnovljenoj palači HAZU — Zagreb"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/novi-ciklusi-radionica-u-gradskoj-knjiznici-rijeka-od-mindfulnessa-do-podcasta/",
+    "title": "Novi ciklusi radionica u Gradskoj knjižnici Rijeka – od mindfulnessa do podcasta",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Gradska knjižnica Rijeka — Pokretanje novih besplatnih radionica — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/zadar/odrzana-brkata-lignjada-u-cast-mise-kovaca-od-djece-do-starijih-svi-su-dosli-odati-pocast-omiljenom-pjevacu-1598044",
+    "title": "Održana ‘Brkata lignjada‘ u čast Miše Kovača: od djece do starijih, svi su došli odati počast omiljenom pjevaču",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Ljubitelji lignjolova — Održavanje manifestacije Brkata lignjada — Pakoštane"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/od-djecjeg-doceka-uz-mineu-do-najlude-noci-u-godini-uz-crvenu-jabuku-plavi-orkestar-i-adija-sosu-stradun-spreman-za-2027-1598038",
+    "title": "Od dječjeg dočeka uz Mineu do najluđe noći u godini uz Crvenu Jabuku, Plavi Orkestar i Adija Šošu, Stradun spreman za 2027.!",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Grad Dubrovnik — Najava i priprema programa za doček Nove godine — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/autotrolej-predstavio-nove-elektricne-buseve-iz-kine-u-prometu-su-sredinom-sijecnja/",
+    "title": "Autotrolej predstavio nove električne buseve iz Kine, u prometu su sredinom siječnja",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Autotrolej — Predstavljanje 12 novih električnih autobusa iz Kine — Rijeka"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/kultura/novogodisnji-koncert-dubrovackog-simfonijskog-orkestra-uz-maestra-ivana-scepanovica-roka-radovana-i-nelu-saric-1598037",
+    "title": "Novogodišnji koncert Dubrovačkog simfonijskog orkestra uz maestra Ivana Šćepanovića, Roka Radovana i Nelu Šarić",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Dubrovački simfonijski orkestar — Novogodišnji koncert u Kazalištu Marina Držića — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/prodajno-mjesto-rijeka-plusa-na-staru-godinu-radit-ce-do-14-sati/",
+    "title": "Prodajno mjesto Rijeka plusa na Staru godinu radit će do 14 sati",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Rijeka plus — Izmjena radnog mjesta na Staru godinu — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/gospodarstvo/objavljeno-veliko-upozorenje-ai-ubrzava-napade-na-hrvatske-institucije-i-tvrtke/",
+    "title": "Objavljeno veliko upozorenje: AI ubrzava napade na hrvatske institucije i tvrtke",
+    "timestamp": 1798549667.3523605,
+    "root_event": "NCSC-HR — Upozorenje o kibernetičkim napadima s umjetnom inteligencijom — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/life/zelena-nit/moze-li-cesnjak-zapamtiti-susu-i-prenijeti-otpornost-na-svoje-potomstvo/",
+    "title": "Može li češnjak zapamtiti sušu i prenijeti otpornost na svoje potomstvo?",
+    "timestamp": 1798549667.3523605,
+    "root_event": "Institut za poljoprivredu i turizam Poreč — Pokretanje znanstvenog projekta TAMAGOTCHI — Poreč"
   }
 ]
