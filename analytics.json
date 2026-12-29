@@ -1,94 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 15:01:50",
-    "execution_time": 19.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 26,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "URL /sport/": 2,
-        "тег RSS nogomet": 1,
-        "nogometne": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 3,
-      "rejection_reasons_list": [
-        "• Iran zabranio prodaju videoigre GTA 6 zbog nasilja i golotinje → Геоблок (Заборона гри в Ірані) | Сутності: Iran, Grand Theft Auto VI, Reza Ahmadi, BBC",
-        "• Mažar o koaliciji SDP i Možemo: Ništa novo, SDP potpisao “svoju eutana → Геоблок (Політичні заяви у Загребі) | Сутності: Nikola Mažar, HDZ, SDP, Možemo, Andrej Plenković",
-        "• Prometna nesreća u tunelu Škurinje I → Побут інших міст (ДТП у тунелі на Кварнері) | Сутності: HAC, Škurinje I, A7, Rupa, Novi list"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 2,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar večeras dočekuje Cluj, Modrić: “Oni su lagani favoriti”",
-        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
-        "[URL /sport/] Filip Zubčić dobrom drugom vožnjom u Alta Badiji ostvario najbolji rezultat sezone",
-        "[тег RSS nogomet] Riječki stručnjak na klupi prvoligaša dobio otkaz: “Vijest je stigla iznenada, preko mobitela…”",
-        "[URL /sport/] Netsi će uoči utakmice protiv Houstona organizirati večer posvećenu Draženu Petroviću",
-        "[nogometne] Policija na benzinskoj pumpi kod Okučana spriječila veliku tučnjavu navijača Dinama i Hajduka"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-20 16:02:28",
     "execution_time": 91.9,
     "funnel": {
@@ -10716,5 +10627,117 @@
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "approved_without_filter": 2
+  },
+  {
+    "timestamp": "2026-12-29 16:01:56",
+    "execution_time": 447.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "teniski": 1,
+        "sportaši": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Općina Dobrinj dodijelila 51 stipendiju, najveći broj namijenjen učeni → Побут інших міст (Місцеві stipendije в громаді Добринь) | Сутності: Općina Dobrinj, Dobrinj, Narodni dom, stipendije",
+        "• Gulaš s okusom pašticade: bez špikovanja i noći u pacu, gotov nakon dv → Світовий шум (Кулінарний рецепт) | Сутності: gulaš, pašticade, junetine, pancete",
+        "• Susret na granici u Brodu na Kupi: Nada u sanaciju mosta i vjera u pri → Побут інших міст (Локальний захід у Броді на Купі) | Сутності: Brod na Kupi, Udruga Kupa, Grad Delnice, Petrina",
+        "• Sve službe spremne za doček Nove godine na Stradunu, Libertas uvodi do → Побут інших міст (Підготовка до дочеку в Дубровнику) | Сутності: Mato Franković, Libertas Dubrovnik, Stradun, Dubrovnik",
+        "• Zbog nedopuštenog posjedovanja pirotehnike kažnjen s 3050 eura → Побут інших міст (Локальне правопорушення у Загребі) | Сутності: Dubrava, Zagreb, Policijska uprava zagrebačka, pirotehnike",
+        "• Sunčano i ugodno vrijeme izmamilo šetače na Stradun → Побут інших міст (Прогулянки в Дубровнику) | Сутності: Stradun, Ante Gelo, Dubrovnik",
+        "• Svi pozvani na Zadnje polne va Kastve: “Ni daž nan niš ne more!” → Побут інших міст (Новорічний захід у Каству) | Сутності: Kastav, Matej Mostarac, Trg Matka Laginje, Dellboysi",
+        "• Državne nekretnine daju u zakup 20 poslovnih prostora. U Rijeci ponuđe → Вже публікувалось (Новина про цей самий конкурс вже є в історії) | Сутності: Državne nekretnine, Zagreb, Rijeka, Zadar",
+        "• Fužine dočekuju Novu u podne na 4 lokacije: Kiša ne zaustavlja slavlje → Побут інших міст (Новорічне свято у Фужине) | Сутності: Fužine, Rijeka, Opatijski kukali, špilja Vrelo",
+        "• “Ako još nemate plan za Staru godinu, Rijeka ga ima”: Najavljena disco → Побут інших міст (Новорічна програма в Рієці) | Сутності: Korzo, Rijeka, Disco Fever Tribute Band, DJ Krnya",
+        "• “Kiša nam ne može ništa” – doček u Senju ide po planu → Побут інших міст (Новорічний дочек у Сеньї) | Сутності: Senj, Pavlinski trg, Trio Mirakul, grupa Status",
+        "• Radovan Tadej (1956. – 2026.): Otišao je zaljubljenik u svoj Zlobin i  → Побут інших міст (Некролог діяча з Рієки та Злобина) | Сутності: Radovan Tadej, Zlobin, Rijeka, Karolinska cesta",
+        "• U Senju iz drugog pokušaja pred vijećnike uspješno poslali proračun be → Побут інших міст (Місцевий бюджет Сенья) | Сутності: Senj, Hrvoje Bezjak, Grad Senj, proračun",
+        "• Rinčić: Nakon otvorenja Galeba život nam je postao malo lakši → Побут інших міст (Прес-конференція мера Рієки) | Сутності: Iva Rinčić, Rijeka, Galeb, Sortirnica",
+        "• Opatija u 2027. godinu ulazi uz Petra Grašu, Dellboyse i DJ Vedrana → Побут інших міст (Новорічний концерт в Опатії) | Сутності: Opatija, Petar Grašo, The Dellboys Band, Mrkat"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 13,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Digitalna analiza za 2026.; Zadarska županija po pretragama Instagrama i Reddita prednjači pred kont",
+        "[teniski] Prekrasna blagdanska priča u Poljica Brigu; Obitelj otvorila vrata svoga doma za Zaratiniće, prikupl",
+        "[sportaši] Grad Krk ima rekordnih 118 stipendista, nagrađeni i uspješni sportaši"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 6,
+      "ukraine_priority": 0,
+      "with_images": 5,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "023": 1,
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 3
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 6,
+    "filter_candidates_limit": 40,
+    "published_by_model": {
+      "gemini-3.6-flash": 6
+    }
   }
 ]
