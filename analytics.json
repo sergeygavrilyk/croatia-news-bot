@@ -1,119 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 10:01:42",
-    "execution_time": 281.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "košarkaši": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Dr. Luigi bio je zaluđen balotama, a dr. Nino zaluđen je - maslinama!  → Побут інших міст (Приватна історія лікаря з Шибеника) | Сутності: Nino Brajković, Šibenik, maslinik",
-        "• Novi skandal ličkog župana Ernesta Petryja. Policija ga zaustavila pij → Вже публікувалось (Подія вже є в історії або не стосується Задара) | Сутності: Ernest Petry, Gospić, policija",
-        "• Predavanje Vedrana Mezeija u Srebrenom: ‘Životi veći od zaborava – nes → Побут інших міст (Локальна подія в Дубровнику) | Сутності: Vedran Mezei, Župa dubrovačka, predavanje",
-        "• U Šibeniku teško ozlijeđen 31-godišnji Egipćanin, vozio je prebrzo. Po → Побут інших міст (ДТП у Шибенику) | Сутності: Šibenik, biciklist, nesreća",
-        "• Sa skoro dva promila alkohola u krvi skrivio prometnu nesreću, policij → Побут інших міст (ДТП у Жаборічі) | Сутності: Žaborić, prometna nesreća, alkohol"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 4,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Ares Diabolik zbrojio 99 državnih medalja, a nova generacija odradila prve mečeve",
-        "[košarkaši] Modrić uoči Cluja: „Moramo zaustaviti skok, pogotovo Plavšića, i, naravno, imati bolji šuterski dan ",
-        "[URL /sport/] Peta pobjeda u spomen na Mara Peraka: Luka Milidragović slavio gušenjem za nešto više od dvije minut"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 3,
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-20 11:01:49",
     "execution_time": 200.2,
     "funnel": {
@@ -10679,5 +10565,138 @@
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
+  },
+  {
+    "timestamp": "2026-12-29 11:02:27",
+    "execution_time": 312.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "nogometni": 1,
+        "тег RSS sport": 2,
+        "derbiju": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Suvenirnica “Lokalpatrioti Rijeka” nudi nepresušan izvor riječkih suve → Побут інших міст (Новина про відкриття сувенірної крамниці в Рієці.) | Сутності: Igor Jerić, Lokalpatrioti Rijeka, Rijeka",
+        "• Skoro ih je devedeset: Franković uručio učeničke i studentske stipendi → Побут інших міст (Вручення стипендій у Дубровнику.) | Сутності: Mato Franković, Dubrovnik, stipendije",
+        "• Na riječkom Adventu nude bezglutenske fritule i palačinke, recept je s → Побут інших міст (Безглютенові солодощі на адвенті в Рієці.) | Сутності: CeliFort, Rijeka, Advent",
+        "• Što se događalo na krvavi Badnjak na Boriku? Tužiteljstvo otkrilo: poz → Вже публікувалось (Подія вже є в історії (кривавий Святвечір на Борику).) | Сутності: Županijsko državno odvjetništvo, Zadar, Borik",
+        "• Juha od bundeve s lukom i češnjakom gotova je za četvrt sata → Світовий шум (Кулінарний рецепт.) | Сутності: bundeva, recept, juha",
+        "• Odri Ribarović imenovana za novu direktoricu Kanala Ri → Побут інших міст (Призначення директора медіа в Рієці.) | Сутності: Odri Ribarović, Kanal Ri, Rijeka",
+        "• Uručili donacije za Dom za starije osobe Konavle, Dječji dom Maslina,  → Не за тематикою (Благодійні пожертви компанії в інших регіонах.) | Сутності: Texo Molior, Konavle, Maslina",
+        "• Druženje nakon posljednjeg ovogodišnjeg ‘Orašara‘ u teatru bilo je pos → Побут інших міст (Театральна подія в Дубровнику.) | Сутності: Izmira Mima Brautović, Dubrovnik, Orašar"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Вже публікувалось": 1,
+        "Світовий шум": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[nogometni] Zadar dobiva moderan nogometni teren na Bagatu; Počeli betonski radovi, stižu umjetni travnjak i 48 ",
+        "[тег RSS sport] Drama na zadarskom “Winteru”: Kadulja iz Slivnice golom 21 sekundu prije kraja do povijesne pobjede,",
+        "[derbiju] Šibenčanke stigle do ‘jesenske titule‘ bez poraza, ali trener upozorava: ‘Imamo niz problema...‘",
+        "[тег RSS sport] Zrinka Ljutić odlična peta u prvoj vožnji slaloma u Gosauu",
+        "[тег RSS nogomet] Marko Rog završio igračku karijeru u 31. godini života",
+        "[тег RSS nogomet] Vignato već odlazi iz Rijeke? Talijani pišu da ga želi njegov bivši klub koji vodi Ivan Jurić"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "023": 6
+      }
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.1-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.1-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.1-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": true,
+    "errors_count": 0,
+    "gemini_retries": 10,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
