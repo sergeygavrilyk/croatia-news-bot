@@ -1,215 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/u-ponedjeljak-blagdanski-koncert-glazbene-skole-ilkiv-iz-gospica/",
-    "title": "U ponedjeljak blagdanski koncert glazbene škole Ilkiv iz Gospića",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Glazbena škola Ilkiv — Božićni koncert — Gospić"
-  },
-  {
-    "url": "https://023.hr/2026/12/cetiri-nacina-kako-osloboditi-memoriju-android-mobitela-bez-brisanja-ijedne-fotografije/",
-    "title": "Četiri načina kako osloboditi memoriju Android mobitela bez brisanja ijedne fotografije",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Android — Очищення пам'яті смартфона — N/A"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/turizam-i-gospodarstvo/airbnb-i-anti-party-tehnologija-domacini-pozvani-prijaviti-goste-koji-krse-pravila-1597762",
-    "title": "Airbnb i anti-party tehnologija - domaćini pozvani prijaviti goste koji krše pravila",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Airbnb — Технологія блокування вечірок у житлі — США, Канада, ЄС"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/dp-grad-rijeka-posadu-galeba-placa-tvrtki-ciji-je-prokurist-osuden-u-aferi-matrikula/",
-    "title": "DP: Grad Rijeka posadu Galeba plaća tvrtki čiji je prokurist osuđen u “aferi matrikula”",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Domovinski pokret — Вимога ревізії проєкту «Galeb» — Rijeka"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/auto-moto/kineski-byd-opet-baca-rukavicu-tesli-nudi-naprednu-asistenciju-u-voznji-besplatno-na-cak-26-modela/",
-    "title": "Kineski BYD opet baca rukavicu Tesli: nudi naprednu asistenciju u vožnji besplatno na čak 26 modela",
-    "timestamp": 1798401881.7365353,
-    "root_event": "BYD — Безкоштовна автопілот-асистенція God’s Eye C — Kina"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/gorski-kotar/puhacki-orkestar-fuzine-iznova-priredio-odlican-bozicni-koncert/",
-    "title": "Puhački orkestar Fužine iznova priredio odličan božićni koncert",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Puhački orkestar Fužine — Різдвяний концерт — Fužine"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/galapagos-zacarani-otoci-na-kojima-divovske-kornjace-pasu-zajedno-s-kravama-i-konjima/",
-    "title": "Galápagos: Začarani otoci na kojima divovske kornjače pasu zajedno s kravama i konjima",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Туристичний нарис — Опис природи островів Галапагос — Galápagos, Ekvador"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/otoci/predstavljena-fotomonografija-o-prvih-dvadeset-godina-opcine-lopar/",
-    "title": "Predstavljena fotomonografija o prvih dvadeset godina Općine Lopar",
-    "timestamp": 1798401881.7365353,
-    "root_event": "Općina Lopar — Презентація фотомонографії до 20-річчя — Lopar"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/amerika-napala-kubu-oglasio-se-trump/",
-    "title": "VIDEO Amerika napala Kubu, oglasio se Trump: ‘Uništili smo im ofenzivno oružje kojeg je bilo puno’",
-    "timestamp": 1798445068.0676188,
-    "root_event": "SAD — військовий удар по об'єктах — Гавана, Куба"
-  },
-  {
-    "url": "https://023.hr/2026/12/placate-li-preglede-kod-privatnika-zbog-dugog-cekanja-nakon-intervencije-pravobraniteljice-hzzo-dijelu-pacijenata-vratio-novac/",
-    "title": "Plaćate li preglede kod privatnika zbog dugog čekanja? Nakon intervencije pravobraniteljice HZZO dijelu pacijenata vratio novac",
-    "timestamp": 1798445068.0676188,
-    "root_event": "HZZO — повернення коштів пацієнтам за приватні обстеження — Хорватія"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/gotovo-100-kilograma-hrane-godisnje-zavrsi-u-smecu-u-jednoj-cetveroclanoj-obitelji/",
-    "title": "Gotovo 100 kilograma hrane godišnje završi u smeću u jednoj četveročlanoj obitelji",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Hrvatska kućanstva — статистика втрат і викидання їжі — Хорватія"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/nadbiskup-krizic-krstio-bepa-gabriela-sedmo-dijete-u-obitelji-ilic-ovo-je-posebna-obiteljska-prica-s-juga-dalmacije-1597797",
-    "title": "Nadbiskup Križić krstio Bepa Gabriela - sedmo dijete u obitelji Ilić. Ovo je posebna obiteljska priča s juga Dalmacije",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Zdenko Križić — хрещення сьомої дитини в родині — Меткович"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/trump-porucio-da-sad-ima-priliku-osloboditi-kubu-tvrdi-da-otok-raspolaze-projektilima-i-dronovima/",
-    "title": "Trump poručio da SAD ima priliku “osloboditi Kubu”: Tvrdi da otok raspolaže projektilima i dronovima",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Donald Trump — заява про загрозу та можливе визволення Куби — США / Куба"
-  },
-  {
-    "url": "https://023.hr/2026/12/americka-vojska-napala-kubu-po-trumpovu-nalogu-svo-ofenzivno-oruzje-je-unisteno/",
-    "title": "Američka vojska napala Kubu po Trumpovu nalogu: “Svo ofenzivno oružje je uništeno”",
-    "timestamp": 1798445068.0676188,
-    "root_event": "SAD — точковий авіаудар по військових об'єктах — Гавана, Куба"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/foto-sest-mjeseci-trazili-su-mramor-za-najraskosniju-rijecku-dvoranu-obnavlja-se-guvernerova-palaca/",
-    "title": "FOTO Šest mjeseci tražili su mramor za najraskošniju riječku dvoranu. Obnavlja se Guvernerova palača",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Grad Rijeka — масштабне оновлення Губернаторського палацу — Рієка"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/dhmz-na-jadranu-djelomice-suncano-temperature-i-do-15-celzijevih-stupnjeva-1597810",
-    "title": "Vremenska prognoza: Na Jadranu djelomice sunčano, temperature i do 15 Celzijevih stupnjeva",
-    "timestamp": 1798445068.0676188,
-    "root_event": "DHMZ — прогноз погоди для узбережжя — Хорватія"
-  },
-  {
-    "url": "https://023.hr/2026/12/hakeri-udarili-na-hrvatske-banke-evo-sto-je-s-novcem-gradana-oglasio-se-hnb/",
-    "title": "Hakeri udarili na hrvatske banke? Evo što je s novcem građana, oglasio se HNB",
-    "timestamp": 1798445068.0676188,
-    "root_event": "HPB i Erste banka — збої в роботі онлайн-сервісів — Хорватія"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/kazaliste/glad-za-svetoscu-a-ne-za-pravdom-sto-je-matija-ferlin-napravio-od-pasolinija/",
-    "title": "“Glad za svetošću, a ne za pravdom”: Što je Matija Ferlin napravio od Pasolinija?",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Matija Ferlin — прем'єра вистави про Пазоліні — Загреб"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/u-istraznom-zatvoru-proveo-godinu-u-bozicno-vrijeme-ostao-bez-smjestaja-i-nema-gdje-spavati-1597785",
-    "title": "U istražnom zatvoru proveo godinu, u božićno vrijeme ostao bez smještaja i nema gdje spavati",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Cristian N. — румунський громадянин опинився на вулиці — Дубровник"
-  },
-  {
-    "url": "https://023.hr/2026/12/dok-se-cekaju-nove-cijene-goriva-dizel-u-hrvatskoj-za-godinu-dana-poskupio-331/",
-    "title": "Dok se čekaju nove cijene goriva: dizel u Hrvatskoj za godinu dana poskupio 33,1%",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Vlada RH — чергове анонсоване зростання цін на пальне — Хорватія"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/kultura/knjizevnost/knjiga-koja-cuva-jezik-ali-i-jedan-cijeli-svijet-grobnicani-su-napisali-28-prica-na-cakavstini/",
-    "title": "Knjiga koja čuva jezik, ali i jedan cijeli svijet. Grobničani su napisali 28 priča na čakavštini",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Grobničani — видання збірки оповідань чакавським діалектом — Гробник"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/gipsy-kings-featuring-tonino-baliardo-recept-za-ultimativnu-zabavu-1597783",
-    "title": "Gipsy Kings featuring Tonino Baliardo – recept za ultimativnu zabavu!",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Gipsy Kings — концерт на Страдуні — Дубровник"
-  },
-  {
-    "url": "https://023.hr/2026/12/pitali-smo-citatelje-sto-rade-s-poklonom-koji-im-se-ne-svida-vise-od-polovice-odabralo-je-isti-odgovor/",
-    "title": "Pitali smo čitatelje što rade s poklonom koji im se ne sviđa: više od polovice odabralo je isti odgovor",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Portal 023.hr — опитування щодо непотрібних подарунків — Задар"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/rijeka/kostrena-dobiva-veliki-dom-za-starije-mjestani-ce-imati-prednost-opcina-ce-im-sufinancirati-smjestaj/",
-    "title": "Kostrena dobiva veliki dom za starije. Mještani će imati prednost, Općina će im sufinancirati smještaj",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Općina Kostrena — будівництво будинку для літніх людей — Кострена"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/desetljecima-na-istom-mjestu-bozicni-koncert-dubrovackog-simfonijskog-orkestra-1597779",
-    "title": "Desetljećima na istom mjestu: Božićni koncert Dubrovačkog simfonijskog orkestra",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Dubrovački simfonijski orkestar — božićni koncert u crkvi — Дубровник"
-  },
-  {
-    "url": "https://www.novilist.hr/moja-rijeka/novi-kompleks-na-krnjevu-za-gotovo-300-ucenika-centra-za-odgoj-i-obrazovanje-i-centra-za-autizam/",
-    "title": "Novi kompleks na Krnjevu za gotovo 300 učenika Centra za odgoj i obrazovanje i Centra za autizam",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Grad Rijeka — будівництво навчального комплексу на Крнєво — Рієка"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/srbija-ima-novog-predsjednika-oglasio-se-i-aleksandar-vucic-ovo-je-debakl-1597811",
-    "title": "Srbija ima novog predsjednika! Oglasio se i Aleksandar Vučić: ‘Ovo je debakl...‘",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Radomir Saičić — перемога на президентських виборах — Сербія"
-  },
-  {
-    "url": "https://www.novilist.hr/moja-rijeka/povijesno-ulaganje-na-drenovi-rijeka-dobiva-prvu-novu-osnovnu-skolu-nakon-gotovo-40-godina/",
-    "title": "Povijesno ulaganje na Drenovi: Rijeka dobiva prvu novu osnovnu školu nakon gotovo 40 godina",
-    "timestamp": 1798445068.0676188,
-    "root_event": "Grad Rijeka — будівництво нової початкової школи — Рієка"
-  },
-  {
-    "url": "https://023.hr/2026/12/obavljen-ocevid-teske-prometne-nesrece-kod-razanca-evo-sto-je-policija-utvrdila/",
-    "title": "Obavljen očevid teške prometne nesreće kod Ražanca, evo što je policija utvrdila",
-    "timestamp": 1798448560.37474,
-    "root_event": "Policija — obavila očevid nesreće kod Ražanca — Ražanac"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/automobil-se-zabio-u-autobusnu-stanicu-u-splitu-i-odbacio-djevojcicu-u-vrt-zgrade-dvojica-su-driftala/",
-    "title": "Automobil se zabio u autobusnu stanicu u Splitu i odbacio djevojčicu u vrt zgrade: ‘Dvojica su driftala…’",
-    "timestamp": 1798448560.37474,
-    "root_event": "Vozač — automobilom se zabio u stajalište — Split"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/konavle/biciklisticki-klub-konavle-poziva-na-tradicionalni-uspon-na-snijeznicu-1597820",
-    "title": "Biciklistički klub Konavle poziva na tradicionalni uspon na Sniježnicu",
-    "timestamp": 1798448560.37474,
-    "root_event": "Biciklistički klub Konavle — organizira uspon na Sniježnicu — Konavle"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/rubio-i-hegseth-o-razlozima-napada-na-kubu-kubanski-narod-zasluzuje-slobodu-prosperitet-i-mir/",
-    "title": "Rubio i Hegseth o razlozima napada na Kubu: ‘Kubanski narod zaslužuje slobodu, prosperitet i mir",
-    "timestamp": 1798448560.37474,
-    "root_event": "SAD — objavile napad na vojne ciljeve — Kuba"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/amerika-napala-kubu-u-napadu-unisteni-vojni-objekt-i-brodogradiliste-u-luci-u-havani-1597817",
-    "title": "Video: Amerika napala Kubu! U napadu uništeni vojni objekt i brodogradilište u luci u Havani",
-    "timestamp": 1798448560.37474,
-    "root_event": "SAD — izvele zračne napade — Havana, Kuba"
-  },
-  {
-    "url": "https://023.hr/2026/12/krem-juha-od-brokule-bez-kapi-vrhnja-gotova-za-samo-cetvrt-sata/",
-    "title": "Krem juha od brokule bez kapi vrhnja, gotova za samo četvrt sata",
-    "timestamp": 1798448560.37474,
-    "root_event": "Autor — objavio recept za juhu od brokule — Hrvatska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/biskup-glasnovic-blagoslovio-pocetak-gradnje-crkve-svete-obitelji-s-pastoralnim-centrom-u-novoj-mokosici-1597815",
-    "title": "Biskup Glasnović blagoslovio početak gradnje crkve Svete Obitelji s pastoralnim centrom u Novoj Mokošici",
-    "timestamp": 1798448560.37474,
-    "root_event": "Biskup Glasnović — blagoslovio početak gradnje crkve — Nova Mokošica"
-  },
-  {
     "url": "https://www.novilist.hr/rijeka-regija/punat-u-novu-godinu-s-planom-za-devet-stanova-za-priustivi-najam-i-centar-za-starije/",
     "title": "Punat u novu godinu s planom za devet stanova za priuštivi najam i centar za starije",
     "timestamp": 1798452274.5173502,
@@ -652,5 +442,125 @@
     "title": "Raspisan natječaj za obnovu travnjaka na 30 hektara kod Baške",
     "timestamp": 1798488205.414717,
     "root_event": "Установа Priroda з Рієки — оголосила тендер на відновлення пасовищ біля Башки — острів Крк"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/obavijest-za-stanovnike-bosanke-i-komolca-1597988",
+    "title": "Obavijest za stanovnike Bosanke i Komolca",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Čistoća — змінила графік вивезення сміття через свята — у Босанці та Комолці"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/tv/jesu-li-montazne-kuce-doista-jeftinije-i-kako-nastaju-nova-serija-otkriva-sto-kupci-moraju-znati/",
+    "title": "Jesu li montažne kuće doista jeftinije i kako nastaju? Nova serija otkriva što kupci moraju znati",
+    "timestamp": 1798535199.1279383,
+    "root_event": "HTV2 — запускає документальний серіал про монтажні будинки — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/na-snagu-stupaju-ogranicenja-tijekom-posjete-bolesnicima-u-opcoj-bolnici-dubrovnik-1597985",
+    "title": "Na snagu stupaju ograničenja tijekom posjete bolesnicima u Općoj bolnici Dubrovnik",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Загальна лікарня Дубровника — запровадила обмеження на відвідування пацієнтів через грип — Дубровник"
+  },
+  {
+    "url": "https://023.hr/2026/12/puni-kreveti-u-zaraznoj-uz-gripu-i-koronu-haraju-i-drugi-virusi-pa-su-mnogi-bolesni-unatoc-negativnim-testovima/",
+    "title": "Puni kreveti u Zaraznoj; Uz gripu i koronu haraju i drugi virusi pa su mnogi bolesni unatoč negativnim testovima",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Клініка інфекційних хвороб — повідомляє про переповнення відділень через віруси та грип — Загреб"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/hoce-li-birokracija-ubiti-50-ak-plemenitih-konja-u-vrbovskom-nemaju-sto-jesti-vlasnik-moli-pomoc/",
+    "title": "Hoće li birokracija »ubiti« 50-ak plemenitih konja u Vrbovskom? Nemaju što jesti, vlasnik moli pomoć",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Дамір Володер — закликає допомогти з кормом для коней через посуху — Врбовсько"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/na-ribanje-se-ide-da-se-pobjegne-od-mobitela-interneta-i-buke-ali-novi-zakon-kaze-e-neces-vise-1597980",
+    "title": "Na ribanje se ide da se pobjegne od mobitela, interneta i buke, ali novi Zakon kaže: e nećeš više!",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Уряд Хорватії — запровадив нові правила контролю та моніторингу морського рибальства — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/life/komad-tjedna-srebrna-mini-haljina-u-kojoj-cete-zablistati-u-novogodisnjoj-noci/",
+    "title": "Komad tjedna: Srebrna mini haljina u kojoj ćete zablistati u novogodišnjoj noći",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Zara — презентувала сріблясту мінісукню для новорічної ночі — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/skoro-50-godina-staza-bez-dana-bolovanja-drnis-ispratio-u-penziju-najdugovjecnijeg-sefa-kolodvora-hz-a-nas-ekser-1597969",
+    "title": "Gotovo 50 godina staža bez dana bolovanja! Drniš ispratio u penziju najdugovječnijeg šefa kolodvora HŽ-a: ‘Naš Ekser...‘",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Хорватські залізниці — провели на пенсію найдовговічнішого начальника станції — Дрніш"
+  },
+  {
+    "url": "https://023.hr/2026/12/hrvati-rekli-ne-poskupljenju-broj-malih-posiljki-iz-kine-pao-za-45-posto-a-od-2028-mijenja-se-i-nacin-obracuna/",
+    "title": "Hrvati rekli “ne” poskupljenju; Broj malih pošiljki iz Kine pao za 45 posto, a od 2028. mijenja se i način obračuna",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Громадяни Хорватії — скоротили закупівлю малих посилок з Китаю через податки — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/life/koliko-dugo-smijete-jesti-ostatke-blagdanskog-rucka-jedno-jelo-treba-potrositi-vec-za-24-sata/",
+    "title": "Koliko dugo smijete jesti ostatke blagdanskog ručka? Jedno jelo treba potrošiti već za 24 sata",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Експерти з безпеки харчування — опублікували поради щодо зберігання новорічних страв — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/drzava-daje-kucanstvima-cak-12-000-eura-mozda-novac-pripada-i-vama-ali-postoji-jedna-velika-kvaka-1597990",
+    "title": "Država daje kućanstvima čak 12.000 eura! Možda novac pripada i vama, ali postoji jedna velika kvaka",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Міністерство регіонального розвитку — оголосило конкурс на субсидування автономних систем — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/life/evo-kako-zima-mijenja-sobne-biljke-i-kako-prilagoditi-njegu/",
+    "title": "Evo kako zima mijenja sobne biljke (i kako prilagoditi njegu)",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Експерти з рослинництва — дали рекомендації щодо догляду за кімнатними рослинами взимку — Хорватія"
+  },
+  {
+    "url": "https://023.hr/2026/12/uskok-podigao-optuznicu-protiv-josipa-sinceka-i-jos-18-osoba-zakopali-gotovo-59-000-tona-opasnog-otpada-u-gospicu-benkovcu-i-varazdinu/",
+    "title": "USKOK podigao optužnicu protiv Josipa Šinceka i još 18 osoba; Zakopali gotovo 59.000 tona opasnog otpada u Gospiću, Benkovcu i Varaždinu",
+    "timestamp": 1798535199.1279383,
+    "root_event": "USKOK — підняв обвинувачення проти 19 осіб за нелегальне захоронення небезпечних відходів — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/glazba/od-dylana-i-balasevica-do-price-o-stranim-radnicima-debitantski-album-ante-balena-ima-sto-reci/",
+    "title": "Od Dylana i Balaševića do priče o stranim radnicima. Debitantski album Ante Balena ima što reći",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Анте Бален — випустив дебютний музичний альбом — Хорватія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/jole-odrzao-spektakularni-koncert-za-kraj-ovogodisnjeg-programa-adventa-na-vojnovicu-1597959",
+    "title": "Jole održao spektakularni koncert za kraj ovogodišnjeg programa Adventa na Vojnoviću",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Йоле — виступив на новорічному концерті на Войновичі — Дубровник"
+  },
+  {
+    "url": "https://www.novilist.hr/mozaik/glazba/dalmatino-stize-na-kvarner-u-slavljenickom-izdanju-opatija-je-hrvatski-monte-carlo-ali-je-ljepsa/",
+    "title": "Dalmatino stiže na Kvarner u slavljeničkom izdanju: ‘Opatija je hrvatski Monte Carlo, ali je ljepša’",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Гурт Dalmatino — готується до весняного концерту в Опатії — Опатія"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/cijeli-stradun-je-pjevao-s-njim-neno-belan-odusevio-publiku-blagdanskim-koncertom-u-gradu-1597956",
+    "title": "Stradun je pjevao s njim: Neno Belan publiku u Gradu oduševio svojim nastupom",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Нено Белан — виступив із концертом на Страдуні — Дубровнік"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/knjizevnost/mlakicev-knjizevni-spomenik-vranici-planinu-su-podijelili-nacionalizmom-a-prirodu-unistavaju-vikendicama/",
+    "title": "Mlakićev književni spomenik Vranici. Planinu su podijelili nacionalizmom, a prirodu uništavaju vikendicama",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Йосип Млакич — опублікував нову книжку-подорож про гору Враниця — Боснія і Герцеговина"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/kultura/ostalo-kultura/novogodisnji-koncerti-u-rijeckom-zajcu-gotovo-rasprodani-publiku-osvojio-program-posvecen-plesu/",
+    "title": "Novogodišnji koncerti u riječkom Zajcu gotovo rasprodani: Publiku osvojio program posvećen plesu",
+    "timestamp": 1798535199.1279383,
+    "root_event": "ХНК імені Івана пл. Зайца — проводить новорічні балетні концерти — Рієка"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rijeka/prvi-u-hrvatskoj-uveli-sestrinski-bonus-ulozili-milijune-u-opremu-i-pokrenuli-val-velikih-obnova/",
+    "title": "Prvi u Hrvatskoj uveli sestrinski bonus, uložili milijune u opremu i pokrenuli val velikih obnova",
+    "timestamp": 1798535199.1279383,
+    "root_event": "Будинок здоров'я ПГЖ — підбив підсумки року та запровадив сестринський бонус — Рієка"
   }
 ]
