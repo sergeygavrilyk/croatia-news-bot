@@ -1,132 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20 20:01:51",
-    "execution_time": 157.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 10,
-      "rejected_by_rule": {
-        "тег RSS sport": 3,
-        "URL /sport/": 2,
-        "turnira": 1,
-        "тег RSS nogomet": 3,
-        "nogometne": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Advent u Parku Nikole Hosta donosi bogat blagdanski program za sve gen → Побут інших міст (Рієка) | Сутності: Park Nikole Hosta, Rijeka, Velvet Art Caffe, MEZZO, Baka i Djed Mraz",
-        "• Jedna riječ u francuskom jeziku je usko vezana za naš Dubrovnik. Kako  → Не за тематикою (Історична замітка) | Сутності: Dubrovnik, Napoleon, Molitor, Boka Kotorska",
-        "• Prva petorka vukla, klupa ostala nijema, a tako se teško može svladati → Спорт (Баскетбольний матч) | Сутності: Zadar, Cluj, Dvorana Krešimir Ćosić, ABA liga",
-        "• FOTO/VIDEO Nepovoljni vremenski uvjeti diljem zemlje: Južina i kiša op → Вже публікувалось (Погода і шторм на Адріатиці) | Сутності: Rijeka, Jadran, Hrvatski autoklub, A7",
-        "• Neviju Krešiću, Marijanu Rodiću i Antoniji Vukić dodijeljeno posebno p → Побут інших міст (Конавле) | Сутності: Konavle, Dom kulture na Grudi, Božo Lasić, Ivan Fiorović",
-        "• “Ludo more” zapljusnulo obalu Rijeke → Побут інших міст (Рієка) | Сутності: Rijeka, Primorje, Novi list",
-        "• Anita Bonačić Obradović: ‘Nakon devet godina gradonačelnikovog upravlj → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Anita Bonačić Obradović, Mato, Siniša Hajdaš Dončić",
-        "• Vesela, šarena i uspjela božićna produkcija Rotonda u dvorani Filodram → Побут інших міст (Рієка) | Сутності: Filodrammatica, Rotondo, Tereza Dubrović, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Не за тематикою": 1,
-        "Спорт": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadrani stigli do 78:78 tri minute prije kraja, Cluj ipak odnio pobjedu s Višnjika",
-        "[тег RSS sport] Zadar večeras dočekuje Cluj, Modrić: “Oni su lagani favoriti”",
-        "[URL /sport/] Helena Vuković i Mikita Sviryd brončani na Mastersu, ispisana povijest hrvatskog juda!",
-        "[URL /sport/] Navijačima putovanje po želji, a za najmlađe stiže Djed Božićnjak!",
-        "[turnira] Zadarnova najuspješniji klub međunarodnog turnira u Hercegovini: mladi Zadrani osvojili zlato, srebr",
-        "[тег RSS nogomet] Dion Drena Beljo i Jasna Đoković pobjednici izbora “Kapetani biraju”. Toni Fruk na drugom mjestu",
-        "[тег RSS nogomet] Arsenal se učvrstio na vrhu, Manchester United na začelju",
-        "[тег RSS nogomet] Hoffenheim promarširao Berlinom, asistencija Kramarića",
-        "[nogometne] Zbog pirotehnike privedeno 13 gostujućih navijača, troje maloljetnih",
-        "[тег RSS sport] Deset odličja karatista iz PGŽ-a na ekipnom prvenstvu Hrvatske u Đakovu"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 1,
-      "ukraine_priority": 0,
-      "with_images": 1,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 6,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.8-flash": 1
-    }
-  },
-  {
     "timestamp": "2026-12-21 08:01:59",
     "execution_time": 464.3,
     "funnel": {
@@ -10759,6 +10632,113 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-30 08:01:58",
+    "execution_time": 338.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 9,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "igrača": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 18,
+      "rejection_reasons_list": [
+        "• Reciklažna dvorišta na Staru godinu radit će prema izmijenjenom radnom → Побут інших міст (Комoлац та громади Дубровника) | Сутності: Mokošica, Banići, Čistoća, Pod dubom",
+        "• Trump nakon napada na Kubu poslao novu poruku: “Iskorijenit ćemo komun → Геоблок (Події у США та на Кубі) | Сутності: Donald Trump, Kuba, Javier Milei, Nayib Bukele, Florida",
+        "• Je li ovo bila najbolja trasa? Općinski načelnik: ‘Ne mogu svi biti za → Побут інших міст (Будівництво дороги в Оребичі) | Сутності: Orebić, Pelješac, Tomislav Ančić, DC414",
+        "• Ni Google nije siguran: Hakeri se domogli tajnog koda njegova najnapre → Геоблок (Кібератака на технологічну компанію США) | Сутності: Google, Gemini 4, Heather Adkins, Chris Betz",
+        "• Koncert Dubrovačka večer oduševio publiku na Stradunu → Побут інших міст (Локальний концерт у Дубровнику) | Сутності: Stradun, Dubrovačka večer, Eni Jurišić, Klapa Kaše",
+        "• Umjetna inteligencija predvidjela što nas čeka u 2027. godini. Neka pr → Світовий шум (Абстрактні предсказання ШІ) | Сутності: AI, Claude Opus 5.6, Kevin Xu, Kuba, Tesla",
+        "• Potres s epicentrom u susjednoj državi zatresao i Dubrovnik → Побут інших міст (Легкий землетрус у Дубровнику та BiH) | Сутності: EMSC, Stolac, Mostar, Dubrovnik, Bosna i Hercegovina",
+        "• Jesu li samci nesretniji ili ih društvo takvima čini? Znanstvenici otk → Світовий шум (Психологічне дослідження про samce) | Сутності: Velika Britanija, Mayo Clinic Proceedings",
+        "• Val kibernetičkih napada u Hrvatskoj: Tko sve ima vaše podatke i što s → Вже публікувалось (Повтор новини про кібератаки в Хорватії) | Сутності: Konzum, Privredna banka Zagreb, IKEA, Fina, SOA",
+        "• Raspjevanim party busom završeni devetnaesti Mirisi Božića u Konavlima → Побут інших міст (Свято в громаді Конавле) | Сутності: Mirisi Božića, Konavle, Gruda, Daleka obala",
+        "• Samo 30 minuta u sauni može pokrenuti zanimljive promjene u tijelu. Ev → Світовий шум (Поради та дослідження про сауну) | Сутності: Mayo Clinic Proceedings",
+        "• Betlehemska noć oživjela u Pločama, žive jaslice ispričale najljepšu b → Побут інших міст (Живі ясла в Плоче) | Сутності: Ploče, Kraljica Neba i Zemlje, Pehar",
+        "• Od interspolnosti do menopauze. Predstave koje su ove godine pomicale  → Побут інших міст (Театральний огляд у Рієці) | Сутності: Rijeka, HNK Ivan pl. Zajc",
+        "• Završeni radovi na novom nogostupu u naselju Komolac → Побут інших міст (Ремонт тротуару в Комолці) | Сутності: Komolac, ACI marina, Ombla, Mokošica",
+        "• Božićna večer na Kantridi: Jeka Primorja održala koncert pred prepunom → Побут інших міст (Концерт у Рієці) | Сутності: Kantrida, Jeka Primorja, Nada Matošević, Rijeka",
+        "• Jugo jača prema večeri, a za Staru godinu izdano je upozorenje zbog vj → Вже публікувалось (Погодне попередження про південний вітер) | Сутності: Zadar, Petrčane, Biograd, Benkovac, DHMZ",
+        "• Pierce Brosnan, Zendaya i Steve Carell briljirali na televiziji: Ovo s → Світовий шум (Огляд світових ТВ-серіалів) | Сутності: Pierce Brosnan, Zendaya, Steve Carell, Tom Hardy",
+        "• Doček bez Palacha i Pogona. Program na Silvestrovo u riječkim klubovim → Побут інших міст (Новорічні вечірки в Рієці) | Сутності: Palach, Pogon, Rijeka, Korzo"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 10,
+        "Геоблок": 2,
+        "Світовий шум": 4,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[igrača] Dva igrača u Hrvatskoj u jednoj večeri osvojila ukupno 180.000 eura",
+        "[тег RSS košarka] Kakav preokret u NBA ligi! Pacersi nadoknadili 23 koša minusa, Zubac upisao novi double-double"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 3,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "published_by_model": {
