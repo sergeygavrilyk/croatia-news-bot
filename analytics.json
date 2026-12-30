@@ -1,126 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 16:01:46",
-    "execution_time": 233.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "КАПС у заголовку": 1,
-        "sponzorskog": 1,
-        "sporta": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Noa Kuman osvojio seniorsko zlato na 400 metara mješovito, PK Zadar deveti klub u Hrvatskoj",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
-        "[sponzorskog] Gaši: ‘Hoće li Gotovinina Delta Logistika postati većinski vlasnik KK Zadar, a da građani o tome niš",
-        "[sporta] Šibenik se nema čime podičiti: sve u znaku HDZ-ovskog kadroviranja, propasti sporta i ‘sanjanju‘ nov",
-        "[тег RSS nogomet] SAD ima novog izbornika. Imao je dobre rezultate s Portugalom i Belgijom",
-        "[тег RSS nogomet] Dinamo i Hajduk ujedinili se na dan derbija u jednoj stvari"
-      ]
-    },
-    "backlog": {
-      "total_size": 45,
-      "sources": {
-        "Zadarski list": 20,
-        "Slobodna dalmacija": 11,
-        "023": 14
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {},
-    "models_by_task": {
-      "filter": null,
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 11,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "approved_without_filter": 9
-  },
-  {
     "timestamp": "2026-12-21 17:01:50",
     "execution_time": 558.5,
     "funnel": {
@@ -10727,6 +10606,98 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.5-flash-lite": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-30 17:01:51",
+    "execution_time": 240.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Ministarstvo odlučilo ne financirati Queer Zagreb Sezonu. Franković: N → Побут інших міст (Культурні суперечки та події міста Загреб) | Сутності: Ministarstvo kulture, Queer Zagreb, Mato Franković, Tomašević",
+        "• Pjesnici posjetili korisnike Prihvatilišta Ruže Svetog Franje → Побут інших міст (Локальний благодійний захід у Рієці) | Сутності: Prihvatilište Ruže Svetog Franje, Danijela Ćuk, Maura Zorić, Rijeka",
+        "• Grad Gospić potpisao Ugovore o sufinaciranju stanarine za mlade i obit → Побут інших міст (Міська програма субсидій міста Госпич) | Сутності: Grad Gospić, Darko Milinović, stanarina za mlade, Gospić",
+        "• Nepoznati muškarac smrtno stradao pretrčavajući autocestu kod Novske → Побут інших міст (ДТП на автомагістралі біля Новської) | Сутності: autocesta A3, Novska, PU sisačko-moslavačka, zagrebačkih registarskih oznaka",
+        "• Novi Vinodolski će i ove godine posljednji dan prosinca obilježiti Zdr → Побут інших міст (Локальне святкування в Нові-Вінодольські) | Сутності: Novi Vinodolski, Zdravica Novoj, Dom kulture, Frankopanski trg",
+        "• Južna Koreja tvrdi da je Sjeverna Koreja u 2026. ukrala rekordnu vrije → Геоблок (Кіберзлочинність між КНДР та Південною Кореєю) | Сутності: Sjeverna Koreja, Južna Koreja, virtualna imovina, NIS, Binance"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Još danas i sutra traju prijave za turnir Svetog Vlaha s najvećim fondom do sada!",
+        "[тег RSS nogomet] Juranović raskinuo ugovor s berlinskim Unionom. Riječki zet je sada slobodan igrač"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
