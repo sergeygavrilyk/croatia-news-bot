@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 10:02:21",
-    "execution_time": 87.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 19,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "košarkaškog": 1,
-        "тег RSS sport": 1,
-        "sponzorima": 1,
-        "košarkaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Inspektori kontrolirali zabranu pušenja u Rijeci i još pet gradova. Ne → Побут інших міст (Контроль куріння в Рієці та інших містах) | Сутності: DIRH, Rijeka, Varaždin",
-        "• Gradonačelnik Franković: ‘Imamo ljude koji imaju svoju inteligenciju,  → Побут інших міст (Бюджет міста Дубровник) | Сутності: Mato Franković, Dubrovnik",
-        "• The Economist proglasio naše susjede gospodarski najuspješnijom zemljo → Геоблок (Економіка Словенії) | Сутності: The Economist, Slovenija",
-        "• Za vrijeme provođenja edukativne akcije građanin u Korenici predao pli → Побут інших міст (Здача зброї в Корениці) | Сутності: Korenica, Policijska uprava ličko-senjska",
-        "• Umjesto neretvanskih mandarina sadit će se papaja i mango! Podaci s te → Не за тематикою (Кліматичні зміни в дельті Неретви) | Сутності: MoWaCLIM, delta Neretve"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 1,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
-        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
-        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
-        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve"
-      ]
-    },
-    "backlog": {
-      "total_size": 10,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "023": 7,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-21 11:01:46",
     "execution_time": 546.8,
     "funnel": {
@@ -10723,6 +10619,129 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-30 11:01:48",
+    "execution_time": 143.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Ovo mjesto u Zagori ima 256 stanovnika, a na plaće troši 253 tisuće eu → Побут інших міст (Kijevo) | Сутності: Institut za javne financije, Kijevo, Index",
+        "• Hrvatska napredovala sa 78 na 79 posto prosječne razvijenosti EU-a, is → Вже публікувалось (Rast BDP-a) | Сутності: Eurostat, Vlada, Novi list",
+        "• Stipendije dobilo 60 šibenski studenata, pogledajte koliki će im biti  → Побут інших міст (Šibenik) | Сутності: Šibenik, Željko Burić, Mirjana Žurić",
+        "• Podignuta optužnica protiv Andrije Mikulića: Glavni državni inspektor  → Вже публікувалось (Optužnica protiv Mikulića) | Сутності: Uskok, Andrija Mikulić, Dragan Krasić, Goran Večković, Ivica Vugrinec",
+        "• MK Group i AikGroup u deset godina „Podrške obitelji” darovale 850.000 → Геоблок (Beograd) | Сутності: MK Group, AikGroup",
+        "• Dječji doček Nove godine u Opatiji održat će se u Centru Gervais → Побут інших міст (Opatija) | Сутності: Festival Opatija, Centar Gervais, Nikole Tesle",
+        "• Od Nove godine Središnji registar odlučuje o ostvarivanju socijalnih p → Вже публікувалось (Registar stanovništva) | Сутності: Porezna uprava, Središnji registar stanovništva",
+        "• Netko je na božićni vikend ukrao bakrene oluke s crkve u Crikvenici → Побут інших міст (Crikvenica) | Сутності: Crikvenica, Vinodolska općina, Bribir"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Вже публікувалось": 3,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Posedarje i Pakoštane napunili mreže protivnika, veteranima UDVDR-a preokret protiv Poskoka",
+        "[sport] Besplatno pumpanje guma i sitni popravci; Zadar dobiva samoposlužnu servisnu stanicu ispred trgovine"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 7,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 3
     }
   }
 ]
