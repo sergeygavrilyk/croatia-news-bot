@@ -1,128 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 09:01:45",
-    "execution_time": 267.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "košarkaškog": 1,
-        "тег RSS sport": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Dubrovački gradski vijećnici ne smijeU glasvati o Planu koji nije proš → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Udruga Spasimo male obiteljske iznajmljivače, Gradsko vijeće",
-        "• Uhićen bivši srpski premijer i jedan od ljudi od najvećeg povjerenja p → Геоблок (Сербія) | Сутності: Novi Sad, Miloš Vučević, Aleksandar Vučić, USKOK",
-        "• Srđ je Grad: Stambena politika ne može se svesti na ograničavanje apar → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Srđ je Grad, Gradsko vijeće, Franković",
-        "• Među privedenima u akciji USKOK-a opet bivši HDZ-ov načelnik. Javno je → Вже публікувалось (Нова акція USKOK-a) | Сутності: USKOK, Varaždinska županija, Međimurska županija, Zagrebačka županija",
-        "• Radeta na početku sjednice osporio Žuvelin mandat, dobio opomenu → Дубль (Задар) | Сутності: Zadar, Gradsko vijeće, Daniel Radeta, Ivica Žuvela",
-        "• Glasat ćemo protiv Plana upravljanja destinacijom jer ne razlikuje ono → Побут інших міст (Дубровник) | Сутності: Dubrovnik, SDP, Turistička zajednica, Mato Franković"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 1,
-        "Вже публікувалось": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
-        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
-        "[тег RSS sport] Plesači SPK Bellus večeras u Jazinama izvode božićnu produkciju “Jedna božićna želja”"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 7,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-21 10:02:21",
     "execution_time": 87.4,
     "funnel": {
@@ -10746,6 +10623,106 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-30 10:01:49",
+    "execution_time": 512.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "sport": 1,
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Omiljena šetnica Dubrovčana ponovno pokazala koliko može biti opasna → Побут інших міст (Зсув ґрунту в Дубровнику) | Сутності: Dubrovnik, Orsula, hotel Belvedere",
+        "• Pod velom poslovne tajne; Agencija pokrenula postupak protiv poznatog  → Вже публікувалось (Подія вже є у списку опублікованих) | Сутності: AZTN, SPAR Hrvatska d.o.o., Zagreb",
+        "• U Neretvanskoj krajini poznato je 167 speleoloških objekata i 200 čatr → Не за тематикою (Краєзнавча історія з Метковича) | Сутності: Neretvanska krajina, Metković, Markica Vuica",
+        "• Deset godina Aquatike: Karlovački akvarij dobio posebne želje za sljed → Побут інших міст (Ювілей акваріума в Карловаці) | Сутності: Aquatika, Karlovac",
+        "• Ravnopravan pristup: osobama s invaliditetom dostupnije javne površine → Побут інших міст (Проєкт доступності у Шибенику) | Сутності: Šibensko-kninska županija, Paško Rakić, Šibenik",
+        "• Britanski Entrepreneur objavio priču o Draganu Primorcu. Istaknuli nje → Не за тематикою (Стаття іноземного ЗМІ про науковця) | Сутності: Entrepreneur, Dragan Primorac, Ujedinjeno Kraljevstvo",
+        "• Nastavlja se Dječji Advent u Gospiću → Побут інших міст (Дитячий Адвент у Ґоспичі) | Сутності: Gospić, Dječji Advent, Trg Stjepana Radića",
+        "• Ružičasti Advent Udruge Srce za nju završio donacijom: Dogma nekretnin → Побут інших міст (Благодійна акція в Опатії) | Сутності: Dogma nekretnine, Udruga Srce za nju, Opatija",
+        "• Bitcoin tone, ekonomist koji je predvidio krizu 2008. i dalje tvrdi da → Геоблок (Фінансові прогнози експерта зі США) | Сутності: Bitcoin, Peter Schiff, X",
+        "• Uhićen muškarac (52) koji je zaklao psa u vlasništvu 21-godišnjakinje. → Побут інших міст (Дрібний кримінал у Копривницькій жупанії) | Сутності: Repaš, Koprivnica, Đurđevac"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Вже публікувалось": 1,
+        "Не за тематикою": 2,
+        "Геоблок": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[sport] Besplatno pumpanje guma i sitni popravci; Zadar dobiva samoposlužnu servisnu stanicu ispred trgovine",
+        "[тег RSS sport] Rođeni Slovenac bio je sa sedam golova prvi strijelac Hrvatske u porazu od Italije: “Srce bije za Hr"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
