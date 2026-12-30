@@ -1,131 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 13:01:57",
-    "execution_time": 66.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "КАПС у заголовку": 1,
-        "sporta": 1,
-        "sponzorima": 1,
-        "košarkaši": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• U Opatiji blagdani imaju posebnu čar – od božićnih radosti do novogodi → Побут інших міст (Опатія) | Сутності: Opatija, park Angiolina",
-        "• Dubrovačko Gradsko vijeće o Planu upravlja destinacijom. Franković: ‘M → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Mato Franković",
-        "• Vlada objavila nove cijene goriva, pojeftinjuju i benzin i dizel → Дубль (Дублює новину про ціни на паливо) | Сутності: Vlada, dizel, benzin",
-        "• Kronični nedostatak logopeda u Šibeniku: djeca čekaju godinu dana, a n → Побут інших міст (Шибеник) | Сутності: Šibenik, logopedi",
-        "• Zadar u posljednjem danu izbora za najljepši advent, glasanje se zatva → Вже публікувалось (Про голосування за Адвент вже було) | Сутності: Zadar, Advent"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Дубль": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
-        "[sporta] Šibenik se nema čime podičiti: sve u znaku HDZ-ovskog kadroviranja, propasti sporta i ‘sanjanju‘ nov",
-        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
-        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve",
-        "[URL /sport/] Legendarni hrvatski rukometaš završava igračku karijeru: “Ova odluka bila je vrlo emotivna”"
-      ]
-    },
-    "backlog": {
-      "total_size": 10,
-      "sources": {
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1,
-        "023": 8
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {}
-    },
-    "models_used": {
-      "gemma-4-26b-a4b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-26b-a4b-it",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 9,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-21 14:01:49",
     "execution_time": 139.3,
     "funnel": {
@@ -10746,6 +10620,111 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-30 14:01:50",
+    "execution_time": 339.6,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 3,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• \"Knjiga je u điru\": odlična vijest za čak 14 tisuća stanovnika županij → Побут інших міст (Локальний проект бібліобуса у Шибенику) | Сутності: Gradska knjižnica Juraj Šižgorić, Šibenik, Bilice, Biskupija",
+        "• Glazbeni spektakl za Silvestrovo u Imotskom: Na gradsku tržnicu stiže  → Побут інших міст (Новорічний концерт у місті Імотські) | Сутності: Prljavo kazalište, Imotski, Gradsko kino",
+        "• Šipić: Vjerujem da će naknada za novorođeno dijete od 2028. biti veća  → Дубль (Дублює новину №11 про виплати на новонароджених) | Сутності: Ivan Šipić, Vlada RH, Zagreb",
+        "• Dođite na Dječji doček Nove 2027. godine u Gradski park u Metković → Побут інших міст (Дитячий doček у Метковичі) | Сутності: Metković, Turistička zajednica Metković",
+        "• Zašto se puca 30. prosinca kad se ništa ne slavi? Prijatelji životinja → Вже публікувалось (Заяви громадської організації без ухвалених рішень) | Сутності: Prijatelji životinja, Zakon o eksplozivnim tvarima",
+        "• Sutra se uvodi privremena regulacija prometa u središtu Rijeke uoči do → Побут інших міст (Перекриття доріг у Рієці) | Сутності: Rijeka, Krešimirova ulica, Riva",
+        "• Od 1. siječnja u Trsatskom svetištu mijenja se raspored termina svetih → Побут інших міст (Розклад богослужінь у Рієці) | Сутності: Trsatsko svetište, Rijeka, župna crkva sv. Jurja",
+        "• Neće biti svuda kiše za doček, a onda nakon Nove jače zahladnjenje - u → Вже публікувалось (Прогнози погоди на Новий рік вже є у історії) | Сутності: DHMZ, Jadran, Gorski kotar",
+        "• Plenković na posljednjoj sjednici Vlade u ovoj godini: Čuvamo kupovnu  → Вже публікувалось (Загальний виступ прем'єра, деталі є в окремих новинах) | Сутності: Andrej Plenković, Vlada RH, Zagreb"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 5,
+        "Дубль": 1,
+        "Вже публікувалось": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 8,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Posedarje i Pakoštane napunili mreže protivnika, veteranima UDVDR-a preokret protiv Poskoka",
+        "[URL /sport/] Još danas i sutra traju prijave za turnir Svetog Vlaha s najvećim fondom do sada!",
+        "[тег RSS nogomet] Ivan Leko više nije trener Bruggea. Već je poznat i nasljednik",
+        "[тег RSS nogomet] Real Madrid i Bellingham dogovorili produljenje ugovora. Primanjima će se približiti Mbappeu i Vinic",
+        "[тег RSS sport] Hrvatska druga na turniru u Italiji nakon poraza od domaćina",
+        "[тег RSS sport] Jakov Puljić više nije igrač Rijeke. Sporazumno je raskinuo ugovor s klubom"
+      ]
+    },
+    "backlog": {
+      "total_size": 3,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
