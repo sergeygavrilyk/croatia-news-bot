@@ -1,154 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 17:01:50",
-    "execution_time": 558.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "КАПС у заголовку": 1,
-        "sponzorskog": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 2,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Noa Kuman osvojio seniorsko zlato na 400 metara mješovito, PK Zadar deveti klub u Hrvatskoj",
-        "[КАПС у заголовку] OSVOJI KINO ULAZNICE Darujemo 4 kino ulaznice za film “FANTOM OPERE” u Cinestaru Zadar",
-        "[sponzorskog] Gaši: ‘Hoće li Gotovinina Delta Logistika postati većinski vlasnik KK Zadar, a da građani o tome niš"
-      ]
-    },
-    "backlog": {
-      "total_size": 53,
-      "sources": {
-        "Zadarski list": 29,
-        "023": 12,
-        "Slobodna dalmacija": 12
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": null,
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 15,
-    "batch_size": 9,
-    "filter_candidates_limit": 40,
-    "approved_without_filter": 7,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    },
-    "translation_deferred": 4
-  },
-  {
     "timestamp": "2026-12-21 20:01:50",
     "execution_time": 166.0,
     "funnel": {
@@ -10699,5 +10550,94 @@
     "published_by_model": {
       "gemini-3.6-flash": 2
     }
+  },
+  {
+    "timestamp": "2026-12-30 20:01:59",
+    "execution_time": 169.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "тег RSS nogomet": 3,
+        "turnir": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Latvijska radiotelevizija otkazala prijenos Novogodišnjeg koncerta iz  → Геоблок (Скасування трансляції концерту в Латвії) | Сутності: LSM, Beč, Tugan Sohijev, Latvijska radiotelevizija",
+        "• Sinj zasad izbjegao prijevremene izbore, Bulja i dalje pozivaju na ost → Побут інших міст (Місцевий бюджет та політика у Синю) | Сутності: Sinj, Miro Bulj, HDZ, Most",
+        "• Zračna luka Ruđer Bošković bilježi treću uzastopnu rekordnu godinu: sv → Побут інших міст (Статистика пасажиропотоку аеропорту Дубровника) | Сутності: Zračna luka Ruđer Bošković, Dubrovnik, 3.184.877 putnika",
+        "• Dodik želi deviznu pričuvu BiH usmjeriti u investicije, strahuje se od → Геоблок (Економічна ініціатива Додіка у Боснії) | Сутності: Milorad Dodik, SNSD, Centralna banka BiH, SDA",
+        "• Srđ je Grad o dubrovačkim Kinematografima: To je kuća političkog prevr → Побут інших міст (Місцевий культурно-політичний конфлікт у Дубровнику) | Сутності: Srđ je Grad, Kinematografi Dubrovnik, Dubrovnik, Dustra",
+        "• FOTO Počeli radovi na zgradi opatijskog Hotela Zagreb → Побут інших міст (Ремонт будівлі готелю в Опатії) | Сутності: Hotel Zagreb, Opatija, Trg Vladimira Gortana, Liburnia Riviera Hoteli",
+        "• U idućoj godini dolaze nam strože kazne za prometne prekršaje, a poseb → Вже публікувалось (Новина про зміни до закону вже публікувалася) | Сутності: Vlada RH, Hrvatski sabor, Zakon o sigurnosti prometa na cestama",
+        "• Iz Modernizacijskog fonda 65 milijuna eura za zelena putnička plovila  → Вже публікувалось (Про гранти з Модернізаційного фонду вже повідомлялося) | Сутності: Ministarstvo zaštite okoliša, Modernizacijski fond, 65 milijuna eura",
+        "• VIDEO Direktor tvrtke Kering u čijem je vlasništvu i Gucci ispričao se → Геоблок (Скандал довкола керівника компанії Kering у Парижі) | Сутності: Kering, Gucci, Luca de Meo, Pariz"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 4,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Suhi siječanj: što 31 dan bez alkohola mijenja za srce, san i jetru",
+        "[тег RSS nogomet] Sportski novinari iz cijelog svijeta izabrali najbolje sportaše u 2026. godini. Antonelli i Putellas",
+        "[тег RSS nogomet] Al Hilal priprema rekordnu ponudu za Simeonea. Postao bi najplaćeniji trener u povijesti",
+        "[тег RSS nogomet] Bivši trener Reala otkrio kako je Modrić upozoravao suigrače gdje će Kovačić pucati. I pogodio je",
+        "[turnir] Momčad D osvojila 32. Ivanju u Barbatu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
