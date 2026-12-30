@@ -1,117 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 11:01:46",
-    "execution_time": 546.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 29,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "košarkaškog": 1,
-        "тег RSS sport": 1,
-        "sponzorima": 1,
-        "košarkaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[košarkaškog] Gaši pitao je li Delta preuzela KK Zadar, Erlić: “Riječ je isključivo o sponzorskom ugovoru”",
-        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
-        "[sponzorima] Dalmatinska šansona čestita Božić: Zajedno čuvamo glazbenu baštinu za nove generacije",
-        "[košarkaši] Zadarski košarkaši u kolicima nakon pet godina vratili se u regionalnu ligu i odmah upisali dvije ve"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 5
-      }
-    },
-    "published": {
-      "total": 6,
-      "ukraine_priority": 0,
-      "with_images": 6,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 3,
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "models_used": {
-      "gemma-4-26b-a4b-it": 1,
-      "gemma-4-31b-it": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-26b-a4b-it",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemma-4-31b-it": 3,
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-21 12:01:45",
     "execution_time": 386.2,
     "funnel": {
@@ -10742,6 +10630,123 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-30 12:01:54",
+    "execution_time": 601.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 19,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Prvi put u Šibeniku: Grad sufinancira troškove postupka medicinski pom → Побут інших міст (Šibenik) | Сутності: Šibenik, HZZO",
+        "• Na Rabu uhićena trojica hrvatskih državljana zbog uživanja marihuane i → Побут інших міст (Rab) | Сутності: Rab, PU primorsko-goranska",
+        "• Koliko su sigurna sportska natjecanja u Hrvatskoj? Ozlijeđeno više od  → Спорт (Nasilje na sportskim natjecanjima) | Сутності: MUP, N1",
+        "• Županija stimulira učenike i studente deficitarnih zanimanja, evo tko  → Побут інших міст (Šibenik) | Сутності: Šibensko-kninska županija",
+        "• Evo što donosi novi Zakon o najmu stanova: poskupljenje će biti moguće → Не за тематикою (Zakon o najmu stanova) | Сутності: Vlada, Sabor",
+        "• Zbogom šalterima i potvrdama; Od 1. siječnja sva socijalna prava kreću → Не за тематикою (Registar stanovništva) | Сутності: Središnji registar stanovništva, Porezna uprava",
+        "• U samo godinu dana ostvareno više od 440 vožnji, Grad nastavlja s besp → Побут інших міст (Šibenik) | Сутності: Šibenik, Opća bolnica Šibensko-kninske županije",
+        "• Plenković: “Prosječna mirovina je 785 eura, od 1. siječnja minimalna p → Не за тематикою (Izjava premijera) | Сутності: Andrej Plenković, Eurostat",
+        "• Svjetska violinistička zvijezda Ray Chen i legendarni Academy of St Ma → Побут інших міст (Dubrovnik) | Сутності: Ray Chen, Dubrovačke ljetne igre, Knežev dvor",
+        "• Džihadistički militanti odrubili glave 34 kršćana na sjeveru Mozambika → Геоблок (Mozambik) | Сутності: Mozambik, Mate Uzinić, Vatican News",
+        "• Kakvo nas vrijeme očekuje na Silvestrovo? Sve je u Njegovim rukama, al → Побут інших міст (Dubrovnik) | Сутності: DHMZ, Stradun, Dubrovnik",
+        "• Jenjava epidemija gripe, broj oboljelih je manji nego prethodnog tjedn → Не за тематикою (Epidemija gripe) | Сутності: HZJZ",
+        "• Legendarna linija Dubrovnik - Koločep - Lopud - Suđurađ: Nova Postira‘ → Вже публікувалось (Nova Postira) | Сутності: Jadrolinija, Dalmont, Kraljevica, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Спорт": 1,
+        "Не за тематикою": 4,
+        "Геоблок": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Posedarje i Pakoštane napunili mreže protivnika, veteranima UDVDR-a preokret protiv Poskoka"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
