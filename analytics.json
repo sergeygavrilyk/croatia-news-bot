@@ -1,125 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 08:01:59",
-    "execution_time": 464.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 8,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Zajeda dubrovačko Gradsko vijeće, na dnevnom redu ponovo Plan upravlja → Побут інших міст (Засідання міської ради Дубровника) | Сутності: Gradsko vijeće Dubrovnika, Dubrovnik, Plan upravljanja destinacijom",
-        "• Ne voze brodovi ni trajekti za Elafite i druge otoke, evo kad bi se li → Вже публікувалось (Повідомлення про зупинку поромного сполучення через шторм) | Сутності: Elafiti, Jadrolinija, trajektne linije, jugo",
-        "• Ne morate na božićni ručak niti odgovarati na neugodna pitanja. Terape → Світовий шум (Поради сімейного психолога) | Сутності: Natalija Vuk, božićni ručak, terapeutkinja",
-        "• Kava s čovjekom koji je zacrtao Kalelargu i s Djedom Mrazom: odgovori  → Реклама (Результати розіграшу та промо спонсорів) | Сутності: 023.hr, Asian Massage Studio, CAPO’S, Kalelarga",
-        "• Važni su samo stranačkim alpinistima: Cezar je osvojio skoro sve, Kara → Побут інших міст (Місцеві районні вибори в Дубровнику) | Сутності: Mato Franković, Dubrovnik, Komolac, Lapad",
-        "• Netanyahu želi ponovno na vlast, a za rušenje izraelske vlade treba mu → Геоблок (Політична ситуація та протести в Ізраїлі) | Сутності: Benjamin Netanyahu, Tel Aviv, Gadi Eisenkot, Izrael",
-        "• ‘Tajna Rogotinskog mosta‘ okupila 150 ljudi u Domu kulture → Побут інших міст (Презентація книги в Роготині) | Сутності: Magdalena Mrčela, Rogotin, Tajna Rogotinskog mosta, Dom kulture",
-        "• U ovu školu išle su tri generacije jedne obitelji: Željko Jovanović ot → Побут інших міст (Ювілей школи в Рієці) | Сутності: Osnovna škola Turnić, Turnić, Rijeka, Marija Illich Grbeša",
-        "• Roditelji, pripremite prijave: U Rijeci uskoro počinju besplatne radio → Побут інших міст (Дитячі майстер-класи в Рієці) | Сутності: Gradska knjižnica Rijeka, Dječja kuća, Rijeka",
-        "• Riječki Pomorski fakultet ima novog doktora znanosti: Istraživao je ka → Побут інших міст (Захист дисертації в Рієці) | Сутності: Pomorski fakultet, Rijeka, Zvonimir Šoša, Sveučilište u Rijeci",
-        "• Viškovo uvodi naplatu parkiranja na deset lokacija: Prva dva sata bit  → Побут інших міст (Платне паркування в громаді Вішково) | Сутності: Viškovo, Sanja Udović, Marinići",
-        "• Jugo slabi uz kišu i grmljavinu, a za Badnjak i Božić Zadar dočekuje s → Вже публікувалось (Повторний прогноз погоди для Задара) | Сутності: Zadar, jugo, Gračac, Biograd na Moru",
-        "• Riječki DP podržao izlazak iz koalicije s HDZ-om: “Nećemo biti smokvin → Вже публікувалось (Коментарі осередку партії щодо виходу з коаліції) | Сутності: Domovinski pokret, Rijeka, HDZ, obitelj Zec"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 7,
-        "Вже публікувалось": 3,
-        "Світовий шум": 1,
-        "Реклама": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
-        "[тег RSS sport] Plesači SPK Bellus večeras u Jazinama izvode božićnu produkciju “Jedna božićna želja”"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 5
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 1,
-      "gemini-3.8-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.8-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.8-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-21 09:01:45",
     "execution_time": 267.8,
     "funnel": {
@@ -10743,6 +10623,129 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-30 09:01:55",
+    "execution_time": 284.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "sport": 1,
+        "igrača": 1,
+        "тег RSS košarka": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Poznati šibenski grafički umjetnik osvojio vrijedno priznanje, evo koj → Побут інших міст (Шібеник) | Сутності: Vila, Božićni medenjak, Šibenik, Deni Design",
+        "• Istražitelji mu pregledavaju mobitele i automobil: Je li stanar namjer → Геоблок (Німеччина) | Сутності: Leverkusen, Vatrogasna postrojba",
+        "• Policija spriječila teže posljedice: maloljetnicima oduzeta opasna pir → Побут інших міст (Кнін) | Сутності: Knin, Policijska uprava šibensko-kninske",
+        "• Varaždincu (31) netko provalio u bankovnu aplikaciju. Ostao je bez nek → Побут інших міст (Вараждин) | Сутності: Varaždin, Policijska postaja Varaždin",
+        "• Nova zadarska udruga darivatelja krvi u prvoj godini prikupila 177 doz → Вже публікувалось (Діяльність донорів у Задарі) | Сутності: Daruj krv - spasi život, Zadar, HNK Zadar, Poličnik",
+        "• Franković pozvao Hajdaša Dončića na javno sučeljavanje: Jesi li ti spr → Геоблок (Дубровник і політика) | Сутності: Mato Franković, Siniša Hajdaš Dončić, HDZ, SDP",
+        "• Policajca udarila struja dok je obavljao očevid na mjestu naleta vlaka → Побут інших міст (Новська) | Сутності: Novska, Okučani, Hrvatske željeznice, Nova Gradiška",
+        "• Klapa Puntamika večeras na Trgu Petra Zoranića, a za doček Nina Badrić → Вже публікувалось (Програма заходів у Задарі) | Сутності: Zadar, Forum, Trg Petra Zoranića, CineStar, Nina Badrić",
+        "• Bačić najavio stambene kredite s kamatom od 2 posto, ali banke o tome  → Вже публікувалось (Житлові кредити) | Сутності: Branko Bačić, Ministarstvo, Hrvatska, Europska središnja banka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Геоблок": 2,
+        "Вже публікувалось": 3
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[sport] Besplatno pumpanje guma i sitni popravci; Zadar dobiva samoposlužnu servisnu stanicu ispred trgovine",
+        "[igrača] Dva igrača u Hrvatskoj u jednoj večeri osvojila ukupno 180.000 eura",
+        "[тег RSS košarka] Spursi nastavili sjajan niz, LeBronov najbrži “triple-double” za 42. rođendan",
+        "[тег RSS košarka] Kakav preokret u NBA ligi! Pacersi nadoknadili 23 koša minusa, Zubac upisao novi double-double"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.5-flash-lite"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 7,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.5-flash-lite": 2
     }
   }
 ]
