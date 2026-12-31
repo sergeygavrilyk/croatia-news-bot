@@ -1,139 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 14:01:56",
-    "execution_time": 686.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Umjetna inteligencija predlaže zamjenu do tri sastojka za zdraviji i d → Світовий шум (Абстрактна наука) | Сутності: Trevor Chan, Ilias Tagkopoulos, University of California, PLOS Digital Health",
-        "• Plenković ima novu većinu. Čini ju 77 zastupnika, evo tko mu se sve pr → Вже публікувалось (Нова більшість) | Сутності: Andrej Plenković, Ivica Baksa, Dubravko Bilić, Branko Kolarić",
-        "• Završna faza: počelo je opremanje nove škole, pogledajte kako izgleda  → Побут інших міст (Школа у Дубровнику) | Сутності: Mato Franković, Dubrovnik, Osnovna škola Mokošica",
-        "• Kod Gospića pijan završio automobilom u bari, pomagali mu HGSS i Crven → Побут інших міст (Інцидент біля Ґоспіча) | Сутності: Gospić, HGSS, Crveni križ, Divoselo",
-        "• Pjesmom i plesom u 2027. godinu: Novogodišnja zdravica i doček Nove u  → Побут інших міст (Новий рік на Крку) | Сутності: Krk, Veli park",
-        "• Strancima u Rijeci izdavao lažne potvrde o znanju hrvatskog jezika. Za → Побут інших міст (Кримінал у Рієці) | Сутності: Rijeka, Hrvatska, Policijska uprava primorsko-goranska",
-        "• Počeo koalicijski sastanak, sudjeluju i Baksa, Bilić, Kolarić, Petir,  → Вже публікувалось (Коаліційний саміт) | Сутності: Banski dvori, Andrej Plenković, Branko Kolarić, Ivica Baksa",
-        "• Nastavni zavod PGŽ predstavio novouređenu predavaonicu za buduće gener → Побут інших міст (Завполік у Рієці) | Сутності: Nastavni zavod PGŽ, Rijeka",
-        "• Znate li kako se lovi á volo tehnikom? Za velike brancine koji su post → Спорт (Риболовний спорт) | Сутності: Hrvatska",
-        "• Tiha pomoć bez pohvala i prst spašen u zadnji čas: dobra djela koja su → Не за тематикою (Рекламна вікторина) | Сутності: 023.hr, Biograd, Slatka tajna",
-        "• U MasterChefu posljednji gastroduel sezone: “Mislim da će biti takav t → Світовий шум (Шоу-бізнес) | Сутності: MasterChef, Filip",
-        "• Za koncert Iggyja Popa u pulskoj Areni rasprodan cijeli travnjak i pol → Не за тематикою (Концерт в іншій жупанії) | Сутності: Iggy Pop, Pula, Arena",
-        "• Ministarstvo financija predstavilo izmjene pravilnika koji “prate” por → Вже публікувалось (Зміни податків) | Сутності: Ministarstvo financija, Tereza Rogić Lugarić, Hrvatski sabor",
-        "• Katolička crkva odbila blagoslov vlade AfD-a u Saskoj-Anhaltu: “Nespoj → Геоблок (Політика в Німеччині) | Сутності: Katolička Crkva, Saska-Anhalt, AfD, Njemačka"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 2,
-        "Вже публікувалось": 3,
-        "Побут інших міст": 5,
-        "Спорт": 1,
-        "Не за тематикою": 2,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
-        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala"
-      ]
-    },
-    "backlog": {
-      "total_size": 17,
-      "sources": {
-        "Zadarski list": 10,
-        "Slobodna dalmacija": 1,
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 7,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 4,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-22 15:01:58",
     "execution_time": 287.2,
     "funnel": {
@@ -10638,6 +10504,124 @@
         "task": "translate",
         "model": "gemini-4-hydrogen",
         "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.8-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 15:02:00",
+    "execution_time": 456.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "fudbalerka": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Održana akcija dobrovoljnog darivanja krvi: Humanost kao najljepša por → Побут інших міст (Rijeka) | Сутності: KBC Rijeka, Crveni križ Rijeka, Sušak",
+        "• Jeste li dobili obavijest o povredi osobnih podataka? Internetska trgo → Вже публікувалось (Kibernetički napadi) | Сутності: Konzum, Jutarnji list",
+        "• Ivan Crnković Pavenka: “Lako je medvjedima jer su pametniji od ljudi” → Не за тематикою | Сутності: Ivan Crnković Pavenka, Kuterevo",
+        "• “Čudesna bajka” oživjela na rapskom klizalištu → Побут інших міст (Rab) | Сутності: Klizački klub Medo, Rab, Trg sv. Kristofora"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma",
+        "[fudbalerka] \"Na teću”, lavlja griva, fudbalerka, punđa na spuža, konkun: priznajte - i vi ste bar jednu od njih ",
+        "[URL /sport/] Dagur Sigurdsson naknadno pripremama priključio Luku Lovru Klaricu i Tea Popovića",
+        "[тег RSS nogomet] Joan Laporta u velikom novogodišnjem intervjuu najavio osvajanje La Lige i Lige prvaka"
+      ]
+    },
+    "backlog": {
+      "total_size": 6,
+      "sources": {
+        "Zadarski list": 6
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 3,
+      "og_images_found": 0,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
       },
       {
         "task": "translate",
