@@ -1,70 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 12:01:48",
-    "execution_time": 80.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 14,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
-        "[тег RSS nogomet] Kevin De Bruyne ove zime odlazi iz Napolija. Mogao bi postati suigrač jednog člana Vatrenih"
-      ]
-    },
-    "backlog": {
-      "total_size": 23,
-      "sources": {
-        "023": 11,
-        "Zadarski list": 10,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-22 13:01:52",
     "execution_time": 261.9,
     "funnel": {
@@ -10610,6 +10545,117 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 13:02:26",
+    "execution_time": 253.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 18,
+      "rejected_by_keywords": 4,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "fudbalerka": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• FOTO U Fužinama u podne ispraćena Stara godina uz odbrojavanje, novogo → Побут інших міст (Фужіне) | Сутності: Fuzine, Gradska straza Bakar, Tri Kralja, Mauro Staraj",
+        "• Posljednji ovogodišnji đir Gradom između kapi, poznata lica u našoj šp → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Ombrela, Grad",
+        "• FOTO Dječji doček Nove u Opatiji: U podne je malu dvoranu i foaje prep → Побут інших міст (Опатія) | Сутності: Opatija, Centar Gervais, Dean Miculinic",
+        "• Darijana Filipović: U 2027. očekujem novu vlast, europski iskorak i iz → Геоблок (Боснія і Герцеговина) | Сутності: Darijana Filipovic, Radiotelevizija Herceg-Bosne, Mostar, BiH",
+        "• Dubrovčani pjesmom ispratili Staru godinu, još nas nekoliko sati dijel → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Linđo, Libertas, Mato Frankovic",
+        "• Za Hrvate u Srbiji odobreno više od 440.000 eura potpore iz Hrvatske → Геоблок (Сербія) | Сутності: Srbija, Sredisnji drzavni ured, Hrvati u Srbiji",
+        "• Hrvatski običaji na Silvestrovo → Світовий шум (Традиції) | Сутності: Silvestrovo, Papa Silvestar I",
+        "• Iza nas je godina velikih ulaganja u obranu; i u 2027. nastavlja se op → Вже публікувалось (Підсумки року МО) | Сутності: MORH, Vlada RH, Hrvatska vojska",
+        "• Rekordni prihodi od stranih turista u 2026. “Posebno nas veseli predse → Дубль (Туристичні доходи) | Сутності: HNB, MINTS, Hrvatska"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 4,
+        "Геоблок": 2,
+        "Світовий шум": 1,
+        "Вже публікувалось": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 11,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma",
+        "[тег RSS sport] Senzacija na Winteru; Učenici zadarske Gimnazije Jurja Barakovića na šesterce izbacili MNK Korlat!",
+        "[fudbalerka] \"Na teću”, lavlja griva, fudbalerka, punđa na spuža, konkun: priznajte - i vi ste bar jednu od njih ",
+        "[тег RSS nogomet] Poljuljani engleski velikan mogao bi ove zime dovesti napadača Vatrenih u transferu vrijednom 80 mil"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Zadarski list": 5,
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 1,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
