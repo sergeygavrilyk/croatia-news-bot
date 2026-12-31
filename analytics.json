@@ -1,104 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 11:01:46",
-    "execution_time": 254.4,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS košarka": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Više od 3.500 učenika, roditelja i starijih u projektima „Zdrav za 5”, → Побут інших міст (Едукаційні заходи в Дубровнику) | Сутності: Policijska uprava dubrovačko-neretvanska, Dubrovačko-neretvanska županija",
-        "• Načelnica Klane nakon povijesno najvećeg proračuna: Gradimo groblje, v → Побут інших міст (Бюджет та ремонт у Клані) | Сутності: Općina Klana, Primorsko-goranska županija",
-        "• Blagoje Grahovac: ‘Prevlaka je bila imovina u katastru JNA, a ne Hrvat → Геоблок (Суперечка про кордони з Чорногорією) | Сутності: Blagoje Grahovac, Prevlaka, Crna Gora",
-        "• Ove nedjelje božićno-novogodišnji koncert KUD-a dr. Antun Barac Grižan → Побут інших міст (Локальний концерт у Гріжане) | Сутності: KUD dr. Antun Barac Grižane, Grižane",
-        "• Policija potvrdila: 20-godišnjakinja prijavila silovanje u Dubrovniku, → Не за тематикою (Кримінал у Дубровнику (не великий)) | Сутності: Policija, Dubrovnik, Dubrovački dnevnik",
-        "• Kapović zbog presude ostao bez mandata na Viru: “Gdje je tu pravna log → Дубль (Дублікат новини 10) | Сутності: Kristijan Kapović, Općinsko vijeće Vira"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 1,
-        "Не за тематикою": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 18,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Jadera s nizom osobnih rekorda zaključili Prvenstvo Hrvatske u Rijeci, štafeta osma",
-        "[тег RSS košarka] HKS objavio domaćina posljednje kvalifikacijske utakmice košarkaške reprezentacije za odlazak na SP",
-        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi"
-      ]
-    },
-    "backlog": {
-      "total_size": 10,
-      "sources": {
-        "023": 9,
-        "Zadarski list": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    }
-  },
-  {
     "timestamp": "2026-12-22 12:01:48",
     "execution_time": 80.2,
     "funnel": {
@@ -10587,6 +10488,128 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 12:01:47",
+    "execution_time": 393.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "fudbalerka": 1,
+        "тег RSS nogomet": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Dario Vodanović predsjednik novog mjesnog odbora u Malom Lošinju → Побут інших міст (Mali Lošinj) | Сутності: Dario Vodanović, Mali Lošinj, Akcija mladih",
+        "• Šibenčanin (18) teško ozlijeđen pri aktivaciji improviziranog pirotehn → Побут інших міст (Šibenik) | Сутності: Šibenik, Opća bolnica Šibenik, Ulica kralja Zvonimira",
+        "• “Nata Lux” zaključio KUL. Advent u Krku → Побут інших міст (Krk) | Сутності: Kurikta, Krk, Nata Lux",
+        "• Zadarska policija u akciji; Osam maloljetnika zatečeno s nedopuštenom  → Вже публікувалось (Zadar) | Сутності: Zadar, Bili Brig, Damir Tomljanović Gavran",
+        "• Slavko iz Dubrovnika studirao 31 godinu! Pogledajte show na promociji, → Не за тематикою (Zagreb) | Сутності: Slavko Čović, Zagreb, Geodetski fakultet",
+        "• “U Krku kiša ne pada!” – uz pjesmu, veselje i dobru energiju dočekana  → Побут інших міст (Krk) | Сутності: Krk, Darijo Vasilić, Frankopani",
+        "• Najmlađe nije omela kiša: Dječji doček na Stradunu uz Mineu, a tu su M → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Stradun, Minea",
+        "• Koliko dobro poznajete Rab? Ova igra spaja geografski izazov i povijes → Побут інших міст (Rab) | Сутності: Rab, Nikola Stjepan Gabrić, Where on Rab",
+        "• U Liču prikazan film “Hajka”, sniman u Gorskom kotaru → Побут інших міст (Lič) | Сутності: Lič, Nevio Marasović, Gorski kotar"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Вже публікувалось": 1,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma",
+        "[тег RSS sport] Senzacija na Winteru; Učenici zadarske Gimnazije Jurja Barakovića na šesterce izbacili MNK Korlat!",
+        "[fudbalerka] \"Na teću”, lavlja griva, fudbalerka, punđa na spuža, konkun: priznajte - i vi ste bar jednu od njih ",
+        "[тег RSS nogomet] Poljuljani engleski velikan mogao bi ove zime dovesti napadača Vatrenih u transferu vrijednom 80 mil",
+        "[URL /sport/] Tucak objavio popis reprezentativaca za pripreme na Kvarneru. Pozvana su i tri riječka igrača"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Zadarski list": 4,
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
