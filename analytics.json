@@ -1,128 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 13:01:52",
-    "execution_time": 261.9,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "promo": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 14,
-      "rejection_reasons_list": [
-        "• Što se događa u Srbiji? Ruski obavještajci šire mrežu, a u priči su i  → Геоблок (Події в Сербії не стосуються українців у Хорватії) | Сутності: Srbija, CIA, Rusija",
-        "• U kanjonu Rječine nastavljena potraga za nestalim kajakašem → Побут інших міст (Пошук каякера в Рієці) | Сутності: HGSS, Rječina, Rijeka",
-        "• Djelatnici Policijske postaje Ploče uključili su se u humanitarnu akci → Побут інших міст (Благодійна акція в Плоче) | Сутності: Policija, Ploče, Crveni križ",
-        "• Krešo Beljak: Neću reaktivirati svoj mandat u Saboru. Radim u firmi ko → Вже публікувалось (Політичні заяви без нових рішень) | Сутності: Krešo Beljak, Sabor, HSS",
-        "• Neobična javna dražba; Carina prodaje kamion MAN i prikolicu s čak 26. → Побут інших міст (Аукціон у Рієці) | Сутності: Carina, Rijeka, Ožujsko",
-        "• Sutra bez vode Gradićevo i Mirinovo → Побут інших міст (Відключення води в інших населених пунктах) | Сутності: Vodovod, Gradićevo, Mirinovo",
-        "• Predsjednik Milanović odlikovao Tomislava Zrinskog iz Senja → Побут інших міст (Нагородження в Сені) | Сутності: Zoran Milanović, Senj, Tomislav Zrinski",
-        "• Stijepo Medo imenovan ravnateljem Dubrovačkog simfonijsog orkestra → Побут інших міст (Призначення в Дубровнику) | Сутності: Stijepo Medo, Dubrovnik, Orkestar",
-        "• Marina Parčina sa Sveučilišta u Zadru nova je zamjenica predsjednika H → Вже публікувалось (Дрібна новина про студентське самоврядування) | Сутності: Marina Parčina, Zadar, Zagreb",
-        "• Sanja Udović nakon zahtjeva o smjeni: Viškovo nije pozornica za jeftin → Побут інших міст (Політичні суперечки у Вішково) | Сутності: Sanja Udović, Viškovo, Most",
-        "• Na rasporedu je Božićni koncert mladih glazbenika iz Gospića → Побут інших міст (Локальний концерт у Госпичі) | Сутності: Gospić, Koncert, Glazbena škola",
-        "• Blagdansko druženje Dubrovačke biskupije: Festanjuli 1055. Feste su po → Побут інших міст (Локальна подія в Дубровнику) | Сутності: Dubrovnik, Festanjuli, Sv. Vlaho",
-        "• K-pop Stars stižu u Opatiju, donose čaroliju uz najveće hitove i nezab → Побут інших міст (Концерт в Опатії) | Сутності: Opatija, K-pop, Koncert",
-        "• U nesreći u Vodicama teško ozlijeđena vozačica; napravila kaos na park → Побут інших міст (ДТП у Водицях) | Сутності: Vodice, Prometna nesreća, Vozačica"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Побут інших міст": 11,
-        "Вже публікувалось": 2
-      },
-      "updates_marked": 1,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
-        "[promo] KONČAR božićnom donacijom podržao liječenje teških opeklina i razvoj staničnih imunoterapija tumora ",
-        "[тег RSS nogomet] Meksički nogometni savez brutalno kaznio desetoricu nogometaša zbog namještanja utakmica i klađenja"
-      ]
-    },
-    "backlog": {
-      "total_size": 22,
-      "sources": {
-        "Zadarski list": 10,
-        "Slobodna dalmacija": 3,
-        "023": 9
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-22 14:01:56",
     "execution_time": 686.0,
     "funnel": {
@@ -10656,6 +10533,128 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 14:01:47",
+    "execution_time": 653.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "fudbalerka": 1,
+        "URL /sport/": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 4,
+      "rejection_reasons_list": [
+        "• Povijesna godina BK Ares Diabolika: osvojili su 40 odličja, dali sedam → Спорт (Бекерський клуб) | Сутності: BK Ares Diabolik, Niko Marketin, Hrvatska",
+        "• FOTO “Zadnje polne va Kastve”: Kiša nije mogla pokvariti podnevni doče → Побут інших міст (Доček у Каставі) | Сутності: Kastav, Trg Matka Laginje, Dellboys, Ansambl Direkt",
+        "• Trump potpisao zakon o zabrani prodaje kineskih automobila u SAD-u → Геоблок (Закон США про китайські авто) | Сутності: Donald Trump, SAD, Bijela kuća",
+        "• Jasna Vojnić: Govora mržnje u Srbiji manje, nadamo se dijalogu s novom → Геоблок (Заяви у Сербії) | Сутності: Jasna Vojnić, HNV, Srbija"
+      ],
+      "rejected_by_reason": {
+        "Спорт": 1,
+        "Побут інших міст": 1,
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma",
+        "[тег RSS sport] Senzacija na Winteru; Učenici zadarske Gimnazije Jurja Barakovića na šesterce izbacili MNK Korlat!",
+        "[fudbalerka] \"Na teću”, lavlja griva, fudbalerka, punđa na spuža, konkun: priznajte - i vi ste bar jednu od njih ",
+        "[URL /sport/] Dagur Sigurdsson naknadno pripremama priključio Luku Lovru Klaricu i Tea Popovića",
+        "[тег RSS nogomet] Joan Laporta u velikom novogodišnjem intervjuu najavio osvajanje La Lige i Lige prvaka"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Zadarski list": 5,
+        "Slobodna dalmacija": 1,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.8-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.8-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.8-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.8-flash": 3
     }
   }
 ]
