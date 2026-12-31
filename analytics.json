@@ -1,97 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 08:01:57",
-    "execution_time": 78.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 8,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "тег RSS košarka": 2,
-        "тег RSS nogomet": 2,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 0,
-      "rejection_reasons_list": [],
-      "rejected_by_reason": {},
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Rekordan Zadar Christmas Run: prijavljeno više od 660 trkača iz 14 zemalja",
-        "[тег RSS sport] Održani Advent Run Vir i 24. Božićna utrka “Pero Mazija”, ovo su pobjednici",
-        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi",
-        "[тег RSS nogomet] Aleksander Čeferin usporedio Rusiju i Izrael. Čelnik UEFA-e udario i na “licemjerne europske politič",
-        "[тег RSS košarka] Luka Dončić zabio 39 poena Ivicu Zupcu i suigračima. Lakersi su upisali petu uzastopnu pobjedu",
-        "[URL /sport/] Futsalska momčad Rijeke saznala suparnika u četvrfinalu Liga kupa",
-        "[тег RSS nogomet] Aston Villa slavljem na Stamford Bridgeu produžila niz na 12 utakmica bez poraza"
-      ]
-    },
-    "backlog": {
-      "total_size": 16,
-      "sources": {
-        "023": 8,
-        "Slobodna dalmacija": 3,
-        "Zadarski list": 5
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {}
-    },
-    "models_used": {
-      "gemma-4-26b-a4b-it": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-26b-a4b-it",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 1,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25
-  },
-  {
     "timestamp": "2026-12-22 09:01:49",
     "execution_time": 253.2,
     "funnel": {
@@ -10644,6 +10552,116 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 09:01:55",
+    "execution_time": 386.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 21,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "sporta": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 13,
+      "rejection_reasons_list": [
+        "• Svijet u 2026.: Godina ratova i političkih padova → Геоблок (Світові події поза Хорватією) | Сутності: Donald Trump, Nicolas Maduro, Iran, Mjesec",
+        "• Livio Morosin predstavio videospot snimljen na londonskom putovanju → Побут інших міст (Рієка та музична прем'єра) | Сутності: Livio Morosin, Rijeka, London, Ivan Arnold",
+        "• Velika fotogalerija s Merlinovog koncerta na Rivi: Mnogi su prevalili  → Побут інших міст (Концерт у Спліті) | Сутності: Dino Merlin, Split, Riva, Cropix",
+        "• Obrana u 2026.: Početak vojnog roka, politički sukob zbog Pariza i nov → Вже публікувалось (Підсумки оборонного року) | Сутності: Pariz, Požega, Knin, Slunj",
+        "• Teenah predstavila “Zarobljenu”, pjesmu o rušenju vlastitih mentalnih  → Побут інших міст (Музична прем'єra в іншому місті) | Сутності: Teenah, Rijeka, Donji Miholjac, Mailath",
+        "• Hit na YouTubeu; Studentski film u kojem glumi Zadranin Enio Meštrović → Не за тематикою (Шибенik та студентський фільм) | Сутності: Mario Gaćina, Enio Meštrović, Funcut, VERN",
+        "• Piše Marin Smolčić: Blagdani su, vrijeme je “za snalaženje” → Побут інших міст (Колонка про події в Госпичі) | Сутності: Marin Smolčić, Gospić, Odojak",
+        "• Zadar u prosincu ima više gostiju nego lani, a u brojke još nisu ušli  → Дубль (Дублює новину 5 про турпоказники) | Сутності: Iva Bencun, Zadar, Sime Erlic",
+        "• Antonio Tomić ili gospićka priča o boksu: Na početku bez ringa, a sad  → Побут інших міст (Історія з Госпича) | Сутності: Antonio Tomić, Gospić, Jastrebarsko, Lucija",
+        "• Gdje dočekati 2027.: dvije pozornice u Zadru, Škoro i vatromet na Viru → Вже публікувалось (Програма новорічного дочеку в Задарі) | Сутності: Nina Badrić, Zadar, CineStar, Vir",
+        "• Bivši panamski predsjednik Martinelli osuđen na deset godina zatvora → Геоблок (Суд над експрезидентом Панами) | Сутності: Ricardo Martinelli, Odebrecht, Panama",
+        "• Delnički umirovljenici ne haju za božićnicu od samo 30 eura. Njih 700  → Побут інших міст (Бюджет Делниц) | Сутності: Delnice, Igor Pleše, Ivica Knežević",
+        "• Potresla ga devastacija obale na plaži Oštro: “Srce me boli kada gleda → Побут інших міст (Проблема на пляжі в Кралевиці) | Сутності: Kraljevica, Oštro, Novi list"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2,
+        "Побут інших міст": 7,
+        "Вже публікувалось": 2,
+        "Не за тематикою": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[sporta] U Malom Lošinju slave dva desetljeća ženske odbojke"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 3,
+      "og_images_found": 0,
+      "sources": {
+        "023": 3
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
     }
   }
 ]
