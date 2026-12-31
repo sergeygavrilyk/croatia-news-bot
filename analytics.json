@@ -1,131 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 09:01:49",
-    "execution_time": 253.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 18,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "тег RSS košarka": 2,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 15,
-      "rejection_reasons_list": [
-        "• USKOK-ova akcija zbog odvoza otpada, Uhićen općinski službenik, sumnja → Вже публікувалось (Нова акція USKOK-а вже є в історії) | Сутності: USKOK, Zagreb, Osječko-baranjska županija",
-        "• Knežević poručuju Frankoviću: Gradonačelniče, ako je to vaša ideja, ne → Побут інших міст (Локальна політична суперечка в Дубровнику) | Сутності: Viktorija Knežević, Mato Franković, Dubrovnik",
-        "• Veliko preuzimanje u farmaceutskom sektoru; Riječki JGL kupio tri pozn → Не за тематикою (Бізнес-новина, не є критичною для діаспори) | Сутності: JGL, PharmaS, Rijeka",
-        "• Danas predstavljanje nove saborske većine. Plenković ima 77 ruku, ali  → Вже публікувалось (Політична ситуація з більшістю вже висвітлювалась) | Сутності: Andrej Plenković, HDZ, Sabor",
-        "• Zahvale i sjećanja primamo do sutra u podne → Побут інших міст (Локальне оголошення газети в Дубровнику) | Сутності: Dubrovački vjesnik, Dubrovnik",
-        "• Rum punč s narančom, cimetom i klinčićima: topli napitak za večeri kad → Світовий шум (Кулінарний рецепт) | Сутності: punč, recept",
-        "• Strpljivo kroz Obuljeno, demontiraju dizalicu → Побут інших міст (Локальні дорожні роботи в Дубровнику) | Сутності: Obuljeno, Dubrovnik",
-        "• Kristina i Robert Kolar slave 30 godina umjetničkog rada: Zajedno nast → Побут інших міст (Локальний концерт у Рієці) | Сутності: HNK Ivana pl. Zajca, Rijeka",
-        "• Texo Molior sredstva za poslovne darove usmjerava trima ustanovama i z → Не за тематикою (Локальна благодійність у Дубровнику) | Сутності: Texo Molior, Konavle, Cenacolo",
-        "• Kroštule kao nekad: tijesto s limunovom koricom razvaljano na milimeta → Світовий шум (Кулінарний рецепт) | Сутності: kroštule, recept",
-        "• Vuletić o mogućem povratku Beljaka u Sabor: ‘Mogu samo sanjati o tome. → Вже публікувалось (Політичні спекуляції щодо складу Сабору) | Сутності: Krešo Beljak, Sabor, HSS",
-        "• Fritule s jogurtom, limunom i malo ruma: tijesto se zamijesi u jednoj  → Світовий шум (Кулінарний рецепт) | Сутності: fritule, recept",
-        "• Desetljećima prenosi ljubav prema plesu novim generacijama: Tereza Dub → Побут інших міст (Локальна подія в Рієці) | Сутності: Tereza Dubrović, Rotondo, Rijeka",
-        "• Josip Markota: Oni koji objavljuju na grupama o prometnim kontrolama m → Не за тематикою (Інтерв'ю з поліцейським) | Сутності: Josip Markota, policija, Zagreb",
-        "• Kod Nove Gradiške poginuo biciklist → Побут інших міст (ДТП в іншому місті) | Сутності: Vrbova, Nova Gradiška, policija"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 3,
-        "Побут інших міст": 6,
-        "Не за тематикою": 3,
-        "Світовий шум": 3
-      },
-      "updates_marked": 1,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Jadera s nizom osobnih rekorda zaključili Prvenstvo Hrvatske u Rijeci, štafeta osma",
-        "[тег RSS sport] Rekordan Zadar Christmas Run: prijavljeno više od 660 trkača iz 14 zemalja",
-        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi",
-        "[тег RSS nogomet] Aleksander Čeferin usporedio Rusiju i Izrael. Čelnik UEFA-e udario i na “licemjerne europske politič",
-        "[тег RSS košarka] Luka Dončić zabio 39 poena Ivicu Zupcu i suigračima. Lakersi su upisali petu uzastopnu pobjedu"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "023": 9
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-22 10:01:43",
     "execution_time": 459.6,
     "funnel": {
@@ -10662,6 +10536,101 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 10:01:54",
+    "execution_time": 220.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "fudbalerka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Roman godine je “Ovdje počinje šuma” autorice Monike Herceg → Не за тематикою (Суб'єктивний огляд літературних новинок року) | Сутності: Monika Herceg, Ovdje počinje šuma, Hrvatska, 2026",
+        "• Autobus u Turskoj se survao niz liticu, puno mrtvih i ozlijeđenih → Геоблок (ДТП з автобусом у Туреччині) | Сутності: Erzurum, Tortum, Aydin Barus, Diyarbakir, Tbilisi",
+        "• Konoba Ribica okreće novu stranicu: “Dobrodošli u Kampanu!” → Побут інших міст (Ребрендинг ресторану в Рієці) | Сутності: Konoba Ribica, Konoba Kampana, Kantrida, Rijeka, Barbalić",
+        "• Kazališni lijekovi za “sav taj umor”: Naša kritičarka odabrala je najb → Не за тематикою (Суб'єктивний огляд театральних вистав у Загребі) | Сутності: HNK, ZeKaeM, Tena Štivičić, Maria Stuart, Zagreb",
+        "• U Britaniji porastao broj napada iz mržnje na Židove i muslimane → Геоблок (Статистика злочинів ненависті у Великій Британії) | Сутності: Engleska, Wales, Press Association, Hamas, Izrael",
+        "• Filmska ostvarenja koja su obilježila godinu na izmaku. Naš kritičar d → Не за тематикою (Підсумкова добірка фільмів року від критика) | Сутності: Koke, Igor Jelinović, Zlatna arena, Snježana Sinovčić-Šiškov",
+        "• Dubrovnik u 2027.: Izmjene prostornih planova i Plan upravljanja desti → Побут інших міст (Містобудівні плани Дубровника) | Сутності: Grad Dubrovnik, Mato Franković, PPU, GUP, 2027",
+        "• Od Grammyja do holivoduskih skandala: Godina koju su obilježili veliki → Світовий шум (Огляд світового шоубізнесу та скандалів) | Сутності: Grammy, Hollywood, 2026, showbiz"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 3,
+        "Геоблок": 2,
+        "Побут інших міст": 2,
+        "Світовий шум": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Senzacija na Winteru; Učenici zadarske Gimnazije Jurja Barakovića na šesterce izbacili MNK Korlat!",
+        "[fudbalerka] \"Na teću”, lavlja griva, fudbalerka, punđa na spuža, konkun: priznajte - i vi ste bar jednu od njih "
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
