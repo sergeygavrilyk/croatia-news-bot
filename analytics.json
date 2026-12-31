@@ -1,127 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 15:01:58",
-    "execution_time": 287.2,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 17,
-      "rejection_reasons_list": [
-        "• NO Jadrana Crikvenica produljio mandate članovima Uprave → Не за тематикою (Бізнес новина про Crikvenica) | Сутності: Jadrana Crikvenica, Miroslav Pelk, Anti Jelčić, AZTN",
-        "• Ženama poduzetnicama dodijeljene 64 potpore za njihov rad → Побут інших міст (Підтримка бізнесу в Дубровнику) | Сутності: Grad Dubrovnik, Mato Franković, 64 poduzetnice",
-        "• Gradu Senju sufinanciranje sanacije divljeg odlagališta otpada u Stini → Побут інших міст (Ремонт сміттєзвалища в Senj) | Сутності: Grad Senj, Park prirode Velebit, Stinica",
-        "• On točio, drugi plaćali; u Šibeniku otkriven muškarac koji je sedam go → Побут інших міст (Крадіжка води в Šibenik) | Сутності: Policija Šibenik, 66-godišnjak, 5288 eura",
-        "• Gibonnijev album “Unca fibre” ponovo na vinilu → Світовий шум (Музичний альбом) | Сутності: Zlatani Stipišić Gibonni, Unca fibre, Porin",
-        "• Otišao je jedan od dobrih duhova Gustafa. Nakon duge bolesti napustio  → Не за тематикою (Смерть музиканта в Pula) | Сутності: Vlado Maružin, Gustaf, Pula",
-        "• Odabrani najljepši riječki blagdanski izlozi → Побут інших міст (Виставки у м. Rijeka) | Сутності: Rijeka, Cvjetni studio Val, Korza",
-        "• Pet mladih pjevačica potvrdilo činjenicu da operna umjetnost ima buduć → Побут інших міст (Концерт у м. Rijeka) | Сутності: Rijeka, Trsatska čitaonica, Stipe Bilić",
-        "• Senat Sveučilišta u Rijeci usvojio Strategiju do 2031. godine. Ima čet → Побут інших міст (Стратегія університету в Rijeka) | Сутності: Senat Sveučilišta u Rijeci, Strategija 2031",
-        "• PGŽ nagradila 10 inovatora. Za tri poduzetnička projekta odobreno goto → Побут інших міст (Нагороди в Primorsko-goranska županija) | Сутності: PGŽ, Marin Vukelić, Adriana Zubović",
-        "• EPPO nastavio istragu o prijevari s luksuznim automobilima, trag vodi  → Геоблок (Міжнародне розслідування) | Сутності: EPPO, Italija, Hrvatska, PDV",
-        "• Advent u Mošćenicama nudi obilje dobre glazbe → Побут інших міст (Музика в Mošćenice) | Сутності: Mošćenice, Rock Blues Event",
-        "• Pašteta od dimljenog lososa i kopra idealan je svježi zalogaj za blagd → Світовий шум (Рецепт паштету) | Сутності: losos, kopra, pašteta",
-        "• Na Viliju Božju u Opatiji druženje uz bakalar i čašu dobrog bijelog vi → Побут інших міст (Захід у м. Opatija) | Сутності: Opatija, Vilija Božja, klapa Baladur",
-        "• Zbog ovih pogrešaka božićne dekoracije mogu učiniti da vaš dom izgleda → Світовий шум (Поради щодо декору) | Сутності: božićne dekoracije, dom",
-        "• Samo dvije minute ove vrste vježbe povezuje se s 28% manjim rizikom od → Світовий шум (Здоров'я та вправи) | Сутності: demencije, vježba",
-        "• Kako spriječiti da se šminka preslikava na šalove, kapute i ovratnike? → Світовий шум (Поради щодо макіяжу) | Сутності: šminka, šalove, kapute"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 9,
-        "Світовий шум": 5,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
-        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala",
-        "[тег RSS nogomet] Španjolski mediji tvrdi da se Barcelona uključila u dovođenje mlađeg brata Kvarachelije"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "Zadarski list": 4,
-        "Slobodna dalmacija": 1,
-        "023": 3
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 2,
-      "text_only": 1,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemma-4-26b-a4b-it": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-26b-a4b-it",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 4,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-22 16:01:58",
     "execution_time": 188.4,
     "funnel": {
@@ -10639,6 +10517,97 @@
     "approved_kept": 1,
     "published_by_model": {
       "gemini-3.8-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 16:01:49",
+    "execution_time": 289.9,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Hajdaš Dončić o Plenkoviću: “Deset godina nereda. I sad bi u Bruxelles → Не за тематикою (Політичні коментарі лідера опозиції без рішень) | Сутності: Siniša Hajdaš Dončić, Andrej Plenković, SDP, Politico, Ursula von der Leyen",
+        "• Cebalo obišao žurne službe u Dubrovačkom primorju i na Pelješcu → Побут інших міст (Візит до екстрених служб у Дубровачко-неретванській жупанії) | Сутності: Joško Cebalo, Dubrovačko primorje, Pelješac, Ston, Orebić",
+        "• Zadrani s računom u OTP-u moraju biti na oprezu: Netko je pristupio po → Вже публікувалось (Витік даних в OTP banka вже є в історії) | Сутності: OTP banka, Zadar, Zadarska županija, 29. prosinca",
+        "• Zamjenik župana Toni Štimac obišao Zavod za hitnu medicinu PGŽ-a u Rij → Побут інших міст (Візит до екстрених служб у Рієці та Делніце) | Сутності: Toni Štimac, Rijeka, Delnice, Primorsko-goranska županija",
+        "• Studirao je 31 godinu, a onda priredio show pred faksom: evo što je Du → Не за тематикою (Розважальна історія про випускника в Загребі) | Сутності: Slavko Čović, Geodetski fakultet, Sveučilište u Zagrebu, Dubrovnik",
+        "• Plenković: Ostajemo posvećeni važnim pitanjima za budućnost Hrvatske;  → Не за тематикою (Церемоніальне новорічне привітання без нових рішень) | Сутності: Andrej Plenković, Vlada RH, Hrvatska, Zagreb, Banovina",
+        "• Turudić: Postupanje DORH-a ne ovisi o političkim strankama → Не за тематикою (Заяви головного прокурора без нових фактів чи рішень) | Сутності: Ivan Turudić, DORH, N1, Hrvatska"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 4,
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 1,
+      "already_rejected": 15,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Zadarski list": 5
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
