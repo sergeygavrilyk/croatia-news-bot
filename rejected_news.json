@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/ministarstvo-odlucilo-ne-financirati-queer-zagreb-sezonu-frankovic-novac-ce-im-dati-tomasevic-bencic-i-hajdas-doncic-on-moze-doci-u-onoj-vjencanici-koju-je-navodno-obukao-na-svom-vjencanju-1598247",
-    "title": "Ministarstvo odlučilo ne financirati Queer Zagreb Sezonu. Franković: Novac će im dati Tomašević, Benčić i Hajdaš Dončić, on može doći u onoj vjenčanici koju je navodno obukao na svom vjenčanju",
-    "timestamp": 1798650230.4084847,
-    "root_event": "Міністерство культури — Відмова у фінансуванні фестивалю Queer Zagreb — Загреб"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/pjesnici-posjetili-korisnike-prihvatilista-ruze-svetog-franje/",
-    "title": "Pjesnici posjetili korisnike Prihvatilišta Ruže Svetog Franje",
-    "timestamp": 1798650230.4084847,
-    "root_event": "Поети — Візит до притулку Руже Светог Франьє — Рієка"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/grad-gospic-potpisao-ugovore-o-sufinaciranju-stanarine-za-mlade-i-obitelji/",
-    "title": "Grad Gospić potpisao Ugovore o sufinaciranju stanarine za mlade i obitelji",
-    "timestamp": 1798650230.4084847,
-    "root_event": "Адміністрація Госпича — Підписання угод про субсидіювання оренди житла — Госпич"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/nepoznati-muskarac-smrtno-stradao-pretrcavajuci-autocestu-kod-novske/",
-    "title": "Nepoznati muškarac smrtno stradao pretrčavajući autocestu kod Novske",
-    "timestamp": 1798650230.4084847,
-    "root_event": "Невідомий чоловік — Смертельний наїзд на пішохода — Автомагістраль A3 біля Новської"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/novi-vinodolski-ce-i-ove-godine-posljednji-dan-prosinca-obiljeziti-zdravicom-novoj/",
-    "title": "Novi Vinodolski će i ove godine posljednji dan prosinca obilježiti Zdravicom Novoj",
-    "timestamp": 1798650230.4084847,
-    "root_event": "Адміністрація Нові-Вінодольські — Організація заходу Zdravica Novoj — Нові-Вінодольські"
-  },
-  {
-    "url": "https://www.novilist.hr/ostalo/sci-tech/tehnologija/juzna-koreja-tvrdi-da-je-sjeverna-koreja-u-2026-ukrala-rekordnu-vrijednost-virtualne-imovine/",
-    "title": "Južna Koreja tvrdi da je Sjeverna Koreja u 2026. ukrala rekordnu vrijednost virtualne imovine",
-    "timestamp": 1798650230.4084847,
-    "root_event": "Служба розвідки Південної Кореї — Звинувачення КНДР у крадіжці криптовалюти — Південна Корея / КНДР"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/latvijska-radiotelevizija-otkazala-prijenos-novogodisnjeg-koncerta-iz-beca/",
     "title": "Latvijska radiotelevizija otkazala prijenos Novogodišnjeg koncerta iz Beča",
     "timestamp": 1798661088.665823,
@@ -562,5 +526,65 @@
     "title": "Loparski veterani aktivni u očuvanju sjećanja na Domovinski rat",
     "timestamp": 1798736569.2950861,
     "root_event": "Удружия ветеранів — щорічні збори — Лопар, Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/more/novi-nalaz-vrste-brissus-unicolor-lovio-brancine-pa-nasao-ljusturu-neobicnog-jezinca/",
+    "title": "Novi nalaz vrste Brissus unicolor. Lovio brancine pa našao ljušturu neobičnog ježinca",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Matija Špoljar — pronašao ljušturu rijetkog morskog ježinca Brissus unicolor — Pag"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/rabljani-14-veljace-biraju-56-clanova-vijeca-mjesnih-odbora/",
+    "title": "Rabljani 14. veljače biraju 56 članova vijeća mjesnih odbora",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Gradsko vijeće Raba — raspisalo izbore za članove vijeća mjesnih odbora — Rab"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/hakeri-mozda-vec-imaju-vas-e-mail-i-oib-evo-kako-im-otezati-posao-1598381",
+    "title": "Hakeri možda već imaju vaš e-mail i OIB. Evo kako im otežati posao",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Stručnjaci i mediji — objavili preporuke za zaštitu osobnih podataka nakon kibernetičkih napada — Hrvatska"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/zagrijavanje-za-docek-nove-godine-korzo-postaje-najveca-disco-pozornica-u-regiji/",
+    "title": "Zagrijavanje za doček Nove godine: Korzo postaje najveća disco pozornica u regiji",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Građani i izvođači — organizirali doček Nove godine na Korzu — Rijeka"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/dobio-3050-eura-kazne-zbog-prodaje-pirotehnike/",
+    "title": "Dobio 3050 eura kazne zbog prodaje pirotehnike",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Općinski prekršajni sud — kaznio muškarca s 3050 eura zbog ilegalne prodaje pirotehnike — Zagreb"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/foto-cresani-u-podne-ispratili-staru-godinu-svima-zdravlja-i-da-se-okupimo-i-dogodine/",
+    "title": "FOTO Cresani u podne ispratili Staru godinu: “Svima zdravlja i da se okupimo i dogodine”",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Građani i turisti — ispratili Staru godinu u podne — Cres"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/sci-tech/znanost/konzumacija-ultra-procesirane-hrane-ne-mora-voditi-u-bolest-ali-uz-odredene-uvjete/",
+    "title": "Konzumacija ultra-procesirane hrane ne mora voditi u bolest, ali uz određene uvjete",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Znanstvenici s Harvarda — objavili studiju o utjecaju ultra-procesirane hrane na zdravlje — Boston, SAD"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/novi-zeland-australija-i-veliki-dio-azije-proslavili-ulaz-u-novu-godinu/",
+    "title": "Novi Zeland, Australija i veliki dio Azije proslavili ulaz u Novu godinu",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Gradovi u azijsko-pacifičkoj regiji — dočekali Novu godinu uz vatromete — Sydney, Australija"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/dobra-vijest-za-ribolovce-na-dvije-godine-odgada-se-obveza-elektronickog-evidentiranja-ulova/",
+    "title": "Dobra vijest za ribolovce: na dvije godine odgađa se obveza elektroničkog evidentiranja ulova",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Ministarstvo poljoprivrede — pomaknulo rok za elektroničko evidentiranje ulova na 2029. godinu — Zagreb"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/novi-vinodolski-crikvenica/tocno-u-podne-odrzana-zdravica-novoj-u-novom-vinodolskom-pred-3-000-posjetitelja/",
+    "title": "FOTO Točno u podne održana Zdravica Novoj u Novom Vinodolskom pred 3.000 posjetitelja",
+    "timestamp": 1798747461.1905758,
+    "root_event": "Organizatori i posjetitelji — održali manifestaciju Zdravica Novoj u podne — Novi Vinodolski"
   }
 ]

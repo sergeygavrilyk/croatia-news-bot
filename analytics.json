@@ -1,136 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 17:01:57",
-    "execution_time": 304.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 4,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Stranke talijanskog lijevog centra dogovorile zajednički program za iz → Геоблок (Događaji u Italiji nisu izravno povezani s Hrvatskom ili Ukrajinom) | Сутності: Italija, Giorgia Meloni, Ukrajina",
-        "• SDP i Možemo! mogu pobijediti HDZ, a ipak ostati bez vlasti. Ni 70 man → Вже публікувалось (Koalicija je već spomenuta u povijesti) | Сутності: SDP, Možemo, Hrvatska",
-        "• Maloljetnik koji je bježao policiji prekršajno prijavljen zbog posjedo → Побут інших міст (Lokalni incident u Sesvetama) | Сутності: Sesvete, policija, maloljetnik",
-        "• Što se događa u Orašcu? Tijekom izvođenja radova došlo je do dva ključ → Побут інших міст (Lokalni komunalni projekt u Orašcu) | Сутності: Orašac, Emilio Puljizević, Gradsko vijeće",
-        "• U listopadu obujam građevinskih radova 0,9 posto veći nego lani → Не за тематикою (Statistički podaci o građevinarstvu nisu praktična informacija) | Сутності: DZS, Hrvatska, građevinarstvo",
-        "• U crikveničkoj knjižnici proslavili deseti rođendan mačka Cara Edgara → Побут інших міст (Lokalna vijest iz Crikvenice) | Сутності: Crikvenica, knjižnica, mačak",
-        "• Hajdaš Dončić i Benčić: Plenković danas predstavio novu koruptivno-trg → Вже публікувалось (Političke izjave bez novih odluka) | Сутності: Siniša Hajdaš Dončić, Sandra Benčić, Sabor"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Вже публікувалось": 2,
-        "Побут інших міст": 3,
-        "Не за тематикою": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
-        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala",
-        "[тег RSS nogomet] Najbolji sportaš Argentine je nogometaš, ali nije Leo Messi. Nagradu je dobio kapetan Boca Juniorsa",
-        "[тег RSS sport] Filip Zubčić odlučio preskočiti noćni slalom u Madonni di Campiglio"
-      ]
-    },
-    "backlog": {
-      "total_size": 9,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 3
-      }
-    },
-    "published": {
-      "total": 0,
-      "ukraine_priority": 0,
-      "with_images": 0,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {}
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": null
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": true,
-    "errors_count": 0,
-    "gemini_retries": 10,
-    "batch_size": 6,
-    "filter_candidates_limit": 40
-  },
-  {
     "timestamp": "2026-12-22 20:01:59",
     "execution_time": 642.8,
     "funnel": {
@@ -10567,6 +10436,106 @@
     },
     "published_by_model": {
       "gemma-4-31b-it": 2
+    }
+  },
+  {
+    "timestamp": "2026-12-31 20:02:04",
+    "execution_time": 262.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "тег RSS sport": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Novi nalaz vrste Brissus unicolor. Lovio brancine pa našao ljušturu ne → Не за тематикою (Знахідка мушлі їжака на Пагу) | Сутності: Pag, Matija Špoljar, Brissus unicolor, ljuštura",
+        "• Rabljani 14. veljače biraju 56 članova vijeća mjesnih odbora → Побут інших міст (Вибори до місцевих рад на Рабу) | Сутності: Rab, mjesni odbori, Gradsko vijeće, 14. veljače",
+        "• Hakeri možda već imaju vaš e-mail i OIB. Evo kako im otežati posao → Вже публікувалось (Поради щодо витоку даних після хакерських атак) | Сутності: PBZ, OTP banka, HPB, OIB, Konzum",
+        "• Zagrijavanje za doček Nove godine: Korzo postaje najveća disco pozorni → Побут інших міст (Святкування Нового року в Рієці) | Сутності: Korzo, Rijeka, Disco Fever Tribute Band",
+        "• Dobio 3050 eura kazne zbog prodaje pirotehnike → Побут інших міст (Штраф за продаж піротехніки у Загребі) | Сутності: Zagreb, Dubrava, PUZ, 3050 eura",
+        "• FOTO Cresani u podne ispratili Staru godinu: “Svima zdravlja i da se o → Побут інших міст (Святкування Нового року на Цресі) | Сутності: Cres, Trg Frane Petrića, Macaklini",
+        "• Konzumacija ultra-procesirane hrane ne mora voditi u bolest, ali uz od → Світовий шум (Дослідження про ultra-processed food) | Сутності: European Heart Journal, Harvard T.H. Chan School, Boston",
+        "• Novi Zeland, Australija i veliki dio Azije proslavili ulaz u Novu godi → Геоблок (Святкування Нового року в Австралії та Азії) | Сутності: Novi Zeland, Australija, Sydney, Harbour Bridge",
+        "• Dobra vijest za ribolovce: na dvije godine odgađa se obveza elektronič → Дубль (Дублікат новини ID 2) | Сутності: Ministarstvo poljoprivrede, elektroničko evidentiranje ulova, 1. siječnja 2029.",
+        "• FOTO Točno u podne održana Zdravica Novoj u Novom Vinodolskom pred 3.0 → Побут інших міст (Святкування Нового року в Нові-Винодолски) | Сутності: Novi Vinodolski, Zdravica Novoj, Dom kulture"
+      ],
+      "rejected_by_reason": {
+        "Не за тематикою": 1,
+        "Побут інших міст": 5,
+        "Вже публікувалось": 1,
+        "Світовий шум": 1,
+        "Геоблок": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma"
+      ]
+    },
+    "backlog": {
+      "total_size": 2,
+      "sources": {
+        "Zadarski list": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 1,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
