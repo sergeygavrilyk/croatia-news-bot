@@ -1212,7 +1212,7 @@
   }
  },
  "2026-12-31": {
-  "runs": 9,
+  "runs": 10,
   "tasks": {
    "filter": {
     "gemini-3.5-flash-lite": {
@@ -1231,8 +1231,8 @@
      "unavailable": 1
     },
     "gemma-4-31b-it": {
-     "calls": 9,
-     "ok": 1,
+     "calls": 10,
+     "ok": 2,
      "unavailable": 8
     }
    },
@@ -1243,11 +1243,11 @@
      "published": 3
     },
     "gemini-3.6-flash": {
-     "calls": 9,
+     "calls": 10,
      "deadline": 1,
      "ok": 4,
      "published": 12,
-     "unavailable": 4
+     "unavailable": 5
     },
     "gemini-3.8-flash": {
      "calls": 3,
@@ -1263,9 +1263,12 @@
      "unavailable": 1
     },
     "gemma-4-31b-it": {
-     "calls": 5,
-     "ok": 1,
-     "published": 3,
+     "calls": 6,
+     "ok": 2,
+     "published": 5,
+     "rejected": {
+      "сувора перевірка": 1
+     },
      "unavailable": 4
     }
    }
