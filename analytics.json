@@ -1,140 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 10:01:43",
-    "execution_time": 459.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "тег RSS košarka": 1,
-        "тег RSS nogomet": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Humanost i kreativnost u Gračacu; Božićni sajam OŠ Nikole Tesle donira → Побут інших міст (Подія в Грачаці, не стосується Задара) | Сутності: OŠ Nikole Tesle, Gračac, Zaratinići",
-        "• Kako odabrati i sačuvati božićno drvce tijekom blagdana? Donosimo vodi → Світовий шум (Поради щодо догляду за ялинкою) | Сутності: božićno drvce, vodič, savjeti",
-        "• Zbog povećanog broja oboljelih od gripe i COVID-a posebne mjere u šibe → Побут інших міст (Локальні медичні заходи в Шибенику) | Сутності: Opća bolnica Šibenik, gripe, COVID-19",
-        "• Policija upozorava građane uoči blagdana; Pazite na džepare u gužvama  → Вже публікувалось (Загальні поради поліції, що вже згадувалися) | Сутності: policija, džepari, blagdani",
-        "• VIDEO Plamen sukljao iz zemlje na više mjesta. Vatrogasci objavili sni → Побут інших міст (Інцидент у Марінічах біля Рієки) | Сутності: Marinići, Rijeka, vatrogasci",
-        "• Dalmatinska pisma, bodulska ćakula i zafrkancija; na Večeri Žirjana u  → Побут інших міст (Культурна подія в Шибенику) | Сутності: Žirje, Šibenik, Jedra riječi",
-        "• Vedran Mezei održao predavanje: ‘Četiri sudbine, jedan zavičaj - priče → Побут інших міст (Подія в Дубровнику) | Сутності: Vedran Mezei, Župa dubrovačka, Srebreno",
-        "• Biskup Roko podijelio sakrament krštenja malom Roku, sedmom djetetu u  → Побут інших міст (Релігійна подія в Дубровнику) | Сутності: Roko Glasnović, Dubrovnik, krštenje"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 6,
-        "Світовий шум": 1,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 17,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Jadera s nizom osobnih rekorda zaključili Prvenstvo Hrvatske u Rijeci, štafeta osma",
-        "[тег RSS košarka] VIDEO Klay Thompson je stigao do brojke od 3000 pogođenih trica. No, jedan igrač je daleko iznad svi",
-        "[тег RSS nogomet] Aleksander Čeferin usporedio Rusiju i Izrael. Čelnik UEFA-e udario i na “licemjerne europske politič"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "023": 8
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 9,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-22 11:01:46",
     "execution_time": 254.4,
     "funnel": {
@@ -10627,6 +10492,97 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2026-12-31 11:01:51",
+    "execution_time": 212.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 2,
+        "fudbalerka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 9,
+      "rejection_reasons_list": [
+        "• Zadarski glumac Duško Modrinić nominiran za nagradu Zlatni Studio 2027 → Світовий шум (Номінація актора на премію) | Сутності: Duško Modrinić, Zlatni Studio 2027, HNK Osijek",
+        "• Na Veli žal došli i Opatijski kukali → Побут інших міст (Зимове купання в Малому Лошині) | Сутності: Mali Lošinj, Velo žale, Alice Papini",
+        "• Što se na Silvestrovo nikako ne smije raditi? Donosimo pregled najzani → Світовий шум (Народні звичаї та вірування) | Сутності: Silvestrovo, pape Silvestra I, Hrvatska",
+        "• Županija prvi put financira udruge za zaštitu životinja, evo koliko no → Побут інших міст (Фінансування тварин у Шибеник-Книнській жупанії) | Сутності: Šibensko-kninska županija, zaštita životinja",
+        "• Država prodaje dvia poslovna prostora u Drnišu. Pogledajte kolika je p → Побут інших міст (Продаж нерухомості в Дрніші) | Сутності: Državne nekretnine, Drniš, Zagreb",
+        "• Industrijska zona Bakar traži čelnu osobu → Побут інших міст (Конкурс на директора в Бакарі) | Сутності: Industrijska zona Bakar, Kukuljanova",
+        "• Šibenska policija nastavila s represivnim akcijama: maloljetniku oduze → Побут інших міст (Вилучення піротехніки в Шибенику) | Сутності: Šibenska policija, Šibenik, Mir i dobro",
+        "• Zbog dočeka Nove posebna regulacija prometa, evo do kada će riva biti  → Побут інших міст (Перекриття вулиць у Шибенику) | Сутності: Šibenska riva, Šibenik, Neno Belan",
+        "• Sabor UDVDR PGŽ u Kraljevici, dodjeljene Zlatne značke → Побут інших міст (Збори ветеранів у Кралевиці) | Сутності: UDVDR PGŽ, Kraljevica, Slavko Barić"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 2,
+        "Побут інших міст": 7
+      },
+      "updates_marked": 1,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadarski vaterpolisti imaju veliko srce; Kupnjom njihova novog kalendara za 2027. cijelu godinu poma",
+        "[тег RSS sport] Senzacija na Winteru; Učenici zadarske Gimnazije Jurja Barakovića na šesterce izbacili MNK Korlat!",
+        "[fudbalerka] \"Na teću”, lavlja griva, fudbalerka, punđa na spuža, konkun: priznajte - i vi ste bar jednu od njih "
+      ]
+    },
+    "backlog": {
+      "total_size": 9,
+      "sources": {
+        "Zadarski list": 4,
+        "Slobodna dalmacija": 2,
+        "023": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
     "batch_size": 3,
     "filter_candidates_limit": 25,
     "published_by_model": {
