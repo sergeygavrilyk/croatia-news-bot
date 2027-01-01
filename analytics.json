@@ -1,116 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 10:02:06",
-    "execution_time": 228.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 9,
-      "rejected_by_rule": {
-        "тег RSS sport": 3,
-        "sport": 1,
-        "utakmica": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 2,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Srpska dvostruka igra razbjesnila Moskvu: Američki obavještajci otkril → Геоблок (Сербія) | Сутності: New York Times, GRU, Moskva",
-        "• Matijevića prije sjednice Vlade pitali hoće li biti novi ministar: ‘Ja → Вже публікувалось (Політичні коментарі та кадрові зміни) | Сутності: Ivan Matijević, Andrej Plenković, Vlada",
-        "• U nedjelju blagoslov početka radova na izgradnji crkve u Novoj Mokošic → Побут інших міст (Дубровник) | Сутності: Nova Mokošica, Roko Glasnović, Dubrovačka biskupija",
-        "• Habijan žestoko odgovorio Hajdašu Dončiću: “Smjena Turudića? To je ska → Вже публікувалось (Політичні суперечки) | Сутності: Damir Habijan, Siniša Hajdaš Dončić, Hrvatski radio"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Вже публікувалось": 2,
-        "Побут інших міст": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 8,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Sjajan kraj godine za mladu zadarsku atletičarku; Erin Matulić osvojila srebro s novim osobnim rekor",
-        "[sport] Uoči Božića gradonačelnik Šime Erlić posjetio nadbiskupa Zgrablića; Razgovarali o velikoj obljetnici",
-        "[тег RSS sport] VK Jadran zaključio uspješnu 2026. godinu; Dva naslova državnih prvaka i sjajni nastupi na europskoj",
-        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
-        "[URL /sport/] Leonardo Bulić ponovno na čelu kluba, Borni Butijeru priznanje za europsku broncu",
-        "[тег RSS sport] Novak Đoković okončao suradnju s trenerom Viktorom Troickim. Surađivali su nešto više od pola godine",
-        "[тег RSS košarka] NBA liga ima novi klub. Vlasnica Walmarta iskeširala 13 milijardi dolara za dodjelu franšize",
-        "[тег RSS košarka] Pobjede Wizardsa, Pistonsa i Mavericksa. Warriorsi izgubili bez Curryja, Greena i Horforda",
-        "[promo] Lukos Group otvorio Showroom u Rijeci"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "023": 6,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-23 11:02:18",
     "execution_time": 323.7,
     "funnel": {
@@ -10514,6 +10403,122 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemma-4-31b-it": 3
+    }
+  },
+  {
+    "timestamp": "2027-01-01 11:01:45",
+    "execution_time": 385.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 24,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 10,
+      "rejection_reasons_list": [
+        "• Hoće li Nova Postira riješiti probleme povezanosti Elafitskih otoka? E → Вже публікувалось (Брод Nova Postira) | Сутності: Nova Postira, Jadrolinija, Dalmont, Dubrovnik",
+        "• Papa u novogodišnjoj poruci upozorio protiv “slavljenja moći” → Геоблок (Ватикан) | Сутності: Papa Lav, Bazilika svetog Petra",
+        "• Na Jahorini tijekom skijanja preminuo 15-godišnjak iz Hrvatske → Геоблок (Боснія і Герцеговина) | Сутності: Jahorina, Hina, Sarajevo",
+        "• Pušači, ovo morate znati! Kupujete duhan i sami ‘motate‘ cigarete? Evo → Не за тематикою (Торгівля тютюном) | Сутності: Hrvatska",
+        "• Zagrebački vatrogasci gasili 23 požara, većih požara nije bilo → Побут інших міст (Загреб) | Сутності: Zagreb, Javna vatrogasna postrojba",
+        "• Mila iz Polače prva je beba rođena u zadarskoj bolnici u 2027. godini → Дубль (Новина 3) | Сутності: Opća bolnica Zadar, Mila, Polača",
+        "• Senzacionalno otkriće u Veneciji; Pronađena izgubljena polovica vela k → Вже публікувалось (Вел королеви Єлизавети) | Сутності: Iva Jazbec Tomaić, Danijel Ciković, Ana Jordan Knežević, Zadar",
+        "• Nova godina bez prekida struje i vode, navečer Kanella na Trgu, a sutr → Вже публікувалось (Доček та кінотеатр) | Сутності: Zadar, Trg Petra Zoranića, CineStar",
+        "• Tragedija na Jahorini: tijekom noćnog skijanja preminuo 15-godišnjak i → Дубль (Новина 4) | Сутності: Jahorina, Hina, Sarajevo",
+        "• Zadrani na otvorenom prostoru stare gradske jezgre dočekali Novu 2027. → Вже публікувалось (Доček у Задарі) | Сутності: Zadar, Nina Badrić, Trg Petra Zoranića"
+      ],
+      "rejected_by_reason": {
+        "Вже публікувалось": 4,
+        "Геоблок": 2,
+        "Не за тематикою": 1,
+        "Побут інших міст": 1,
+        "Дубль": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 14,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Hrvatska svladala Kazahstan na otvaranju United Cupa. Mješoviti parovi donijeli odlučujući bod"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Slobodna dalmacija": 4,
+        "023": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 5,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]
