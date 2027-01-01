@@ -1,124 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 09:01:48",
-    "execution_time": 442.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 15,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "sport": 1,
-        "тег RSS sport": 1,
-        "igrač": 1,
-        "utakmica": 1,
-        "URL /sport/": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 9,
-      "rejection_reasons_list": [
-        "• Dočekajte 2027. na Lošinju u Hotelu Bellevue: Novogodišnja večera uz g → Реклама (Пропозиція готельних послуг) | Сутності: Hotel Bellevue, Lošinj, Dina Petrić",
-        "• Biskup Roko Glasnović predslavit će polnoćku u dubrovačkoj katedrali,  → Побут інших міст (Релігійна служба в Дубровнику) | Сутності: Roko Glasnović, Dubrovnik, katedrala Gospe Velike",
-        "• Dina 3: Završetak sage u znaku spektakularne akcije i bledunjavih kara → Світовий шум (Рецензія на фільм) | Сутності: Dina 3, Denis Villeneuve, Paul Atreides",
-        "• Aquapark, novi tobogan i beach barovi. Ovako će izgledati obnovljena G → Побут інших міст (Ремонт пляжу в Кріквениці) | Сутності: Gradska plaža, Crikvenica, Primorsko-goranska županija",
-        "• Bio je simbol američke filmske mačo-kulture, a onda je pokazao da je p → Геоблок (Смерть актора в США) | Сутності: Clint Eastwood, USA, Hollywood",
-        "• Zaštitar na klizalištu u Đurđevcu djeci uzvikivao “Za dom spremni”. Po → Побут інших міст (Інцидент в іншому місті) | Сутності: Đurđevac, PU Koprivničko-križevačka, Za dom spremni",
-        "• Zelena tržnica u Perušiću čeka tehnički prijem → Побут інших міст (Будівництво ринку в Перушичі) | Сутності: Zelena tržnica, Perušić, Ivica Turić-Bećar",
-        "• Plakat za Dan mladosti izazvao je skandal: Nagrađeni rad bio je preuze → Побут інших міст (Виставка в Рієці) | Сутності: Sumrak simbola, Rijeka, Marko Golub",
-        "• Gripa se nezaustavljivo širi. U tjedan dana više od 3.600 novih slučaj → Дубль (Дублікат новини 3) | Сутності: HZJZ, Hrvatska, gripa"
-      ],
-      "rejected_by_reason": {
-        "Реклама": 1,
-        "Побут інших міст": 5,
-        "Світовий шум": 1,
-        "Геоблок": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 7,
-      "rejected_by_code_examples": [
-        "[sport] Uoči Božića gradonačelnik Šime Erlić posjetio nadbiskupa Zgrablića; Razgovarali o velikoj obljetnici",
-        "[тег RSS sport] VK Jadran zaključio uspješnu 2026. godinu; Dva naslova državnih prvaka i sjajni nastupi na europskoj",
-        "[igrač] Uplatio 12 eura na Eurojackpotu pa osvojio više od 190.000: dobitak ide u Hrvatsku!",
-        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
-        "[URL /sport/] Leonardo Bulić ponovno na čelu kluba, Borni Butijeru priznanje za europsku broncu",
-        "[promo] Lukos Group otvorio Showroom u Rijeci"
-      ]
-    },
-    "backlog": {
-      "total_size": 6,
-      "sources": {
-        "023": 6
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1,
-      "gemini-3.5-flash-lite": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemini-3.5-flash-lite"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 4,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.5-flash-lite": 3
-    }
-  },
-  {
     "timestamp": "2026-12-23 10:02:06",
     "execution_time": 228.0,
     "funnel": {
@@ -10545,5 +10426,94 @@
     "translation_rejected": [
       "чужий алфавіт: Шيمه Шيمه Шيمه, — Senzacionalno otkriće u Veneciji; Pronađena izgubljena polovica vela k"
     ]
+  },
+  {
+    "timestamp": "2027-01-01 10:01:59",
+    "execution_time": 242.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 1,
+      "rejected_by_rule": {
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Ovo je deset najvažnijih događaja u godini iza nas: Kako su ideološke  → Побут інших міст (Реорганізація комунальних служб у Рієці) | Сутності: Iva Rinčić, Rijeka, SDP",
+        "• Novogodišnja noć: dijete u Vrsima teško ozlijeđeno pirotehnikom, u Nov → Дубль (Об'єднує події з ID 2 та 8) | Сутності: Vrsima, Novigradu, policija",
+        "• Miletić objavio da preuzima Mostovu organizaciju u 7. izbornoj jedinic → Не за тематикою (Внутрішньопартійна перестановка в Most) | Сутності: Marin Miletić, Most, 7. izborna jedinica",
+        "• Frankovićeva novogodišnja čestitka: ‘Naš je cilj graditi Dubrovnik u k → Побут інших міст (Новорічне привітання мера Дубровника) | Сутності: Mato Franković, Dubrovnik",
+        "• Kardinal Bozanić predvodio misu zahvalnicu na Kaptolu, biskup Šaško up → Не за тематикою (Релігійна служба в Загребі) | Сутності: Kardinal Bozanić, Kaptolu, Zagreb",
+        "• Danijela Grbelja i Aljoša Vuković uvršteni na listu Top 100 europskih  → Не за тематикою (Поети з Шибеника) | Сутності: Danijela Grbelja, Aljoša Vuković, Šibenik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Дубль": 1,
+        "Не за тематикою": 3
+      },
+      "updates_marked": 1,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[URL /sport/] Hrvatska svladala Kazahstan na otvaranju United Cupa. Mješoviti parovi donijeli odlučujući bod"
+      ]
+    },
+    "backlog": {
+      "total_size": 8,
+      "sources": {
+        "Slobodna dalmacija": 4,
+        "023": 4
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 1,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 2
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 1,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
+    }
   }
 ]

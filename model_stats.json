@@ -1276,7 +1276,7 @@
   }
  },
  "2027-01-01": {
-  "runs": 2,
+  "runs": 3,
   "tasks": {
    "filter": {
     "gemini-3.5-flash-lite": {
@@ -1293,19 +1293,20 @@
      "ok": 1
     },
     "gemma-4-31b-it": {
-     "calls": 2,
+     "calls": 3,
+     "ok": 1,
      "unavailable": 2
     }
    },
    "translate": {
     "gemini-3.6-flash": {
-     "calls": 2,
-     "unavailable": 2
+     "calls": 3,
+     "unavailable": 3
     },
     "gemma-4-31b-it": {
-     "calls": 2,
-     "ok": 2,
-     "published": 5,
+     "calls": 3,
+     "ok": 3,
+     "published": 8,
      "rejected": {
       "чужий алфавіт": 1
      }
