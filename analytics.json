@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 08:01:57",
-    "execution_time": 315.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 5,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "igrač": 1,
-        "URL /sport/": 1,
-        "тег RSS košarka": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Umro je Clint Eastwood → Світовий шум (Смерть американського актора) | Сутності: Clint Eastwood, Susie Arons, California",
-        "• Čitaju li Hrvati još književne časopise? Nova Istra otvorila pitanje n → Не за тематикою (Випуск літературного журналу) | Сутності: Nova Istra, Veljko Barbieri",
-        "• ‘Priča sa zapadne strane‘ na šibenski način: on je ‘ćaća i mater‘ proj → Побут інших міст (Відгук про ТЦ в Шибенику) | Сутності: Lana Lazović, Dalmare, Šibenik",
-        "• Proglašene najbolje knjižare u Hrvatskoj. Evo tko je osvojio nagrade z → Не за тематикою (Рейтинг книжках) | Сутності: Menart, Hoću knjigu, Nina Obuljen",
-        "• Vlaho Kovačević: \"Postali smo pomalo prefrigani: naučili smo govoriti  → Побут інших міст (Презентація книги в Спліті) | Сутності: Vlaho Kovačević, Sveučilište u Splitu",
-        "• Ovih 13 hrvatskih knjiga proglašeno je najljepše oblikovanima, predsta → Не за тематикою (Дизайн книг) | Сутності: hsl, Stiftung Buchkunst, Zagrebačka knjižnica",
-        "• Preminuo Clint Eastwood, glumac i redatelj kojeg su proslavili vestern → Дубль (Смерть Клінта Іствуда) | Сутності: Clint Eastwood, Susie Arons, California",
-        "• Biskup Medo o opasnom otpadu u Lici: “Zdravlje ljudi mora biti ispred  → Не за тематикою (Різдвяне послання єпископа) | Сутності: Biskup Marko Medo, Gospić",
-        "• Tradicionalni Božićni domjenak Darka Milinovića: ‘Smisao Božića je unu → Побут інших міст (Різдвяний прийом у Госпічі) | Сутності: Darko Milinović, Gospić",
-        "• Što se krije iza propusta CRBC-a? Mislili smo da je riječ samo o pukot → Дубль (Проблеми мосту Пелешац) | Сутності: CRBC, Pelješac, Stanislav Soldo",
-        "• Europa čuva poziciju vodeće svjetske turističke regije, ali pred njom  → Геоблок (Туризм в Європі) | Сутності: UN Tourisma, EU",
-        "• Ogranak Matice hrvatske u Dubrovniku objavio novi broj časopisa \"Dubro → Побут інших міст (Журнал у Дубровнику) | Сутності: Matica hrvatska, Dubrovnik",
-        "• BYD stigao u Rijeku: PSC Primorje odabrano za realizaciju ambicioznog  → Побут інших міст (Продаж авто в Рієці) | Сутності: BYD, PSC Primorje, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Світовий шум": 1,
-        "Не за тематикою": 4,
-        "Побут інших міст": 5,
-        "Дубль": 2,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 3,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] VK Jadran zaključio uspješnu 2026. godinu; Dva naslova državnih prvaka i sjajni nastupi na europskoj",
-        "[igrač] Uplatio 12 eura na Eurojackpotu pa osvojio više od 190.000: dobitak ide u Hrvatsku!",
-        "[URL /sport/] Leonardo Bulić ponovno na čelu kluba, Borni Butijeru priznanje za europsku broncu",
-        "[тег RSS košarka] Košarkašica Zadar Plusa upisala nevjerojatna 32 skoka na gostovanju: “Za ovaj učinak treba biti skro",
-        "[тег RSS košarka] Član Kuće slavnih FIBA-e u Rijeci pohvalio izbornika hrvatske reprezentacije: “Hrvatska se s njime d"
-      ]
-    },
-    "backlog": {
-      "total_size": 8,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 5,
-        "Slobodna dalmacija": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 1,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 2
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-23 09:01:48",
     "execution_time": 442.1,
     "funnel": {
@@ -10535,5 +10429,121 @@
     "published_by_model": {
       "gemma-4-31b-it": 3
     }
+  },
+  {
+    "timestamp": "2027-01-01 09:01:49",
+    "execution_time": 236.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "šport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 6,
+      "rejection_reasons_list": [
+        "• Pogledajte što vam sve donosi novi broj Dubrovačkog vjesnika → Реклама (Promocija tiska) | Сутності: Dubrovački vjesnik, Moskar, Dubrovnik",
+        "• Saborska godina. Raspala se vladajuća koalicija HDZ-a i DP-a, većina p → Вже публікувалось (Підсумки роботи парламенту) | Сутності: Hrvatski sabor, HDZ, DP, Ustavni sud",
+        "• Što se krije iza propusta CRBC-a? Mislili smo da je riječ samo o pukot → Вже публікувалось (Проблеми мосту) | Сутності: CRBC, Pelješki most, Kina, Crna Gora",
+        "• Pezo uputio novogodišnju čestitku stanovnicima Dubrovačko-neretvanske  → Світовий шум (Політична привітальна заява) | Сутності: Blaž Pezo, Dubrovačko-neretvanska županija",
+        "• Šibenčane je u novogodišnju noć na trgu ispred Katedrale uveo Neno Bel → Побут інших міст (Doček u Šibeniku) | Сутності: Šibenik, Neno Belan, Kruder & Dorfmeister",
+        "• Nakon Plavog orkestra i Crvene jabuke, za zabavu na Stradunu se pobrin → Побут інших міст (Doček u Dubrovniku) | Сутності: Adi Šoše, Stradun, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Реклама": 1,
+        "Вже публікувалось": 2,
+        "Світовий шум": 1,
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[šport] Franković i Pezo obišli dežurne službe uoči novogodišnje noći",
+        "[URL /sport/] Pred nama je godina bez OI, SP-a ili EURO-a u nogometu, ali puna izazova za hrvatske sportaše"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "023": 3,
+        "Slobodna dalmacija": 2
+      }
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 1,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 2
+    },
+    "translation_rejected_by_model": {
+      "gemma-4-31b-it": {
+        "чужий алфавіт": 1
+      }
+    },
+    "translation_rejected": [
+      "чужий алфавіт: Шيمه Шيمه Шيمه, — Senzacionalno otkriće u Veneciji; Pronađena izgubljena polovica vela k"
+    ]
   }
 ]
