@@ -1,59 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/latvijska-radiotelevizija-otkazala-prijenos-novogodisnjeg-koncerta-iz-beca/",
-    "title": "Latvijska radiotelevizija otkazala prijenos Novogodišnjeg koncerta iz Beča",
-    "timestamp": 1798661088.665823,
-    "root_event": "Latvijska radiotelevizija — Otkazala prijenos Novogodišnjeg koncerta iz Beča — Latvija / Beč"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/sinj-zasad-izbjegao-prijevremene-izbore-bulja-i-dalje-pozivaju-na-ostavku/",
-    "title": "Sinj zasad izbjegao prijevremene izbore, Bulja i dalje pozivaju na ostavku",
-    "timestamp": 1798661088.665823,
-    "root_event": "Gradsko vijeće Sinja — Prihvatilo privremeno financiranje grada — Sinj"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zracna-luka-ruder-boskovic-biljezi-trecu-uzastopnu-rekordnu-godinu-sve-snaznija-pozicija-dubrovnika-na-medunarodnoj-karti-zracnog-prometa-1598260",
-    "title": "Zračna luka Ruđer Bošković bilježi treću uzastopnu rekordnu godinu: sve snažnija pozicija Dubrovnika na međunarodnoj karti zračnog prometa",
-    "timestamp": 1798661088.665823,
-    "root_event": "Zračna luka Ruđer Bošković — Ostvarila rekord u broju putnika — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/dodik-zeli-deviznu-pricuvu-bih-usmjeriti-u-investicije-strahuje-se-od-sloma-marke/",
-    "title": "Dodik želi deviznu pričuvu BiH usmjeriti u investicije, strahuje se od sloma marke",
-    "timestamp": 1798661088.665823,
-    "root_event": "Milorad Dodik — Predložio preusmjeravanje deviznih pričuva CB BiH — BiH"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/srd-je-grad-o-dubrovackim-kinematografima-to-je-kuca-politickog-prevrata-ravnatelja-je-politika-prvo-dovela-a-zatim-i-odvela-1598259",
-    "title": "Srđ je Grad o dubrovačkim Kinematografima: To je kuća političkog prevrata. Ravnatelja je politika prvo dovela, a zatim i odvela",
-    "timestamp": 1798661088.665823,
-    "root_event": "Stranka Srđ je Grad — Kritizirala smjenu ravnatelja Kinematografa — Dubrovnik"
-  },
-  {
-    "url": "https://www.novilist.hr/rijeka-regija/opatija/foto-poceli-radovi-na-zgradi-opatijskog-hotela-zagreb/",
-    "title": "FOTO Počeli radovi na zgradi opatijskog Hotela Zagreb",
-    "timestamp": 1798661088.665823,
-    "root_event": "Građevinari — Započeli radove na obnovi Hotela Zagreb — Opatija"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/vijesti/hrvatska-i-svijet/u-iducoj-godini-dolaze-nam-stroze-kazne-za-prometne-prekrsaje-a-posebno-za-1598252",
-    "title": "U idućoj godini dolaze nam strože kazne za prometne prekršaje, a posebno za.....",
-    "timestamp": 1798661088.665823,
-    "root_event": "Vlada RH — Uputila u Sabor izmjene Zakona o sigurnosti prometa na cestama — Hrvatska"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/hrvatska/iz-modernizacijskog-fonda-65-milijuna-eura-za-zelena-putnicka-plovila-i-dizalice-topline/",
-    "title": "Iz Modernizacijskog fonda 65 milijuna eura za zelena putnička plovila i dizalice topline",
-    "timestamp": 1798661088.665823,
-    "root_event": "Ministarstvo zaštite okoliša — Objavilo pozive iz Modernizacijskog fonda — Hrvatska"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/video-direktor-tvrtke-kering-u-cijem-je-vlasnistvu-i-gucci-ispricao-se-jer-je-vip-kupce-nazvao-kravama-muzarama/",
-    "title": "VIDEO Direktor tvrtke Kering u čijem je vlasništvu i Gucci ispričao se jer je VIP kupce nazvao “kravama muzarama”",
-    "timestamp": 1798661088.665823,
-    "root_event": "Luca de Meo — Ispričao se zbog uvreda na račun kupaca Guccija — Pariz"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/kim-jong-un-obecao-putinu-svu-mogucu-potporu/",
     "title": "Kim Jong Un obećao Putinu svu moguću potporu",
     "timestamp": 1798704235.1782937,
@@ -586,5 +532,77 @@
     "title": "FOTO Točno u podne održana Zdravica Novoj u Novom Vinodolskom pred 3.000 posjetitelja",
     "timestamp": 1798747461.1905758,
     "root_event": "Organizatori i posjetitelji — održali manifestaciju Zdravica Novoj u podne — Novi Vinodolski"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/litva-preuzela-rotirajuce-predsjedanje-vijecem-eu-a-ovo-je-pet-prioriteta-za-sljedecih-sest-mjeseci/",
+    "title": "Litva preuzela rotirajuće predsjedanje Vijećem EU-a, ovo je pet prioriteta za sljedećih šest mjeseci",
+    "timestamp": 1798790568.218905,
+    "root_event": "Литва — перебрала ротаційне головування в Раді ЄС — у ЄС"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/sci-tech/tehnologija/grcka-povukla-potez-bez-presedana-u-eu-u-djeca-mlada-od-15-godina-vise-ne-smiju-na-drustvene-mreze/",
+    "title": "Grčka povukla potez bez presedana u EU-u: Djeca mlađa od 15 godina više ne smiju na društvene mreže",
+    "timestamp": 1798790568.218905,
+    "root_event": "Греція — заборонила соцмережі дітям до 15 років — у Греції"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/povijesna-zabrana-u-velikoj-britaniji-rodeni-poslije-2008-nikad-u-zivotu-nece-legalno-moci-kupiti-cigarete/",
+    "title": "Povijesna zabrana u Velikoj Britaniji. Rođeni poslije 2008. nikad u životu neće legalno moći kupiti cigarete",
+    "timestamp": 1798790568.218905,
+    "root_event": "Велика Британія — запровадила довічну заборону продажу сигарет народженим після 2008 року — у Великій Британії"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/sto-se-krije-iza-propusta-crbc-a-mislili-smo-da-je-rijec-samo-o-pukotinama-a-onda-smo-zavirili-u-proslost-kineza-1597085",
+    "title": "Što se krije iza propusta CRBC-a? Mislili smo da je riječ samo o pukotinama, a onda smo zavirili u prošlost Kineza...",
+    "timestamp": 1798790568.218905,
+    "root_event": "Китайська компанія CRBC — аналіз попередніх будівельних порушень підрядника у контексті тріщин Пелєшацького мосту — у Хорватії та Чорногорії"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/trump-poslao-poruku-iranu-o-novim-napadima-iz-teherana-odmah-stigao-ostar-odgovor-spremni-smo-za-rat/",
+    "title": "Trump poslao poruku Iranu o novim napadima, iz Teherana odmah stigao oštar odgovor: “Spremni smo za rat!”",
+    "timestamp": 1798790568.218905,
+    "root_event": "Дональд Трамп та Іран — обмінялися різкими заявами щодо можливих нових ударів — у США та Ірані"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/neretva/pobuna-u-dalmaciji-nitko-nece-tude-smece-sinj-i-ploce-ustali-protiv-ministrice-vuckovic-tko-ce-odgovarati-1598422",
+    "title": "Pobuna na jugu, nitko neće tuđe smeće: Ploče ustale protiv ministrice Vučković: ‘Tko će odgovarati?‘",
+    "timestamp": 1798790568.218905,
+    "root_event": "Міста Плоче і Сінь — виступили проти планів міністерства щодо розміщення відходів — у Далмації"
+  },
+  {
+    "url": "https://www.novilist.hr/ostalo/sci-tech/tehnologija/covjek-bi-vec-ove-godine-mogao-izgubiti-kontrolu-nad-vlastitim-izumom-ovo-je-najveci-izazov-u-povijesti/",
+    "title": "Čovjek bi već ove godine mogao izgubiti kontrolu nad vlastitim izumom: “Ovo je najveći izazov u povijesti”",
+    "timestamp": 1798790568.218905,
+    "root_event": "Мустафа Сулейман (Microsoft AI) — попередив про ризик втрати контролю над ШІ у 2027 році — у США"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/trump-je-sad-posegnuo-za-zakonom-iz-hladnog-rata-trazi-istrage-protiv-osoba-povezanih-s-komunistickom-kubom/",
+    "title": "Trump je sad posegnuo za zakonom iz Hladnog rata. Traži istrage protiv osoba povezanih s komunističkom Kubom",
+    "timestamp": 1798790568.218905,
+    "root_event": "Дональд Трамп — ініціював федеральні розслідування щодо пов'язаних із Кубою осіб за законом Холодної війни — у США"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/uz-pjesmu-ples-i-zabavu-dubrovnik-usao-u-novu-2027-godinu-1598411",
+    "title": "Uz pjesmu, ples i zabavu Dubrovnik ušao u Novu 2027. godinu",
+    "timestamp": 1798790568.218905,
+    "root_event": "Дубровник — відбулося святкування Нового 2027 року з концертами та феєрверком — на Страдуні в Дубровнику"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/gotovo-52-posto-gradana-hrvatske-namjerno-izbjegava-vijesti-portali-biljeze-velik-pad-posjecenosti/",
+    "title": "Gotovo 52 posto građana Hrvatske namjerno izbjegava vijesti. Portali bilježe velik pad posjećenosti",
+    "timestamp": 1798790568.218905,
+    "root_event": "Агентство електронних медіа (AEM) — опублікувало дослідження про уникнення новин громадянами — у Хорватії"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/crvena-jabuka-zagrijala-atmosferu-na-stradunu-krenuo-spektakl-najlude-noci-u-dubrovniku-1598404",
+    "title": "Crvena jabuka zagrijala atmosferu na Stradunu. Krenuo spektakl najluđe noći u Dubrovniku",
+    "timestamp": 1798790568.218905,
+    "root_event": "Гурт Crvena jabuka — відкрив новорічне святкування концертом — на Страдуні в Дубровнику"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/zupa/planulo-u-zupi-vatrogasci-brzom-intervencijom-sprijecili-sirenje-pozara-1598402",
+    "title": "Planulo u Župi. Vatrogasci brzom intervencijom spriječili širenje požara",
+    "timestamp": 1798790568.218905,
+    "root_event": "Пожежники DVD Župa dubrovačka — швидко локалізували пожежу на відкритій території — у Рованє (Жупа Дубровацька)"
   }
 ]

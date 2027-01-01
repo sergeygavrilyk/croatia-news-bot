@@ -1,114 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22 20:01:59",
-    "execution_time": 642.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 3,
-        "URL /sport/": 1,
-        "sportaši": 1,
-        "sporta": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 7,
-      "rejection_reasons_list": [
-        "• Što znači postotak kiše u vremenskoj prognozi i zašto ne govori koliko → Не за тематикою (Загальне пояснення прогнозу погоди) | Сутності: Nacionalna meteorološka služba, NWS, 0,25 milimetara, 40 posto",
-        "• Jandroković: Mnogi zazivaju izbore, a mole Boga da do njih ne dođe → Вже публікувалось (Коментар щодо нової більшості без рішень) | Сутності: Gordan Jandroković, Sabor, Ivan Šipić, DP, HTV",
-        "• Café Strauss poziva na novogodišnji Warm-Up Party → Реклама (Промо-анонс вечірки кафе в Опатії) | Сутності: Café Strauss, Opatija, Warm-Up Party, 31. prosinca",
-        "• Nagrađeni najljepše uređeni opatijski izlozi ovog Adventa → Побут інших міст (Місцевий конкурс вітрин в Опатії) | Сутності: Opatija, Advent, izlozi",
-        "• Anušić i Butković (HDZ): Mandat Vlade će do parlamentarnih izbora prot → Вже публікувалось (Заяви міністрів щодо нової більшості) | Сутності: Ivan Anušić, Oleg Butković, HDZ, Vlada",
-        "• Most: Plenkovićeva politička preslagivanja s onima koji su mandate dob → Вже публікувалось (Коментар опозиції щодо нової більшості) | Сутності: Most, Nikola Grmoja, Andrej Plenković, HDZ, SDP",
-        "• Predblagdansko druženje riječkoga SDP-a; Toni Štimac: “Nama je najviše → Побут інших міст (Локальна зустріч партії в Рієці) | Сутності: Rijeka, SDP, Toni Štimac, Ivica Lukanović, Circolo"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 1,
-        "Вже публікувалось": 3,
-        "Реклама": 1,
-        "Побут інших міст": 2
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Mladi plivači PK Zadar uspješni na jakom međunarodnom mitingu u Mađarskoj, Laura Župan i Adriana Kne",
-        "[URL /sport/] Square dočekuje Istru Pulu: Evo kad se igra u Gospinom polju te svi parovi i satnica četvrtfinala",
-        "[тег RSS sport] Paraolimpijka zbog pritiska studenata ostala bez počasnog doktorata",
-        "[тег RSS sport] Zrinka Ljutić šesta nakon prve vožnje slaloma u Courchevelu",
-        "[sportaši] Omišalj dodijelio 46 učeničkih i studentskih stipendija, nagrađeni i sportaši",
-        "[sporta] Objavljen natječaj za predlaganje programa manifestacija u Crikvenici"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 7,
-      "ukraine_priority": 1,
-      "with_images": 7,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 2,
-        "Slobodna dalmacija": 3,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 1,
-      "gemini-3.6-flash": 3
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 9,
-    "filter_candidates_limit": 40,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 7
-    }
-  },
-  {
     "timestamp": "2026-12-23 08:01:57",
     "execution_time": 315.0,
     "funnel": {
@@ -10536,6 +10427,113 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2027-01-01 08:01:43",
+    "execution_time": 222.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "šport": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Litva preuzela rotirajuće predsjedanje Vijećem EU-a, ovo je pet priori → Геоблок (Головування Литви в Раді ЄС) | Сутності: Litva, Vijeće EU-a, Irska, Gitanas Nausėda",
+        "• Grčka povukla potez bez presedana u EU-u: Djeca mlađa od 15 godina viš → Геоблок (Заборона соцмереж для дітей у Греції) | Сутності: Grčka, EU, Kiriakos Micotakis, Gen-Free Greece",
+        "• Povijesna zabrana u Velikoj Britaniji. Rođeni poslije 2008. nikad u ži → Геоблок (Антитютюнова заборона у Великій Британії) | Сутності: Velika Britanija, Ujedinjeno Kraljevstvo, Cancer Research UK, Michelle Mitchell",
+        "• Što se krije iza propusta CRBC-a? Mislili smo da je riječ samo o pukot → Вже публікувалось (Реакція і бекграунд щодо тріщин Пелєшацького мосту) | Сутності: CRBC, Pelješki most, Crna Gora",
+        "• Trump poslao poruku Iranu o novim napadima, iz Teherana odmah stigao o → Геоблок (Заяви США та Ірану щодо конфлікту) | Сутності: Donald Trump, Iran, Teheran, Sjedinjene Države",
+        "• Pobuna na jugu, nitko neće tuđe smeće: Ploče ustale protiv ministrice  → Побут інших міст (Локальний конфлікт щодо сміття в Плоче та Сіні) | Сутності: Ploče, Sinj, Lovornik, Mojanka, Vučković",
+        "• Čovjek bi već ove godine mogao izgubiti kontrolu nad vlastitim izumom: → Світовий шум (Абстрактні прогнози про ризики штучного інтелекту) | Сутності: Mustafa Suleyman, Microsoft, DeepMind, AI",
+        "• Trump je sad posegnuo za zakonom iz Hladnog rata. Traži istrage protiv → Геоблок (Розпорядження Трампа щодо розслідувань у США) | Сутності: Donald Trump, Bijela kuća, CIA, Kuba",
+        "• Uz pjesmu, ples i zabavu Dubrovnik ušao u Novu 2027. godinu → Не за тематикою (Локальне святкування Нового року в Дубровнику) | Сутності: Dubrovnik, Stradun, Crvena jabuka, Plavi orkestar, Mato Franković",
+        "• Gotovo 52 posto građana Hrvatske namjerno izbjegava vijesti. Portali b → Не за тематикою (Соціологічне дослідження про споживання медіа) | Сутності: AEM, Hrvatska, Ivan Burić, Marijana Grbeša Zenzerović",
+        "• Crvena jabuka zagrijala atmosferu na Stradunu. Krenuo spektakl najluđe → Дубль (Дублікат новини про концерт у Дубровнику) | Сутності: Dubrovnik, Stradun, Crvena jabuka, Plavi orkestar, Adi Šoše",
+        "• Planulo u Župi. Vatrogasci brzom intervencijom spriječili širenje poža → Побут інших міст (Локальна пожежа в Жупі Дубровацькій) | Сутності: Župa dubrovačka, Rovanja, DVD Župa dubrovačka"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 5,
+        "Вже публікувалось": 1,
+        "Побут інших міст": 2,
+        "Світовий шум": 1,
+        "Не за тематикою": 2,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[šport] Franković i Pezo obišli dežurne službe uoči novogodišnje noći",
+        "[URL /sport/] Pred nama je godina bez OI, SP-a ili EURO-a u nogometu, ali puna izazova za hrvatske sportaše"
+      ]
+    },
+    "backlog": {
+      "total_size": 5,
+      "sources": {
+        "Zadarski list": 2,
+        "Slobodna dalmacija": 1,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-4-hydrogen": 1,
+      "gemma-4-31b-it": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-4-hydrogen",
+      "translate": "gemma-4-31b-it"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemma-4-31b-it": 3
     }
   }
 ]
