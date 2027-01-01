@@ -1,94 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 15:01:57",
-    "execution_time": 171.7,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 28,
-      "rejected_by_keywords": 1,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• U Parku Gradac izvalilo se stablo. Privremeno ograđen dio šetališta → Побут інших міст (Падіння дерева у парку в Дубровнику) | Сутності: Park Gradac, Dubrovnik, stablo, šetalište",
-        "• Banka u Sloveniji mora žrtvi internetske prijevare nadoknaditi cijeli  → Геоблок (Рішення суду в Словенії щодо банку) | Сутності: Slovenija, Vrhovni sud, banka, internetska prijevara",
-        "• Franković obišao prostore TUP-a. Pogledajte kako se odvija razvoj novo → Побут інших міст (Розвиток громадського простору в Дубровнику) | Сутності: Mato Franković, TUP, Gruž, Dubrovnik",
-        "• Imela je stigla na riječku tržnicu! Blagdanski mirisi, boje i okusi na → Побут інших міст (Святкова торгівля на ринку в Рієці) | Сутності: Rijeka, riječka tržnica, imela, Rijeka plus"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Геоблок": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 13,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet vježbi za jači trbuh koje se rade stojeći, bez spuštanja na pod"
-      ]
-    },
-    "backlog": {
-      "total_size": 19,
-      "sources": {
-        "Zadarski list": 4,
-        "Slobodna dalmacija": 6,
-        "023": 9
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-23 16:01:50",
     "execution_time": 230.5,
     "funnel": {
@@ -10389,5 +10300,79 @@
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
+  },
+  {
+    "timestamp": "2027-01-01 16:01:44",
+    "execution_time": 134.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 32,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 1,
+      "rejection_reasons_list": [
+        "• Nakon dočeka Nove godine, djelatnici Čistoće očistili Stradun → Побут інших міст (прибирання в Дубровніку) | Сутності: djelatnici Čistoće, Stradun, gradonačelnik Franković, Dubrovnik"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 19,
+      "rejected_by_code_examples": [
+        "[тег RSS nogomet] Bivši napadač Rijeke vraća se u Benficu, Lens se oprostio od njega zahvalom",
+        "[тег RSS nogomet] Trener Rangersa komplimentirao Riječaninu na svojim vratima: “Imamo najboljeg vratara u ligi”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
   }
 ]
