@@ -1,158 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 12:02:06",
-    "execution_time": 467.8,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 20,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "sportaši": 1,
-        "utakmica": 1,
-        "promo": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Rusija dronovima sravnila Barič, je li ovo dokaz? Pogledajte navodnu s → Геоблок (Подія в Сербії, не стосується українців у Хорватії) | Сутності: Rusija, Barič, New York Times",
-        "• Habijan: Možemo je glasao protiv nezastarijevanja, odakle sad briga za → Вже публікувалось (Політична дискусія без нових рішень) | Сутності: Damir Habijan, Možemo, Sabor",
-        "• Završeni su Dani konavoske zelene menestre, baštine i vina, ali to nij → Побут інших міст (Локальна подія в Конавле) | Сутності: Konavle, Dani konavoske zelene menestre, Željko Pervan",
-        "• Moje mjesto pod suncem: Deset godina stvaranja sigurnog mjesta za djec → Побут інших міст (Локальна подія в Рієці) | Сутності: Moje mjesto pod suncem, Rijeka, volonteri",
-        "• Recidivist bez vozačke dozvole upravljao vozilom u zabranjenom smjeru  → Побут інших міст (ДТП в іншому місті) | Сутності: A7, Rijeka, prometna nesreća"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Вже публікувалось": 1,
-        "Побут інших міст": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Zadar večeras u Dubravi igra za Final Eight, Modrić: “Ne bježimo od toga da smo favoriti”",
-        "[тег RSS sport] Sjajan kraj godine za mladu zadarsku atletičarku; Erin Matulić osvojila srebro s novim osobnim rekor",
-        "[sportaši] Datum DU24RUN se promijenio, cilj nije: 24 sata trčanja, glazbe, dječjeg programa, druženja i podršk",
-        "[utakmica] Bliži se lov na prvi trofej: „Ne bježimo od toga da smo favoriti, ovo je za mene utakmica polusezone",
-        "[promo] INA i ove blagdane uz one kojima je najpotrebnije"
-      ]
-    },
-    "backlog": {
-      "total_size": 16,
-      "sources": {
-        "Slobodna dalmacija": 3,
-        "Zadarski list": 2,
-        "023": 11
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-4-hydrogen": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-4-hydrogen"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.8-flash",
-        "outcome": "deadline"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 12,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-4-hydrogen": 3
-    },
-    "translation_deferred": 3
-  },
-  {
     "timestamp": "2026-12-23 13:02:01",
     "execution_time": 379.9,
     "funnel": {
@@ -10502,6 +10349,99 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2027-01-01 13:01:51",
+    "execution_time": 275.8,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 28,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS nogomet": 1,
+        "тег RSS košarka": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 5,
+      "rejection_reasons_list": [
+        "• Rasprava u Njemačkoj o vatrometu nakon smrti dvoje ljudi; jedan berlin → Геоблок (Німеччина, загибель від піротехніки) | Сутності: Njemačka, Saterland, Karstadt, vatromet, Berlin",
+        "• Senka i Milomir na Silvestrovo proslavili 50 godina braka → Не за тематикою (Приватна річниця весілля) | Сутності: Senka Menciger, Milomir Menciger, Silvestrovo, 50 godina braka",
+        "• Šibenčani se po 15. put okupili na Banju na novogodišnjem kupanju - de → Побут інших міст (Шибеник, новорічне купання) | Сутності: Šibenik, plaža Banj, Ivica Lokas, Zoran Lučić",
+        "• Održan tradicionalni novogodišnji koncert na Stradunu, domaći i posjet → Побут інших міст (Дубровник, новорічний концерт) | Сутності: Dubrovnik, Stradun, Marija Vidović, Dubrovnik Salon ansambl",
+        "• Pobuna u Dalmaciji, nitko neće tuđe smeće - Sinj i Ploče ustali protiv → Вже публікувалось (Реакція на розподіл сміття в Далмації) | Сутності: Sinj, Ploče, Marija Vučković, Lovornik, Mojanka"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 1,
+        "Не за тематикою": 1,
+        "Побут інших міст": 2,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS nogomet] Trener Rangersa komplimentirao Riječaninu na svojim vratima: “Imamo najboljeg vratara u ligi”",
+        "[тег RSS košarka] Lakersi se ponovo prodaju! Ovoga puta kupuje ih investitori koje predvodi brat zeta Donalda Trumpa"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 1,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
