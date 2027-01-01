@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 14:01:51",
-    "execution_time": 523.1,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 23,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "sportaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Nikad veće jaslice u crkvi Gospe Lurdske na Žabici → Побут інших міст (Подія в місті Рієка) | Сутності: Nikola Kovačić, crkva Gospe Lurdske, Žabica, Rijeka",
-        "• Dubrovnik ceste d.d. ne prihvaćaju odgovornost za kašnjenje radova u O → Побут інших міст (Локальні ремонтні суперечки в Дубровнику) | Сутності: Dubrovnik ceste d.d., Orašac, Grad Dubrovnik",
-        "• Ličko-senjska županija dodijelila stipendije studenatima u akademskoj  → Побут інших міст (Стипендії в Лицько-Сенській жупанії) | Сутності: Ličko-senjska županija, Gospić, Dvorana dr. Ante Starčevića",
-        "• Oproštaj od Velolučanina, povjesničara Franka Miroševića → Побут інших міст (Подія у Вела Луці) | Сутності: Franko Mirošević, Katarina Gugić, Vela Luka, Korčula",
-        "• Na Štefanje dijeljenje božićnih darova životinjama i kviz u zagrebačko → Побут інших міст (Захід у зоопарку Загреба) | Сутності: Zoološki vrt Grada Zagreba, Štefanje, Zagreb",
-        "• Više od tisuću čitatelja glasovalo o radu na Badnjak: većina želi da t → Вже публікувалось (Опитування щодо графіку роботи магазинів) | Сутності: Badnjak, portal 023, Facebook"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 5,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet vježbi za jači trbuh koje se rade stojeći, bez spuštanja na pod",
-        "[sportaši] Datum DU24RUN se promijenio, cilj nije: 24 sata trčanja, glazbe, dječjeg programa, druženja i podršk"
-      ]
-    },
-    "backlog": {
-      "total_size": 20,
-      "sources": {
-        "Slobodna dalmacija": 6,
-        "Zadarski list": 3,
-        "023": 11
-      }
-    },
-    "published": {
-      "total": 6,
-      "ukraine_priority": 0,
-      "with_images": 6,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 4,
-        "Zadarski list": 1,
-        "Slobodna dalmacija": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 3
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "deadline"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 6,
-    "filter_candidates_limit": 40,
-    "published_by_model": {
-      "gemini-3.6-flash": 6
-    }
-  },
-  {
     "timestamp": "2026-12-23 15:01:57",
     "execution_time": 171.7,
     "funnel": {
@@ -10399,5 +10297,97 @@
     "gemini_retries": 3,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2027-01-01 15:02:06",
+    "execution_time": 368.2,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 28,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS nogomet": 2
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Zimska oluja s neprestanim kišama danima remeti život u Kaliforniji → Геоблок (Каліфорнія) | Сутності: El Niño, Tahoe, Pasadena, Los Angeles, Reuters",
+        "• Snažna oluja Eric pokvarila početak nove godine u Francuskoj → Геоблок (Франція) | Сутності: Eric, Météo-France, Gironde, Landes, Bordeaux"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 18,
+      "rejected_by_code_examples": [
+        "[тег RSS nogomet] Bivši napadač Rijeke vraća se u Benficu, Lens se oprostio od njega zahvalom",
+        "[тег RSS nogomet] Trener Rangersa komplimentirao Riječaninu na svojim vratima: “Imamo najboljeg vratara u ligi”"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 1,
+      "og_images_found": 0,
+      "sources": {
+        "023": 1,
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
   }
 ]
