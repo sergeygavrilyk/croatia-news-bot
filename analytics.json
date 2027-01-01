@@ -1,109 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 16:01:50",
-    "execution_time": 230.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 21,
-      "rejected_by_keywords": 9,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 1,
-        "utakmici": 1,
-        "тег RSS nogomet": 3,
-        "тег RSS sport": 2,
-        "igrača": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 4,
-      "rejection_reasons_list": [
-        "• Uhićen još jedan crnogorski ministar, iza rešetaka i čelnik Pljevlja → Геоблок (Події в Чорногорії) | Сутності: Radoš Zečević, Dario Vraneš, Crna Gora",
-        "• Starinske ružice od prhkog tijesta: recept sa svinjskom masti i 15 min → Світовий шум (Рецепт випічки) | Сутності: ružice od tijesta, svinjska mast",
-        "• Sindikati upozoravaju da zabrana otkaza putem algoritma ne štiti od sv → Не за тематикою (Обговорення європейського акту про робочі місця) | Сутності: Matica hrvatskih sindikata, Dijana Šobota, Akt o kvalitetnim radnim mjestima",
-        "• Vlada usvojila Usvojen Akcijski plan za razvoj nuklearne energije u ci → Дубль (Дублікат новини 3) | Сутності: Vlada RH, Ante Šušnjar, nuklearna energija"
-      ],
-      "rejected_by_reason": {
-        "Геоблок": 1,
-        "Світовий шум": 1,
-        "Не за тематикою": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet vježbi za jači trbuh koje se rade stojeći, bez spuštanja na pod",
-        "[URL /sport/] Osmijesi na tatamiju: Vesele se novoj dvorani, a imaju i jednu posebnu želju!",
-        "[utakmici] Božićna poruka pravobraniteljice za djecu: Darujte jedni drugima vrijeme, suosjećanje i prijateljstv",
-        "[тег RSS nogomet] Legendarni poljski vratar napušta Barcelonu na kraju sezone",
-        "[тег RSS nogomet] Jude Bellingham postao počasni građanin općine u kojoj je rođen: “Duboko sam dirnut”",
-        "[тег RSS sport] Dvostruka olimpijska pobjednica završava karijeru na mjestu na kojemu je i osvojila vrijedne medalje",
-        "[тег RSS nogomet] HNS odredio datume odigravanja dviju odgođenih utakmica SHNL-a",
-        "[тег RSS sport] Premijer Plenković na božićnom domjenku HOO-a: “Nastavit ćemo biti potpora i u idućoj godini”",
-        "[igrača] Rukometni klub Senj svečano proslavio 70 godina postojanja"
-      ]
-    },
-    "backlog": {
-      "total_size": 17,
-      "sources": {
-        "Zadarski list": 3,
-        "Slobodna dalmacija": 6,
-        "023": 8
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "Zadarski list": 1,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 2
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemma-4-31b-it"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "translate",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 3,
-    "published_by_model": {
-      "gemma-4-31b-it": 3
-    }
-  },
-  {
     "timestamp": "2026-12-23 17:02:23",
     "execution_time": 197.3,
     "funnel": {
@@ -10372,6 +10268,95 @@
     "gemini_unavailable": false,
     "errors_count": 0,
     "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2027-01-01 17:02:21",
+    "execution_time": 104.0,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 25,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "sportu": 1,
+        "тег RSS nogomet": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 8,
+      "rejection_reasons_list": [
+        "• Nova gradska firma preuzima brigu o šibenskim plažama - ‘Vidim ih kao  → Побут інших міст (Шібеник) | Сутності: Obala i plaže, Katarina Tommasini Marić, Šibenik, Jadrija",
+        "• Doček u Vrbovskom, Delnicama i Lokvama: Pokazali da su za dobru zabavu → Побут інших міст (Врбовсько) | Сутності: Vrbovsko, Delnice, Lokve, Gordana Vučinić, Dražen Mufić",
+        "• Ovako su timovi hitnih pomoći i kirurških prijema diljem Dalmacije pro → Не за тематикою (Фотогалерея медиків) | Сутності: Hitna uživo 194, Dalmacija",
+        "• Frankopanski ispraćaj stare godine u Omišlju uz novogodišnje kupanje → Побут інших міст (Омішаль) | Сутності: Omišalj, Omišaljski kormorani, Frankopanska straža Grada Grobnika",
+        "• Prvo podne u Opatiji u 2027. godini uz novogodišnju zdravicu i kupanje → Побут інших міст (Опатія) | Сутності: Opatija, Fernando Kirigin, Opatijski kukali, David Danijel",
+        "• Lošinj slavio s četveroznamenkastim brojem turista → Побут інших міст (Малі Лошинь) | Сутності: Mali Lošinj, Insula, Super Cover Band",
+        "• Hakeri upali u Finin servis i preuzeli podatke korisnika; građani upoz → Вже публікувалось (Хакери атакували сервіс Фіни) | Сутності: Fina, Fina Info.BIZ, Index",
+        "• Udruga “Spasimo Ričinu”: Lukeži nisu naselje drugog reda! Tko je odluč → Побут інших міст (Рієка та околиці) | Сутності: Spasimo Ričinu, Lukeži, Općina Jelenje, Rijeka"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Не за тематикою": 1,
+        "Вже публікувалось": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[sportu] Grad Bakar financira sportske programe u 2027.",
+        "[тег RSS nogomet] Bivši napadač Rijeke vraća se u Benficu, Lens se oprostio od njega zahvalom"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 0,
+      "ukraine_priority": 0,
+      "with_images": 0,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {}
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": null
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
     "batch_size": 3,
     "filter_candidates_limit": 25
   }
