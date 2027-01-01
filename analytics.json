@@ -1,128 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 17:02:23",
-    "execution_time": 197.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 7,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 1,
-        "utakmici": 1,
-        "тег RSS nogomet": 3,
-        "тег RSS sport": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 5,
-      "rejection_reasons_list": [
-        "• Održane edukativne radionice za djecu „Mreže škola“ Parka prirode Učka → Побут інших міст (Edukativne radionice izvan Zadarske županije) | Сутності: Park prirode Učka, Bioteka, Poklon",
-        "• WhatsApp u Hrvatskoj uveo grupne razgovore s korisnicima drugih aplika → Не за тематикою (Tehnološka vijest bez utjecaja na lokalni život) | Сутності: WhatsApp, Balsio, Meta",
-        "• U pozadini sukoba Končara i HEP-a – politika → Вже публікувалось (Politička polemika bez novih konkretnih odluka) | Сутності: Končar, HEP, Ante Šušnjar",
-        "• KERA TERM zahvaljuje kupcima na povjerenju i svima želi miran Božić i  → Реклама (Sponzorirana blagdanska čestitka) | Сутності: KERA TERM, Zadar",
-        "• „Nema ga na kugli zemaljskoj“: Poznati Zadrani otkrivaju zašto je Badn → Вже публікувалось (Općeniti opis atmosfere u gradu) | Сутності: Zadar, Poluotok, Badnjak"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 1,
-        "Не за тематикою": 1,
-        "Вже публікувалось": 2,
-        "Реклама": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 12,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet vježbi za jači trbuh koje se rade stojeći, bez spuštanja na pod",
-        "[URL /sport/] Osmijesi na tatamiju: Vesele se novoj dvorani, a imaju i jednu posebnu želju!",
-        "[utakmici] Božićna poruka pravobraniteljice za djecu: Darujte jedni drugima vrijeme, suosjećanje i prijateljstv",
-        "[тег RSS nogomet] Legendarni poljski vratar napušta Barcelonu na kraju sezone",
-        "[тег RSS nogomet] Jude Bellingham postao počasni građanin općine u kojoj je rođen: “Duboko sam dirnut”",
-        "[тег RSS sport] Dvostruka olimpijska pobjednica završava karijeru na mjestu na kojemu je i osvojila vrijedne medalje",
-        "[тег RSS nogomet] HNS odredio datume odigravanja dviju odgođenih utakmica SHNL-a"
-      ]
-    },
-    "backlog": {
-      "total_size": 15,
-      "sources": {
-        "Zadarski list": 3,
-        "Slobodna dalmacija": 4,
-        "023": 8
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 1,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 1,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.1-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.1-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemma-4-26b-a4b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.1-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 5,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-23 20:01:51",
     "execution_time": 305.6,
     "funnel": {
@@ -10359,5 +10236,124 @@
     "gemini_retries": 3,
     "batch_size": 3,
     "filter_candidates_limit": 25
+  },
+  {
+    "timestamp": "2027-01-01 20:02:13",
+    "execution_time": 392.7,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 11,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS lifestyle": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 15,
+      "rejection_reasons_list": [
+        "• Novogodišnje kupanje na Mornaru: Kupači u Puli zaželjeli sretnu Novu → Побут інших міст (Традиційне купання в Пулі) | Сутності: Pula, Mornar, 2027.",
+        "• Kako je mačevalac iz Metkovića sudjelovao u osnivanju zagrebačkog HAŠK → Спорт (Історія фехтування та заснування спортивного клубу) | Сутності: Petar Čerlek, HAŠK, Metković, Zagreb",
+        "• Deseci tisuća ljudi okupili se u Istanbulu za Gazu → Геоблок (Мітинг на підтримку Гази в Туреччині) | Сутності: Istanbul, Gaza, Galata, TUGVA",
+        "• Nebo iznad Šibenika osvijetlilo je na stotine lampiona dobrih želja. S → Побут інших міст (Благодійна акція в Шибенику) | Сутності: Šibenik, Kamenčići, Poljana, Dubrava",
+        "• Kuba tvrdi da dronove proizvodi isključivo u obrambene svrhe → Геоблок (Події на Кубі та заяви влади) | Сутності: Kuba, Donald Trump, Havana, SAD",
+        "• Grad Rijeka upisan na plesnu kartu Balkana → Побут інших міст (Плесна платформа в Рієці) | Сутності: Rijeka, Sušak, Moving Balkans",
+        "• Senka i Milomir Menciger imali su poseban razlog za slavlje - pedeset  → Не за тематикою (Приватна сімейна річниця) | Сутності: Senka Menciger, Milomir Menciger, Mila Butić, Zadar",
+        "• DND Opatija uspješno završilo projekt “Korak po korak – roditeljstvo s → Побут інших міст (Локальний проект в Опатії) | Сутності: DND Opatija, Opatija, Lovran",
+        "• U zadarskoj bolnici rođeno 144 beba više nego 2025. - gradonačelnik Er → Вже публікувалось (Візит Ерліча до пологового вже висвітлювався) | Сутності: Šime Erlić, Mila, Polača, Zadar",
+        "• Solo robe in Fiuman: Trubilo i bonculovich najriječi fiumanskog za 202 → Побут інших міст (Конкурс діалекту в Рієці) | Сутності: Solo robe in Fiuman, Rijeka, La parola Fiumana",
+        "• Grmoja iz Metkovića čestitao Novu, ali ga je verbalno napao FB pratite → Не за тематикою (Суперечка політика в соцмережі) | Сутності: Nikola Grmoja, Most, Metković",
+        "• Mnogo poginulih u lavini u Kašmiru, sela zatrpana. Obilan snijeg i loš → Геоблок (Схід лавини в Індії) | Сутності: Kašmir, Gurez, Jitendra Singh, Indija",
+        "• ‘Divljaci‘ će ‘ugrijati‘ siječanj kroz male ekrane: Dokumentarni serij → Спорт (Документальний серіал про водне поло) | Сутності: Divlja liga, HRT, Dubrovnik",
+        "• Perušić nastavlja s novim projektima i ulaganjima → Побут інших міст (Новорічне святкування в Перушичі) | Сутності: Perušić, Ivica Turić-Bećar, Tempo band",
+        "• Stiže hladni val, DHMZ u Splitu najavljuje -4 °C, u Dalmaciji i niže.  → Дубль (Дублікат новини ID 19 про погоду) | Сутності: DHMZ, Split, Dalmacija"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 6,
+        "Спорт": 2,
+        "Геоблок": 3,
+        "Не за тематикою": 2,
+        "Вже публікувалось": 1,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS lifestyle] Presavijte jastuk napola i za pet sekundi znat ćete treba li vam novi",
+        "[URL /sport/] Evo što su s Rujevice poručili navijačima Rijeke u svojoj novogodišnjoj čestitki"
+      ]
+    },
+    "backlog": {
+      "total_size": 4,
+      "sources": {
+        "Zadarski list": 1,
+        "Slobodna dalmacija": 3
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "023": 2,
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 4,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
+    }
   }
 ]
