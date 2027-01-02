@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/zimska-oluja-s-neprestanim-kisama-danima-remeti-zivot-u-kaliforniji/",
-    "title": "Zimska oluja s neprestanim kišama danima remeti život u Kaliforniji",
-    "timestamp": 1798815943.2427523,
-    "root_event": "Zimska oluja — remeti život i izaziva poplave — Kalifornija"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/svijet/snazna-oluja-eric-pokvarila-pocetak-nove-godine-u-francuskoj/",
-    "title": "Snažna oluja Eric pokvarila početak nove godine u Francuskoj",
-    "timestamp": 1798815943.2427523,
-    "root_event": "Oluja Eric — uzrokovala nestanke struje i poplave — Francuska"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/nakon-doceka-nove-godine-djelatnici-cistoce-ocistili-stradun-1598494",
-    "title": "Nakon dočeka Nove godine, djelatnici Čistoće očistili Stradun",
-    "timestamp": 1798819438.33247,
-    "root_event": "djelatnici Čistoće — očistili Stradun nakon dočeka — Dubrovnik"
-  },
-  {
     "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/nova-gradska-firma-preuzima-brigu-o-sibenskim-plazama-vidim-ih-kao-mjesta-koja-zive-cijelu-godinu-a-ne-samo-ljeti-1598505",
     "title": "Nova gradska firma preuzima brigu o šibenskim plažama - ‘Vidim ih kao mjesta koja žive cijelu godinu, a ne samo ljeti‘",
     "timestamp": 1798823045.7423482,
@@ -472,5 +454,41 @@
     "title": "Hezbolah osuđuje američko-izraelske napade na Iran",
     "timestamp": 1798902284.1205447,
     "root_event": "Hezbolah — osuda napada na Iran — Libanon"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/iran-izvijestio-o-velikom-broju-poginulih-u-americko-izraelskim-napadima/",
+    "title": "Iran izvijestio o velikom broju poginulih u američko-izraelskim napadima",
+    "timestamp": 1798905846.8576298,
+    "root_event": "Іран — Жертви внаслідок авіаударів США та Ізраїлю — Іран"
+  },
+  {
+    "url": "https://023.hr/2027/01/zelena-i-narancasta-tockica-na-zaslonu-otkrivaju-koristi-li-aplikacija-kameru-ili-mikrofon/",
+    "title": "Zelena i narančasta točkica na zaslonu otkrivaju koristi li aplikacija kameru ili mikrofon",
+    "timestamp": 1798905846.8576298,
+    "root_event": "Техножурналісти — Пояснення індикаторів камери та мікрофона na смартфонах — Світ"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zakon-za-dubrovacke-ribare-donijeli-su-vlaji-neplivaci-luft-madrac-kapetani-a-ne-eu-1598629",
+    "title": "Zakon za dubrovačke ribare donijeli su vlaji, neplivači, luft-madrac-kapetani, a ne EU",
+    "timestamp": 1798905846.8576298,
+    "root_event": "Коментатори — Критика Pravilnika o rekreativnom ribolovu — Хорватія"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/luke-na-bliskom-istoku-nakon-prijetnji-irana-nalozile-brodovima-da-ih-napuste/",
+    "title": "Luke na Bliskom istoku nakon prijetnji Irana naložile brodovima da ih napuste",
+    "timestamp": 1798905846.8576298,
+    "root_event": "Порти Близького Сходу — Виведення суден через погрози Ірану — Близький Схід"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/francuska-nakon-oluje-eric-poplave-zarobljeni-putnici-i-nestanci-struje/",
+    "title": "Francuska nakon oluje Eric – poplave, “zarobljeni putnici” i nestanci struje",
+    "timestamp": 1798905846.8576298,
+    "root_event": "Шторм Ерік — Наслідки негоди та знеструмлення — Франція"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/svijet/iranski-sef-diplomacije-uvjeren-da-je-vrhovni-voda-hamenei-ziv/",
+    "title": "Iranski šef diplomacije “uvjeren” da je vrhovni vođa Hamenei živ",
+    "timestamp": 1798905846.8576298,
+    "root_event": "МЗС Ірану — Заява про стан аятоли Хаменеї після атак — Іран"
   }
 ]
