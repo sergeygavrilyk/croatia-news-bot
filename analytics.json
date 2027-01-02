@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24 17:01:43",
-    "execution_time": 122.5,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 22,
-      "rejected_by_keywords": 6,
-      "rejected_by_rule": {
-        "тег RSS sport": 2,
-        "URL /sport/": 1,
-        "тег RSS nogomet": 3
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 6,
-      "rejection_reasons_list": [
-        "• Video: dok drugi bor kite u svojim domovima, udruga iz Ploča dosjetila → Побут інших міст (Локальна подія в місті Плоче) | Сутності: Udruga Periska, Gradska plaža, Ploče",
-        "• Nadbiskup Kutleša uputio božićnu čestitku: “Hrvatsku gradimo kao dom u → Не за тематикою (Різдвяне привітання загребського архиєпископа) | Сутності: Dražen Kutleša, Zagrebački nadbiskup, Zagreb, Hrvatska",
-        "• EKSPLOZIVAN INTERVJU Kapović teško optužuje zadarski MUP, DORH i sud,  → Вже публікувалось (Заяви та коментарі Каповича щодо його відсторонення) | Сутності: Kristijan Kapović, MUP, DORH, Vir, Zadar",
-        "• Slika Senja na Badnjak: Druženje u blagdanskoj atmosferi uz dobru glaz → Побут інших міст (Локальний захід у місті Сень) | Сутності: Grad Senj, Frankopanski trg, Allegro band, Senj",
-        "• Pločanski branitelji na Badnji dan razveselili sugrađane mirisnim baka → Побут інших міст (Частування бакаларом у місті Плоче) | Сутності: Udruga branitelja Grada Ploča, Grad Ploče, Ploče",
-        "• Mate Uzinić: “Podjele, svađe, mržnja i korupcija ne stvaraju društvo u → Не за тематикою (Інтерв'ю архиєпископа Рієки) | Сутності: Mate Uzinić, Riječki nadbiskup, Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 3,
-        "Не за тематикою": 2,
-        "Вже публікувалось": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 15,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Modrić bi mogao ostati u Milanu i u 43. godini života, a navodno je već nazvao Kovačića",
-        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka",
-        "[тег RSS nogomet] Ivan Jurić ostaje bez Varele. Portugalac je tražena roba ove zime",
-        "[тег RSS sport] Utrke skijaškog Svjetskog kupa uskoro i u Azerbajdžanu?",
-        "[тег RSS nogomet] Richarlison iz Tottenhama seli u Tursku, ondje ga čekaju dva stara rivala",
-        "[тег RSS nogomet] EA Sports: Modrić, Budimir i Vušković nominirani za momčad svijeta u 2026. godini"
-      ]
-    },
-    "backlog": {
-      "total_size": 0,
-      "sources": {}
-    },
-    "published": {
-      "total": 2,
-      "ukraine_priority": 1,
-      "with_images": 2,
-      "text_only": 0,
-      "og_images_found": 0,
-      "sources": {
-        "Zadarski list": 1,
-        "023": 1
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "published_by_model": {
-      "gemini-3.6-flash": 2
-    }
-  },
-  {
     "timestamp": "2026-12-24 20:01:55",
     "execution_time": 49.0,
     "funnel": {
@@ -10388,6 +10290,114 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.6-flash": 2
+    }
+  },
+  {
+    "timestamp": "2027-01-02 20:01:49",
+    "execution_time": 161.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 13,
+      "rejected_by_keywords": 3,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "URL /sport/": 1,
+        "sportu": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 17,
+      "rejection_reasons_list": [
+        "• Počela izrada masterplana za turističku revitalizaciju Šoderice → Побут інших міст (Туристичний план для озера в Копривницько-Крижевецькій жупанії) | Сутності: Koprivničko-križevačka županija, Šoderica, Tomislav Golubić, Legrad",
+        "• ‘Nemojte u Hrvatsku!‘ Turistički vodič izazvao buru videom o Zagrebu,  → Світовий шум (Відео-огляд блогера про туризм у Загребі) | Сутності: Real World Travel Guide, Zagreb, Korčula, Instagram",
+        "• Izraelska vojska pokrenula novi val napada na Iran → Геоблок (Військові удари Ізраїлю по Ірану) | Сутності: Izraelska vojska, Iran, SAD",
+        "• U 79. godini preminuo Teodorinko Renci Pecotić, korčulanski brodar i p → Побут інших міст (Некролог підприємця з Корчули) | Сутності: Teodorinko Renci Pecotić, Korčula, Libertas Development",
+        "• Nigel Farage se na Novu godinu vjenčao s dugogodišnjom partnericom → Геоблок (Весілля британського політика в Англії) | Сутності: Nigel Farage, Laure Ferrari, Essex, Clacton",
+        "• Na Cipru evakuirano selo: Iran gađao bazu RAF-a, presretnute 3 rakete. → Геоблок (Атака на британську базу на Кіпрі) | Сутності: Cipar, Akrotiri, RAF, IRGC",
+        "• ‘Super Mario‘ napustio siguran posao u Zagrebu i postao ‘strah i trepe → Дубль (Дублікат новини ID 5) | Сутності: Mario, Jadransko more, Dubrovnik, Zagreb",
+        "• Paraglajderist teško ozlijeđen u padu s pet metara u Obrežu Kalničkom → Побут інших міст (Падіння парапланериста в Копривницько-Крижевецькій жупанії) | Сутності: Obrež Kalnički, Koprivničko-križevačka policija, Opća bolnica Koprivnica",
+        "• Lažu! Zakon za dubrovačke ribare donijeli su vlaji, neplivači, luft-ma → Вже публікувалось (Коментар до правил рибальства, вже повідомлялося) | Сутності: Pravilnik o rekreativnom ribolovu, Dubrovnik, HDZ, EU",
+        "• Eisenkot obavijestio Trumpa o Hameneijevoj smrti → Геоблок (Події довкола конфлікту на Близькому Сході) | Сутності: Gadi Eisenkot, Donald Trump, Modžtaba Hamenei, Yair Lapid",
+        "• Ni Spartak ni suci nisu utišali Jazine! Bičić i Mirčeta zapalili iskru → Спорт (Баскетбольний матч за участю БК Задар) | Сутності: KK Zadar, Spartak Subotica, Jazine, ABA liga",
+        "• Jak vjetar rušio stabla u Gorskom kotaru. Jedno palo na električni tra → Побут інших міст (Наслідки негоди в Горському Котарі та Карловаці) | Сутності: Gorski kotar, Ravna Gora, Karlovačka županija, Primorsko-goranska županija",
+        "• Naš Primošten protiv marine sa stotinu vezova u Marinoj lučici - ‘Mora → Побут інших міст (Локальний протест проти будівництва марини в Примоштені) | Сутності: Primošten, Marina lučica, Građanska inicijativa",
+        "• Riječki adventski autobus vozi do 7. siječnja → Побут інших міст (Розклад святкового автобуса в Рієці) | Сутності: Rijeka, Rijeka Advent, Autotrolej, Trsat",
+        "• Tate i ekipa Večere za 5 kuhaju tradicionalna jela i slastice za proje → Побут інших міст (Локальна благодійна акція в Дубровнику) | Сутності: Tata je tata, Dubrovnik, Večera za 5",
+        "• VIDEO Dramatična snimka iz Bagdada: Iranski dron probio obranu i udari → Геоблок (Атака дрона на посольство США в Багдаді) | Сутності: Bagdad, Šahid-136, SAD, Irak",
+        "• Zemlja u koju Hrvati masovno putuju podigla pristojbu za čak 567 posto → Геоблок (Збільшення туристичного збору на Мальті) | Сутності: Malta, Hrvati, EU"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 7,
+        "Світовий шум": 1,
+        "Геоблок": 6,
+        "Дубль": 1,
+        "Вже публікувалось": 1,
+        "Спорт": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 7,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar s -17 došao na pet poena zaostatka, ali Spartak je odnio pobjedu iz Jazina",
+        "[URL /sport/] FOTO Futsalska momčad Rijeke posustala u finišu i doživjela novi poraz od Olmissuma",
+        "[sportu] Čavle ulažu 224.000€ u financiranje javnih potreba u sportu"
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 1,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 1
     }
   }
 ]
