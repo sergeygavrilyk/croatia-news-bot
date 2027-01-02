@@ -1,100 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24 10:01:54",
-    "execution_time": 194.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 17,
-      "rejected_by_keywords": 3,
-      "rejected_by_rule": {
-        "URL /sport/": 1,
-        "тег RSS nogomet": 2
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 8,
-      "rejection_reasons_list": [
-        "• Srednja talijanska škola u Rijeci izgubila radni spor: Otkaz računovot → Побут інших міст (Трудовий спір у школі в Рієці) | Сутності: Srednja talijanska škola, Rijeka, Općinski sud u Rijeci, 1.500 eura",
-        "• Zadar sufinancira ugradnju dizala u 13 zgrada i obnovu pročelja u povi → Дубль (Повтор новини про ліфти та фасади у Задарі) | Сутності: Grad Zadar, Ministarstvo prostornoga uređenja, Šime Erlić, Tomislav Jukić",
-        "• Milanović uputio božićnu čestitku: Hrvatska ima i domaćih problema koj → Не за тематикою (Церемоніальне різдвяне привітання без рішень) | Сутності: Zoran Milanović, Hrvatska, Bosna i Hercegovina, Božić",
-        "• Premijer čestitao Božić zagrebačkom nadbiskupu → Не за тематикою (Протокольне різдвяне привітання прем'єра) | Сутності: Andrej Plenković, Dražen Kutleša, Hrvatska biskupska konferencija, Katolička Crkva",
-        "• Krk priprema bogat novogodišnji doček: U 2027. ulaze uz 12 glazbenika → Побут інших міст (Локальна новорічна програма на острові Крк) | Сутності: Grad Krk, Turistička zajednica Grada Krka, Veli park, DJ Danko, L’amour Band",
-        "• VIDEO Tek pedesetak ljudi još govori ovim jezikom, a Žejanci su na nje → Не за тематикою (Лінгвістична історія з іншого регіону) | Сутності: Žejanci, Općina Matulji, Tiha noć, UNESCO",
-        "• TZ Opatije dijeli 40.000€ potpora za turistička događanja → Побут інших міст (Локальні гранти туристичної спільноти Опатії) | Сутності: Turistička zajednica grada Opatije, Opatija, 40.000 eura, 2027",
-        "• Delnički vatrogasci dobili spor zbog plaća, JVP mora isplatiti oko 36. → Побут інших міст (Судовий спір пожежників у Делніце) | Сутності: JVP Delnice, Delnice, Općinski sud u Rijeci, 36.000 eura, Boris Lozer"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 4,
-        "Дубль": 1,
-        "Не за тематикою": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 10,
-      "rejected_by_code_examples": [
-        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka",
-        "[тег RSS nogomet] Pochettino se zalaže za dolazak urugvajskog napadača u Man United",
-        "[тег RSS nogomet] Livakoviću se otvara prilika u Barceloni? Odluka će pasti nakon Božića"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-4-hydrogen": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-4-hydrogen",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 1,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-24 11:01:57",
     "execution_time": 168.7,
     "funnel": {
@@ -10316,6 +10221,116 @@
     "gemini_retries": 2,
     "batch_size": 3,
     "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
+    }
+  },
+  {
+    "timestamp": "2027-01-02 11:01:47",
+    "execution_time": 347.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 20,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igraču": 1,
+        "košarkaši": 1,
+        "URL /sport/": 2,
+        "oglas": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• Iran je za novi napad imao pripremljen plan: Za svaku ključnu poziciju → Геоблок (Події за межами Хорватії та України) | Сутності: Iran, Sasan Karimi, BBC, Teheran",
+        "• Trump je izvan kontrole, dosta je bilo! Vrijeme je za opoziv, a naprav → Геоблок (Заяви американського президента про удари) | Сутності: Donald Trump, Truth Social, Iran, Sjedinjene Države",
+        "• Novogodišnje divljanje na Vežici: Dvojica 21-godišnjaka oštetila autom → Побут інших міст (Дрібний кримінал у Рієці) | Сутності: Rijeka, Vežica, II. policijska postaja Rijeka",
+        "• Prva beba rođena u Šibensko - kninskoj županiji u 2027. je dječak, prv → Побут інших міст (Новонароджена дитина в Шибенику) | Сутності: Šibensko-kninska županija, Bila Vlaka, Paško Rakić, Željko Burić",
+        "• Kaos u zračnom prometu na Bliskom istoku. Riječanka iz Dubaija: “Malo  → Геоблок (Проблеми авіасполучення на Близькому Сході) | Сутності: Dubai, Irak, Saudi Airlines, Izrael, Iran",
+        "• Državljanin Srbije pod utjecajem alkohola izazvao prometnu nesreću, su → Не за тематикою (Локальна ДТП поза межами Задара) | Сутності: Sveti Filip i Jakov, DC-08",
+        "• Veronika je jučer ujutro rođena u Metkoviću, a Ante navečer u Dubrovni → Побут інших міст (Новонароджені діти в Дубровнику та Метковичах) | Сутності: Metković, Dubrovnik, Veronika Veraja, Blaž Pezo"
+      ],
+      "rejected_by_reason": {
+        "Геоблок": 3,
+        "Побут інших міст": 3,
+        "Не за тематикою": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 10,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar danas u Jazinama protiv prvaka Srbije, trener Modrić prvi put na klupi u toj dvorani",
+        "[igraču] Jedan broj dijelio ga je od jackpota: Na Novu godinu osvojio 3.047.333 eura",
+        "[košarkaši] Nova godina, drevna dvorana i aktualni prvaci Srbije: „Oni su favoriti, ali možemo igrati sa svima”",
+        "[URL /sport/] Mišković nam se javio iz Dubaija nakon novih napada: ‘Malo je napeto, ali smo dobro’",
+        "[URL /sport/] Filip Zubčić 21. nakon prve vožnje veleslaloma u Kranjskoj Gori. Vodi Švicarac Loic Meillard",
+        "[oglas] Zelene i žute trake, novi znakovi i betonske ograde. Ovako će izgledati naplata cestarine od 1. ožuj"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Zadarski list": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 2,
+        "Zadarski list": 1
+      }
+    },
+    "models_used": {
+      "gemini-3.5-flash-lite": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemini-3.5-flash-lite",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 3,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
     "published_by_model": {
       "gemini-3.6-flash": 3
     }
