@@ -1,116 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23 20:01:51",
-    "execution_time": 305.6,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 5,
-      "rejected_by_rule": {
-        "тег RSS lifestyle": 1,
-        "URL /sport/": 2,
-        "тег RSS sport": 1,
-        "sportaši": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Plenković: Vlada je stabilna. O bivšim partnerima neću loše govoriti,  → Не за тематикою (Заяви та коментарі політиків без нових рішень) | Сутності: Andrej Plenković, HDZ, Domovinski pokret, Možemo, HTV",
-        "• Punat planira proračun od 8 milijuna eura, kapitalni projekti su KC Pu → Побут інших міст (Бюджет та проєкти общини Пунат) | Сутності: Općina Punat, Kulturni centar Punat, Narodni dom, Proračun",
-        "• Jabuka u francuskoj salati: koju sortu odabrati i kada je umiješati da → Світовий шум (Кулінарні поради) | Сутності: francuska salata, zelena jabuka, majoneza",
-        "• HDZ najpopularniji, ali u blagom padu. SDP i Možemo stagniraju, Most r → Не за тематикою (Соціологічне опитування щодо рейтингів партій) | Сутності: Ipsos, Dnevnik Nove TV, HDZ, SDP, Možemo, Most",
-        "• Učenicima i studentima u Župi dubrovačkoj dodijeljene stipendije → Побут інших міст (Стипендії в Жупі дубровацькій) | Сутності: Općina Župa dubrovačka, Marko Miloslavić, Zaklada Antuna Miloslavića",
-        "• Grad Rijeka će stipendirati ukupno 220 učenika i studenata, rekordni s → Побут інших міст (Стипендії у Рієці) | Сутності: Grad Rijeka, Iva Rinčić, stipendije",
-        "• Izabrana tvrtka koja će graditi novi objekt u Kampusu: kreće gradnja t → Побут інших міст (Будівництво гуртожитку у Рієці) | Сутності: Modulor Constructions, Sveučilište u Rijeci, Trsat, Ministarstvo znanosti",
-        "• Završni korak rekonstrukcije dojke: Opća bolnica Dubrovnik zasad jedin → Побут інших міст (Медична процедура в лікарні Дубровника) | Сутності: Opća bolnica Dubrovnik, Robert Selmani, Dubrovnik",
-        "• Sveučilište u Rijeci otvorilo natječaj za dodjelu stipendija za izvrsn → Побут інших міст (Стипендії у Рієці) | Сутності: Sveučilište u Rijeci, stipendije, Rijeka",
-        "• Ivana Crnčević: \"Školski uspjeh nije mjera darovitosti. Često se zabor → Побут інших міст (Центр обдарованих дітей у Дубровнику) | Сутності: Ivana Crnčević, Prizma, Dubrovnik, PMF Split",
-        "• Sutra druženje i čestitke HDZ-a u Gospiću → Побут інших міст (Захід HDZ у Госпичі) | Сутності: HDZ, Ličko-senjska županija, Gospić",
-        "• Drenovčani već danima nemaju signal kabelske televizije, provjerili sm → Побут інших міст (Відсутність ТВ-сигналу в Рієці) | Сутності: Drenova, Kabel Kanal, Rijeka",
-        "• Grupa od 65 prevarenih kupaca blokiranih stanova u Zadru konzultira od → Дубль (Дублікат новини №3 про житловий комплекс Portada) | Сутності: Portada, Put Murvice, Zadar"
-      ],
-      "rejected_by_reason": {
-        "Не за тематикою": 2,
-        "Побут інших міст": 9,
-        "Світовий шум": 1,
-        "Дубль": 1
-      },
-      "updates_marked": 0,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS lifestyle] Pet vježbi za jači trbuh koje se rade stojeći, bez spuštanja na pod",
-        "[URL /sport/] Vukušić, Vukojević, Leko, „Baka”... Popis zvijezda sve je veći, a Prestige već u subotu! Evo kako do",
-        "[URL /sport/] Osmijesi na tatamiju: Vesele se novoj dvorani, a imaju i jednu posebnu želju!",
-        "[тег RSS sport] Fruk demantirao navode sportskog direktora Rijeke u Novom listu: “Nije istina da sam ikoga izigrao”",
-        "[sportaši] Proglašeni najbolji sportaši općine Lovran: Marina Mavrinac Matulja i Mistral Matulja laureati"
-      ]
-    },
-    "backlog": {
-      "total_size": 7,
-      "sources": {
-        "Slobodna dalmacija": 2,
-        "Zadarski list": 3,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "Slobodna dalmacija": 1,
-        "023": 2
-      }
-    },
-    "models_used": {
-      "gemini-3.6-flash": 2
-    },
-    "models_by_task": {
-      "filter": "gemini-3.6-flash",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 2,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 1,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-24 08:01:46",
     "execution_time": 121.2,
     "funnel": {
@@ -10354,6 +10243,102 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2027-01-02 08:01:43",
+    "execution_time": 206.3,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 9,
+      "rejected_by_keywords": 2,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igraču": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 12,
+      "rejection_reasons_list": [
+        "• Mraz ne ugrožava samo lišće: kako zaštititi korijen biljaka u teglama? → Світовий шум (Поради з догляду за рослинами) | Сутності: biljke, mraz, tegle",
+        "• Jak vjetar stvara velike probleme u prometu. Ograničenja i na A7 od Ri → Побут інших міст (Обмеження руху в Рієці та Ліці) | Сутності: HAK, A7, Rijeka, Šmrika",
+        "• Francuska juha od luka traži strpljenje: luk se na maslacu karamelizir → Світовий шум (Рецепт супу) | Сутності: francuska juha, luk, maslac",
+        "• U Kini potvrđen MERS, smrtonosniji od covida-19: Umrla jedna od troje  → Геоблок (Хвороба MERS у Китаї) | Сутності: Kina, MERS, WHO",
+        "• Fotografije djeteta koje zbog petardi nema više prste. Snimili su ih n → Дубль (Загальне попередження, деталі в новині 15) | Сутності: Dalmacija, Split, Zadar, Šibenik",
+        "• Amerika i Izrael žestoko napali Iran! Prvi puta u ratu bačena i ‘majka → Геоблок (Конфлікт США, Ізраїлю та Ірану) | Сутності: SAD, Izrael, Iran, Trump",
+        "• Ribolovna sreća. Jednim hicem nastrijelio dvije velike orade → Геоблок (Рибалка в Чорногорії) | Сутності: Boka Kotorska, Marko Bjelanović, orade",
+        "• Pokraj Šibenika: Divljali po krovu automobila u vožnji, vozač ih pokuš → Побут інших міст (Хуліганство у Водицях) | Сутності: Vodice, Facebook, Crna kronika",
+        "• Imate li poteškoća kod izvlačenja parangala? Evo što trebate napraviti → Світовий шум (Поради з рибалки) | Сутності: parangali, udice, najlon",
+        "• Prvi dan Nove godine u odličnim ritmovima Dražena Zečića. Pogledajte k → Побут інших міст (Концерт у Дубровнику) | Сутності: Dražen Zečić, Stradun, Dubrovnik",
+        "• Sve češće uz gledanje televizije istodobno listate telefon i gubite fo → Світовий шум (Психологія уваги) | Сутності: Real Simple, neuropsihologija, televizija",
+        "• Kako ukloniti mrlje od crnog vina, masnoće i voska s blagdanskog stoln → Світовий шум (Поради з прибирання) | Сутності: stolnjak, crno vino, mrlje"
+      ],
+      "rejected_by_reason": {
+        "Світовий шум": 5,
+        "Побут інших міст": 3,
+        "Геоблок": 3,
+        "Дубль": 1
+      },
+      "updates_marked": 0,
+      "already_rejected": 6,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar danas u Jazinama protiv prvaka Srbije, trener Modrić prvi put na klupi u toj dvorani",
+        "[igraču] Jedan broj dijelio ga je od jackpota: Na Novu godinu osvojio 3.047.333 eura"
+      ]
+    },
+    "backlog": {
+      "total_size": 7,
+      "sources": {
+        "Zadarski list": 3,
+        "Slobodna dalmacija": 2,
+        "023": 2
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 1,
+      "text_only": 2,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 1,
+        "023": 1
+      }
+    },
+    "models_used": {
+      "gemma-4-31b-it": 1,
+      "gemini-3.6-flash": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-31b-it",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 0,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-3.6-flash": 3
     }
   }
 ]
