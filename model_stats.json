@@ -1326,7 +1326,7 @@
   }
  },
  "2027-01-02": {
-  "runs": 9,
+  "runs": 10,
   "tasks": {
    "filter": {
     "gemini-3.1-flash-lite": {
@@ -1354,8 +1354,8 @@
      "unavailable": 1
     },
     "gemma-4-31b-it": {
-     "calls": 9,
-     "ok": 2,
+     "calls": 10,
+     "ok": 3,
      "unavailable": 7
     }
    },
@@ -1366,10 +1366,10 @@
      "published": 4
     },
     "gemini-3.6-flash": {
-     "calls": 9,
+     "calls": 10,
      "deadline": 2,
-     "ok": 5,
-     "published": 12,
+     "ok": 6,
+     "published": 14,
      "unavailable": 2
     },
     "gemini-3.8-flash": {
