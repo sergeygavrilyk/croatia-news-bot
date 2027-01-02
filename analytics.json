@@ -1,113 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24 12:02:59",
-    "execution_time": 157.3,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 12,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 13,
-      "rejection_reasons_list": [
-        "• Grad Rijeka u utorak otvara brod Galeb, ulaz slobodan do kraja godine. → Побут інших міст (Rijeka) | Сутності: Grad Rijeka, Galeb, Iva Rinčić, Mladen Urem, Nikolina Jelavić Mitrović",
-        "• Jadranka Ničetić donosi jednu neobičnu priču o bakalaru: ‘Te godine ga → Світовий шум (Gastronomska priča) | Сутності: Jadranka Ničetić, Robert Knjaz, Dubrovački vjesnik",
-        "• Osječanin na kriptotokenima zaradio 3.000.000 dolara, uhićen zbog utaj → Побут інших міст (Osijek) | Сутності: Osijek, Ministarstvo financija, Općinsko državno odvjetništvo",
-        "• Nigdje Badnji dan nije tako poseban kao na jugu: Vrijeme je idealno, k → Побут інших міст (Dubrovnik) | Сутності: Dubrovnik, Linđo, Roko Glasnović",
-        "• “Vilija Božja na Mrkate” okupila Opatijce na blagdanskom druženju → Побут інших міст (Opatija) | Сутності: Opatija, Fernando Kirigin, Klapa Baladur",
-        "• Riječke tržnice rade u subotu do 12 sati → Побут інших міст (Rijeka) | Сутності: Rijeka plus, Rijeka",
-        "• Salata od hobotnice s mladim krumpirom: meso će biti mekše ako ga dan  → Світовий шум (Recept) | Сутності: Hobotnica, Krumpir",
-        "• Hrvatski glazbenici brojem novih božićnih pjesama ovog prosinca nadmaš → Світовий шум (Glazbene vijesti) | Сутності: Udruga Kreativni Krk, Rijeka",
-        "• Glazbeni vremeplov na Sušaku: Kolege donijeli pjesme Indexa u punoj dv → Побут інших міст (Rijeka) | Сутності: HKD na Sušaku, Indexi, Milan Pavlović",
-        "• Počeli zimski praznici, učenici se vraćaju u školske klupe 7. siječnja → Побут інших міст (Školski praznici) | Сутності: Hrvatska, Ministarstvo znanosti i obrazovanja",
-        "• ​Na Cresu “Grinch” pokušao djeci “ukrasti” Božić, policija ga privela → Побут інших міст (Cres) | Сутності: Cres, DVD Cres, Lučka uprava",
-        "• U tri dana 11 džepnih krađa u riječkim autobusima, policija poziva na  → Побут інших міст (Rijeka) | Сутності: Rijeka, Policijska postaja Rijeka",
-        "• Budući pomorci darivali male pacijente na Sušaku → Побут інших міст (Rijeka) | Сутності: Pomorski fakultet u Rijeci, KBC Rijeka"
-      ],
-      "rejected_by_reason": {
-        "Побут інших міст": 10,
-        "Світовий шум": 3
-      },
-      "updates_marked": 0,
-      "already_rejected": 6,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Veliko srce malih nogometaša; U akciji „Djeca djeci” prikupili darove za zadarsku Pedijatriju",
-        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka"
-      ]
-    },
-    "backlog": {
-      "total_size": 5,
-      "sources": {
-        "023": 3,
-        "Zadarski list": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 3,
-      "sources": {
-        "023": 3
-      }
-    },
-    "models_used": {
-      "gemini-3.5-flash-lite": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemini-3.5-flash-lite",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-4-hydrogen",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.6-flash",
-        "outcome": "unavailable"
-      },
-      {
-        "task": "filter",
-        "model": "gemini-3.5-flash-lite",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 3,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 2,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-24 13:01:52",
     "execution_time": 252.0,
     "funnel": {
@@ -10364,6 +10256,123 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-3.5-flash-lite": 2
+    }
+  },
+  {
+    "timestamp": "2027-01-02 13:02:21",
+    "execution_time": 563.1,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 23,
+      "rejected_by_keywords": 6,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igraču": 1,
+        "košarkaši": 1,
+        "URL /sport/": 2,
+        "oglas": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 2,
+      "rejection_reasons_list": [
+        "• Lumbrela je u subotu bila najtraženiji modni dodatak na šibenskim ulic → Побут інших міст (Шібеник) | Сутності: Šibenik, kišica, modni dodatak",
+        "• Stradun i dalje u novogodišnjem štihu; evo tko se jutros šetao, tko je → Побут інших міст (Дубровник) | Сутності: Dubrovnik, Stradun, novogodišnji štih"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 16,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar danas u Jazinama protiv prvaka Srbije, trener Modrić prvi put na klupi u toj dvorani",
+        "[igraču] Jedan broj dijelio ga je od jackpota: Na Novu godinu osvojio 3.047.333 eura",
+        "[košarkaši] Nova godina, drevna dvorana i aktualni prvaci Srbije: „Oni su favoriti, ali možemo igrati sa svima”",
+        "[URL /sport/] Mišković nam se javio iz Dubaija nakon novih napada: ‘Malo je napeto, ali smo dobro’",
+        "[URL /sport/] Filip Zubčić 21. nakon prve vožnje veleslaloma u Kranjskoj Gori. Vodi Švicarac Loic Meillard",
+        "[oglas] Zelene i žute trake, novi znakovi i betonske ograde. Ovako će izgledati naplata cestarine od 1. ožuj"
+      ]
+    },
+    "backlog": {
+      "total_size": 1,
+      "sources": {
+        "Slobodna dalmacija": 1
+      }
+    },
+    "published": {
+      "total": 3,
+      "ukraine_priority": 0,
+      "with_images": 3,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 1,
+        "Zadarski list": 2
+      }
+    },
+    "models_used": {
+      "gemma-4-26b-a4b-it": 1,
+      "gemini-4-hydrogen": 1
+    },
+    "models_by_task": {
+      "filter": "gemma-4-26b-a4b-it",
+      "translate": "gemini-4-hydrogen"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.5-flash-lite",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemma-4-26b-a4b-it",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "deadline"
+      },
+      {
+        "task": "translate",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-4-hydrogen",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 6,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "published_by_model": {
+      "gemini-4-hydrogen": 3
     }
   }
 ]

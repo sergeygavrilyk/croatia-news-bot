@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/svijet/rasprava-u-njemackoj-o-vatrometu-nakon-smrti-dvoje-ljudi-jedan-berlinski-stan-unisten-u-eksplozijama/",
-    "title": "Rasprava u Njemačkoj o vatrometu nakon smrti dvoje ljudi; jedan berlinski stan uništen u eksplozijama",
-    "timestamp": 1798808659.155326,
-    "root_event": "Громадяни та влада Німеччини — Нещасні випадки під час новорічних феєрверків — Німеччина"
-  },
-  {
-    "url": "https://023.hr/2027/01/senka-i-milomir-na-silvestrovo-proslavili-50-godina-braka/",
-    "title": "Senka i Milomir na Silvestrovo proslavili 50 godina braka",
-    "timestamp": 1798808659.155326,
-    "root_event": "Сенка та Міломир Менцігер — Святкування 50-річчя шлюбу — Хорватія"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/sibencani-se-po-15-put-okupili-na-banju-na-novogodisnjem-kupanju-desetak-hrabrih-i-tri-cure-prkosile-su-ledu-1598476",
-    "title": "Šibenčani se po 15. put okupili na Banju na novogodišnjem kupanju - desetak hrabrih i tri cure prkosile su ledu",
-    "timestamp": 1798808659.155326,
-    "root_event": "Жителі Шибеника — Новорічне купання на пляжі Бань — Шибеник"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/zabava/odrzan-tradicionalni-novogodisnji-koncert-na-stradunu-domaci-i-posjetitelji-uzivali-u-kamenicama-i-pjenuscu-1598473",
-    "title": "Održan tradicionalni novogodišnji koncert na Stradunu, domaći i posjetitelji uživali u kamenicama i pjenušcu",
-    "timestamp": 1798808659.155326,
-    "root_event": "Туристична спілка Дубровника — Новорічний концерт на Страдуні — Дубровник"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/pobuna-u-dalmaciji-nitko-nece-tude-smece-sinj-i-ploce-ustali-protiv-ministrice-vuckovic-tko-ce-odgovarati-1598415",
-    "title": "Pobuna u Dalmaciji, nitko neće tuđe smeće - Sinj i Ploče ustali protiv ministrice Vučković: ‘Tko će odgovarati?‘",
-    "timestamp": 1798808659.155326,
-    "root_event": "Влада Сіня та Плоче — Протест проти державної системи управління відходами — Далмація"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/crna-kronika/vatrogasci-su-u-protekla-24-sata-imali-17-intervencija-na-podrucju-pgz-a/",
     "title": "Vatrogasci su u protekla 24 sata imali 17 intervencija na području PGŽ-a",
     "timestamp": 1798812218.9424558,
@@ -442,5 +412,17 @@
     "title": "Policija sumnjiči 42-godišnjakinju da je u Zadru ukrala odjeću vrijednu oko 1.680 eura",
     "timestamp": 1798891447.1700041,
     "root_event": "Zadarska policija — Kaznena prijava protiv 42-godišnjakinje za krađu odjeće — Zadar"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/lumbrela-je-u-subotu-bila-najtrazeniji-modni-dodatak-na-sibenskim-ulicama-kojima-se-diravalo-kao-da-i-nije-kisa-1598604",
+    "title": "Lumbrela je u subotu bila najtraženiji modni dodatak na šibenskim ulicama kojima se điravalo kao da i nije kiša",
+    "timestamp": 1798895076.353211,
+    "root_event": "Місцеві жителі — прогулянка під дощем — Шібеник"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/spica/stradun-i-dalje-u-novogodisnjem-stihu-evo-tko-se-jutros-setao-tko-je-pio-kavu-a-tko-hranio-golubove-1598598",
+    "title": "Stradun i dalje u novogodišnjem štihu; evo tko se jutros šetao, tko je pio kavu, a tko hranio golubove",
+    "timestamp": 1798895076.353211,
+    "root_event": "Туристи та жителі — прогулянка по Stradun — Дубровник"
   }
 ]
