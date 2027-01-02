@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/vatrogasci-su-u-protekla-24-sata-imali-17-intervencija-na-podrucju-pgz-a/",
-    "title": "Vatrogasci su u protekla 24 sata imali 17 intervencija na području PGŽ-a",
-    "timestamp": 1798812218.9424558,
-    "root_event": "Vatrogasci Primorsko-goranske županije — Imali 17 intervencija — Rijeka i okolica"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/zupan-rakic-i-gradonacelnik-buric-obisli-su-dezurne-i-zurne-sluzbe-u-sibeniku-sto-manje-stresa-i-kriza-u-2027-godini-1598481",
-    "title": "Župan Rakić i gradonačelnik Burić obišli su dežurne i žurne službe u Šibeniku: ‘Što manje stresa i kriza u 2027. godini",
-    "timestamp": 1798812218.9424558,
-    "root_event": "Paško Rakić i Željko Burić — Obišli dežurne službe — Šibenik"
-  },
-  {
-    "url": "https://www.novilist.hr/novosti/crna-kronika/na-plazi-na-preluku-pronadeno-mrtvo-tijelo-muskarca/",
-    "title": "Na plaži na Preluku danas ujutro pronađeno mrtvo tijelo muškarca",
-    "timestamp": 1798812218.9424558,
-    "root_event": "Policija — Pronađeno mrtvo tijelo muškarca — Rijeka"
-  },
-  {
-    "url": "https://slobodnadalmacija.hr/dubrovnik/moskar/spica/jeste-li-mozda-bili-u-gradu-ako-jeste-vjerojatno-ste-zavrsili-u-prvoj-nasoj-n-ovogodisnjoj-spici-1598478",
-    "title": "Jeste li možda bili u Gradu? Ako jeste, vjerojatno ste završili u prvoj našoj (n)ovogodišnjoj špici!",
-    "timestamp": 1798812218.9424558,
-    "root_event": "Građani i posjetitelji — Izašli u novogodišnju špicu — Dubrovnik"
-  },
-  {
     "url": "https://www.novilist.hr/novosti/svijet/zimska-oluja-s-neprestanim-kisama-danima-remeti-zivot-u-kaliforniji/",
     "title": "Zimska oluja s neprestanim kišama danima remeti život u Kaliforniji",
     "timestamp": 1798815943.2427523,
@@ -424,5 +400,47 @@
     "title": "Stradun i dalje u novogodišnjem štihu; evo tko se jutros šetao, tko je pio kavu, a tko hranio golubove",
     "timestamp": 1798895076.353211,
     "root_event": "Туристи та жителі — прогулянка по Stradun — Дубровник"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/u-gospicu-u-novogodisnjoj-noci-na-hitnoj-pomoci-uglavnom-zavrsavali-sudionici-pijanih-tuca/",
+    "title": "U Gospiću u novogodišnjoj noći na hitnoj pomoći uglavnom završavali sudionici pijanih tuča",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Hitna pomoć OB Gospić — Pijane tuče i alkoholna trovanja u novogodišnjoj noći — Gospić"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dalmacija/sibenik/proslo-je-ravno-pola-stoljeca-od-dana-kad-su-se-iz-mora-vadile-kasete-s-narancama-neki-su-od-njih-i-auto-kupili-1598613",
+    "title": "Prošlo je ravno pola stoljeća od dana kad su se iz mora vadile kašete s narančama - ‘Neki su od njih i auto kupili‘",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Trgovački brod Ursa — 50. obljetnica nasukavanja i ispadanja tereta naranči — Rogoznica"
+  },
+  {
+    "url": "https://023.hr/2027/01/ljudi-bez-visokog-tlaka-dijabetesa-i-pusenja-zivjeli-su-gotovo-13-godina-dulje-bez-demencije/",
+    "title": "Ljudi bez visokog tlaka, dijabetesa i pušenja živjeli su gotovo 13 godina dulje bez demencije",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Američka akademija za neurologiju — Studija o utjecaju krvnog tlaka i pušenja na demenciju — SAD"
+  },
+  {
+    "url": "https://www.novilist.hr/rijeka-regija/lika-senj/zadnja-analiza-uzoraka-potvrdila-zdravstvenu-ispravnost-vode-u-lici/",
+    "title": "Zadnja analiza uzoraka potvrdila zdravstvenu ispravnost vode u Lici",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Hrvatski zavod za javno zdravstvo — Ispitivanje zdravstvene ispravnosti vode za piće — Lika, Pag i Rab"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/velika-reforma-drzavnih-tvrtki-croatia-airlines-zracne-luke-hz-i-hac-povezuju-se-u-nove-holdinge/",
+    "title": "Velika reforma državnih tvrtki: Croatia Airlines, zračne luke, HŽ i HAC povezuju se u nove holdinge",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Ministar Oleg Butković — Prijedlog zakona o konsolidaciji državnih prometnih tvrtki — Zagreb"
+  },
+  {
+    "url": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/veceras-nista-od-klapske-pjesme-koncert-cambija-otkazan-zbog-najave-loseg-vremena-1598609",
+    "title": "Večeras ništa od klapske pjesme: koncert Cambija na Stradunu otkazan zbog najave lošeg vremena",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Klapa Cambi — Otkazivanje novogodišnjeg koncerta zbog nevremena — Dubrovnik"
+  },
+  {
+    "url": "https://www.novilist.hr/novosti/hrvatska/skijanje-nikad-skuplje-vise-od-200-000-hrvata-ide-na-snijeg-tjedan-dana-za-obitelj-stoji-do-3-000-eura/",
+    "title": "Skijanje nikad skuplje: Više od 200.000 Hrvata ide na snijeg, tjedan dana za obitelj stoji do 3.000 eura",
+    "timestamp": 1798898698.1296437,
+    "root_event": "Hrvatski skijaši — Početak sezone i porast cijena zimovanja u inozemstvu — Hrvatska"
   }
 ]

@@ -1,101 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24 13:01:52",
-    "execution_time": 252.0,
-    "funnel": {
-      "scraped_total": 35,
-      "scraped_by_source": {
-        "023": 10,
-        "Slobodna dalmacija": 15,
-        "Zadarski list": 10
-      },
-      "already_seen": 16,
-      "rejected_by_keywords": 2,
-      "rejected_by_rule": {
-        "тег RSS sport": 1,
-        "URL /sport/": 1
-      },
-      "unclassified_by_ai": 0,
-      "duplicates_removed_by_ai": 12,
-      "rejection_reasons_list": [
-        "• Europski čelnici: Božićno primirje u Ukrajini prilika je za trajni mir → Вже публікувалось (Заява про різдвяне перемир'я вже була в HISTORY) | Сутності: Emmanuel Macron, Donald Trump, Ukrajina",
-        "• Cijene divljaju, a ruski prihodi od nafte i plina najniži u šest godin → Не за тематикою (Економіка РФ, не стосується безпосередньо України чи біженців) | Сутності: Ruski proračunski prihodi, Reuters, Iran",
-        "• Čeljadi, divni ste! Dubrovkinje i Dubrovčani u najblistavijem izdanju  → Побут інших міст (Святкування в Дубровнику) | Сутності: Stradun, Dubrovnik",
-        "• Tradicija na Viru; Upaljen badnjak uz čestitke načelnika Marina Radovi → Не за тематикою (Локальне святкування на Вірі) | Сутності: Marino Radović, Vir",
-        "• Opća bolnica Gospić: Koji odjel ima najljepšu jelku? → Побут інших міст (Конкурс ялинок у Госпічі) | Сутності: Opća bolnica Gospić, Gospić",
-        "• ALARM U TRGOVINAMA UOČI BOŽIĆA! Povlači se poznati proizvod zbog sumnj → Дубль (Дублікат новини 3) | Сутності: Državni inspektorat, VINDON d.o.o.",
-        "• U Jelenju obilježena 35. obljetnica stradanja pripadnika 128. brigade  → Побут інших міст (Локальна річниця в Єленє) | Сутності: 128. brigada, Jelenje, Gospić",
-        "• Obrambena industrija traži prostor u njemačkim automobilskim pogonima. → Геоблок (Оборонна індустрія Німеччини) | Сутності: Lockheed Martin, Rafael, Njemačka",
-        "• Dom Kantrida po drugi put stekao certifikat kvalitete prema modelu E-Q → Побут інших міст (Сертифікат будинку для літніх людей у Рієці) | Сутності: Dom Kantrida, Rijeka, E-Qalin",
-        "• Marenda dobrih okusa: Riječani se družili uz pjesme Rišpeta, bakalar i → Побут інших міст (Гастро-захід у Рієці) | Сутності: Marenda dobrih okusa, Rijeka",
-        "• Autotrolej objavio vozni red tijekom školskih praznika → Побут інших міст (Розклад транспорту в Рієці) | Сутності: Autotrolej, Rijeka",
-        "• Na Kvarneru se za blagdane očekuje 50 tisuća turista, otvoreno 65 hote → Не за тематикою (Туризм на Кварнері) | Сутності: Kvarner, Turistička zajednica Kvarnera"
-      ],
-      "rejected_by_reason": {
-        "Вже публікувалось": 1,
-        "Не за тематикою": 3,
-        "Побут інших міст": 6,
-        "Дубль": 1,
-        "Геоблок": 1
-      },
-      "updates_marked": 1,
-      "already_rejected": 9,
-      "rejected_by_code_examples": [
-        "[тег RSS sport] Veliko srce malih nogometaša; U akciji „Djeca djeci” prikupili darove za zadarsku Pedijatriju",
-        "[URL /sport/] Klub američkog nogometa Dubrovnik Sharks poziva na Dan otvorenih vrata - Promociju olimpizma na loka"
-      ]
-    },
-    "backlog": {
-      "total_size": 4,
-      "sources": {
-        "Zadarski list": 2,
-        "023": 2
-      }
-    },
-    "published": {
-      "total": 3,
-      "ukraine_priority": 0,
-      "with_images": 3,
-      "text_only": 0,
-      "og_images_found": 2,
-      "sources": {
-        "023": 2,
-        "Zadarski list": 1
-      }
-    },
-    "models_used": {
-      "gemma-4-31b-it": 1,
-      "gemini-3.6-flash": 1
-    },
-    "models_by_task": {
-      "filter": "gemma-4-31b-it",
-      "translate": "gemini-3.6-flash"
-    },
-    "model_attempts": [
-      {
-        "task": "filter",
-        "model": "gemma-4-31b-it",
-        "outcome": "ok"
-      },
-      {
-        "task": "translate",
-        "model": "gemini-3.6-flash",
-        "outcome": "ok"
-      }
-    ],
-    "exhausted_models": [],
-    "gemini_region_blocked": false,
-    "gemini_unavailable": false,
-    "errors_count": 0,
-    "gemini_retries": 0,
-    "batch_size": 3,
-    "filter_candidates_limit": 25,
-    "approved_kept": 2,
-    "published_by_model": {
-      "gemini-3.6-flash": 3
-    }
-  },
-  {
     "timestamp": "2026-12-24 14:01:53",
     "execution_time": 225.5,
     "funnel": {
@@ -10373,6 +10277,107 @@
     "filter_candidates_limit": 25,
     "published_by_model": {
       "gemini-4-hydrogen": 3
+    }
+  },
+  {
+    "timestamp": "2027-01-02 14:02:21",
+    "execution_time": 242.5,
+    "funnel": {
+      "scraped_total": 35,
+      "scraped_by_source": {
+        "023": 10,
+        "Slobodna dalmacija": 15,
+        "Zadarski list": 10
+      },
+      "already_seen": 22,
+      "rejected_by_keywords": 5,
+      "rejected_by_rule": {
+        "тег RSS sport": 1,
+        "igraču": 1,
+        "košarkaši": 1,
+        "igrač": 1,
+        "URL /sport/": 1
+      },
+      "unclassified_by_ai": 0,
+      "duplicates_removed_by_ai": 7,
+      "rejection_reasons_list": [
+        "• U Gospiću u novogodišnjoj noći na hitnoj pomoći uglavnom završavali su → Побут інших міст (Дрібні інциденти та бійки в Ґоспичі) | Сутності: Hitna pomoć OB Gospić, Gospić, Nova godina",
+        "• Prošlo je ravno pola stoljeća od dana kad su se iz mora vadile kašete  → Не за тематикою (Ретро-історія 1977 року про Роґозницю) | Сутності: Lošinjska plovidba, brod Ursa, Rogoznica, Mulo",
+        "• Ljudi bez visokog tlaka, dijabetesa i pušenja živjeli su gotovo 13 god → Світовий шум (Абстрактне медичне дослідження про деменцію) | Сутності: Neurology Open Access, American Academy of Neurology, demencija",
+        "• Zadnja analiza uzoraka potvrdila zdravstvenu ispravnost vode u Lici → Вже публікувалось (Новина про якість води на Пагу вже є) | Сутності: Hrvatski zavod za javno zdravstvo, Gospić, Pag, Rab, PFAS",
+        "• Velika reforma državnih tvrtki: Croatia Airlines, zračne luke, HŽ i HA → Вже публікувалось (Реформа транспортних компаній Бутковича вже висвітлювалася) | Сутності: Oleg Butković, Croatia Airlines, HŽ, HAC",
+        "• Večeras ništa od klapske pjesme: koncert Cambija na Stradunu otkazan z → Побут інших міст (Локальне скасування концерту в Дубровнику) | Сутності: Klapa Cambi, Stradun, Dubrovačke ljetne igre, Dubrovnik",
+        "• Skijanje nikad skuplje: Više od 200.000 Hrvata ide na snijeg, tjedan d → Не за тематикою (Огляд цін на гірськолижний відпочинок) | Сутності: Boris Žgomba, Udruženje putničkih agencija Hrvatske, Hrvatska"
+      ],
+      "rejected_by_reason": {
+        "Побут інших міст": 2,
+        "Не за тематикою": 2,
+        "Світовий шум": 1,
+        "Вже публікувалось": 2
+      },
+      "updates_marked": 0,
+      "already_rejected": 13,
+      "rejected_by_code_examples": [
+        "[тег RSS sport] Zadar danas u Jazinama protiv prvaka Srbije, trener Modrić prvi put na klupi u toj dvorani",
+        "[igraču] Jedan broj dijelio ga je od jackpota: Na Novu godinu osvojio 3.047.333 eura",
+        "[košarkaši] Nova godina, drevna dvorana i aktualni prvaci Srbije: „Oni su favoriti, ali možemo igrati sa svima”",
+        "[igrač] Pešić darovao trenirke i dresove malim senjskim rukometašima",
+        "[URL /sport/] Senzacionalna pobjeda Francuza Diega Orecchionija u Kranjskoj Gori. Filip Zubčić 15."
+      ]
+    },
+    "backlog": {
+      "total_size": 0,
+      "sources": {}
+    },
+    "published": {
+      "total": 2,
+      "ukraine_priority": 0,
+      "with_images": 2,
+      "text_only": 0,
+      "og_images_found": 0,
+      "sources": {
+        "Slobodna dalmacija": 2
+      }
+    },
+    "models_used": {
+      "gemini-3.6-flash": 2
+    },
+    "models_by_task": {
+      "filter": "gemini-3.6-flash",
+      "translate": "gemini-3.6-flash"
+    },
+    "model_attempts": [
+      {
+        "task": "filter",
+        "model": "gemma-4-31b-it",
+        "outcome": "unavailable"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-4-hydrogen",
+        "outcome": "deadline"
+      },
+      {
+        "task": "filter",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      },
+      {
+        "task": "translate",
+        "model": "gemini-3.6-flash",
+        "outcome": "ok"
+      }
+    ],
+    "exhausted_models": [],
+    "gemini_region_blocked": false,
+    "gemini_unavailable": false,
+    "errors_count": 0,
+    "gemini_retries": 2,
+    "batch_size": 3,
+    "filter_candidates_limit": 25,
+    "approved_kept": 1,
+    "published_by_model": {
+      "gemini-3.6-flash": 2
     }
   }
 ]
